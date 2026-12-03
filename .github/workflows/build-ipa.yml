@@ -1,0 +1,58 @@
+name: build-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "ios-wrapper/**"
+      - "index.html"
+      - ".github/workflows/build-ipa.yml"
+
+jobs:
+  ipa:
+    name: unsigned ipa
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Compile arm64 binary
+        run: |
+          set -euo pipefail
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+          APP=build/Payload/NIGHTLINE.app
+          mkdir -p "$APP"
+          xcrun -sdk iphoneos swiftc \
+            -target arm64-apple-ios15.0 \
+            -sdk "$SDK" \
+            -O -whole-module-optimization \
+            -o "$APP/NIGHTLINE" \
+            ios-wrapper/main.swift
+          cp ios-wrapper/Info.plist "$APP/Info.plist"
+          cp index.html "$APP/index.html"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${GITHUB_RUN_NUMBER}" "$APP/Info.plist" || true
+
+      - name: Bundle icon
+        run: |
+          mkdir -p build/icon
+          swift ios-wrapper/make-icon.swift build/icon || echo "icon step skipped"
+          cp build/icon/*.png build/Payload/NIGHTLINE.app/ 2>/dev/null || true
+
+      - name: Package ipa
+        run: |
+          set -euo pipefail
+          cd build
+          find Payload -type f | sort
+          zip -qry NIGHTLINE.ipa Payload
+          ls -lh NIGHTLINE.ipa
+          unzip -l NIGHTLINE.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NIGHTLINE-ipa
+          path: build/NIGHTLINE.ipa
+          if-no-files-found: error
