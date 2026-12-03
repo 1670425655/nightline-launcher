@@ -10,14 +10,16 @@
 
 ## 出包
 
-仓库里的 `.github/workflows/build-ipa.yml` 会在 push 或手动触发时用 `macos-14` 跑一次：
+仓库里的 `.github/workflows/build-ipa.yml` 会在 push 或手动触发时用 `macos-15-intel` 跑一次：
 
 1. `swiftc -target arm64-apple-ios15.0` 编译 `main.swift`
 2. 拷 `Info.plist` 和根目录的 `index.html` 进 app 包
 3. `swift make-icon.swift` 画三张图标（失败不影响出包）
 4. `zip` 成 `NIGHTLINE.ipa`，作为 artifact 上传
 
-到 **Actions → build-ipa → 最新一次运行 → Artifacts** 下载 `NIGHTLINE-ipa.zip`，解压即得 `NIGHTLINE.ipa`。
+到 **Actions → build-ipa → 最新一次运行 → Artifacts** 下载 `NIGHTLINE-ipa.zip`，解压即得 `NIGHTLINE.ipa`（首次构建实测 34 秒）。
+
+> 托管机标签别写 `macos-14`：本账号会被解析成 `macos-14-arm64-us-default`，直接因“configuration not supported”取消；`macos-13` 队列长时间卡住。`macos-15-intel` 实测可用。
 
 本地 Mac 上等价命令：
 
