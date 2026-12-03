@@ -8,6 +8,9 @@ on:
       - "index.html"
       - ".github/workflows/build-ipa.yml"
 
+permissions:
+  contents: write
+
 jobs:
   ipa:
     name: unsigned ipa
@@ -31,7 +34,7 @@ jobs:
           xcrun -sdk iphoneos swiftc \
             -target arm64-apple-ios15.0 \
             -sdk "$SDK" \
-            -O \
+            -O -whole-module-optimization \
             -o "$APP/NIGHTLINE" \
             ios-wrapper/main.swift
           cp ios-wrapper/Info.plist "$APP/Info.plist"
@@ -52,6 +55,21 @@ jobs:
           zip -qry NIGHTLINE.ipa Payload
           ls -lh NIGHTLINE.ipa
           unzip -l NIGHTLINE.ipa
+
+      - name: Publish to dist/
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cp build/NIGHTLINE.ipa dist/NIGHTLINE.ipa
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/NIGHTLINE.ipa
+          if git diff --cached --quiet; then
+            echo "ipa unchanged, skip commit"
+          else
+            git commit -m "build: ipa #${GITHUB_RUN_NUMBER}"
+            git push origin HEAD:main
+          fi
 
       - uses: actions/upload-artifact@v4
         with:
