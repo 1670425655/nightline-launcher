@@ -11,12 +11,14 @@ on:
 jobs:
   ipa:
     name: unsigned ipa
-    runs-on: macos-14
+    # macos-14 在本账号被解析成 arm64 托管机（不支持），固定用 Intel 镜像
+    runs-on: macos-13
     steps:
       - uses: actions/checkout@v4
 
       - name: Show toolchain
         run: |
+          uname -m
           xcodebuild -version
           xcrun --sdk iphoneos --show-sdk-version
 
@@ -29,7 +31,7 @@ jobs:
           xcrun -sdk iphoneos swiftc \
             -target arm64-apple-ios15.0 \
             -sdk "$SDK" \
-            -O -whole-module-optimization \
+            -O \
             -o "$APP/NIGHTLINE" \
             ios-wrapper/main.swift
           cp ios-wrapper/Info.plist "$APP/Info.plist"
