@@ -20,7 +20,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 }
 
-final class LauncherViewController: UIViewController {
+final class LauncherViewController: UIViewController, WKNavigationDelegate {
     private var web: WKWebView!
 
     override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }
@@ -44,6 +44,7 @@ final class LauncherViewController: UIViewController {
         web.scrollView.isScrollEnabled = true
         web.allowsBackForwardNavigationGestures = false
         web.allowsLinkPreview = false
+        web.navigationDelegate = self
         view.addSubview(web)
 
         guard let url = Bundle.main.url(forResource: "index", withExtension: "html") else { return }
@@ -54,6 +55,22 @@ final class LauncherViewController: UIViewController {
         super.viewDidLayoutSubviews()
         web.frame = view.bounds
         web.scrollView.contentInset = .zero
+    }
+
+    // 把 shortcuts:// 之类的系统 scheme 交给系统打开，页面里才能唤起快捷指令
+    func webView(
+        _ webView: WKWebView,
+        decidePolicyFor navigationAction: WKNavigationAction,
+        decisionHandler: @escaping (WKNavigationActionPolicy) -> Void
+    ) {
+        if let url = navigationAction.request.url,
+           let scheme = url.scheme?.lowercased(),
+           scheme != "file", scheme != "about", scheme != "data" {
+            UIApplication.shared.open(url, options: [:], completionHandler: nil)
+            decisionHandler(.cancel)
+            return
+        }
+        decisionHandler(.allow)
     }
 
     override var prefersHomeIndicatorAutoHidden: Bool { true }
