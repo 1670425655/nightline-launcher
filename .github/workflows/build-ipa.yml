@@ -11,8 +11,8 @@ on:
 jobs:
   ipa:
     name: unsigned ipa
-    # macos-14 在本账号被解析成 arm64 托管机（不支持），固定用 Intel 镜像
-    runs-on: macos-13
+    # 本账号拿不到 arm64 托管机（macos-14 被解析成 arm64 且不支持），走 Intel 镜像
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
 
