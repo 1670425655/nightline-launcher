@@ -456,6 +456,34 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
   .coords{font-size:8px;right:34px}
   .drawer{width:100%}
 }
+
+/* ---- 主题 / 手柄 / 提示 ---- */
+.accents{display:flex;gap:6px;margin-left:2px}
+.accents button{width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.22);opacity:.5;transition:.2s ease}
+.accents button:hover{opacity:.9}
+.accents button.on{opacity:1;border-color:rgba(255,255,255,.85);transform:scale(1.15)}
+.accents [data-accent=acid]{background:#d8ff3e}
+.accents [data-accent=amber]{background:#ffb457}
+.accents [data-accent=ice]{background:#5ad2c6}
+.padstrip{display:flex;gap:4px;margin-top:10px;flex-wrap:wrap;align-items:center}
+.padstrip i{
+  width:23px;height:21px;border:1px solid var(--line-2);
+  display:grid;place-items:center;
+  font-family:var(--mono);font-size:8px;font-style:normal;color:var(--muted-2);
+  transition:.08s ease;
+}
+.padstrip i.hit{background:var(--acid);color:#05070a;border-color:var(--acid);font-weight:700}
+.padstrip span{font-family:var(--mono);font-size:9px;color:var(--muted-2);letter-spacing:.06em;line-height:1.6}
+.toast{
+  position:fixed;left:50%;bottom:calc(var(--console) + 20px);z-index:95;
+  transform:translate(-50%,10px);
+  background:rgba(8,11,15,.96);border:1px solid var(--line-2);
+  padding:9px 16px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;
+  color:var(--paper);opacity:0;pointer-events:none;transition:.26s ease;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:900px){ .toast{bottom:18px} }
+
 @media (prefers-reduced-motion:reduce){
   .scan,.dot{animation:none}
   .hero-media img{transition:opacity .2s}
@@ -474,7 +502,12 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
     </div>
     <div class="top-right">
       <span class="build">BUILD <em>12</em> · e1477590 · 2026.12.02</span>
-      <div class="status"><i class="dot"></i><span>RUNTIME READY</span></div>
+      <div class="status"><i class="dot"></i><span id="statusTxt">RUNTIME READY</span></div>
+      <div class="accents" id="accents" aria-label="主题色">
+        <button data-accent="acid" aria-label="lime"></button>
+        <button data-accent="amber" aria-label="amber"></button>
+        <button data-accent="ice" aria-label="ice"></button>
+      </div>
       <button class="btn-ghost" id="openCfg">参数 ⚙</button>
     </div>
   </header>
@@ -519,7 +552,7 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
   <footer class="console">
     <div class="console-left">
       <div class="cluster c-fps">
-        <div class="cluster-head"><span>Frame limiter</span><i>帧率上限</i></div>
+        <div class="cluster-head"><span id="hFrame">帧率上限</span><i id="hFrameSpec">24–120</i></div>
         <div class="seg" id="fpsSeg">
           <button data-fps="24">24</button>
           <button data-fps="30">30</button>
@@ -533,7 +566,7 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
       <div class="divider"></div>
 
       <div class="cluster">
-        <div class="cluster-head"><span>Vsync</span><i>垂直同步</i></div>
+        <div class="cluster-head"><span id="hVsync">垂直同步</span><i id="hVsyncSpec">0/1/2</i></div>
         <div class="seg" id="vsSeg">
           <button data-vs="0">OFF</button>
           <button data-vs="1" class="on">ON</button>
@@ -544,7 +577,7 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
       <div class="divider"></div>
 
       <div class="cluster c-preset">
-        <div class="cluster-head"><span>Preset</span><i>画质档</i></div>
+        <div class="cluster-head"><span id="hPreset">画质档</span><i id="hPresetSpec">×3</i></div>
         <div class="seg" id="qSeg">
           <button data-q="cinema">电影</button>
           <button data-q="balanced" class="on">均衡</button>
@@ -569,52 +602,52 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
 <!-- ===== 设置抽屉 ===== -->
 <aside class="drawer" id="drawer">
   <div class="drawer-head">
-    <h2>Profile</h2>
+    <h2 id="profileTitle">参数设置</h2>
     <button class="btn-ghost" id="closeCfg">关闭 ✕</button>
   </div>
   <div class="drawer-body">
     <div class="field">
       <div class="field-row">
-        <div class="field-label"><b>帧率计数器</b><span>FPS / 内存 / 温度悬浮窗</span></div>
+        <div class="field-label"><b id="tFps">帧率计数器</b><span id="tFpsD">FPS / 内存 / 温度悬浮窗</span></div>
         <button class="switch on" data-toggle="fps"></button>
       </div>
     </div>
     <div class="field">
       <div class="field-row">
-        <div class="field-label"><b>热感知自动降帧</b><span>MACPORT_AUTO_FPS_THERMAL</span></div>
+        <div class="field-label"><b id="tThermal">热感知自动降帧</b><span id="tThermalD">温度升高时自动降档</span></div>
         <button class="switch on" data-toggle="thermal"></button>
       </div>
     </div>
     <div class="field">
       <div class="field-row">
-        <div class="field-label"><b>安全模式</b><span>禁用插件与外挂脚本，仅加载原版</span></div>
+        <div class="field-label"><b id="tSafe">安全模式</b><span id="tSafeD">禁用插件与脚本，仅加载原版</span></div>
         <button class="switch" data-toggle="safe"></button>
       </div>
     </div>
     <div class="field">
       <div class="field-row">
-        <div class="field-label"><b>手柄</b><span>蓝牙手柄映射与震动</span></div>
+        <div class="field-label"><b id="tPad">手柄</b><span id="tPadD">蓝牙手柄映射与震动</span></div>
         <button class="switch on" data-toggle="pad"></button>
       </div>
+      <div class="padstrip" id="padStrip"><span>未检测到手柄 · 连接后按任意键</span></div>
     </div>
 
     <div class="field">
-      <div class="field-label" style="margin-bottom:8px"><b>界面语言</b><span>切换后立即生效</span></div>
+      <div class="field-label" style="margin-bottom:8px"><b id="langLabel">界面语言</b><span id="langHint">切换后立即生效</span></div>
       <select id="langSel">
         <option value="zh">简体中文</option>
         <option value="en">English</option>
-        <option value="ja">日本語</option>
       </select>
     </div>
 
     <div class="field">
-      <div class="field-label" style="margin-bottom:8px"><b>可执行文件路径</b><span>指向 GTAV.app 内的主程序</span></div>
+      <div class="field-label" style="margin-bottom:8px"><b id="pathLabel">可执行文件路径</b><span id="pathHint">指向 GTAV.app 内的主程序</span></div>
       <input type="text" id="pathIn" value="/var/containers/Bundle/Application/GTAV.app/GTA5">
     </div>
 
     <div class="cmdbox">
       <div class="cmdbox-head">
-        <span>COMMANDLINE.TXT · 预览</span>
+        <span id="cmdHead">COMMANDLINE.TXT · 预览</span>
         <button class="copy" id="copyCmd">复制</button>
       </div>
       <pre id="cmdPreview">-maxfps 60
@@ -627,15 +660,17 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
   </div>
 </aside>
 
+<div class="toast" id="toast"></div>
+
 <!-- ===== 启动序列 ===== -->
 <div class="sequence" id="seq">
-  <div class="seq-top"><i class="dot"></i><span>LAUNCH SEQUENCE / BUILD 12</span></div>
+  <div class="seq-top"><i class="dot"></i><span id="seqTopTxt">启动序列 / BUILD 12</span></div>
   <div class="seq-log" id="seqLog"></div>
   <div class="seq-bar"><i id="seqBar"></i></div>
   <div class="seq-pct"><span id="seqStage">CHECKING PROFILE</span><span id="seqPct">0%</span></div>
 
   <div class="seq-done" id="seqDone">
-    <h3>Sequence ready</h3>
+    <h3 id="seqDoneTitle">序列就绪</h3>
     <p id="seqNote">配置已生成。网页无法直接启动本地进程——把下面的内容写进游戏的 commandline.txt，再从桌面图标进入。</p>
     <pre id="seqCmd" style="margin-top:14px;border:1px solid var(--line);padding:12px;font-family:var(--mono);font-size:11px;line-height:1.9;color:var(--acid);background:rgba(0,0,0,.4)"></pre>
     <div class="actions">
@@ -646,37 +681,111 @@ select:focus,input[type=text]:focus{border-color:var(--acid)}
 </div>
 
 <script>
-/* ============ 数据 ============ */
+/* ============ 文案 ============ */
+const STR = {
+  zh:{
+    status:'运行时就绪', statusPad:'手柄已连接', cfg:'参数',
+    hFrame:'帧率上限', hVsync:'垂直同步', hPreset:'画质档',
+    pCinema:'电影', pBalanced:'均衡', pRaw:'原始',
+    profile:'参数设置', close:'关闭',
+    tFps:'帧率计数器', tFpsD:'FPS / 内存 / 温度悬浮窗',
+    tThermal:'热感知自动降帧', tThermalD:'温度升高时自动降档',
+    tSafe:'安全模式', tSafeD:'禁用插件与脚本，仅加载原版',
+    tPad:'手柄', tPadD:'蓝牙手柄映射与震动',
+    padNone:'未检测到手柄 · 连接后按任意键',
+    lang:'界面语言', langD:'切换后立即生效',
+    path:'可执行文件路径', pathD:'指向 GTAV.app 内的主程序',
+    cmd:'COMMANDLINE.TXT · 预览', copy:'复制', copied:'已复制',
+    seqTop:'启动序列 / BUILD 12', seqDone:'序列就绪',
+    seqNote:'配置已生成。网页无法直接启动本地进程——把下面的内容写进游戏的 commandline.txt，再从桌面图标进入。',
+    seqCopy:'复制配置', seqBack:'返回启动器',
+    padLinked:'手柄已连接', padTrigger:'START 触发启动序列',
+    mProgress:'进度', mSlot:'存档', mLast:'上次运行',
+    mRegion:'区域', mSession:'战局', mCrew:'队友',
+    mPlugins:'插件', mConflict:'冲突', mHook:'钩子',
+    mBuild:'构建', mCommit:'提交', mVerify:'校验', vOk:'通过', ready:'就绪',
+    lStory:'进入故事', lOnline:'加入战局', lGarage:'打开车库', lSystem:'运行检查',
+    modeStory:'故事模式', modeOnline:'线上模式', modeGarage:'车库与插件', modeSystem:'运行环境',
+    s1:'读取配置文件', s2:'挂载资源分区', s3:'编译管线缓存', s4:'绑定手柄映射', s5:'校验完整性', s6:'交接主程序'
+  },
+  en:{
+    status:'RUNTIME READY', statusPad:'PAD LINKED', cfg:'Options',
+    hFrame:'Frame limiter', hVsync:'Vsync', hPreset:'Preset',
+    pCinema:'Cinema', pBalanced:'Balanced', pRaw:'Raw',
+    profile:'Profile', close:'Close',
+    tFps:'FPS counter', tFpsD:'Frame rate, memory and temperature overlay',
+    tThermal:'Thermal auto-cap', tThermalD:'Step down when the device runs hot',
+    tSafe:'Safe mode', tSafeD:'Skip plugins and scripts, vanilla only',
+    tPad:'Controller', tPadD:'Bluetooth mapping and rumble',
+    padNone:'No controller · connect one, then press a button',
+    lang:'Language', langD:'Applies immediately',
+    path:'Executable path', pathD:'Points at the binary inside GTAV.app',
+    cmd:'COMMANDLINE.TXT · PREVIEW', copy:'COPY', copied:'COPIED',
+    seqTop:'LAUNCH SEQUENCE / BUILD 12', seqDone:'Sequence ready',
+    seqNote:'Profile written. A web page cannot start a local process — drop the lines below into the game\u2019s commandline.txt, then launch from the home screen.',
+    seqCopy:'Copy profile', seqBack:'Back to launcher',
+    padLinked:'Controller connected', padTrigger:'START fired the sequence',
+    mProgress:'Progress', mSlot:'Slot', mLast:'Last run',
+    mRegion:'Region', mSession:'Session', mCrew:'Crew',
+    mPlugins:'Plugins', mConflict:'Conflict', mHook:'Hook',
+    mBuild:'Build', mCommit:'Commit', mVerify:'Verify', vOk:'PASS', ready:'READY',
+    lStory:'Enter story', lOnline:'Join session', lGarage:'Open garage', lSystem:'Run check',
+    modeStory:'Story mode', modeOnline:'Online', modeGarage:'Garage & plugins', modeSystem:'Runtime',
+    s1:'Reading profile', s2:'Mounting partitions', s3:'Compiling pipeline cache', s4:'Binding controller map', s5:'Verifying integrity', s6:'Handing off'
+  }
+};
+
+/* ============ 模式 ============ */
 const MODES = [
   {
-    en:'STORY', cn:'故事模式', tag:'MODE 01 / STORY', vert:'SINGLE PLAYER · SLOT 03',
-    lede:'三个人的城市，一条越走越窄的路。从雨夜的高架桥开始，把主线推进到最后一票。',
-    meta:[['Progress','<b>63%</b>'],['Slot','03'],['Last run','11-27 22:14']],
-    launch:'Enter story', coords:'34.05 N / 118.24 W', modeKey:'story'
+    key:'story', en:'STORY', cn:'modeStory', tag:'MODE 01 / STORY', vert:'SINGLE PLAYER · SLOT 03',
+    lede:{zh:'三个人的城市，一条越走越窄的路。从雨夜的高架桥开始，把主线推进到最后一票。',
+          en:'Three people, one city, a road that keeps narrowing. Start on the rain-slick overpass and push the main line to the last job.'},
+    launch:'lStory', coords:'34.05 N / 118.24 W',
+    meta:[['mProgress','<b>63%</b>'],['mSlot','03'],['mLast','11-27 22:14']]
   },
   {
-    en:'ONLINE', cn:'线上模式', tag:'MODE 02 / ONLINE', vert:'PRIVATE SESSION · 3 OF 4',
-    lede:'私人战局，四人小队。开着改装车穿过午夜的车流，没人知道下一站在哪。',
-    meta:[['Region','东亚'],['Session','私人'],['Crew','3 / 4']],
-    launch:'Join session', coords:'35.68 N / 139.69 E', modeKey:'online'
+    key:'online', en:'ONLINE', cn:'modeOnline', tag:'MODE 02 / ONLINE', vert:'PRIVATE SESSION · 3 OF 4',
+    lede:{zh:'私人战局，四人小队。开着改装车穿过午夜的车流，没人知道下一站在哪。',
+          en:'A private session, a crew of four. Modified cars through the midnight traffic, nobody knows the next stop.'},
+    launch:'lOnline', coords:'35.68 N / 139.69 E',
+    meta:[['mRegion','东亚'],['mSession','私人'],['mCrew','3 / 4']]
   },
   {
-    en:'GARAGE', cn:'车库与插件', tag:'MODE 03 / GARAGE', vert:'12 PLUGINS · 0 CONFLICT',
-    lede:'十二个脚本挂在钩子上，没有一个冲突。改车、换涂装、调参数，全部在进场前完成。',
-    meta:[['Plugins','12'],['Conflict','<b>0</b>'],['Hook','就绪']],
-    launch:'Open garage', coords:'41.90 N / 12.49 E', modeKey:'garage'
+    key:'garage', en:'GARAGE', cn:'modeGarage', tag:'MODE 03 / GARAGE', vert:'12 PLUGINS · 0 CONFLICT',
+    lede:{zh:'十二个脚本挂在钩子上，没有一个冲突。改车、换涂装、调参数，全部在进场前完成。',
+          en:'Twelve scripts on the hook, zero conflicts. Cars, liveries and parameters all settled before you go in.'},
+    launch:'lGarage', coords:'41.90 N / 12.49 E',
+    meta:[['mPlugins','12'],['mConflict','<b>0</b>'],['mHook','$ready']]
   },
   {
-    en:'SYSTEM', cn:'运行环境', tag:'MODE 04 / SYSTEM', vert:'INTEGRITY CHECK · PASS',
-    lede:'构建、路径、完整性。进场之前先确认这台机器能扛住你要的画质。',
-    meta:[['Build','12'],['Commit','e1477590'],['Verify','<b>通过</b>']],
-    launch:'Run check', coords:'22.32 N / 114.17 E', modeKey:'system'
+    key:'system', en:'SYSTEM', cn:'modeSystem', tag:'MODE 04 / SYSTEM', vert:'INTEGRITY CHECK · PASS',
+    lede:{zh:'构建、路径、完整性。进场之前先确认这台机器能扛住你要的画质。',
+          en:'Build, paths, integrity. Confirm the machine can hold the preset you picked before you go in.'},
+    launch:'lSystem', coords:'22.32 N / 114.17 E',
+    meta:[['mBuild','12'],['mCommit','e1477590'],['mVerify','$vOk']]
   }
 ];
 
-const state = { mode:0, fps:60, vs:1, q:'balanced', toggles:{fps:true, thermal:true, safe:false, pad:true} };
+const ACCENTS = {
+  acid:  ['#d8ff3e','rgba(216,255,62,.14)'],
+  amber: ['#ffb457','rgba(255,180,87,.16)'],
+  ice:   ['#5ad2c6','rgba(90,210,198,.16)']
+};
 
-/* ============ 模式切换 ============ */
+const store = {
+  get(k,d){ try{ return localStorage.getItem('nl.'+k) || d; }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem('nl.'+k,v); }catch(e){} }
+};
+
+let lang  = store.get('lang','zh');
+let theme = store.get('theme','acid');
+
+const state = { mode:0, fps:60, vs:1, q:'balanced', toggles:{fps:true, thermal:true, safe:false, pad:true} };
+const $ = id => document.getElementById(id);
+const t = k => (STR[lang] && STR[lang][k]) || STR.zh[k] || k;
+
+/* ============ 模式渲染 ============ */
 const heroImgs = [...document.querySelectorAll('#heroMedia img')];
 const railItems = [...document.querySelectorAll('.rail-item')];
 
@@ -685,21 +794,22 @@ function applyMode(i){
   const m = MODES[i];
   railItems.forEach((el,k)=>el.classList.toggle('active', k===i));
   heroImgs.forEach((el,k)=>{
-    if(k === (i===3?0:i)) { el.classList.add('on'); } else { el.classList.remove('on'); }
+    if(k === (i===3?0:i)) el.classList.add('on'); else el.classList.remove('on');
   });
-  document.getElementById('kicker').textContent = m.tag;
-  document.getElementById('title').innerHTML = m.en + '<span class="thin">·</span>';
-  document.getElementById('titleCn').textContent = m.cn;
-  document.getElementById('lede').textContent = m.lede;
+  $('kicker').textContent = m.tag;
+  $('title').innerHTML = m.en + '<span class="thin">·</span>';
+  $('titleCn').textContent = t(m.cn);
+  $('lede').textContent = m.lede[lang] || m.lede.zh;
   ['m1','m2','m3'].forEach((id,k)=>{
-    document.getElementById(id).innerHTML = m.meta[k][1];
+    const [,v] = m.meta[k];
+    $(id).innerHTML = v.startsWith('$') ? t(v.slice(1)) : v;
   });
   document.querySelectorAll('.meta-k').forEach((el,k)=>{
-    el.textContent = m.meta[k][0];
+    el.textContent = t(m.meta[k][0]);
   });
-  document.getElementById('launchLabel').textContent = m.launch;
-  document.getElementById('coords').textContent = m.coords;
-  document.getElementById('heroVert').textContent = m.vert;
+  $('launchLabel').textContent = t(m.launch);
+  $('coords').textContent = m.coords;
+  $('heroVert').textContent = m.vert;
   updateEst();
 }
 
@@ -708,14 +818,13 @@ railItems.forEach(el=>{
 });
 
 /* ============ 参数 ============ */
-function bindSeg(id, key, cast, after){
-  const box = document.getElementById(id);
+function bindSeg(id, key, cast){
+  const box = $(id);
   box.addEventListener('click', e=>{
     const b = e.target.closest('button');
     if(!b) return;
     [...box.querySelectorAll('button')].forEach(x=>x.classList.toggle('on', x===b));
     state[key] = cast(b.dataset[key]);
-    if(after) after();
     updateEst();
   });
 }
@@ -731,11 +840,10 @@ document.querySelectorAll('.switch').forEach(sw=>{
   });
 });
 
-/* 估算 */
 const QUAL = {
-  cinema:{f:0.70, t:6.5, m:2.3, label:'电影'},
-  balanced:{f:0.88, t:3.0, m:1.9, label:'均衡'},
-  raw:{f:1.0, t:-1.5, m:1.5, label:'原始'}
+  cinema:{f:0.70, t:6.5, m:2.3},
+  balanced:{f:0.88, t:3.0, m:1.9},
+  raw:{f:1.0, t:-1.5, m:1.5}
 };
 function estimate(){
   const q = QUAL[state.q];
@@ -743,13 +851,11 @@ function estimate(){
   if(state.vs === 2) fps = Math.min(fps, Math.round(state.fps/2));
   if(state.vs === 1 && state.fps > 60) fps = Math.min(fps, 60);
   if(state.toggles.thermal) fps = Math.round(fps * 0.97);
-  const temp = Math.round(36 + (state.fps/120)*13 + q.t);
-  return {fps, temp, mem:q.m};
+  return {fps, temp: Math.round(36 + (state.fps/120)*13 + q.t), mem:q.m};
 }
 function updateEst(){
-  const e = estimate();
-  document.getElementById('estFps').textContent = e.fps;
-  document.getElementById('cmdPreview').textContent = buildCmd();
+  $('estFps').textContent = estimate().fps;
+  $('cmdPreview').textContent = buildCmd();
 }
 function buildCmd(){
   const lines = ['# NIGHTLINE profile — commandline.txt'];
@@ -761,126 +867,210 @@ function buildCmd(){
 }
 
 /* ============ 帧时间曲线 ============ */
-const cv = document.getElementById('spark');
+const cv = $('spark');
 const cx = cv.getContext('2d');
-let series = new Array(52).fill(0.5);
+let series = Array.from({length:52},(_,i)=>0.52 + Math.sin(i*0.34)*0.055 + Math.sin(i*0.13+1.7)*0.03 + (Math.random()-0.5)*0.05);
+let spike = 0;
 function drawSpark(){
   const w = cv.width, h = cv.height;
   cx.clearRect(0,0,w,h);
   const g = cx.createLinearGradient(0,0,0,h);
-  g.addColorStop(0,'rgba(216,255,62,.22)');
+  g.addColorStop(0,'rgba(216,255,62,.13)');
   g.addColorStop(1,'rgba(216,255,62,0)');
   const step = w/(series.length-1);
-  cx.beginPath();
-  series.forEach((v,i)=>{
-    const x = i*step, y = h - v*(h-6) - 3;
-    i ? cx.lineTo(x,y) : cx.moveTo(x,y);
-  });
-  cx.lineTo(w,h); cx.lineTo(0,h); cx.closePath();
+  const line = ()=>{
+    cx.beginPath();
+    series.forEach((v,i)=>{
+      const x = i*step, y = h - v*(h-6) - 3;
+      i ? cx.lineTo(x,y) : cx.moveTo(x,y);
+    });
+  };
+  line(); cx.lineTo(w,h); cx.lineTo(0,h); cx.closePath();
   cx.fillStyle = g; cx.fill();
-
-  cx.beginPath();
-  series.forEach((v,i)=>{
-    const x = i*step, y = h - v*(h-6) - 3;
-    i ? cx.lineTo(x,y) : cx.moveTo(x,y);
-  });
-  cx.strokeStyle = '#d8ff3e'; cx.lineWidth = 1.2; cx.stroke();
-
-  // 60fps 基准线（16.7ms）
-  const base = h - 0.62*(h-6) - 3;
-  cx.beginPath(); cx.moveTo(0,base); cx.lineTo(w,base);
-  cx.strokeStyle = 'rgba(234,240,232,.14)'; cx.lineWidth = 1; cx.stroke();
+  line(); cx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--acid').trim() || '#d8ff3e';
+  cx.lineWidth = 1.2; cx.stroke();
 }
+let phase = 0;
 function tickSpark(){
-  const target = state.fps;
-  const jitter = (Math.random()-0.5) * 0.22;
-  const load = state.q === 'raw' ? 0.86 : state.q === 'cinema' ? 0.62 : 0.74;
-  series.push(Math.max(0.12, Math.min(1, load + jitter)));
+  phase += 0.30;
+  const base = state.q === 'raw' ? 0.64 : state.q === 'cinema' ? 0.40 : 0.52;
+  const wave = Math.sin(phase)*0.055 + Math.sin(phase*0.37 + 1.1)*0.032;
+  const jitter = (Math.random()-0.5) * 0.09;
+  spike = spike > 0 ? spike - 1 : (Math.random() < 0.045 ? 2 : 0);
+  const dip = spike ? 0.30 : 0;
+  series.push(Math.max(0.08, Math.min(1, base + wave + jitter - dip)));
   series.shift();
   drawSpark();
-  requestAnimationFrame(()=>setTimeout(tickSpark, 420));
+  requestAnimationFrame(()=>setTimeout(tickSpark, 400));
 }
 drawSpark(); tickSpark();
 
-/* 参数变化时曲线基线跟着动 */
-document.querySelectorAll('#fpsSeg button').forEach(b=>{
-  b.addEventListener('click', ()=>setTimeout(()=>{ series.fill(state.q==='raw'?0.9:0.72); drawSpark(); },30));
-});
-
 /* ============ 抽屉 ============ */
-const drawer = document.getElementById('drawer');
-document.getElementById('openCfg').onclick = ()=>drawer.classList.add('open');
-document.getElementById('closeCfg').onclick = ()=>drawer.classList.remove('open');
+const drawer = $('drawer');
+$('openCfg').onclick = ()=>drawer.classList.add('open');
+$('closeCfg').onclick = ()=>drawer.classList.remove('open');
 
-document.getElementById('copyCmd').onclick = async ()=>{
-  const btn = document.getElementById('copyCmd');
-  try{ await navigator.clipboard.writeText(buildCmd()); }catch(e){
-    const ta=document.createElement('textarea'); ta.value=buildCmd(); document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+async function copyText(txt, btn, label){
+  try{ await navigator.clipboard.writeText(txt); }
+  catch(e){
+    const ta=document.createElement('textarea'); ta.value=txt;
+    document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
   }
-  btn.textContent='已复制'; setTimeout(()=>btn.textContent='复制',1400);
+  const old = btn.textContent;
+  btn.textContent = t('copied');
+  setTimeout(()=>btn.textContent = old || label, 1400);
+}
+$('copyCmd').onclick = ()=>copyText(buildCmd(), $('copyCmd'), 'COPY');
+$('copySeq').onclick = ()=>copyText(buildCmd(), $('copySeq'), 'COPY');
+
+$('langSel').onchange = e=>{
+  lang = e.target.value;
+  store.set('lang', lang);
+  document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+  renderChrome();
+  applyMode(state.mode);
 };
 
-document.getElementById('langSel').onchange = e=>{
-  const map={zh:'简体中文',en:'English',ja:'日本語'};
-  document.documentElement.lang = e.target.value === 'zh' ? 'zh-Hans' : e.target.value;
-  document.querySelector('.status span').textContent = e.target.value==='en' ? 'RUNTIME READY' : '运行时就绪';
-};
+/* ============ 主题 ============ */
+document.querySelectorAll('#accents button').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    theme = b.dataset.accent;
+    store.set('theme', theme);
+    applyTheme();
+  });
+});
+function applyTheme(){
+  const [c, dim] = ACCENTS[theme] || ACCENTS.acid;
+  document.documentElement.style.setProperty('--acid', c);
+  document.documentElement.style.setProperty('--acid-dim', dim);
+  document.querySelectorAll('#accents button').forEach(x=>x.classList.toggle('on', x.dataset.accent===theme));
+  drawSpark();
+}
 
 /* ============ 启动序列 ============ */
-const seq = document.getElementById('seq');
-const seqLog = document.getElementById('seqLog');
-const seqBar = document.getElementById('seqBar');
-const seqPct = document.getElementById('seqPct');
-const seqStage = document.getElementById('seqStage');
-const seqDone = document.getElementById('seqDone');
-
+const seq = $('seq');
 const STEPS = [
-  ['读取配置文件', 'nightline.profile'],
-  ['挂载资源分区', '4 partitions'],
-  ['编译管线缓存', '694 entries'],
-  ['绑定手柄映射', 'dualsense / xbox'],
-  ['校验完整性', 'signature ok'],
-  ['交接主程序', 'GTA5 · pid 4127']
+  ['s1','nightline.profile'],
+  ['s2','4 partitions'],
+  ['s3','694 entries'],
+  ['s4','dualsense / xbox'],
+  ['s5','signature ok'],
+  ['s6','GTA5 · pid 4127']
 ];
 
 let running = false;
 function runSequence(){
   if(running) return; running = true;
-  seqLog.innerHTML=''; seqDone.classList.remove('on');
-  seqBar.style.transform='scaleX(0)'; seqPct.textContent='0%';
+  $('seqLog').innerHTML='';
+  $('seqDone').classList.remove('on');
+  $('seqBar').style.transform='scaleX(0)';
+  $('seqPct').textContent='0%';
   seq.classList.add('on');
 
   let i=0;
   const step = ()=>{
     if(i >= STEPS.length){
-      seqBar.style.transform='scaleX(1)'; seqPct.textContent='100%';
-      seqStage.textContent='HANDOFF COMPLETE';
-      document.getElementById('seqCmd').textContent = buildCmd();
-      seqDone.classList.add('on');
+      $('seqBar').style.transform='scaleX(1)';
+      $('seqPct').textContent='100%';
+      $('seqStage').textContent = lang==='zh' ? '交接完成' : 'HANDOFF COMPLETE';
+      $('seqCmd').textContent = buildCmd();
+      $('seqDone').classList.add('on');
       running = false;
       return;
     }
     const [k,v] = STEPS[i];
     const line = document.createElement('div');
-    line.innerHTML = `<b>${String(i+1).padStart(2,'0')}</b>  ${k} <i>····</i> ${v}`;
-    seqLog.appendChild(line);
-    const p = Math.round(((i+1)/STEPS.length)*100);
-    seqBar.style.transform = `scaleX(${(i+1)/STEPS.length})`;
-    seqPct.textContent = p + '%';
-    seqStage.textContent = k.toUpperCase();
+    line.innerHTML = `<b>${String(i+1).padStart(2,'0')}</b>  ${t(k)} <i>····</i> ${v}`;
+    $('seqLog').appendChild(line);
+    $('seqBar').style.transform = `scaleX(${(i+1)/STEPS.length})`;
+    $('seqPct').textContent = Math.round(((i+1)/STEPS.length)*100) + '%';
+    $('seqStage').textContent = t(k).toUpperCase();
     i++;
-    setTimeout(step, 480 + Math.random()*260);
+    setTimeout(step, 460 + Math.random()*240);
   };
-  setTimeout(step, 260);
+  setTimeout(step, 240);
 }
 
-document.getElementById('launchBtn').onclick = runSequence;
-document.getElementById('closeSeq').onclick = ()=>{ seq.classList.remove('on'); };
-document.getElementById('copySeq').onclick = async ()=>{
-  const btn = document.getElementById('copySeq');
-  try{ await navigator.clipboard.writeText(buildCmd()); }catch(e){}
-  btn.textContent='已复制 ✓'; setTimeout(()=>btn.textContent='复制配置',1500);
-};
+$('launchBtn').onclick = runSequence;
+$('closeSeq').onclick = ()=>{ seq.classList.remove('on'); };
+
+/* ============ 手柄 ============ */
+let toastTimer = null;
+function toast(msg){
+  const el = $('toast');
+  el.textContent = msg;
+  el.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>el.classList.remove('on'), 2200);
+}
+
+const PAD_NAMES = ['A','B','X','Y','LB','RB','LT','RT','BACK','START','LS','RS','UP','DOWN','LEFT','RIGHT'];
+let padId = null;
+let prev = [];
+
+function padLoop(){
+  const list = navigator.getGamepads ? navigator.getGamepads() : [];
+  const p = list ? [...list].find(x=>x) : null;
+  const strip = $('padStrip');
+
+  if(p){
+    if(padId !== p.id){
+      padId = p.id;
+      setStatus(true);
+      toast((lang==='zh' ? '手柄已连接 · ' : 'Controller connected · ') + p.id.slice(0,26));
+    }
+    if(strip.dataset.state !== 'on'){ strip.dataset.state='on'; }
+    let html = '';
+    for(let i=0;i<16;i++){
+      const btn = p.buttons[i];
+      const on = !!(btn && btn.pressed);
+      if(i===9 && on && !prev[i]) runSequence();
+      prev[i] = on;
+      html += `<i class="${on?'hit':''}">${PAD_NAMES[i]}</i>`;
+    }
+    if(strip.innerHTML !== html) strip.innerHTML = html;
+  } else {
+    if(padId !== null){ padId = null; setStatus(false); }
+    if(strip.dataset.state !== 'off'){
+      strip.dataset.state='off';
+      strip.innerHTML = `<span>${t('padNone')}</span>`;
+    }
+  }
+  requestAnimationFrame(padLoop);
+}
+
+function setStatus(pad){
+  $('statusTxt').textContent = pad ? t('statusPad') : t('status');
+  document.querySelector('.dot').style.opacity = pad ? '1' : '';
+}
+window.addEventListener('gamepadconnected', ()=>{ if(!padId) toast(t('padLinked')); });
+
+/* ============ 语言渲染 ============ */
+function renderChrome(){
+  $('statusTxt').textContent = padId ? t('statusPad') : t('status');
+  $('openCfg').textContent = t('cfg') + ' ⚙';
+  $('hFrame').textContent = t('hFrame');   $('hFrameSpec').textContent = '24–120';
+  $('hVsync').textContent = t('hVsync');   $('hVsyncSpec').textContent = '0/1/2';
+  $('hPreset').textContent = t('hPreset'); $('hPresetSpec').textContent = '×3';
+  const q = $('qSeg').querySelectorAll('button');
+  q[0].textContent = t('pCinema'); q[1].textContent = t('pBalanced'); q[2].textContent = t('pRaw');
+  $('profileTitle').textContent = t('profile');
+  $('closeCfg').textContent = t('close') + ' ✕';
+  $('tFps').textContent = t('tFps');       $('tFpsD').textContent = t('tFpsD');
+  $('tThermal').textContent = t('tThermal'); $('tThermalD').textContent = t('tThermalD');
+  $('tSafe').textContent = t('tSafe');     $('tSafeD').textContent = t('tSafeD');
+  $('tPad').textContent = t('tPad');       $('tPadD').textContent = t('tPadD');
+  $('langLabel').textContent = t('lang');  $('langHint').textContent = t('langD');
+  $('pathLabel').textContent = t('path');  $('pathHint').textContent = t('pathD');
+  $('cmdHead').textContent = t('cmd');
+  $('copyCmd').textContent = t('copy');
+  $('seqTopTxt').textContent = t('seqTop');
+  $('seqDoneTitle').textContent = t('seqDone');
+  $('seqNote').textContent = t('seqNote');
+  $('copySeq').textContent = t('seqCopy');
+  $('closeSeq').textContent = t('seqBack');
+  $('langSel').value = lang;
+}
 
 /* ============ 键盘 ============ */
 document.addEventListener('keydown', e=>{
@@ -892,8 +1082,12 @@ document.addEventListener('keydown', e=>{
   if(['1','2','3','4'].includes(e.key)) applyMode(+e.key - 1);
 });
 
-/* 初始化 */
+/* ============ 初始化 ============ */
+applyTheme();
+renderChrome();
 applyMode(0);
+document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+requestAnimationFrame(padLoop);
 </script>
 </body>
 </html>
