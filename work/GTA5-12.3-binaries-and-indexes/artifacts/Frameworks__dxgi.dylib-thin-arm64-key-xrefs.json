@@ -1,0 +1,227 @@
+[
+  {
+    "stringVA": "0x32cd0",
+    "text": "Failed to open D3DKMT adapter",
+    "refVA": "0x4154",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIAdapterC2EN3WMT6DeviceEP12IDXGIFactoryRNS_6ConfigE",
+      "va": "0x4084"
+    }
+  },
+  {
+    "stringVA": "0x32cee",
+    "text": "D3DKMTOpenAdapterFromLuid not implemented.",
+    "refVA": "0x4120",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIAdapterC2EN3WMT6DeviceEP12IDXGIFactoryRNS_6ConfigE",
+      "va": "0x4084"
+    }
+  },
+  {
+    "stringVA": "0x32d26",
+    "text": "DXGIAdapter: Unknown interface query ",
+    "refVA": "0x4644",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIAdapter14QueryInterfaceERK4GUIDPPv",
+      "va": "0x44b8"
+    }
+  },
+  {
+    "stringVA": "0x32d4c",
+    "text": "DXGI: CheckInterfaceSupport: Unsupported interface",
+    "refVA": "0x49a4",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIAdapter21CheckInterfaceSupportERK4GUIDP13LARGE_INTEGER",
+      "va": "0x4900"
+    }
+  },
+  {
+    "stringVA": "0x32d7f",
+    "text": "Failed to close D3DKMT adapter",
+    "refVA": "0x58d0",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIAdapterD2Ev",
+      "va": "0x5854"
+    }
+  },
+  {
+    "stringVA": "0x32d9e",
+    "text": "D3DKMTCloseAdapter not implemented.",
+    "refVA": "0x58a0",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIAdapterD2Ev",
+      "va": "0x5854"
+    }
+  },
+  {
+    "stringVA": "0x32dc2",
+    "text": "DXGIFactory::GetParent: Unknown interface query ",
+    "refVA": "0x5fc0",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIFactory9GetParentERK4GUIDPPv",
+      "va": "0x5f9c"
+    }
+  },
+  {
+    "stringVA": "0x32e9f",
+    "text": "DXGIFactory::EnumWrapAdapter: not implemented",
+    "refVA": "0x6bcc",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIFactory15EnumWarpAdapterERK4GUIDPPv",
+      "va": "0x6bbc"
+    }
+  },
+  {
+    "stringVA": "0x32ecd",
+    "text": "DXGIFactory::CheckFeatureSupport: unknown feature ",
+    "refVA": "0x6c58",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIFactory19CheckFeatureSupportE12DXGI_FEATUREPvj",
+      "va": "0x6c40"
+    }
+  },
+  {
+    "stringVA": "0x32f00",
+    "text": "DXGIFactory: Unknown interface query ",
+    "refVA": "0x5de0",
+    "function": {
+      "name": "__ZN4dxmt14MTLDXGIFactory14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5c4c"
+    }
+  },
+  {
+    "stringVA": "0x32f4c",
+    "text": "DXGIOutput: Unknown interface query ",
+    "refVA": "0x8c94",
+    "function": {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl14QueryInterfaceERK4GUIDPPv",
+      "va": "0x8b18"
+    }
+  },
+  {
+    "stringVA": "0x32fee",
+    "text": "DXGI: For mode ",
+    "refVA": "0x9a0c",
+    "function": {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl24FindClosestMatchingMode1EPK15DXGI_MODE_DESC1PS1_P8IUnknown",
+      "va": "0x97c0"
+    }
+  },
+  {
+    "stringVA": "0x33017",
+    "text": "dxgi.customVendorId",
+    "refVA": "0xc068",
+    "function": {
+      "name": "__ZN4dxmt11DxgiOptionsC2ERKNS_6ConfigE",
+      "va": "0xc038"
+    }
+  },
+  {
+    "stringVA": "0x33017",
+    "text": "dxgi.customVendorId",
+    "refVA": "0x2c188",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x3302b",
+    "text": "dxgi.customDeviceId",
+    "refVA": "0xc238",
+    "function": {
+      "name": "__ZN4dxmt11DxgiOptionsC2ERKNS_6ConfigE",
+      "va": "0xc038"
+    }
+  },
+  {
+    "stringVA": "0x3302b",
+    "text": "dxgi.customDeviceId",
+    "refVA": "0x2c1ac",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x3303f",
+    "text": "dxgi.customDeviceDesc",
+    "refVA": "0xc424",
+    "function": {
+      "name": "__ZN4dxmt11DxgiOptionsC2ERKNS_6ConfigE",
+      "va": "0xc038"
+    }
+  },
+  {
+    "stringVA": "0x3303f",
+    "text": "dxgi.customDeviceDesc",
+    "refVA": "0x2c168",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x33055",
+    "text": "dxgi.forceSDR",
+    "refVA": "0xc47c",
+    "function": {
+      "name": "__ZN4dxmt11DxgiOptionsC2ERKNS_6ConfigE",
+      "va": "0xc038"
+    }
+  },
+  {
+    "stringVA": "0x33055",
+    "text": "dxgi.forceSDR",
+    "refVA": "0x2c40c",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x33063",
+    "text": "DXGIDeclareAdapterRemovalSupport: stub",
+    "refVA": "0xc720",
+    "function": {
+      "name": "_DXGIDeclareAdapterRemovalSupport",
+      "va": "0xc6cc"
+    }
+  },
+  {
+    "stringVA": "0x33110",
+    "text": "d3d11.ignoreMapFlagNoWait",
+    "refVA": "0x2c2f0",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x33157",
+    "text": "d3d11.sampleNaNToZero",
+    "refVA": "0x2c520",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x3317b",
+    "text": "d3d11.defuseFma",
+    "refVA": "0x2c634",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  },
+  {
+    "stringVA": "0x3319f",
+    "text": "d3d11.maxFeatureLevel",
+    "refVA": "0x2c748",
+    "function": {
+      "name": "__GLOBAL__sub_I_config.cpp",
+      "va": "0x2c138"
+    }
+  }
+]

@@ -1,0 +1,3512 @@
+[
+  {
+    "stringVA": "0x1b03e2",
+    "text": "DxbcProgramInfo::shaderStage: Unsupported program type",
+    "refVA": "0x13000",
+    "function": {
+      "name": "__ZNK4dxvk15DxbcProgramInfo11shaderStageEv",
+      "va": "0x12fbc"
+    }
+  },
+  {
+    "stringVA": "0x1b058a",
+    "text": "SPV_EXT_shader_stencil_export",
+    "refVA": "0x1b030",
+    "function": {
+      "name": "__ZN4dxvk12DxbcCompiler19emitDclInterfaceRegERKNS_21DxbcShaderInstructionE",
+      "va": "0x1adb4"
+    }
+  },
+  {
+    "stringVA": "0x1b086d",
+    "text": "DXBC: HsDecls not the first phase in hull shader",
+    "refVA": "0x1678c",
+    "function": {
+      "name": "__ZN4dxvk12DxbcCompiler19emitHullShaderPhaseERKNS_21DxbcShaderInstructionE",
+      "va": "0x16634"
+    }
+  },
+  {
+    "stringVA": "0x1b0b68",
+    "text": "DxbcCompiler: Invalid operand type for strucured/raw load",
+    "refVA": "0x20974",
+    "function": {
+      "name": "__ZN4dxvk12DxbcCompiler17emitRawBufferLoadERKNS_12DxbcRegisterENS_17DxbcRegisterValueENS_11DxbcRegMaskE",
+      "va": "0x205c4"
+    }
+  },
+  {
+    "stringVA": "0x1b0ebd",
+    "text": "shader_in",
+    "refVA": "0x1e01c",
+    "function": {
+      "name": "__ZN4dxvk12DxbcCompiler17emitDclInputArrayEj",
+      "va": "0x1df4c"
+    }
+  },
+  {
+    "stringVA": "0x1b0f5d",
+    "text": "SPV_EXT_shader_viewport_index_layer",
+    "refVA": "0x253e8",
+    "function": {
+      "name": "__ZN4dxvk12DxbcCompiler22emitVsSystemValueStoreENS_15DxbcSystemValueENS_11DxbcRegMaskERKNS_17DxbcRegisterValueE",
+      "va": "0x25318"
+    }
+  },
+  {
+    "stringVA": "0x1b0f5d",
+    "text": "SPV_EXT_shader_viewport_index_layer",
+    "refVA": "0x25468",
+    "function": {
+      "name": "__ZN4dxvk12DxbcCompiler22emitVsSystemValueStoreENS_15DxbcSystemValueENS_11DxbcRegMaskERKNS_17DxbcRegisterValueE",
+      "va": "0x25318"
+    }
+  },
+  {
+    "stringVA": "0x1b2e4d",
+    "text": "DxbcSystemValue::RenderTargetId",
+    "refVA": "0x2c234",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcSystemValueE",
+      "va": "0x2c14c"
+    }
+  },
+  {
+    "stringVA": "0x1b31a2",
+    "text": "DxbcProgramType::PixelShader",
+    "refVA": "0x2c388",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcProgramTypeE",
+      "va": "0x2c334"
+    }
+  },
+  {
+    "stringVA": "0x1b31bf",
+    "text": "DxbcProgramType::VertexShader",
+    "refVA": "0x2c3ac",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcProgramTypeE",
+      "va": "0x2c334"
+    }
+  },
+  {
+    "stringVA": "0x1b31dd",
+    "text": "DxbcProgramType::GeometryShader",
+    "refVA": "0x2c350",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcProgramTypeE",
+      "va": "0x2c334"
+    }
+  },
+  {
+    "stringVA": "0x1b31fd",
+    "text": "DxbcProgramType::HullShader",
+    "refVA": "0x2c398",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcProgramTypeE",
+      "va": "0x2c334"
+    }
+  },
+  {
+    "stringVA": "0x1b3219",
+    "text": "DxbcProgramType::DomainShader",
+    "refVA": "0x2c3bc",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcProgramTypeE",
+      "va": "0x2c334"
+    }
+  },
+  {
+    "stringVA": "0x1b3237",
+    "text": "DxbcProgramType::ComputeShader",
+    "refVA": "0x2c378",
+    "function": {
+      "name": "__ZN4dxvklsERNSt3__113basic_ostreamIcNS0_11char_traitsIcEEEENS_15DxbcProgramTypeE",
+      "va": "0x2c334"
+    }
+  },
+  {
+    "stringVA": "0x1b373a",
+    "text": "Only Input, Output variables and Uniform constants are part of a shader linking interface.",
+    "refVA": "0x2fd10",
+    "function": {
+      "name": "__ZNK11spirv_cross8Compiler40interface_variable_exists_in_entry_pointEj",
+      "va": "0x2fb6c"
+    }
+  },
+  {
+    "stringVA": "0x1b3bfa",
+    "text": "SPV_AMD_shader_ballot",
+    "refVA": "0x4c458",
+    "function": {
+      "name": "__ZN11spirv_cross6Parser5parseERKNS_11InstructionE",
+      "va": "0x4a1e8"
+    }
+  },
+  {
+    "stringVA": "0x1b3c10",
+    "text": "SPV_AMD_shader_explicit_vertex_parameter",
+    "refVA": "0x4c4ac",
+    "function": {
+      "name": "__ZN11spirv_cross6Parser5parseERKNS_11InstructionE",
+      "va": "0x4a1e8"
+    }
+  },
+  {
+    "stringVA": "0x1b3c39",
+    "text": "SPV_AMD_shader_trinary_minmax",
+    "refVA": "0x4c4c8",
+    "function": {
+      "name": "__ZN11spirv_cross6Parser5parseERKNS_11InstructionE",
+      "va": "0x4a1e8"
+    }
+  },
+  {
+    "stringVA": "0x1b3c57",
+    "text": "SPV_AMD_gcn_shader",
+    "refVA": "0x4c4e4",
+    "function": {
+      "name": "__ZN11spirv_cross6Parser5parseERKNS_11InstructionE",
+      "va": "0x4a1e8"
+    }
+  },
+  {
+    "stringVA": "0x1b3c82",
+    "text": "NonSemantic.Shader.DebugInfo.100",
+    "refVA": "0x4c51c",
+    "function": {
+      "name": "__ZN11spirv_cross6Parser5parseERKNS_11InstructionE",
+      "va": "0x4a1e8"
+    }
+  },
+  {
+    "stringVA": "0x1b41d9",
+    "text": "GL_ARB_compute_shader",
+    "refVA": "0x5d278",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b41ef",
+    "text": "At least ESSL 3.10 required for compute shaders.",
+    "refVA": "0x5c888",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4220",
+    "text": "GL_EXT_geometry_shader",
+    "refVA": "0x5d1a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4220",
+    "text": "GL_EXT_geometry_shader",
+    "refVA": "0x72b38",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL20emit_interface_blockERKNS_12SPIRVariableE",
+      "va": "0x729b0"
+    }
+  },
+  {
+    "stringVA": "0x1b4237",
+    "text": "GL_ARB_geometry_shader4",
+    "refVA": "0x5d1e0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b424f",
+    "text": "GL_ARB_gpu_shader5",
+    "refVA": "0x5d23c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4262",
+    "text": "GL_EXT_tessellation_shader",
+    "refVA": "0x5d0f0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4262",
+    "text": "GL_EXT_tessellation_shader",
+    "refVA": "0x73260",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL20emit_interface_blockERKNS_12SPIRVariableE",
+      "va": "0x729b0"
+    }
+  },
+  {
+    "stringVA": "0x1b427d",
+    "text": "GL_ARB_tessellation_shader",
+    "refVA": "0x5d150",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4298",
+    "text": "Ray tracing shaders require non-es profile with version 460 or above.",
+    "refVA": "0x5d528",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b42de",
+    "text": "Ray tracing requires Vulkan semantics.",
+    "refVA": "0x5d7e8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b432a",
+    "text": "Mesh shaders require GLSL 450 or above.",
+    "refVA": "0x5d840",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4352",
+    "text": "Mesh shaders require Vulkan semantics.",
+    "refVA": "0x5d8f0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4379",
+    "text": "GL_EXT_mesh_shader",
+    "refVA": "0x5c96c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b438c",
+    "text": "Can only use GL_EXT_shader_pixel_local_storage in fragment shaders.",
+    "refVA": "0x5d580",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b43d0",
+    "text": "GL_EXT_shader_pixel_local_storage",
+    "refVA": "0x5c9e0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b43f2",
+    "text": "Can only use GL_EXT_shader_framebuffer_fetch in fragment shaders.",
+    "refVA": "0x5d5d8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4434",
+    "text": "Cannot use EXT_shader_framebuffer_fetch in Vulkan GLSL.",
+    "refVA": "0x5d630",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b446c",
+    "text": "GL_EXT_shader_framebuffer_fetch",
+    "refVA": "0x5ca70",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b448c",
+    "text": "GL_EXT_shader_framebuffer_fetch_non_coherent",
+    "refVA": "0x5cac4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b44b9",
+    "text": "GL_ARB_separate_shader_objects",
+    "refVA": "0x5cb2c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b44d8",
+    "text": "GL_EXT_buffer_reference is only supported in Vulkan GLSL.",
+    "refVA": "0x5d790",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b45cd",
+    "text": "GL_NV_gpu_shader5",
+    "refVA": "0x5cf1c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b45cd",
+    "text": "GL_NV_gpu_shader5",
+    "refVA": "0x641ec",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b45fb",
+    "text": "GL_EXT_nonuniform_qualifier is only supported in Vulkan GLSL.",
+    "refVA": "0x5d370",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4639",
+    "text": "GL_NV_geometry_shader_passthrough",
+    "refVA": "0x5ce48",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b46fc",
+    "text": "OVR_multiview2 can only be used with Vertex shaders.",
+    "refVA": "0x5d3c8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b46fc",
+    "text": "OVR_multiview2 can only be used with Vertex shaders.",
+    "refVA": "0x5d6e0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4731",
+    "text": "RayQuery requires Vulkan GLSL 460.",
+    "refVA": "0x5d2c0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4731",
+    "text": "RayQuery requires Vulkan GLSL 460.",
+    "refVA": "0x5d318",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4788",
+    "text": "OVR_multiview2 cannot be used with Vulkan semantics.",
+    "refVA": "0x5d688",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b48e8",
+    "text": "#version ",
+    "refVA": "0x631f0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4959",
+    "text": "GL_ARB_shader_image_load_store",
+    "refVA": "0x63284",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4959",
+    "text": "GL_ARB_shader_image_load_store",
+    "refVA": "0x64ca4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4959",
+    "text": "GL_ARB_shader_image_load_store",
+    "refVA": "0x73bbc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL12emit_uniformERKNS_12SPIRVariableE",
+      "va": "0x73ad8"
+    }
+  },
+  {
+    "stringVA": "0x1b4993",
+    "text": "At least ESSL 3.10 required for fragment shader interlock.",
+    "refVA": "0x657a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b49ce",
+    "text": "GL_NV_fragment_shader_interlock",
+    "refVA": "0x6495c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b49ee",
+    "text": "GL_ARB_fragment_shader_interlock",
+    "refVA": "0x64cf4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a0f",
+    "text": "GL_ARB_gpu_shader_int64",
+    "refVA": "0x5c4dc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4a0f",
+    "text": "GL_ARB_gpu_shader_int64",
+    "refVA": "0x8a790",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL24convert_double_to_stringERKNS_12SPIRConstantEjj",
+      "va": "0x8a52c"
+    }
+  },
+  {
+    "stringVA": "0x1b4a27",
+    "text": "#if defined(GL_ARB_gpu_shader_int64)",
+    "refVA": "0x63cc4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a4c",
+    "text": "#extension GL_ARB_gpu_shader_int64 : require",
+    "refVA": "0x63cd4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a79",
+    "text": "#elif defined(GL_NV_gpu_shader5)",
+    "refVA": "0x63d04",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a79",
+    "text": "#elif defined(GL_NV_gpu_shader5)",
+    "refVA": "0x63dac",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a79",
+    "text": "#elif defined(GL_NV_gpu_shader5)",
+    "refVA": "0x63e40",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a79",
+    "text": "#elif defined(GL_NV_gpu_shader5)",
+    "refVA": "0x63ee8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a9a",
+    "text": "#extension GL_NV_gpu_shader5 : require",
+    "refVA": "0x63d14",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a9a",
+    "text": "#extension GL_NV_gpu_shader5 : require",
+    "refVA": "0x63dbc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a9a",
+    "text": "#extension GL_NV_gpu_shader5 : require",
+    "refVA": "0x63e50",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4a9a",
+    "text": "#extension GL_NV_gpu_shader5 : require",
+    "refVA": "0x63ef8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4ac7",
+    "text": "#error No extension available for 64-bit integers.",
+    "refVA": "0x63d34",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4afa",
+    "text": "GL_EXT_shader_explicit_arithmetic_types_float16",
+    "refVA": "0x5c4f0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4b2a",
+    "text": "#if defined(GL_AMD_gpu_shader_half_float)",
+    "refVA": "0x637e8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4b54",
+    "text": "#extension GL_AMD_gpu_shader_half_float : require",
+    "refVA": "0x637f8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4b86",
+    "text": "#elif defined(GL_EXT_shader_explicit_arithmetic_types_float16)",
+    "refVA": "0x63814",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4bc5",
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_float16 : require",
+    "refVA": "0x63824",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4c0a",
+    "text": "#error No extension available for FP16.",
+    "refVA": "0x63f18",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4c32",
+    "text": "GL_EXT_shader_explicit_arithmetic_types_int8",
+    "refVA": "0x5c49c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4c5f",
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_int8 : require",
+    "refVA": "0x6390c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4c5f",
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_int8 : require",
+    "refVA": "0x63d9c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4ca1",
+    "text": "#if defined(GL_EXT_shader_explicit_arithmetic_types_int8)",
+    "refVA": "0x63d8c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4cdb",
+    "text": "#error No extension available for Int8.",
+    "refVA": "0x63ddc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4d03",
+    "text": "GL_EXT_shader_explicit_arithmetic_types_int16",
+    "refVA": "0x5c4bc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b4d31",
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_int16 : require",
+    "refVA": "0x63970",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4d31",
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_int16 : require",
+    "refVA": "0x63e10",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4d74",
+    "text": "#if defined(GL_EXT_shader_explicit_arithmetic_types_int16)",
+    "refVA": "0x63e00",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4daf",
+    "text": "#elif defined(GL_AMD_gpu_shader_int16)",
+    "refVA": "0x63e20",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4dd6",
+    "text": "#extension GL_AMD_gpu_shader_int16 : require",
+    "refVA": "0x63e30",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4e03",
+    "text": "#error No extension available for Int16.",
+    "refVA": "0x63e70",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9f9a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9f9ec",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9fae0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9fdb0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9fe28",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9fe70",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b4eb3",
+    "text": "GL_ARB_shader_draw_parameters",
+    "refVA": "0x9feb8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b507c",
+    "text": "#extension GL_NV_fragment_shader_interlock : require",
+    "refVA": "0x63d58",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b5145",
+    "text": "#ifdef GL_ARB_fragment_shader_interlock",
+    "refVA": "0x63bf0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b516d",
+    "text": "#extension GL_ARB_fragment_shader_interlock : enable",
+    "refVA": "0x63c00",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b5238",
+    "text": "#elif defined(GL_INTEL_fragment_shader_ordering)",
+    "refVA": "0x63c30",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b5269",
+    "text": "#extension GL_INTEL_fragment_shader_ordering : enable",
+    "refVA": "0x63c40",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b529f",
+    "text": "#define SPIRV_Cross_beginInvocationInterlock() beginFragmentShaderOrderingINTEL()",
+    "refVA": "0x63c50",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b5342",
+    "text": "#error No extensions available to emulate requested subgroup feature.",
+    "refVA": "0x64360",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b54c4",
+    "text": "#if defined(GL_ARB_fragment_shader_interlock)",
+    "refVA": "0x652c8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b5588",
+    "text": "#elif !defined(GL_INTEL_fragment_shader_ordering)",
+    "refVA": "0x65500",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b55ba",
+    "text": "#error Fragment Shader Interlock/Ordering extension missing!",
+    "refVA": "0x65510",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1b56cb",
+    "text": "GL_NV_shader_noperspective_interpolation",
+    "refVA": "0x6a2b0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL27to_interpolation_qualifiersERKNS_6BitsetE",
+      "va": "0x6a228"
+    }
+  },
+  {
+    "stringVA": "0x1b5738",
+    "text": "GL_AMD_shader_explicit_vertex_parameter",
+    "refVA": "0x6a5a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL27to_interpolation_qualifiersERKNS_6BitsetE",
+      "va": "0x6a228"
+    }
+  },
+  {
+    "stringVA": "0x1b5738",
+    "text": "GL_AMD_shader_explicit_vertex_parameter",
+    "refVA": "0x9cc64",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL48emit_spv_amd_shader_explicit_vertex_parameter_opEjjjPKjj",
+      "va": "0x9cc18"
+    }
+  },
+  {
+    "stringVA": "0x1b57b5",
+    "text": "GL_NV_fragment_shader_barycentric",
+    "refVA": "0x6a6a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL27to_interpolation_qualifiersERKNS_6BitsetE",
+      "va": "0x6a228"
+    }
+  },
+  {
+    "stringVA": "0x1b57b5",
+    "text": "GL_NV_fragment_shader_barycentric",
+    "refVA": "0x9fc24",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b57b5",
+    "text": "GL_NV_fragment_shader_barycentric",
+    "refVA": "0x9fc80",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b57e4",
+    "text": "GL_EXT_fragment_shader_barycentric",
+    "refVA": "0x6a6f0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL27to_interpolation_qualifiersERKNS_6BitsetE",
+      "va": "0x6a228"
+    }
+  },
+  {
+    "stringVA": "0x1b57e4",
+    "text": "GL_EXT_fragment_shader_barycentric",
+    "refVA": "0x9fcc0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b57e4",
+    "text": "GL_EXT_fragment_shader_barycentric",
+    "refVA": "0x9fd00",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b5b43",
+    "text": "shaderRecordEXT",
+    "refVA": "0x6c8b0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL19layout_for_variableERKNS_12SPIRVariableE",
+      "va": "0x6c664"
+    }
+  },
+  {
+    "stringVA": "0x1b5b53",
+    "text": "shaderRecordNV",
+    "refVA": "0x6c8a8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL19layout_for_variableERKNS_12SPIRVariableE",
+      "va": "0x6c664"
+    }
+  },
+  {
+    "stringVA": "0x1b5c01",
+    "text": "Geometry streams can only be used in geometry shaders.",
+    "refVA": "0x6daa0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL19layout_for_variableERKNS_12SPIRVariableE",
+      "va": "0x6c664"
+    }
+  },
+  {
+    "stringVA": "0x1b5c01",
+    "text": "Geometry streams can only be used in geometry shaders.",
+    "refVA": "0x6db58",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL19layout_for_variableERKNS_12SPIRVariableE",
+      "va": "0x6c664"
+    }
+  },
+  {
+    "stringVA": "0x1b5c01",
+    "text": "Geometry streams can only be used in geometry shaders.",
+    "refVA": "0x7b040",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL27emit_declared_builtin_blockEN3spv12StorageClassENS1_14ExecutionModelE",
+      "va": "0x79d80"
+    }
+  },
+  {
+    "stringVA": "0x1b6010",
+    "text": "rayPayloadEXT ",
+    "refVA": "0x71a44",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26to_storage_qualifiers_glslERKNS_12SPIRVariableE",
+      "va": "0x71898"
+    }
+  },
+  {
+    "stringVA": "0x1b601f",
+    "text": "rayPayloadNV ",
+    "refVA": "0x71a3c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26to_storage_qualifiers_glslERKNS_12SPIRVariableE",
+      "va": "0x71898"
+    }
+  },
+  {
+    "stringVA": "0x1b602d",
+    "text": "rayPayloadInEXT ",
+    "refVA": "0x7198c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26to_storage_qualifiers_glslERKNS_12SPIRVariableE",
+      "va": "0x71898"
+    }
+  },
+  {
+    "stringVA": "0x1b603e",
+    "text": "rayPayloadInNV ",
+    "refVA": "0x71984",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26to_storage_qualifiers_glslERKNS_12SPIRVariableE",
+      "va": "0x71898"
+    }
+  },
+  {
+    "stringVA": "0x1b61dd",
+    "text": "GL_EXT_shader_io_blocks",
+    "refVA": "0x7329c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL20emit_interface_blockERKNS_12SPIRVariableE",
+      "va": "0x729b0"
+    }
+  },
+  {
+    "stringVA": "0x1b61f5",
+    "text": "At least ESSL 3.10 required for shader image load store.",
+    "refVA": "0x73b50",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL12emit_uniformERKNS_12SPIRVariableE",
+      "va": "0x73ad8"
+    }
+  },
+  {
+    "stringVA": "0x1b6561",
+    "text": "imageLoad",
+    "refVA": "0x75f58",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL21replace_illegal_namesEv",
+      "va": "0x758e0"
+    }
+  },
+  {
+    "stringVA": "0x1b725c",
+    "text": "Pixel local storage only supported in fragment shaders.",
+    "refVA": "0x78f0c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL8emit_plsEv",
+      "va": "0x78d4c"
+    }
+  },
+  {
+    "stringVA": "0x1b7e6b",
+    "text": "#ifndef GL_KHR_shader_subgroup_vote",
+    "refVA": "0x60ab0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b8030",
+    "text": "#ifndef GL_KHR_shader_subgroup_basic",
+    "refVA": "0x60ed0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b8030",
+    "text": "#ifndef GL_KHR_shader_subgroup_basic",
+    "refVA": "0x60f6c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b8030",
+    "text": "#ifndef GL_KHR_shader_subgroup_basic",
+    "refVA": "0x60fc0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b82c0",
+    "text": "#ifndef GL_KHR_shader_subgroup_ballot",
+    "refVA": "0x61064",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b82c0",
+    "text": "#ifndef GL_KHR_shader_subgroup_ballot",
+    "refVA": "0x61274",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b82c0",
+    "text": "#ifndef GL_KHR_shader_subgroup_ballot",
+    "refVA": "0x61368",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b83c4",
+    "text": "#ifdef GL_NV_shader_thread_group",
+    "refVA": "0x61110",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b83c4",
+    "text": "#ifdef GL_NV_shader_thread_group",
+    "refVA": "0x611d8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b83c4",
+    "text": "#ifdef GL_NV_shader_thread_group",
+    "refVA": "0x612cc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b83c4",
+    "text": "#ifdef GL_NV_shader_thread_group",
+    "refVA": "0x613a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_extension_workaroundsEN3spv14ExecutionModelE",
+      "va": "0x5fdcc"
+    }
+  },
+  {
+    "stringVA": "0x1b8b22",
+    "text": "64-bit integers not supported in ES profile before version 310.",
+    "refVA": "0x5d4d0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b8b22",
+    "text": "64-bit integers not supported in ES profile before version 310.",
+    "refVA": "0x8aa8c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL24convert_double_to_stringERKNS_12SPIRConstantEjj",
+      "va": "0x8a52c"
+    }
+  },
+  {
+    "stringVA": "0x1b8b94",
+    "text": "GL_ARB_gpu_shader_fp64",
+    "refVA": "0x5c614",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1b8b94",
+    "text": "GL_ARB_gpu_shader_fp64",
+    "refVA": "0x8a5d0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL24convert_double_to_stringERKNS_12SPIRConstantEjj",
+      "va": "0x8a52c"
+    }
+  },
+  {
+    "stringVA": "0x1b8c97",
+    "text": "Floating point atomics requires Vulkan semantics.",
+    "refVA": "0x9069c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL19emit_atomic_func_opEjjjjPKc",
+      "va": "0x904c8"
+    }
+  },
+  {
+    "stringVA": "0x1b8cf7",
+    "text": "GL_EXT_shader_atomic_float",
+    "refVA": "0x90548",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL19emit_atomic_func_opEjjjjPKc",
+      "va": "0x904c8"
+    }
+  },
+  {
+    "stringVA": "0x1b8d3e",
+    "text": "GL_EXT_shader_texture_lod",
+    "refVA": "0x938bc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL13legacy_tex_opERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeEj",
+      "va": "0x935c0"
+    }
+  },
+  {
+    "stringVA": "0x1b8d58",
+    "text": "GL_ARB_shader_texture_lod",
+    "refVA": "0x9395c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL13legacy_tex_opERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeEj",
+      "va": "0x935c0"
+    }
+  },
+  {
+    "stringVA": "0x1b8d8c",
+    "text": "GL_EXT_gpu_shader4",
+    "refVA": "0x93a38",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL13legacy_tex_opERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeEj",
+      "va": "0x935c0"
+    }
+  },
+  {
+    "stringVA": "0x1b8d8c",
+    "text": "GL_EXT_gpu_shader4",
+    "refVA": "0x93bfc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL13legacy_tex_opERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeEj",
+      "va": "0x935c0"
+    }
+  },
+  {
+    "stringVA": "0x1b8d8c",
+    "text": "GL_EXT_gpu_shader4",
+    "refVA": "0x9a9b0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL12emit_glsl_opEjjjPKjj",
+      "va": "0x9a138"
+    }
+  },
+  {
+    "stringVA": "0x1b93d6",
+    "text": "GL_AMD_shader_ballot",
+    "refVA": "0x9c99c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL29emit_spv_amd_shader_ballot_opEjjjPKjj",
+      "va": "0x9c958"
+    }
+  },
+  {
+    "stringVA": "0x1b93d6",
+    "text": "GL_AMD_shader_ballot",
+    "refVA": "0xa78c4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1b93d6",
+    "text": "GL_AMD_shader_ballot",
+    "refVA": "0xa7994",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1b93d6",
+    "text": "GL_AMD_shader_ballot",
+    "refVA": "0xa7ebc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1b9439",
+    "text": "// unimplemented SPV AMD shader ballot op ",
+    "refVA": "0x9ca10",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL29emit_spv_amd_shader_ballot_opEjjjPKjj",
+      "va": "0x9c958"
+    }
+  },
+  {
+    "stringVA": "0x1b947b",
+    "text": "// unimplemented SPV AMD shader explicit vertex parameter op ",
+    "refVA": "0x9cccc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL48emit_spv_amd_shader_explicit_vertex_parameter_opEjjjPKjj",
+      "va": "0x9cc18"
+    }
+  },
+  {
+    "stringVA": "0x1b94b9",
+    "text": "GL_AMD_shader_trinary_minmax",
+    "refVA": "0x9ced0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL37emit_spv_amd_shader_trinary_minmax_opEjjjPKjj",
+      "va": "0x9ce88"
+    }
+  },
+  {
+    "stringVA": "0x1b94e5",
+    "text": "// unimplemented SPV AMD shader trinary minmax op ",
+    "refVA": "0x9cf90",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL37emit_spv_amd_shader_trinary_minmax_opEjjjPKjj",
+      "va": "0x9ce88"
+    }
+  },
+  {
+    "stringVA": "0x1b9518",
+    "text": "GL_AMD_gcn_shader",
+    "refVA": "0x9d184",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_spv_amd_gcn_shader_opEjjjPKjj",
+      "va": "0x9d14c"
+    }
+  },
+  {
+    "stringVA": "0x1b9556",
+    "text": "// unimplemented SPV AMD gcn shader op ",
+    "refVA": "0x9d254",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL26emit_spv_amd_gcn_shader_opEjjjPKjj",
+      "va": "0x9d14c"
+    }
+  },
+  {
+    "stringVA": "0x1b957e",
+    "text": "This subgroup operation is only supported in Vulkan semantics.",
+    "refVA": "0x9e14c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x9d418"
+    }
+  },
+  {
+    "stringVA": "0x1b95bd",
+    "text": "GL_KHR_shader_subgroup_shuffle",
+    "refVA": "0x9d5b0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x9d418"
+    }
+  },
+  {
+    "stringVA": "0x1b95dc",
+    "text": "GL_KHR_shader_subgroup_shuffle_relative",
+    "refVA": "0x9d65c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x9d418"
+    }
+  },
+  {
+    "stringVA": "0x1b9604",
+    "text": "GL_KHR_shader_subgroup_clustered",
+    "refVA": "0x9d4e8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x9d418"
+    }
+  },
+  {
+    "stringVA": "0x1b9625",
+    "text": "GL_KHR_shader_subgroup_arithmetic",
+    "refVA": "0x9d53c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x9d418"
+    }
+  },
+  {
+    "stringVA": "0x1b9660",
+    "text": "GL_KHR_shader_subgroup_quad",
+    "refVA": "0x9d5f8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x9d418"
+    }
+  },
+  {
+    "stringVA": "0x1b9b89",
+    "text": "GL_ARB_shader_bit_encoding",
+    "refVA": "0x9ec04",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15bitcast_glsl_opERKNS_8SPIRTypeES3_",
+      "va": "0x9e888"
+    }
+  },
+  {
+    "stringVA": "0x1b9b89",
+    "text": "GL_ARB_shader_bit_encoding",
+    "refVA": "0x9ecd4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15bitcast_glsl_opERKNS_8SPIRTypeES3_",
+      "va": "0x9e888"
+    }
+  },
+  {
+    "stringVA": "0x1b9b89",
+    "text": "GL_ARB_shader_bit_encoding",
+    "refVA": "0x9ed3c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15bitcast_glsl_opERKNS_8SPIRTypeES3_",
+      "va": "0x9e888"
+    }
+  },
+  {
+    "stringVA": "0x1b9b89",
+    "text": "GL_ARB_shader_bit_encoding",
+    "refVA": "0x9eda4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15bitcast_glsl_opERKNS_8SPIRTypeES3_",
+      "va": "0x9e888"
+    }
+  },
+  {
+    "stringVA": "0x1b9cfb",
+    "text": "Cannot implement gl_VertexID in Vulkan GLSL. This shader was created with GL semantics.",
+    "refVA": "0x9f67c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1b9d5f",
+    "text": "Cannot implement gl_InstanceID in Vulkan GLSL. This shader was created with GL semantics.",
+    "refVA": "0xa03bc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1ba4ed",
+    "text": "GL_ARB_shader_stencil_export",
+    "refVA": "0x9f22c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1ba545",
+    "text": "Can only use PrimitiveShadingRateKHR in Vulkan GLSL.",
+    "refVA": "0xa0154",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1ba5b2",
+    "text": "Can only use ShadingRateKHR in Vulkan GLSL.",
+    "refVA": "0x9ff9c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1ba5f0",
+    "text": "Need Vulkan semantics for device group support.",
+    "refVA": "0xa00a4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x9f0f8"
+    }
+  },
+  {
+    "stringVA": "0x1bafa6",
+    "text": "Multi-stream geometry shaders not supported in ES.",
+    "refVA": "0xb0734",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bafa6",
+    "text": "Multi-stream geometry shaders not supported in ES.",
+    "refVA": "0xb083c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bafd9",
+    "text": "Multi-stream geometry shaders only supported in GLSL 400.",
+    "refVA": "0xb0c04",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bafd9",
+    "text": "Multi-stream geometry shaders only supported in GLSL 400.",
+    "refVA": "0xb0c5c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb258",
+    "text": "subpassLoad(",
+    "refVA": "0xaccd4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb258",
+    "text": "subpassLoad(",
+    "refVA": "0xaf49c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb2a9",
+    "text": " = sparseImageLoadARB(",
+    "refVA": "0xacb7c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb2a9",
+    "text": " = sparseImageLoadARB(",
+    "refVA": "0xaebc8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb2c0",
+    "text": "imageLoad(",
+    "refVA": "0xae35c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb2c0",
+    "text": "imageLoad(",
+    "refVA": "0xaece4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb326",
+    "text": "GL_ARB_shader_image_size",
+    "refVA": "0xae4a4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb496",
+    "text": "Debug printf is only supported in Vulkan GLSL.\n",
+    "refVA": "0xb0f74",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb532",
+    "text": "GL_ARB_shader_ballot",
+    "refVA": "0xa7840",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb532",
+    "text": "GL_ARB_shader_ballot",
+    "refVA": "0xa9354",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb532",
+    "text": "GL_ARB_shader_ballot",
+    "refVA": "0xa93a8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb582",
+    "text": "GL_ARB_shader_group_vote",
+    "refVA": "0xa9484",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb582",
+    "text": "GL_ARB_shader_group_vote",
+    "refVA": "0xa961c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb582",
+    "text": "GL_ARB_shader_group_vote",
+    "refVA": "0xa96e0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb62c",
+    "text": "GL_AMD_shader_fragment_mask",
+    "refVA": "0xac588",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb62c",
+    "text": "GL_AMD_shader_fragment_mask",
+    "refVA": "0xac944",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bb937",
+    "text": "rayQueryGetIntersectionInstanceShaderBindingTableRecordOffsetEXT(",
+    "refVA": "0xa8628",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bbb8d",
+    "text": "GL_EXT_demote_to_helper_invocation is only supported in Vulkan GLSL.",
+    "refVA": "0xb0524",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bbb8d",
+    "text": "GL_EXT_demote_to_helper_invocation is only supported in Vulkan GLSL.",
+    "refVA": "0xb057c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL16emit_instructionERKNS_11InstructionE",
+      "va": "0xa71c8"
+    }
+  },
+  {
+    "stringVA": "0x1bbd0b",
+    "text": "taskPayloadSharedEXT ",
+    "refVA": "0xbbf40",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL18to_qualifiers_glslEj",
+      "va": "0xbbe90"
+    }
+  },
+  {
+    "stringVA": "0x1bbd21",
+    "text": "GL_EXT_shader_image_load_formatted",
+    "refVA": "0xbc074",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL18to_qualifiers_glslEj",
+      "va": "0xbbe90"
+    }
+  },
+  {
+    "stringVA": "0x1bbd44",
+    "text": "Cannot use GL_EXT_shader_image_load_formatted in ESSL.",
+    "refVA": "0xbc120",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL18to_qualifiers_glslEj",
+      "va": "0xbbe90"
+    }
+  },
+  {
+    "stringVA": "0x1bbea6",
+    "text": "Arrays of arrays not supported before ESSL version 310. Try using --flatten-multidimensional-arrays or set options.flatten_multidimensional_arrays to true.",
+    "refVA": "0xbce08",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL18type_to_array_glslERKNS_8SPIRTypeE",
+      "va": "0xbcc38"
+    }
+  },
+  {
+    "stringVA": "0x1bc0a3",
+    "text": "Arrays of arrays not supported before ESSL version 310.",
+    "refVA": "0x7e45c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL24type_to_glsl_constructorERKNS_8SPIRTypeE",
+      "va": "0x7e3f8"
+    }
+  },
+  {
+    "stringVA": "0x1bc19d",
+    "text": "GL_OES_shader_image_atomic",
+    "refVA": "0xb49f0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL18check_atomic_imageEj",
+      "va": "0xb4990"
+    }
+  },
+  {
+    "stringVA": "0x1bc8b1",
+    "text": "Cannot use GL_EXT_shader_framebuffer_fetch with arrays of color outputs.",
+    "refVA": "0x5ea50",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL50emit_inout_fragment_outputs_copy_to_subpass_inputsEv",
+      "va": "0x5e8d8"
+    }
+  },
+  {
+    "stringVA": "0x1bc99a",
+    "text": "GL_ARB_shader_int64",
+    "refVA": "0x641c0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1bc9c6",
+    "text": "defined(GL_ARB_shader_int64)",
+    "refVA": "0x641a0",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1bc9e3",
+    "text": "(defined(GL_AMD_gpu_shader_int64) || defined(GL_NV_gpu_shader5))",
+    "refVA": "0x64184",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL11emit_headerEv",
+      "va": "0x63170"
+    }
+  },
+  {
+    "stringVA": "0x1bcb38",
+    "text": "GL_EXT_shader_16bit_storage",
+    "refVA": "0x5c5b4",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1bcb38",
+    "text": "GL_EXT_shader_16bit_storage",
+    "refVA": "0x5c78c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1bcb54",
+    "text": "GL_EXT_shader_8bit_storage",
+    "refVA": "0x5c6a8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL22find_static_extensionsEv",
+      "va": "0x5c444"
+    }
+  },
+  {
+    "stringVA": "0x1bcbe0",
+    "text": "OpenGL ES doesn't support array input variables in vertex shader.",
+    "refVA": "0x5fbe8",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL14emit_resourcesEv",
+      "va": "0x5ead4"
+    }
+  },
+  {
+    "stringVA": "0x1bcc22",
+    "text": "#ifdef GL_ARB_shader_draw_parameters",
+    "refVA": "0x5f83c",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL14emit_resourcesEv",
+      "va": "0x5ead4"
+    }
+  },
+  {
+    "stringVA": "0x1bcc22",
+    "text": "#ifdef GL_ARB_shader_draw_parameters",
+    "refVA": "0x5f910",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL14emit_resourcesEv",
+      "va": "0x5ead4"
+    }
+  },
+  {
+    "stringVA": "0x1bccf5",
+    "text": "#ifndef GL_ARB_shader_draw_parameters",
+    "refVA": "0x5f8dc",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL14emit_resourcesEv",
+      "va": "0x5ead4"
+    }
+  },
+  {
+    "stringVA": "0x1bcd1b",
+    "text": "#error GL_ARB_shader_draw_parameters is not supported.",
+    "refVA": "0x5f8ec",
+    "function": {
+      "name": "__ZN11spirv_cross12CompilerGLSL14emit_resourcesEv",
+      "va": "0x5ead4"
+    }
+  },
+  {
+    "stringVA": "0x1bd269",
+    "text": "#include <metal_atomic>",
+    "refVA": "0xf9370",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19preprocess_op_codesEv",
+      "va": "0xf92d0"
+    }
+  },
+  {
+    "stringVA": "0x1bd2b6",
+    "text": "#if __METAL_VERSION__ >= 230",
+    "refVA": "0xf9718",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19preprocess_op_codesEv",
+      "va": "0xf92d0"
+    }
+  },
+  {
+    "stringVA": "0x1bd2d3",
+    "text": "#include <metal_raytracing>",
+    "refVA": "0xf9768",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19preprocess_op_codesEv",
+      "va": "0xf92d0"
+    }
+  },
+  {
+    "stringVA": "0x1bd2ef",
+    "text": "using namespace metal::raytracing;",
+    "refVA": "0xf97c0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19preprocess_op_codesEv",
+      "va": "0xf92d0"
+    }
+  },
+  {
+    "stringVA": "0x1bd500",
+    "text": "Vertex attribute type mismatch between host and shader",
+    "refVA": "0x10ad94",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25ensure_correct_input_typeEjjjjb",
+      "va": "0x10ac2c"
+    }
+  },
+  {
+    "stringVA": "0x1bd500",
+    "text": "Vertex attribute type mismatch between host and shader",
+    "refVA": "0x10ae34",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25ensure_correct_input_typeEjjjjb",
+      "va": "0x10ac2c"
+    }
+  },
+  {
+    "stringVA": "0x1bd8e1",
+    "text": "#include <metal_stdlib>",
+    "refVA": "0x116da0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL11emit_headerEv",
+      "va": "0x116cf8"
+    }
+  },
+  {
+    "stringVA": "0x1bd910",
+    "text": "using namespace metal;",
+    "refVA": "0x116e00",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL11emit_headerEv",
+      "va": "0x116cf8"
+    }
+  },
+  {
+    "stringVA": "0x1be3a7",
+    "text": "// Implementation of the GLSL mod() function, which is slightly different than Metal fmod()",
+    "refVA": "0x104174",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c09af",
+    "text": "inline vec<T, 4> spvGatherSwizzle(const thread Tex<T>& t, sampler s, uint sw, component c, Ts... params) METAL_CONST_ARG(c)",
+    "refVA": "0x102674",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c40d0",
+    "text": "enum class spvYCbCrModelConversion",
+    "refVA": "0x102f38",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c41da",
+    "text": "// A class corresponding to metal::sampler which holds sampler",
+    "refVA": "0x103040",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c4219",
+    "text": "// Y'CbCr conversion info.",
+    "refVA": "0x103050",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c451d",
+    "text": "spvYCbCrModelConversion get_ycbcr_model() const thread",
+    "refVA": "0x103188",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c4554",
+    "text": "return spvYCbCrModelConversion((val & ycbcr_model_mask) >> ycbcr_model_base);",
+    "refVA": "0x1031a0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c4e85",
+    "text": "static constexpr ushort build(spvYCbCrModelConversion model, Ts... t)",
+    "refVA": "0x10350c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5070",
+    "text": "// Y'CbCr conversion info, used to pass combined image-samplers",
+    "refVA": "0x1035f0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5d1b",
+    "text": "if (ycbcr_samp.get_ycbcr_model() == spvYCbCrModelConversion::rgb_identity)",
+    "refVA": "0x10562c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5e70",
+    "text": "case spvYCbCrModelConversion::rgb_identity:",
+    "refVA": "0x105708",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5e9c",
+    "text": "case spvYCbCrModelConversion::ycbcr_identity:",
+    "refVA": "0x105718",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5eca",
+    "text": "case spvYCbCrModelConversion::ycbcr_bt_709:",
+    "refVA": "0x105734",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5f1a",
+    "text": "case spvYCbCrModelConversion::ycbcr_bt_601:",
+    "refVA": "0x105754",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c5f6a",
+    "text": "case spvYCbCrModelConversion::ycbcr_bt_2020:",
+    "refVA": "0x105774",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL21emit_custom_functionsEv",
+      "va": "0x101354"
+    }
+  },
+  {
+    "stringVA": "0x1c644d",
+    "text": "Cannot load tessellation IO variables with more than 2 dimensions.",
+    "refVA": "0x11fdd0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c6490",
+    "text": "Loading an array-of-array must be loaded directly from an IO variable.",
+    "refVA": "0x11fe80",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c6504",
+    "text": "Cannot load array-of-array of composite type in tessellation IO.",
+    "refVA": "0x11fe28",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c6545",
+    "text": "Loading array of struct from IO variable must come directly from IO variable.",
+    "refVA": "0x11ff30",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c6593",
+    "text": "emit_tessellation_io_load",
+    "refVA": "0x11fcf0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c6593",
+    "text": "emit_tessellation_io_load",
+    "refVA": "0x11fda8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c65c7",
+    "text": "Loading array of matrix from IO variable must come directly from IO variable.",
+    "refVA": "0x11ff88",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj",
+      "va": "0x11e3f4"
+    }
+  },
+  {
+    "stringVA": "0x1c688f",
+    "text": "atomic_load_explicit",
+    "refVA": "0x1249dc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_instructionERKNS_11InstructionE",
+      "va": "0x1221d4"
+    }
+  },
+  {
+    "stringVA": "0x1c73e1",
+    "text": "atomic_load_explicit(",
+    "refVA": "0x1272dc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19emit_atomic_func_opEjjPKcN3spv2OpEjjbjjbbj",
+      "va": "0x126afc"
+    }
+  },
+  {
+    "stringVA": "0x1c73e1",
+    "text": "atomic_load_explicit(",
+    "refVA": "0x127798",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19emit_atomic_func_opEjjPKcN3spv2OpEjjbjjbbj",
+      "va": "0x126afc"
+    }
+  },
+  {
+    "stringVA": "0x1c7c47",
+    "text": "Invalid Y'CbCr model conversion.",
+    "refVA": "0x139434",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL13to_texture_opERKNS_11InstructionEbPbRNS_11SmallVectorIjLm8EEE",
+      "va": "0x13898c"
+    }
+  },
+  {
+    "stringVA": "0x1c7c47",
+    "text": "Invalid Y'CbCr model conversion.",
+    "refVA": "0x13a4e0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16to_func_call_argERKNS_12SPIRFunction9ParameterEj",
+      "va": "0x139634"
+    }
+  },
+  {
+    "stringVA": "0x1c7d7f",
+    "text": "spvYCbCrModelConversion::ycbcr_identity",
+    "refVA": "0x139d6c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16to_func_call_argERKNS_12SPIRFunction9ParameterEj",
+      "va": "0x139634"
+    }
+  },
+  {
+    "stringVA": "0x1c7da7",
+    "text": "spvYCbCrModelConversion::ycbcr_bt_709",
+    "refVA": "0x139d80",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16to_func_call_argERKNS_12SPIRFunction9ParameterEj",
+      "va": "0x139634"
+    }
+  },
+  {
+    "stringVA": "0x1c7dcd",
+    "text": "spvYCbCrModelConversion::ycbcr_bt_601",
+    "refVA": "0x139d94",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16to_func_call_argERKNS_12SPIRFunction9ParameterEj",
+      "va": "0x139634"
+    }
+  },
+  {
+    "stringVA": "0x1c7df3",
+    "text": "spvYCbCrModelConversion::ycbcr_bt_2020",
+    "refVA": "0x139d4c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16to_func_call_argERKNS_12SPIRFunction9ParameterEj",
+      "va": "0x139634"
+    }
+  },
+  {
+    "stringVA": "0x1c7eab",
+    "text": ".w) * 0.5;       // Adjust clip-space for Metal",
+    "refVA": "0x13b37c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL10emit_fixupEv",
+      "va": "0x13b310"
+    }
+  },
+  {
+    "stringVA": "0x1c7ee8",
+    "text": "    // Invert Y-axis for Metal",
+    "refVA": "0x13b3b4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL10emit_fixupEv",
+      "va": "0x13b310"
+    }
+  },
+  {
+    "stringVA": "0x1c8027",
+    "text": "ViewportIndex requires Metal 2.0.",
+    "refVA": "0x13e5e0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL26member_attribute_qualifierERKNS_8SPIRTypeEj",
+      "va": "0x13d210"
+    }
+  },
+  {
+    "stringVA": "0x1c8027",
+    "text": "ViewportIndex requires Metal 2.0.",
+    "refVA": "0x13fa50",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1c8027",
+    "text": "ViewportIndex requires Metal 2.0.",
+    "refVA": "0x147c78",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_type_declEN3spv7BuiltInEj",
+      "va": "0x147a24"
+    }
+  },
+  {
+    "stringVA": "0x1c8027",
+    "text": "ViewportIndex requires Metal 2.0.",
+    "refVA": "0x14e468",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x14deac"
+    }
+  },
+  {
+    "stringVA": "0x1c8182",
+    "text": "Tessellation requires Metal 1.2.",
+    "refVA": "0x134730",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL14func_type_declERNS_8SPIRTypeE",
+      "va": "0x1343e0"
+    }
+  },
+  {
+    "stringVA": "0x1c8182",
+    "text": "Tessellation requires Metal 1.2.",
+    "refVA": "0x134a1c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL14func_type_declERNS_8SPIRTypeE",
+      "va": "0x1343e0"
+    }
+  },
+  {
+    "stringVA": "0x1c8182",
+    "text": "Tessellation requires Metal 1.2.",
+    "refVA": "0x134a74",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL14func_type_declERNS_8SPIRTypeE",
+      "va": "0x1343e0"
+    }
+  },
+  {
+    "stringVA": "0x1c81b1",
+    "text": "Metal does not support isoline tessellation.",
+    "refVA": "0x134acc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL14func_type_declERNS_8SPIRTypeE",
+      "va": "0x1343e0"
+    }
+  },
+  {
+    "stringVA": "0x1c81b1",
+    "text": "Metal does not support isoline tessellation.",
+    "refVA": "0x134b24",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL14func_type_declERNS_8SPIRTypeE",
+      "va": "0x1343e0"
+    }
+  },
+  {
+    "stringVA": "0x1c83b2",
+    "text": "Framebuffer fetch on Mac is not supported before MSL 2.3.",
+    "refVA": "0x146aa8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL37entry_point_args_discrete_descriptorsERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x1445cc"
+    }
+  },
+  {
+    "stringVA": "0x1c83fd",
+    "text": "get_metal_resource_index",
+    "refVA": "0x19c504",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_metal_resource_indexERNS_12SPIRVariableENS_8SPIRType8BaseTypeEj.cold.1",
+      "va": "0x19c4fc"
+    }
+  },
+  {
+    "stringVA": "0x1c84ce",
+    "text": "METAL_ALIGN",
+    "refVA": "0x1488c0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c84ce",
+    "text": "METAL_ALIGN",
+    "refVA": "0x1494f0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c84da",
+    "text": "METAL_ASM",
+    "refVA": "0x1488d4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c84da",
+    "text": "METAL_ASM",
+    "refVA": "0x149504",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c84e4",
+    "text": "METAL_CONST",
+    "refVA": "0x1488ec",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c84e4",
+    "text": "METAL_CONST",
+    "refVA": "0x14951c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c84f0",
+    "text": "METAL_DEPRECATED",
+    "refVA": "0x148900",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c84f0",
+    "text": "METAL_DEPRECATED",
+    "refVA": "0x149530",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8501",
+    "text": "METAL_ENABLE_IF",
+    "refVA": "0x148918",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8501",
+    "text": "METAL_ENABLE_IF",
+    "refVA": "0x149548",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8511",
+    "text": "METAL_FUNC",
+    "refVA": "0x14892c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8511",
+    "text": "METAL_FUNC",
+    "refVA": "0x14955c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c851c",
+    "text": "METAL_INTERNAL",
+    "refVA": "0x148944",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c851c",
+    "text": "METAL_INTERNAL",
+    "refVA": "0x149574",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c852b",
+    "text": "METAL_NON_NULL_RETURN",
+    "refVA": "0x148958",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c852b",
+    "text": "METAL_NON_NULL_RETURN",
+    "refVA": "0x149588",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8541",
+    "text": "METAL_NORETURN",
+    "refVA": "0x148970",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8541",
+    "text": "METAL_NORETURN",
+    "refVA": "0x1495a0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8550",
+    "text": "METAL_NOTHROW",
+    "refVA": "0x148984",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8550",
+    "text": "METAL_NOTHROW",
+    "refVA": "0x1495b4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c855e",
+    "text": "METAL_PURE",
+    "refVA": "0x14899c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c855e",
+    "text": "METAL_PURE",
+    "refVA": "0x1495cc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8569",
+    "text": "METAL_UNAVAILABLE",
+    "refVA": "0x1489b0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8569",
+    "text": "METAL_UNAVAILABLE",
+    "refVA": "0x1495e0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c857b",
+    "text": "METAL_IMPLICIT",
+    "refVA": "0x1489c8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c857b",
+    "text": "METAL_IMPLICIT",
+    "refVA": "0x1495f8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c858a",
+    "text": "METAL_EXPLICIT",
+    "refVA": "0x1489dc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c858a",
+    "text": "METAL_EXPLICIT",
+    "refVA": "0x14960c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8599",
+    "text": "METAL_CONST_ARG",
+    "refVA": "0x1489f4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8599",
+    "text": "METAL_CONST_ARG",
+    "refVA": "0x149624",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c85a9",
+    "text": "METAL_ARG_UNIFORM",
+    "refVA": "0x148a08",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c85a9",
+    "text": "METAL_ARG_UNIFORM",
+    "refVA": "0x149638",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c85bb",
+    "text": "METAL_ZERO_ARG",
+    "refVA": "0x148a20",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c85bb",
+    "text": "METAL_ZERO_ARG",
+    "refVA": "0x149650",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c85ca",
+    "text": "METAL_VALID_LOD_ARG",
+    "refVA": "0x148a34",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c85ca",
+    "text": "METAL_VALID_LOD_ARG",
+    "refVA": "0x149664",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c85de",
+    "text": "METAL_VALID_LEVEL_ARG",
+    "refVA": "0x148a4c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c85de",
+    "text": "METAL_VALID_LEVEL_ARG",
+    "refVA": "0x14967c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c85f4",
+    "text": "METAL_VALID_STORE_ORDER",
+    "refVA": "0x148a60",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c85f4",
+    "text": "METAL_VALID_STORE_ORDER",
+    "refVA": "0x149690",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c860c",
+    "text": "METAL_VALID_LOAD_ORDER",
+    "refVA": "0x148a78",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c860c",
+    "text": "METAL_VALID_LOAD_ORDER",
+    "refVA": "0x1496a8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8623",
+    "text": "METAL_VALID_COMPARE_EXCHANGE_FAILURE_ORDER",
+    "refVA": "0x148a8c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8623",
+    "text": "METAL_VALID_COMPARE_EXCHANGE_FAILURE_ORDER",
+    "refVA": "0x1496bc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c864e",
+    "text": "METAL_COMPATIBLE_COMPARE_EXCHANGE_ORDERS",
+    "refVA": "0x148aa4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c864e",
+    "text": "METAL_COMPATIBLE_COMPARE_EXCHANGE_ORDERS",
+    "refVA": "0x1496d4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8677",
+    "text": "METAL_VALID_RENDER_TARGET",
+    "refVA": "0x148ab8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24get_reserved_keyword_setEv",
+      "va": "0x1486e4"
+    }
+  },
+  {
+    "stringVA": "0x1c8677",
+    "text": "METAL_VALID_RENDER_TARGET",
+    "refVA": "0x1496e8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL22get_illegal_func_namesEv",
+      "va": "0x1493c4"
+    }
+  },
+  {
+    "stringVA": "0x1c8d8a",
+    "text": "depth1d_unsupported_by_metal",
+    "refVA": "0x14b258",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15image_type_glslERKNS_8SPIRTypeEj",
+      "va": "0x14af2c"
+    }
+  },
+  {
+    "stringVA": "0x1c8e0d",
+    "text": "depth3d_unsupported_by_metal",
+    "refVA": "0x14b1cc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15image_type_glslERKNS_8SPIRTypeEj",
+      "va": "0x14af2c"
+    }
+  },
+  {
+    "stringVA": "0x1c9001",
+    "text": "Subgroups are only supported in Metal 2.0 and up.",
+    "refVA": "0x14c754",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9033",
+    "text": "Subgroup ops beyond broadcast, ballot, and shuffle on iOS require Metal 2.3 and up.",
+    "refVA": "0x14d7cc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9087",
+    "text": "BroadcastFirst on iOS requires Metal 2.2 and up.",
+    "refVA": "0x14c57c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c90b8",
+    "text": "Elect on iOS requires Metal 2.2 and up.",
+    "refVA": "0x14c5e8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c90e0",
+    "text": "Ballot ops on iOS requires Metal 2.2 and up.",
+    "refVA": "0x14baf4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c910d",
+    "text": "Subgroup ops beyond broadcast and shuffle on macOS require Metal 2.1 and up.",
+    "refVA": "0x14bb70",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14c0d0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14c14c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14c218",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14c334",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14c4a4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d4b4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d50c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d564",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d5bc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d614",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d66c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d6c4",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d71c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d774",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14d9dc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9333",
+    "text": "Metal only supports quad ClusteredReduce.",
+    "refVA": "0x14da34",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c93c5",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformFMin.",
+    "refVA": "0x14cbbc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9404",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformFMin.",
+    "refVA": "0x14ce5c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9455",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformFMax.",
+    "refVA": "0x14c8bc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9494",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformFMax.",
+    "refVA": "0x14c9dc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c94dc",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformSMin.",
+    "refVA": "0x14ca9c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c951b",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformSMin.",
+    "refVA": "0x14cd3c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c955a",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformSMax.",
+    "refVA": "0x14cc1c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9599",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformSMax.",
+    "refVA": "0x14cebc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c95d8",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformUMin.",
+    "refVA": "0x14cafc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9617",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformUMin.",
+    "refVA": "0x14cd9c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9656",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformUMax.",
+    "refVA": "0x14c91c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9695",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformUMax.",
+    "refVA": "0x14ca3c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c96dd",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformBitwiseAnd.",
+    "refVA": "0x14cfdc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9722",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformBitwiseAnd.",
+    "refVA": "0x14d03c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9778",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformBitwiseOr.",
+    "refVA": "0x14bc84",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c97bc",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformBitwiseOr.",
+    "refVA": "0x14c97c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9811",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformBitwiseXor.",
+    "refVA": "0x14cc7c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9856",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformBitwiseXor.",
+    "refVA": "0x14cf1c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c98a4",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformLogicalAnd.",
+    "refVA": "0x14c03c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c98e9",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformLogicalAnd.",
+    "refVA": "0x14cf7c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c992e",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformLogicalOr.",
+    "refVA": "0x14cb5c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9972",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformLogicalOr.",
+    "refVA": "0x14cdfc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c99b6",
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformLogicalXor.",
+    "refVA": "0x14be3c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c99fb",
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformLogicalXor.",
+    "refVA": "0x14ccdc",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL16emit_subgroup_opERKNS_11InstructionE",
+      "va": "0x14b9b8"
+    }
+  },
+  {
+    "stringVA": "0x1c9ae3",
+    "text": "BaseVertex requires Metal 1.1 and Mac or Apple A9+ hardware.",
+    "refVA": "0x14ea4c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x14deac"
+    }
+  },
+  {
+    "stringVA": "0x1c9b20",
+    "text": "BaseInstance requires Metal 1.1 and Mac or Apple A9+ hardware.",
+    "refVA": "0x14e99c",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x14deac"
+    }
+  },
+  {
+    "stringVA": "0x1c9bad",
+    "text": "simd_is_helper_thread() requires version 2.3 on iOS.",
+    "refVA": "0x14e184",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x14deac"
+    }
+  },
+  {
+    "stringVA": "0x1c9be2",
+    "text": "simd_is_helper_thread() requires version 2.1 on macOS.",
+    "refVA": "0x14eaa8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL15builtin_to_glslEN3spv7BuiltInENS1_12StorageClassE",
+      "va": "0x14deac"
+    }
+  },
+  {
+    "stringVA": "0x1c9cae",
+    "text": "render_target_array_index",
+    "refVA": "0x13f084",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1c9f1a",
+    "text": "ViewIndex is handled specially outside fragment shaders.",
+    "refVA": "0x13fc08",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1ca00a",
+    "text": "threads_per_simdgroup requires Metal 2.2 in fragment shaders.",
+    "refVA": "0x13fdc0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1ca0a7",
+    "text": "Subgroup builtins require Metal 2.0.",
+    "refVA": "0x13fb00",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1ca0a7",
+    "text": "Subgroup builtins require Metal 2.0.",
+    "refVA": "0x13fb58",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1ca1af",
+    "text": "thread_index_in_simdgroup requires Metal 2.2 in fragment shaders.",
+    "refVA": "0x13ff78",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1ca20b",
+    "text": "Subgroup builtins in kernel functions require Metal 2.0.",
+    "refVA": "0x13fd10",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL17builtin_qualifierEN3spv7BuiltInE",
+      "va": "0x13eef0"
+    }
+  },
+  {
+    "stringVA": "0x1ca8c4",
+    "text": "Cannot declare both BaryCoordNV and BaryCoordNoPerspNV in same shader in MSL.",
+    "refVA": "0xfc3f8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19add_interface_blockEN3spv12StorageClassEb",
+      "va": "0xf9bd0"
+    }
+  },
+  {
+    "stringVA": "0x1ca912",
+    "text": "Component decoration is not supported in tessellation shaders.",
+    "refVA": "0xfc454",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL19add_interface_blockEN3spv12StorageClassEb",
+      "va": "0xf9bd0"
+    }
+  },
+  {
+    "stringVA": "0x1caaf0",
+    "text": "msl_options.supports_msl_version(1, 2)",
+    "refVA": "0x143280",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL24entry_point_args_builtinERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x1419f0"
+    }
+  },
+  {
+    "stringVA": "0x1cabc8",
+    "text": "Subgroup ballot functionality requires Metal 2.2 on iOS.",
+    "refVA": "0xfe5e8",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cabc8",
+    "text": "Subgroup ballot functionality requires Metal 2.2 on iOS.",
+    "refVA": "0xfe640",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cabc8",
+    "text": "Subgroup ballot functionality requires Metal 2.2 on iOS.",
+    "refVA": "0xfe698",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cabc8",
+    "text": "Subgroup ballot functionality requires Metal 2.2 on iOS.",
+    "refVA": "0xfe6f0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cabc8",
+    "text": "Subgroup ballot functionality requires Metal 2.2 on iOS.",
+    "refVA": "0xfe748",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cac01",
+    "text": "Subgroup ballot functionality requires Metal 2.1.",
+    "refVA": "0xfe430",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cac01",
+    "text": "Subgroup ballot functionality requires Metal 2.1.",
+    "refVA": "0xfe488",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cac01",
+    "text": "Subgroup ballot functionality requires Metal 2.1.",
+    "refVA": "0xfe4e0",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cac01",
+    "text": "Subgroup ballot functionality requires Metal 2.1.",
+    "refVA": "0xfe538",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cac01",
+    "text": "Subgroup ballot functionality requires Metal 2.1.",
+    "refVA": "0xfe590",
+    "function": {
+      "name": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv",
+      "va": "0xfd65c"
+    }
+  },
+  {
+    "stringVA": "0x1cb11a",
+    "text": "geometry/hull/domain shaders aren't converted",
+    "refVA": "0x1967bc",
+    "function": {
+      "name": "_GtaMslConvert",
+      "va": "0x196488"
+    }
+  }
+]

@@ -1,0 +1,80 @@
+Failed to open D3DKMT adapter
+D3DKMTOpenAdapterFromLuid not implemented.
+basic_string
+DXGIAdapter: Unknown interface query 
+DXGI: CheckInterfaceSupport: Unsupported interface
+Failed to close D3DKMT adapter
+D3DKMTCloseAdapter not implemented.
+DXGIFactory::GetParent: Unknown interface query 
+MakeWindowAssociation: Ignoring flags 
+Software adapters not supported
+Unsupported device type
+Not implemented
+EnumAdapterByLuid: returning an adapter with mismatched luid
+DXGIFactory::EnumWrapAdapter: not implemented
+DXGIFactory::CheckFeatureSupport: unknown feature 
+DXGIFactory: Unknown interface query 
+GetMonitorFormatBpp: Unknown format: 
+DXGIOutput: Unknown interface query 
+Failed to query monitor coords
+Failed to query monitor name
+vector
+TakeOwnership: Stub
+ReleaseOwnership: Stub
+No modes found
+DXGI: For mode 
+x
+@
+ found closest mode 
+dxgi.customVendorId
+dxgi.customDeviceId
+dxgi.customDeviceDesc
+dxgi.forceSDR
+DXGIDeclareAdapterRemovalSupport: stub
+Invalid MTLDevice
+\\(GenshinImpact|YuanShen|ZenlessZoneZero)\.exe$
+AMD Radeon Pro 5300M
+1002
+7340
+\\SONIC_X_SHADOW_GENERATIONS\.exe$
+d3d11.ignoreMapFlagNoWait
+True
+\\OMORI\.exe$
+\\O2-Win64-Shipping\.exe$
+d3d11.sampleNaNToZero
+\\SotTR\.exe$
+d3d11.defuseFma
+\\helldivers2\.exe$
+d3d11.maxFeatureLevel
+12_1
+true
+false
+auto
+Found built-in config:
+  
+ = 
+DXMT_CONFIG_FILE
+DXMT_CONFIG
+dxmt.conf
+Found config file: 
+Found config env: 
+Effective configuration:
+trace: 
+debug: 
+info:  
+warn:  
+err:   
+DXMT_LOG_PATH
+none
+trace
+debug
+info
+warn
+error
+DXMT_LOG_LEVEL
+array::at
+Win32 WSI: getDisplayName: Failed to query monitor info
+Win32 WSI: retrieveDisplayMode: Failed to query monitor info
+Win32 WSI: setWindowMode: Failed to query monitor info
+Failed to query monitor info
+Setting display mode: 

@@ -1,0 +1,62 @@
+{
+  "slice": "thin-arm64",
+  "sections": [
+    {
+      "seg": "__TEXT",
+      "name": "__text",
+      "addr": "0x4000",
+      "offset": 16384,
+      "size": 2632
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stubs",
+      "addr": "0x4a48",
+      "offset": 19016,
+      "size": 300
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stub_helper",
+      "addr": "0x4b74",
+      "offset": 19316,
+      "size": 324
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__unwind_info",
+      "addr": "0x4cb8",
+      "offset": 19640,
+      "size": 160
+    },
+    {
+      "seg": "__DATA",
+      "name": "__got",
+      "addr": "0x8000",
+      "offset": 32768,
+      "size": 56
+    },
+    {
+      "seg": "__DATA",
+      "name": "__const",
+      "addr": "0x8038",
+      "offset": 32824,
+      "size": 16
+    },
+    {
+      "seg": "__DATA",
+      "name": "__la_symbol_ptr",
+      "addr": "0x8048",
+      "offset": 32840,
+      "size": 200
+    },
+    {
+      "seg": "__DATA",
+      "name": "__data",
+      "addr": "0x8110",
+      "offset": 33040,
+      "size": 85
+    }
+  ],
+  "strings": {}
+}

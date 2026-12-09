@@ -1,0 +1,1604 @@
+[
+  {
+    "name": "___memset_chk",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_fail",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_guard",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_bzero",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_calloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_crc32",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_deflate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_deflateEnd",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_deflateInit2_",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_exit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_free",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_inflate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_inflateEnd",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_inflateInit2_",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_log2",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_malloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memcpy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memmove",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memset",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memset_pattern16",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strcmp",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "dyld_stub_binder",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CompressionNative_DeflateInit2_",
+    "type": 15,
+    "sect": 1,
+    "value": 16384
+  },
+  {
+    "name": "_CompressionNative_Deflate",
+    "type": 15,
+    "sect": 1,
+    "value": 16600
+  },
+  {
+    "name": "_CompressionNative_DeflateEnd",
+    "type": 15,
+    "sect": 1,
+    "value": 16696
+  },
+  {
+    "name": "_CompressionNative_InflateInit2_",
+    "type": 15,
+    "sect": 1,
+    "value": 16784
+  },
+  {
+    "name": "_CompressionNative_Inflate",
+    "type": 15,
+    "sect": 1,
+    "value": 16944
+  },
+  {
+    "name": "_CompressionNative_InflateEnd",
+    "type": 15,
+    "sect": 1,
+    "value": 17040
+  },
+  {
+    "name": "_CompressionNative_Crc32",
+    "type": 15,
+    "sect": 1,
+    "value": 17128
+  },
+  {
+    "name": "_BrotliGetDictionary",
+    "type": 15,
+    "sect": 1,
+    "value": 17152
+  },
+  {
+    "name": "_BrotliSetDictionaryData",
+    "type": 15,
+    "sect": 1,
+    "value": 17164
+  },
+  {
+    "name": "_BrotliDefaultAllocFunc",
+    "type": 15,
+    "sect": 1,
+    "value": 17168
+  },
+  {
+    "name": "_BrotliDefaultFreeFunc",
+    "type": 15,
+    "sect": 1,
+    "value": 17176
+  },
+  {
+    "name": "_BrotliGetTransforms",
+    "type": 15,
+    "sect": 1,
+    "value": 17184
+  },
+  {
+    "name": "_BrotliTransformDictionaryWord",
+    "type": 15,
+    "sect": 1,
+    "value": 17196
+  },
+  {
+    "name": "_Shift",
+    "type": 14,
+    "sect": 1,
+    "value": 18392
+  },
+  {
+    "name": "_BrotliInitBitReader",
+    "type": 30,
+    "sect": 1,
+    "value": 18712
+  },
+  {
+    "name": "_BrotliWarmupBitReader",
+    "type": 30,
+    "sect": 1,
+    "value": 18728
+  },
+  {
+    "name": "_BrotliSafeReadBits32Slow",
+    "type": 30,
+    "sect": 1,
+    "value": 18808
+  },
+  {
+    "name": "_BrotliDecoderSetParameter",
+    "type": 15,
+    "sect": 1,
+    "value": 19120
+  },
+  {
+    "name": "_BrotliDecoderCreateInstance",
+    "type": 15,
+    "sect": 1,
+    "value": 19212
+  },
+  {
+    "name": "_BrotliDecoderDestroyInstance",
+    "type": 15,
+    "sect": 1,
+    "value": 19444
+  },
+  {
+    "name": "_BrotliDecoderDecompress",
+    "type": 15,
+    "sect": 1,
+    "value": 19512
+  },
+  {
+    "name": "_BrotliDecoderDecompressStream",
+    "type": 15,
+    "sect": 1,
+    "value": 19704
+  },
+  {
+    "name": "_SaveErrorCode",
+    "type": 14,
+    "sect": 1,
+    "value": 24320
+  },
+  {
+    "name": "_WriteRingBuffer",
+    "type": 14,
+    "sect": 1,
+    "value": 24340
+  },
+  {
+    "name": "_DecodeMetaBlockLength",
+    "type": 14,
+    "sect": 1,
+    "value": 24744
+  },
+  {
+    "name": "_BrotliCalculateRingBufferSize",
+    "type": 14,
+    "sect": 1,
+    "value": 26060
+  },
+  {
+    "name": "_DecodeVarLenUint8",
+    "type": 14,
+    "sect": 1,
+    "value": 26168
+  },
+  {
+    "name": "_ReadHuffmanCode",
+    "type": 14,
+    "sect": 1,
+    "value": 26656
+  },
+  {
+    "name": "_CopyUncompressedBlockToOutput",
+    "type": 14,
+    "sect": 1,
+    "value": 29136
+  },
+  {
+    "name": "_DecodeContextMap",
+    "type": 14,
+    "sect": 1,
+    "value": 29564
+  },
+  {
+    "name": "_BrotliEnsureRingBuffer",
+    "type": 14,
+    "sect": 1,
+    "value": 30804
+  },
+  {
+    "name": "_ProcessCommands",
+    "type": 14,
+    "sect": 1,
+    "value": 30988
+  },
+  {
+    "name": "_SafeProcessCommands",
+    "type": 14,
+    "sect": 1,
+    "value": 33540
+  },
+  {
+    "name": "_WrapRingBuffer",
+    "type": 14,
+    "sect": 1,
+    "value": 36376
+  },
+  {
+    "name": "_BrotliDecoderHasMoreOutput",
+    "type": 15,
+    "sect": 1,
+    "value": 36440
+  },
+  {
+    "name": "_BrotliDecoderTakeOutput",
+    "type": 15,
+    "sect": 1,
+    "value": 36496
+  },
+  {
+    "name": "_BrotliDecoderIsUsed",
+    "type": 15,
+    "sect": 1,
+    "value": 36708
+  },
+  {
+    "name": "_BrotliDecoderIsFinished",
+    "type": 15,
+    "sect": 1,
+    "value": 36740
+  },
+  {
+    "name": "_BrotliDecoderGetErrorCode",
+    "type": 15,
+    "sect": 1,
+    "value": 36816
+  },
+  {
+    "name": "_BrotliDecoderErrorString",
+    "type": 15,
+    "sect": 1,
+    "value": 36824
+  },
+  {
+    "name": "_BrotliDecoderVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 36864
+  },
+  {
+    "name": "_SafeDecodeSymbol",
+    "type": 14,
+    "sect": 1,
+    "value": 36876
+  },
+  {
+    "name": "_InverseMoveToFrontTransform",
+    "type": 14,
+    "sect": 1,
+    "value": 37064
+  },
+  {
+    "name": "_SafeDecodeCommandBlockSwitch",
+    "type": 14,
+    "sect": 1,
+    "value": 37372
+  },
+  {
+    "name": "_DecodeCommandBlockSwitch",
+    "type": 14,
+    "sect": 1,
+    "value": 38260
+  },
+  {
+    "name": "_SafeDecodeLiteralBlockSwitch",
+    "type": 14,
+    "sect": 1,
+    "value": 38772
+  },
+  {
+    "name": "_DecodeLiteralBlockSwitch",
+    "type": 14,
+    "sect": 1,
+    "value": 39724
+  },
+  {
+    "name": "_SafeDecodeDistanceBlockSwitch",
+    "type": 14,
+    "sect": 1,
+    "value": 40296
+  },
+  {
+    "name": "_DecodeDistanceBlockSwitch",
+    "type": 14,
+    "sect": 1,
+    "value": 41204
+  },
+  {
+    "name": "_BrotliBuildCodeLengthsHuffmanTable",
+    "type": 30,
+    "sect": 1,
+    "value": 41736
+  },
+  {
+    "name": "_BrotliBuildHuffmanTable",
+    "type": 30,
+    "sect": 1,
+    "value": 42776
+  },
+  {
+    "name": "_BrotliBuildSimpleHuffmanTable",
+    "type": 30,
+    "sect": 1,
+    "value": 43476
+  },
+  {
+    "name": "_BrotliDecoderStateInit",
+    "type": 30,
+    "sect": 1,
+    "value": 44192
+  },
+  {
+    "name": "_BrotliDecoderStateMetablockBegin",
+    "type": 30,
+    "sect": 1,
+    "value": 44408
+  },
+  {
+    "name": "_BrotliDecoderStateCleanupAfterMetablock",
+    "type": 30,
+    "sect": 1,
+    "value": 44484
+  },
+  {
+    "name": "_BrotliDecoderStateCleanup",
+    "type": 30,
+    "sect": 1,
+    "value": 44608
+  },
+  {
+    "name": "_BrotliDecoderHuffmanTreeGroupInit",
+    "type": 30,
+    "sect": 1,
+    "value": 44764
+  },
+  {
+    "name": "_BrotliCreateBackwardReferences",
+    "type": 30,
+    "sect": 1,
+    "value": 44872
+  },
+  {
+    "name": "_CreateBackwardReferencesNH2",
+    "type": 14,
+    "sect": 1,
+    "value": 45300
+  },
+  {
+    "name": "_CreateBackwardReferencesNH3",
+    "type": 14,
+    "sect": 1,
+    "value": 49996
+  },
+  {
+    "name": "_CreateBackwardReferencesNH4",
+    "type": 14,
+    "sect": 1,
+    "value": 54604
+  },
+  {
+    "name": "_CreateBackwardReferencesNH5",
+    "type": 14,
+    "sect": 1,
+    "value": 62356
+  },
+  {
+    "name": "_CreateBackwardReferencesNH6",
+    "type": 14,
+    "sect": 1,
+    "value": 68804
+  },
+  {
+    "name": "_CreateBackwardReferencesNH40",
+    "type": 14,
+    "sect": 1,
+    "value": 75564
+  },
+  {
+    "name": "_CreateBackwardReferencesNH41",
+    "type": 14,
+    "sect": 1,
+    "value": 84508
+  },
+  {
+    "name": "_CreateBackwardReferencesNH42",
+    "type": 14,
+    "sect": 1,
+    "value": 91416
+  },
+  {
+    "name": "_CreateBackwardReferencesNH54",
+    "type": 14,
+    "sect": 1,
+    "value": 98548
+  },
+  {
+    "name": "_CreateBackwardReferencesNH35",
+    "type": 14,
+    "sect": 1,
+    "value": 105068
+  },
+  {
+    "name": "_CreateBackwardReferencesNH55",
+    "type": 14,
+    "sect": 1,
+    "value": 110944
+  },
+  {
+    "name": "_CreateBackwardReferencesNH65",
+    "type": 14,
+    "sect": 1,
+    "value": 118732
+  },
+  {
+    "name": "_BrotliInitZopfliNodes",
+    "type": 30,
+    "sect": 1,
+    "value": 126740
+  },
+  {
+    "name": "_BrotliZopfliCreateCommands",
+    "type": 30,
+    "sect": 1,
+    "value": 126944
+  },
+  {
+    "name": "_BrotliZopfliComputeShortestPath",
+    "type": 30,
+    "sect": 1,
+    "value": 127740
+  },
+  {
+    "name": "_UpdateNodes",
+    "type": 14,
+    "sect": 1,
+    "value": 132500
+  },
+  {
+    "name": "_EvaluateNode",
+    "type": 14,
+    "sect": 1,
+    "value": 134608
+  },
+  {
+    "name": "_BrotliCreateZopfliBackwardReferences",
+    "type": 30,
+    "sect": 1,
+    "value": 135560
+  },
+  {
+    "name": "_BrotliCreateHqZopfliBackwardReferences",
+    "type": 30,
+    "sect": 1,
+    "value": 136084
+  },
+  {
+    "name": "_BrotliPopulationCostLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 144244
+  },
+  {
+    "name": "_BrotliPopulationCostCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 146080
+  },
+  {
+    "name": "_BrotliPopulationCostDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 147940
+  },
+  {
+    "name": "_BrotliInitBlockSplit",
+    "type": 30,
+    "sect": 1,
+    "value": 149800
+  },
+  {
+    "name": "_BrotliDestroyBlockSplit",
+    "type": 30,
+    "sect": 1,
+    "value": 149816
+  },
+  {
+    "name": "_BrotliSplitBlock",
+    "type": 30,
+    "sect": 1,
+    "value": 149876
+  },
+  {
+    "name": "_BrotliStoreHuffmanTree",
+    "type": 30,
+    "sect": 1,
+    "value": 167436
+  },
+  {
+    "name": "_BrotliBuildAndStoreHuffmanTreeFast",
+    "type": 30,
+    "sect": 1,
+    "value": 168860
+  },
+  {
+    "name": "_BrotliStoreMetaBlock",
+    "type": 30,
+    "sect": 1,
+    "value": 170868
+  },
+  {
+    "name": "_StoreCompressedMetaBlockHeader",
+    "type": 14,
+    "sect": 1,
+    "value": 174300
+  },
+  {
+    "name": "_BuildAndStoreBlockSwitchEntropyCodes",
+    "type": 14,
+    "sect": 1,
+    "value": 174616
+  },
+  {
+    "name": "_StoreTrivialContextMap",
+    "type": 14,
+    "sect": 1,
+    "value": 175416
+  },
+  {
+    "name": "_EncodeContextMap",
+    "type": 14,
+    "sect": 1,
+    "value": 176176
+  },
+  {
+    "name": "_StoreSymbol",
+    "type": 14,
+    "sect": 1,
+    "value": 177752
+  },
+  {
+    "name": "_BrotliStoreMetaBlockTrivial",
+    "type": 30,
+    "sect": 1,
+    "value": 178148
+  },
+  {
+    "name": "_BuildAndStoreHuffmanTree",
+    "type": 14,
+    "sect": 1,
+    "value": 178840
+  },
+  {
+    "name": "_StoreDataWithHuffmanCodes",
+    "type": 14,
+    "sect": 1,
+    "value": 179948
+  },
+  {
+    "name": "_BrotliStoreMetaBlockFast",
+    "type": 30,
+    "sect": 1,
+    "value": 180600
+  },
+  {
+    "name": "_BrotliStoreUncompressedMetaBlock",
+    "type": 30,
+    "sect": 1,
+    "value": 181652
+  },
+  {
+    "name": "_BrotliCompareAndPushToQueueLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 182044
+  },
+  {
+    "name": "_BrotliHistogramCombineLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 183264
+  },
+  {
+    "name": "_BrotliHistogramBitCostDistanceLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 187272
+  },
+  {
+    "name": "_BrotliHistogramRemapLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 188076
+  },
+  {
+    "name": "_BrotliHistogramReindexLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 191436
+  },
+  {
+    "name": "_BrotliClusterHistogramsLiteral",
+    "type": 30,
+    "sect": 1,
+    "value": 191796
+  },
+  {
+    "name": "_BrotliCompareAndPushToQueueCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 192604
+  },
+  {
+    "name": "_BrotliHistogramCombineCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 193244
+  },
+  {
+    "name": "_BrotliHistogramBitCostDistanceCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 195448
+  },
+  {
+    "name": "_BrotliHistogramRemapCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 195672
+  },
+  {
+    "name": "_BrotliHistogramReindexCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 196684
+  },
+  {
+    "name": "_BrotliClusterHistogramsCommand",
+    "type": 30,
+    "sect": 1,
+    "value": 197044
+  },
+  {
+    "name": "_BrotliCompareAndPushToQueueDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 197852
+  },
+  {
+    "name": "_BrotliHistogramCombineDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 198492
+  },
+  {
+    "name": "_BrotliHistogramBitCostDistanceDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 200696
+  },
+  {
+    "name": "_BrotliHistogramRemapDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 200920
+  },
+  {
+    "name": "_BrotliHistogramReindexDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 201932
+  },
+  {
+    "name": "_BrotliClusterHistogramsDistance",
+    "type": 30,
+    "sect": 1,
+    "value": 202292
+  },
+  {
+    "name": "_BrotliCompressFragmentFast",
+    "type": 30,
+    "sect": 1,
+    "value": 203100
+  },
+  {
+    "name": "_BrotliCompressFragmentFastImpl9",
+    "type": 14,
+    "sect": 1,
+    "value": 203792
+  },
+  {
+    "name": "_BrotliCompressFragmentFastImpl11",
+    "type": 14,
+    "sect": 1,
+    "value": 209336
+  },
+  {
+    "name": "_BrotliCompressFragmentFastImpl13",
+    "type": 14,
+    "sect": 1,
+    "value": 214880
+  },
+  {
+    "name": "_BrotliCompressFragmentFastImpl15",
+    "type": 14,
+    "sect": 1,
+    "value": 220424
+  },
+  {
+    "name": "_EmitUncompressedMetaBlock",
+    "type": 14,
+    "sect": 1,
+    "value": 225968
+  },
+  {
+    "name": "_BuildAndStoreLiteralPrefixCode",
+    "type": 14,
+    "sect": 1,
+    "value": 226244
+  },
+  {
+    "name": "_BuildAndStoreCommandPrefixCode",
+    "type": 14,
+    "sect": 1,
+    "value": 226832
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPass",
+    "type": 30,
+    "sect": 1,
+    "value": 227408
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl8",
+    "type": 14,
+    "sect": 1,
+    "value": 228492
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl9",
+    "type": 14,
+    "sect": 1,
+    "value": 231560
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl10",
+    "type": 14,
+    "sect": 1,
+    "value": 234628
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl11",
+    "type": 14,
+    "sect": 1,
+    "value": 237696
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl12",
+    "type": 14,
+    "sect": 1,
+    "value": 240764
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl13",
+    "type": 14,
+    "sect": 1,
+    "value": 243832
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl14",
+    "type": 14,
+    "sect": 1,
+    "value": 246900
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl15",
+    "type": 14,
+    "sect": 1,
+    "value": 249968
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl16",
+    "type": 14,
+    "sect": 1,
+    "value": 253036
+  },
+  {
+    "name": "_BrotliCompressFragmentTwoPassImpl17",
+    "type": 14,
+    "sect": 1,
+    "value": 256368
+  },
+  {
+    "name": "_StoreCommands",
+    "type": 14,
+    "sect": 1,
+    "value": 259700
+  },
+  {
+    "name": "_BrotliEncoderSetParameter",
+    "type": 15,
+    "sect": 1,
+    "value": 260868
+  },
+  {
+    "name": "_BrotliEncoderCreateInstance",
+    "type": 15,
+    "sect": 1,
+    "value": 261128
+  },
+  {
+    "name": "_BrotliEncoderDestroyInstance",
+    "type": 15,
+    "sect": 1,
+    "value": 261392
+  },
+  {
+    "name": "_BrotliEncoderMaxCompressedSize",
+    "type": 15,
+    "sect": 1,
+    "value": 261576
+  },
+  {
+    "name": "_BrotliEncoderCompress",
+    "type": 15,
+    "sect": 1,
+    "value": 261612
+  },
+  {
+    "name": "_BrotliEncoderCompressStream",
+    "type": 15,
+    "sect": 1,
+    "value": 268144
+  },
+  {
+    "name": "_BrotliEncoderIsFinished",
+    "type": 15,
+    "sect": 1,
+    "value": 272048
+  },
+  {
+    "name": "_InjectFlushOrPushOutput",
+    "type": 14,
+    "sect": 1,
+    "value": 272084
+  },
+  {
+    "name": "_EncodeData",
+    "type": 14,
+    "sect": 1,
+    "value": 272448
+  },
+  {
+    "name": "_BrotliEncoderHasMoreOutput",
+    "type": 15,
+    "sect": 1,
+    "value": 280332
+  },
+  {
+    "name": "_BrotliEncoderTakeOutput",
+    "type": 15,
+    "sect": 1,
+    "value": 280348
+  },
+  {
+    "name": "_BrotliEncoderVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 280456
+  },
+  {
+    "name": "_ShouldCompress",
+    "type": 14,
+    "sect": 1,
+    "value": 280468
+  },
+  {
+    "name": "_InitializeH5",
+    "type": 14,
+    "sect": 1,
+    "value": 281012
+  },
+  {
+    "name": "_InitializeH6",
+    "type": 14,
+    "sect": 1,
+    "value": 281076
+  },
+  {
+    "name": "_PrepareH2",
+    "type": 14,
+    "sect": 1,
+    "value": 281164
+  },
+  {
+    "name": "_PrepareH3",
+    "type": 14,
+    "sect": 1,
+    "value": 281336
+  },
+  {
+    "name": "_PrepareH4",
+    "type": 14,
+    "sect": 1,
+    "value": 281412
+  },
+  {
+    "name": "_PrepareH5",
+    "type": 14,
+    "sect": 1,
+    "value": 281512
+  },
+  {
+    "name": "_PrepareH6",
+    "type": 14,
+    "sect": 1,
+    "value": 281676
+  },
+  {
+    "name": "_PrepareH41",
+    "type": 14,
+    "sect": 1,
+    "value": 281864
+  },
+  {
+    "name": "_PrepareH40",
+    "type": 14,
+    "sect": 1,
+    "value": 281864
+  },
+  {
+    "name": "_PrepareH42",
+    "type": 14,
+    "sect": 1,
+    "value": 282124
+  },
+  {
+    "name": "_PrepareH54",
+    "type": 14,
+    "sect": 1,
+    "value": 282388
+  },
+  {
+    "name": "_PrepareH35",
+    "type": 14,
+    "sect": 1,
+    "value": 282492
+  },
+  {
+    "name": "_PrepareH55",
+    "type": 14,
+    "sect": 1,
+    "value": 282828
+  },
+  {
+    "name": "_PrepareH65",
+    "type": 14,
+    "sect": 1,
+    "value": 283192
+  },
+  {
+    "name": "_PrepareHROLLING_FAST",
+    "type": 14,
+    "sect": 1,
+    "value": 283628
+  },
+  {
+    "name": "_PrepareHROLLING",
+    "type": 14,
+    "sect": 1,
+    "value": 283740
+  },
+  {
+    "name": "_UpdateLastProcessedPos",
+    "type": 14,
+    "sect": 1,
+    "value": 284140
+  },
+  {
+    "name": "_DecideOverLiteralContextModeling",
+    "type": 14,
+    "sect": 1,
+    "value": 284212
+  },
+  {
+    "name": "_BrotliInitEncoderDictionary",
+    "type": 30,
+    "sect": 1,
+    "value": 287116
+  },
+  {
+    "name": "_BrotliSetDepth",
+    "type": 30,
+    "sect": 1,
+    "value": 287228
+  },
+  {
+    "name": "_BrotliCreateHuffmanTree",
+    "type": 30,
+    "sect": 1,
+    "value": 287432
+  },
+  {
+    "name": "_BrotliOptimizeHuffmanCountsForRle",
+    "type": 30,
+    "sect": 1,
+    "value": 288228
+  },
+  {
+    "name": "_BrotliWriteHuffmanTree",
+    "type": 30,
+    "sect": 1,
+    "value": 289240
+  },
+  {
+    "name": "_BrotliConvertBitDepthsToSymbols",
+    "type": 30,
+    "sect": 1,
+    "value": 290300
+  },
+  {
+    "name": "_BrotliBuildHistogramsWithContext",
+    "type": 30,
+    "sect": 1,
+    "value": 290816
+  },
+  {
+    "name": "_BrotliEstimateBitCostsForLiterals",
+    "type": 30,
+    "sect": 1,
+    "value": 291556
+  },
+  {
+    "name": "_BrotliInitMemoryManager",
+    "type": 30,
+    "sect": 1,
+    "value": 293484
+  },
+  {
+    "name": "_BrotliAllocate",
+    "type": 30,
+    "sect": 1,
+    "value": 293528
+  },
+  {
+    "name": "_BrotliFree",
+    "type": 30,
+    "sect": 1,
+    "value": 293568
+  },
+  {
+    "name": "_BrotliWipeOutMemoryManager",
+    "type": 30,
+    "sect": 1,
+    "value": 293576
+  },
+  {
+    "name": "_BrotliInitDistanceParams",
+    "type": 30,
+    "sect": 1,
+    "value": 293580
+  },
+  {
+    "name": "_BrotliBuildMetaBlock",
+    "type": 30,
+    "sect": 1,
+    "value": 293876
+  },
+  {
+    "name": "_BrotliBuildMetaBlockGreedy",
+    "type": 30,
+    "sect": 1,
+    "value": 296680
+  },
+  {
+    "name": "_BrotliOptimizeHistograms",
+    "type": 30,
+    "sect": 1,
+    "value": 298724
+  },
+  {
+    "name": "_InitBlockSplitterLiteral",
+    "type": 14,
+    "sect": 1,
+    "value": 298996
+  },
+  {
+    "name": "_InitBlockSplitterCommand",
+    "type": 14,
+    "sect": 1,
+    "value": 299384
+  },
+  {
+    "name": "_InitBlockSplitterDistance",
+    "type": 14,
+    "sect": 1,
+    "value": 299776
+  },
+  {
+    "name": "_BlockSplitterFinishBlockLiteral",
+    "type": 14,
+    "sect": 1,
+    "value": 300164
+  },
+  {
+    "name": "_ContextBlockSplitterFinishBlock",
+    "type": 14,
+    "sect": 1,
+    "value": 303540
+  },
+  {
+    "name": "_BlockSplitterFinishBlockCommand",
+    "type": 14,
+    "sect": 1,
+    "value": 307672
+  },
+  {
+    "name": "_BlockSplitterFinishBlockDistance",
+    "type": 14,
+    "sect": 1,
+    "value": 309608
+  },
+  {
+    "name": "_BrotliFindAllStaticDictionaryMatches",
+    "type": 30,
+    "sect": 1,
+    "value": 311544
+  },
+  {
+    "name": "_BrotliIsMostlyUTF8",
+    "type": 30,
+    "sect": 1,
+    "value": 318336
+  },
+  {
+    "name": "_CompressionResolveDllImport",
+    "type": 30,
+    "sect": 1,
+    "value": 318728
+  },
+  {
+    "name": "_BrotliFindAllStaticDictionaryMatches.cold.2",
+    "type": 14,
+    "sect": 1,
+    "value": 319548
+  },
+  {
+    "name": "_BrotliFindAllStaticDictionaryMatches.cold.1",
+    "type": 14,
+    "sect": 1,
+    "value": 319548
+  },
+  {
+    "name": "__kBrotliPrefixCodeRanges",
+    "type": 15,
+    "sect": 5,
+    "value": 321312
+  },
+  {
+    "name": "__kBrotliContextLookupTable",
+    "type": 15,
+    "sect": 5,
+    "value": 321416
+  },
+  {
+    "name": "_kBrotliDictionaryData",
+    "type": 14,
+    "sect": 5,
+    "value": 323464
+  },
+  {
+    "name": "_kPrefixSuffix",
+    "type": 14,
+    "sect": 5,
+    "value": 446248
+  },
+  {
+    "name": "_kPrefixSuffixMap",
+    "type": 14,
+    "sect": 5,
+    "value": 446466
+  },
+  {
+    "name": "_kTransformsData",
+    "type": 14,
+    "sect": 5,
+    "value": 446566
+  },
+  {
+    "name": "_kBrotliBitMask",
+    "type": 30,
+    "sect": 5,
+    "value": 446932
+  },
+  {
+    "name": "_kCodeLengthCodeOrder",
+    "type": 14,
+    "sect": 5,
+    "value": 447334
+  },
+  {
+    "name": "_kCodeLengthPrefixLength",
+    "type": 14,
+    "sect": 5,
+    "value": 447352
+  },
+  {
+    "name": "_kCodeLengthPrefixValue",
+    "type": 14,
+    "sect": 5,
+    "value": 447368
+  },
+  {
+    "name": "_kCmdLut",
+    "type": 14,
+    "sect": 5,
+    "value": 447384
+  },
+  {
+    "name": "_kDistanceCacheIndex",
+    "type": 14,
+    "sect": 5,
+    "value": 453208
+  },
+  {
+    "name": "_kDistanceCacheOffset",
+    "type": 14,
+    "sect": 5,
+    "value": 453272
+  },
+  {
+    "name": "_kZeroRepsDepth",
+    "type": 14,
+    "sect": 5,
+    "value": 453432
+  },
+  {
+    "name": "_kZeroRepsBits",
+    "type": 14,
+    "sect": 5,
+    "value": 456248
+  },
+  {
+    "name": "_kCodeLengthDepth",
+    "type": 14,
+    "sect": 5,
+    "value": 461880
+  },
+  {
+    "name": "_kCodeLengthBits",
+    "type": 14,
+    "sect": 5,
+    "value": 461900
+  },
+  {
+    "name": "_kNonZeroRepsDepth",
+    "type": 14,
+    "sect": 5,
+    "value": 461972
+  },
+  {
+    "name": "_kNonZeroRepsBits",
+    "type": 14,
+    "sect": 5,
+    "value": 464792
+  },
+  {
+    "name": "_kStaticCommandCodeDepth",
+    "type": 14,
+    "sect": 5,
+    "value": 470424
+  },
+  {
+    "name": "_kStaticCommandCodeBits",
+    "type": 14,
+    "sect": 5,
+    "value": 471128
+  },
+  {
+    "name": "_kStaticDistanceCodeDepth",
+    "type": 14,
+    "sect": 5,
+    "value": 472536
+  },
+  {
+    "name": "_kStaticDistanceCodeBits",
+    "type": 14,
+    "sect": 5,
+    "value": 472600
+  },
+  {
+    "name": "_BrotliStoreHuffmanTreeOfHuffmanTreeToBitMask.kStorageOrder",
+    "type": 14,
+    "sect": 5,
+    "value": 472728
+  },
+  {
+    "name": "_BrotliStoreHuffmanTreeOfHuffmanTreeToBitMask.kHuffmanBitLengthHuffmanCodeSymbols",
+    "type": 14,
+    "sect": 5,
+    "value": 472746
+  },
+  {
+    "name": "_BrotliStoreHuffmanTreeOfHuffmanTreeToBitMask.kHuffmanBitLengthHuffmanCodeBitLengths",
+    "type": 14,
+    "sect": 5,
+    "value": 472752
+  },
+  {
+    "name": "_kBrotliInsBase",
+    "type": 30,
+    "sect": 5,
+    "value": 472800
+  },
+  {
+    "name": "_kBrotliInsExtra",
+    "type": 30,
+    "sect": 5,
+    "value": 472896
+  },
+  {
+    "name": "_kBrotliCopyBase",
+    "type": 30,
+    "sect": 5,
+    "value": 472992
+  },
+  {
+    "name": "_kBrotliCopyExtra",
+    "type": 30,
+    "sect": 5,
+    "value": 473088
+  },
+  {
+    "name": "_kCmdHistoSeed",
+    "type": 14,
+    "sect": 5,
+    "value": 473184
+  },
+  {
+    "name": "_StoreCommands.kNumExtraBits",
+    "type": 14,
+    "sect": 5,
+    "value": 473704
+  },
+  {
+    "name": "_StoreCommands.kInsertOffset",
+    "type": 14,
+    "sect": 5,
+    "value": 474216
+  },
+  {
+    "name": "_kStaticDictionaryHashWords",
+    "type": 30,
+    "sect": 5,
+    "value": 474312
+  },
+  {
+    "name": "_kStaticDictionaryHashLengths",
+    "type": 30,
+    "sect": 5,
+    "value": 539848
+  },
+  {
+    "name": "_InitCommandPrefixCodes.kDefaultCommandDepths",
+    "type": 14,
+    "sect": 5,
+    "value": 573168
+  },
+  {
+    "name": "_InitCommandPrefixCodes.kDefaultCommandBits",
+    "type": 14,
+    "sect": 5,
+    "value": 573296
+  },
+  {
+    "name": "_InitCommandPrefixCodes.kDefaultCommandCode",
+    "type": 14,
+    "sect": 5,
+    "value": 573552
+  },
+  {
+    "name": "_DecideOverLiteralContextModeling.lut",
+    "type": 14,
+    "sect": 5,
+    "value": 573612
+  },
+  {
+    "name": "_ShouldUseComplexStaticContextMap.kStaticContextMapComplexUTF8",
+    "type": 14,
+    "sect": 5,
+    "value": 573628
+  },
+  {
+    "name": "_ChooseContextMap.kStaticContextMapContinuation",
+    "type": 14,
+    "sect": 5,
+    "value": 573884
+  },
+  {
+    "name": "_ChooseContextMap.kStaticContextMapSimpleUTF8",
+    "type": 14,
+    "sect": 5,
+    "value": 574140
+  },
+  {
+    "name": "_kStaticDictionaryBuckets",
+    "type": 14,
+    "sect": 5,
+    "value": 574396
+  },
+  {
+    "name": "_kStaticDictionaryWords",
+    "type": 14,
+    "sect": 5,
+    "value": 639932
+  },
+  {
+    "name": "_kBrotliShellGaps",
+    "type": 30,
+    "sect": 5,
+    "value": 766752
+  },
+  {
+    "name": "_BrotliReverseBits.kLut",
+    "type": 14,
+    "sect": 5,
+    "value": 766800
+  },
+  {
+    "name": "_kBrotliLog2Table",
+    "type": 30,
+    "sect": 5,
+    "value": 766928
+  },
+  {
+    "name": "_kBrotliDictionary",
+    "type": 14,
+    "sect": 9,
+    "value": 786448
+  },
+  {
+    "name": "_kBrotliTransforms",
+    "type": 14,
+    "sect": 9,
+    "value": 786624
+  },
+  {
+    "name": "_s_compressionNative",
+    "type": 14,
+    "sect": 9,
+    "value": 786976
+  },
+  {
+    "name": "__dyld_private",
+    "type": 14,
+    "sect": 11,
+    "value": 787424
+  },
+  {
+    "name": "_sccsid",
+    "type": 14,
+    "sect": 11,
+    "value": 787432
+  }
+]

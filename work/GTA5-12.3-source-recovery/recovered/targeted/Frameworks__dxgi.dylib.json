@@ -1,0 +1,666 @@
+{
+  "binary": "Frameworks__dxgi.dylib",
+  "count": 110,
+  "targets": [
+    {
+      "name": "__ZN4dxmt13CreateAdapterEN3WMT6DeviceEP13IDXGIFactory2RNS_6ConfigE",
+      "address": "0x4018",
+      "bytes": 108,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapterC2EN3WMT6DeviceEP12IDXGIFactoryRNS_6ConfigE",
+      "address": "0x4084",
+      "bytes": 492,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED2Ev",
+      "address": "0x4450",
+      "bytes": 104,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter14QueryInterfaceERK4GUIDPPv",
+      "address": "0x44b8",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE6AddRefEv",
+      "address": "0x4748",
+      "bytes": 56,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE7ReleaseEv",
+      "address": "0x4780",
+      "bytes": 72,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE14SetPrivateDataERK4GUIDjPKv",
+      "address": "0x47c8",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE23SetPrivateDataInterfaceERK4GUIDPK8IUnknown",
+      "address": "0x47d0",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE14GetPrivateDataERK4GUIDPjPv",
+      "address": "0x47d8",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter9GetParentERK4GUIDPPv",
+      "address": "0x47e0",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter11EnumOutputsEjPP11IDXGIOutput",
+      "address": "0x47f0",
+      "bytes": 128,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter7GetDescEP17DXGI_ADAPTER_DESC",
+      "address": "0x4870",
+      "bytes": 144,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter21CheckInterfaceSupportERK4GUIDP13LARGE_INTEGER",
+      "address": "0x4900",
+      "bytes": 364,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter8GetDesc1EP18DXGI_ADAPTER_DESC1",
+      "address": "0x4a6c",
+      "bytes": 156,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter8GetDesc2EP18DXGI_ADAPTER_DESC2",
+      "address": "0x4b08",
+      "bytes": 172,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter52RegisterHardwareContentProtectionTeardownStatusEventEPvPj",
+      "address": "0x4bb4",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter49UnregisterHardwareContentProtectionTeardownStatusEj",
+      "address": "0x4bb8",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter20QueryVideoMemoryInfoEj25DXGI_MEMORY_SEGMENT_GROUPP28DXGI_QUERY_VIDEO_MEMORY_INFO",
+      "address": "0x4bbc",
+      "bytes": 116,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter25SetVideoMemoryReservationEj25DXGI_MEMORY_SEGMENT_GROUPy",
+      "address": "0x4c30",
+      "bytes": 40,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter48RegisterVideoMemoryBudgetChangeNotificationEventEPvPj",
+      "address": "0x4c58",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter45UnregisterVideoMemoryBudgetChangeNotificationEj",
+      "address": "0x4c64",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter8GetDesc3EP18DXGI_ADAPTER_DESC3",
+      "address": "0x4c68",
+      "bytes": 364,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter12GetMTLDeviceEv",
+      "address": "0x4dd4",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapter14GetLocalD3DKMTEv",
+      "address": "0x4ddc",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapterD1Ev",
+      "address": "0x4de4",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapterD0Ev",
+      "address": "0x4de8",
+      "bytes": 20,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__116__pad_and_outputB9nqe220106IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_",
+      "address": "0x533c",
+      "bytes": 424,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIAdapterD2Ev",
+      "address": "0x5854",
+      "bytes": 376,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory14QueryInterfaceERK4GUIDPPv",
+      "address": "0x5c4c",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E14SetPrivateDataERK4GUIDjPKv",
+      "address": "0x5f84",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E23SetPrivateDataInterfaceERK4GUIDPK8IUnknown",
+      "address": "0x5f8c",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E14GetPrivateDataERK4GUIDPjPv",
+      "address": "0x5f94",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory9GetParentERK4GUIDPPv",
+      "address": "0x5f9c",
+      "bytes": 228,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory12EnumAdaptersEjPP12IDXGIAdapter",
+      "address": "0x6080",
+      "bytes": 76,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory21MakeWindowAssociationEP6HWND__j",
+      "address": "0x60cc",
+      "bytes": 152,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory20GetWindowAssociationEPP6HWND__",
+      "address": "0x6164",
+      "bytes": 36,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory15CreateSwapChainEP8IUnknownP20DXGI_SWAP_CHAIN_DESCPP14IDXGISwapChain",
+      "address": "0x6188",
+      "bytes": 168,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory21CreateSoftwareAdapterEP11HINSTANCE__PP12IDXGIAdapter",
+      "address": "0x6230",
+      "bytes": 124,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory13EnumAdapters1EjPP13IDXGIAdapter1",
+      "address": "0x62ac",
+      "bytes": 344,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory9IsCurrentEv",
+      "address": "0x6404",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory23IsWindowedStereoEnabledEv",
+      "address": "0x640c",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory22CreateSwapChainForHwndEP8IUnknownP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCP11IDXGIOutputPP15IDXGISwapChain1",
+      "address": "0x6414",
+      "bytes": 484,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory28CreateSwapChainForCoreWindowEP8IUnknownS2_PK21DXGI_SWAP_CHAIN_DESC1P11IDXGIOutputPP15IDXGISwapChain1",
+      "address": "0x65f8",
+      "bytes": 140,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory28GetSharedResourceAdapterLuidEPvP4LUID",
+      "address": "0x6684",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory26RegisterStereoStatusWindowEP6HWND__jPj",
+      "address": "0x6708",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory25RegisterStereoStatusEventEPvPj",
+      "address": "0x678c",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory22UnregisterStereoStatusEj",
+      "address": "0x6810",
+      "bytes": 116,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory29RegisterOcclusionStatusWindowEP6HWND__jPj",
+      "address": "0x6884",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory28RegisterOcclusionStatusEventEPvPj",
+      "address": "0x6908",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory25UnregisterOcclusionStatusEj",
+      "address": "0x698c",
+      "bytes": 116,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory29CreateSwapChainForCompositionEP8IUnknownPK21DXGI_SWAP_CHAIN_DESC1P11IDXGIOutputPP15IDXGISwapChain1",
+      "address": "0x6a00",
+      "bytes": 140,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory16GetCreationFlagsEv",
+      "address": "0x6a8c",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory17EnumAdapterByLuidE4LUIDRK4GUIDPPv",
+      "address": "0x6a94",
+      "bytes": 296,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory15EnumWarpAdapterERK4GUIDPPv",
+      "address": "0x6bbc",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory19CheckFeatureSupportE12DXGI_FEATUREPvj",
+      "address": "0x6c40",
+      "bytes": 180,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactory26EnumAdapterByGpuPreferenceEj19DXGI_GPU_PREFERENCERK4GUIDPPv",
+      "address": "0x6cf4",
+      "bytes": 152,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactoryD1Ev",
+      "address": "0x6d8c",
+      "bytes": 104,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt14MTLDXGIFactoryD0Ev",
+      "address": "0x6df4",
+      "bytes": 104,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt12CreateOutputEP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE",
+      "address": "0x8918",
+      "bytes": 108,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImplC2EP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE",
+      "address": "0x8984",
+      "bytes": 300,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIOutputD2Ev",
+      "address": "0x8ab0",
+      "bytes": 104,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl14QueryInterfaceERK4GUIDPPv",
+      "address": "0x8b18",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE6AddRefEv",
+      "address": "0x8d98",
+      "bytes": 56,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE7ReleaseEv",
+      "address": "0x8dd0",
+      "bytes": 72,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E14SetPrivateDataERK4GUIDjPKv",
+      "address": "0x8e18",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E23SetPrivateDataInterfaceERK4GUIDPK8IUnknown",
+      "address": "0x8e20",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E14GetPrivateDataERK4GUIDPjPv",
+      "address": "0x8e28",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl9GetParentERK4GUIDPPv",
+      "address": "0x8e30",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl7GetDescEP16DXGI_OUTPUT_DESC",
+      "address": "0x8e40",
+      "bytes": 300,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl18GetDisplayModeListE11DXGI_FORMATjPjP14DXGI_MODE_DESC",
+      "address": "0x8f6c",
+      "bytes": 308,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl23FindClosestMatchingModeEPK14DXGI_MODE_DESCPS1_P8IUnknown",
+      "address": "0x90a0",
+      "bytes": 148,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl13WaitForVBlankEv",
+      "address": "0x9134",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl13TakeOwnershipEP8IUnknowni",
+      "address": "0x913c",
+      "bytes": 124,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl16ReleaseOwnershipEv",
+      "address": "0x91b8",
+      "bytes": 116,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl27GetGammaControlCapabilitiesEP31DXGI_GAMMA_CONTROL_CAPABILITIES",
+      "address": "0x922c",
+      "bytes": 120,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl15SetGammaControlEPK18DXGI_GAMMA_CONTROL",
+      "address": "0x92a4",
+      "bytes": 180,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl15GetGammaControlEP18DXGI_GAMMA_CONTROL",
+      "address": "0x9358",
+      "bytes": 188,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl17SetDisplaySurfaceEP12IDXGISurface",
+      "address": "0x9414",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl21GetDisplaySurfaceDataEP12IDXGISurface",
+      "address": "0x9498",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl18GetFrameStatisticsEP21DXGI_FRAME_STATISTICS",
+      "address": "0x951c",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1",
+      "address": "0x95a0",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl24FindClosestMatchingMode1EPK15DXGI_MODE_DESC1PS1_P8IUnknown",
+      "address": "0x97c0",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl22GetDisplaySurfaceData1EP13IDXGIResource",
+      "address": "0x9ac4",
+      "bytes": 132,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl15DuplicateOutputEP8IUnknownPP22IDXGIOutputDuplication",
+      "address": "0x9b48",
+      "bytes": 144,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl16SupportsOverlaysEv",
+      "address": "0x9bd8",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl19CheckOverlaySupportE11DXGI_FORMATP8IUnknownPj",
+      "address": "0x9be0",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl29CheckOverlayColorSpaceSupportE11DXGI_FORMAT21DXGI_COLOR_SPACE_TYPEP8IUnknownPj",
+      "address": "0x9bf0",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl16DuplicateOutput1EP8IUnknownjjPK11DXGI_FORMATPP22IDXGIOutputDuplication",
+      "address": "0x9c00",
+      "bytes": 144,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl8GetDesc1EP17DXGI_OUTPUT_DESC1",
+      "address": "0x9c90",
+      "bytes": 428,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl31CheckHardwareCompositionSupportEPj",
+      "address": "0x9e3c",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImplD1Ev",
+      "address": "0x9e4c",
+      "bytes": 144,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImplD0Ev",
+      "address": "0x9edc",
+      "bytes": 144,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt17MTLDXGIOutputImpl12GetGammaRampEv",
+      "address": "0x9f6c",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Lb0EEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEb",
+      "address": "0xa75c",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__17__sort3B9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Li0EEEbT1_SC_SC_T0_",
+      "address": "0xaccc",
+      "bytes": 484,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__17__sort4B9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Li0EEEvT1_SC_SC_SC_T0_",
+      "address": "0xaeb0",
+      "bytes": 332,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__17__sort5B9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Li0EEEvT1_SC_SC_SC_SC_T0_",
+      "address": "0xaffc",
+      "bytes": 432,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__131__partition_with_equals_on_leftB9nqe220106INS_17_ClassicAlgPolicyEP15DXGI_MODE_DESC1RZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjS3_EUlRKS2_S9_E_EET0_SC_SC_T1_",
+      "address": "0xb1ac",
+      "bytes": 500,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__132__partition_with_equals_on_rightB9nqe220106INS_17_ClassicAlgPolicyEP15DXGI_MODE_DESC1RZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjS3_EUlRKS2_S9_E_EENS_4pairIT0_bEESD_SD_T1_",
+      "address": "0xb3a0",
+      "bytes": 428,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__127__insertion_sort_incompleteB9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_EEbT1_SC_T0_",
+      "address": "0xb54c",
+      "bytes": 512,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__111__sift_downB9nqe220106INS_17_ClassicAlgPolicyELb0ERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_EEvT2_OT1_NS_15iterator_traitsISC_E15difference_typeESH_",
+      "address": "0xb7e0",
+      "bytes": 468,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZNSt3__110__pop_heapB9nqe220106INS_17_ClassicAlgPolicyEZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_EEvT1_SB_RT0_NS_15iterator_traitsISB_E15difference_typeE",
+      "address": "0xb9b4",
+      "bytes": 452,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED1Ev",
+      "address": "0x2f784",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED0Ev",
+      "address": "0x2f788",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE7ReleaseEv.cold.1",
+      "address": "0x2f78c",
+      "bytes": 64,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6ED1Ev",
+      "address": "0x2f7cc",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6ED0Ev",
+      "address": "0x2f7d0",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6ED1Ev",
+      "address": "0x2f814",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6ED0Ev",
+      "address": "0x2f818",
+      "bytes": 16,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE7ReleaseEv.cold.1",
+      "address": "0x2f81c",
+      "bytes": 64,
+      "group": "CreateAdapter|MTLDXGI|EnumOutputs|GetDesc|Present|SwapChain|Output"
+    }
+  ]
+}

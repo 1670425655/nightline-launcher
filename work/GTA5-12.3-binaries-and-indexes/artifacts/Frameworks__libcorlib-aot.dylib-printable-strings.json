@@ -1,0 +1,1226 @@
+[
+  {
+    "offset": 592,
+    "text": "@rpath/libcorlib-aot.dylib"
+  },
+  {
+    "offset": 311920,
+    "text": "_throw_corlib_exception"
+  },
+  {
+    "offset": 311944,
+    "text": "_throw_corlib_exception_p"
+  },
+  {
+    "offset": 312264,
+    "text": "_llvm_throw_corlib_exception_abs_trampoline"
+  },
+  {
+    "offset": 312308,
+    "text": "_llvm_throw_corlib_exception_abs_trampoline_p"
+  },
+  {
+    "offset": 312356,
+    "text": "_llvm_throw_corlib_exception_trampoline"
+  },
+  {
+    "offset": 312396,
+    "text": "_llvm_throw_corlib_exception_trampoline_p"
+  },
+  {
+    "offset": 360474,
+    "text": "_mono_aot_module_System_Private_CoreLib_info"
+  },
+  {
+    "offset": 392452,
+    "text": "_mono_aot_module_System_Private_CoreLib_info"
+  },
+  {
+    "offset": 392512,
+    "text": "wrapper_other_object___interp_lmf_mono_interp_to_native_trampoline_intptr_intptr"
+  },
+  {
+    "offset": 392593,
+    "text": "wrapper_other_object___interp_lmf_mono_interp_entry_from_trampoline_intptr_intptr"
+  },
+  {
+    "offset": 394178,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_tls_get_domain_extern"
+  },
+  {
+    "offset": 394254,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_tls_get_jit_tls_extern"
+  },
+  {
+    "offset": 394331,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_tls_get_lmf_addr_extern"
+  },
+  {
+    "offset": 394409,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_tls_get_sgen_thread_info_extern"
+  },
+  {
+    "offset": 394495,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_tls_get_thread_extern"
+  },
+  {
+    "offset": 395810,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_monoeg_g_free_intptr"
+  },
+  {
+    "offset": 397374,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mini_llvmonly_throw_corlib_exception_int"
+  },
+  {
+    "offset": 397567,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_arch_rethrow_exception_object"
+  },
+  {
+    "offset": 397651,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_arch_throw_corlib_exception_intptr"
+  },
+  {
+    "offset": 397740,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_arch_throw_exception_object"
+  },
+  {
+    "offset": 397822,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_new_1_intptr_int"
+  },
+  {
+    "offset": 397899,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_new_2_intptr_int_int"
+  },
+  {
+    "offset": 397980,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_new_3_intptr_int_int_int"
+  },
+  {
+    "offset": 398065,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_new_4_intptr_int_int_int_int"
+  },
+  {
+    "offset": 398154,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_new_n_icall_intptr_int_intptr"
+  },
+  {
+    "offset": 398244,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_to_byte_byvalarray_intptr_object_int"
+  },
+  {
+    "offset": 398341,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_to_lparray_object"
+  },
+  {
+    "offset": 398419,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_array_to_savearray_object"
+  },
+  {
+    "offset": 398499,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_break"
+  },
+  {
+    "offset": 398559,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_byvalarray_to_byte_array_object_intptr_int"
+  },
+  {
+    "offset": 398656,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ckfinite_double"
+  },
+  {
+    "offset": 398726,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_class_static_field_address_intptr"
+  },
+  {
+    "offset": 398814,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_create_corlib_exception_0_int"
+  },
+  {
+    "offset": 398898,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_create_corlib_exception_1_int_object"
+  },
+  {
+    "offset": 398989,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_create_corlib_exception_2_int_object_object"
+  },
+  {
+    "offset": 399087,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_debug_personality_int_int_intptr_intptr_intptr"
+  },
+  {
+    "offset": 399188,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_debugger_agent_user_break"
+  },
+  {
+    "offset": 399268,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_delegate_begin_invoke_object_intptr"
+  },
+  {
+    "offset": 399358,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_delegate_end_invoke_object_intptr"
+  },
+  {
+    "offset": 399446,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_delegate_to_ftnptr_object"
+  },
+  {
+    "offset": 399526,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_domain_get"
+  },
+  {
+    "offset": 399591,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_dummy_jit_icall"
+  },
+  {
+    "offset": 399661,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_fill_class_rgctx_intptr_int"
+  },
+  {
+    "offset": 399743,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_fill_method_rgctx_intptr_int"
+  },
+  {
+    "offset": 399826,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_free_bstr_intptr"
+  },
+  {
+    "offset": 399897,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_free_lparray_object_intptr"
+  },
+  {
+    "offset": 399978,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ftnptr_to_delegate_intptr_intptr"
+  },
+  {
+    "offset": 400065,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gc_alloc_obj_intptr_intptr"
+  },
+  {
+    "offset": 400146,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gc_alloc_string_intptr_intptr_int"
+  },
+  {
+    "offset": 400234,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gc_alloc_vector_intptr_intptr_intptr"
+  },
+  {
+    "offset": 400325,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gc_wbarrier_generic_nostore_internal_intptr"
+  },
+  {
+    "offset": 400423,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gc_wbarrier_range_copy_intptr_intptr_int"
+  },
+  {
+    "offset": 400518,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gchandle_get_target_internal_intptr"
+  },
+  {
+    "offset": 400608,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_generic_class_init_intptr"
+  },
+  {
+    "offset": 400688,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_get_addr_compiled_method_intptr_object"
+  },
+  {
+    "offset": 400781,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_get_assembly_object_intptr"
+  },
+  {
+    "offset": 400862,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_get_method_object_intptr"
+  },
+  {
+    "offset": 400941,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_get_native_calli_wrapper_intptr_intptr_intptr"
+  },
+  {
+    "offset": 401041,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_get_special_static_data_int"
+  },
+  {
+    "offset": 401123,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gsharedvt_constrained_call_intptr_intptr_intptr_intptr_intptr_intptr"
+  },
+  {
+    "offset": 401246,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gsharedvt_value_copy_intptr_intptr_intptr"
+  },
+  {
+    "offset": 401342,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_helper_compile_generic_method_object_intptr_intptr"
+  },
+  {
+    "offset": 401447,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_helper_ldstr_intptr_int"
+  },
+  {
+    "offset": 401525,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_helper_ldstr_mscorlib_int"
+  },
+  {
+    "offset": 401605,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_helper_newobj_mscorlib_int"
+  },
+  {
+    "offset": 401686,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_helper_stelem_ref_check_object_object"
+  },
+  {
+    "offset": 401778,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_interp_entry_from_trampoline_intptr_intptr"
+  },
+  {
+    "offset": 401875,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_interp_to_native_trampoline_intptr_intptr"
+  },
+  {
+    "offset": 401971,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ldftn_intptr"
+  },
+  {
+    "offset": 402038,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ldtoken_wrapper_intptr_intptr_intptr"
+  },
+  {
+    "offset": 402129,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ldtoken_wrapper_generic_shared_intptr_intptr_intptr"
+  },
+  {
+    "offset": 402235,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ldvirtfn_object_intptr"
+  },
+  {
+    "offset": 402312,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_ldvirtfn_gshared_object_intptr"
+  },
+  {
+    "offset": 402397,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_asany_object_int_int"
+  },
+  {
+    "offset": 402480,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_clear_last_error"
+  },
+  {
+    "offset": 402559,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_free_intptr"
+  },
+  {
+    "offset": 402633,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_free_array_intptr_int"
+  },
+  {
+    "offset": 402717,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_free_asany_object_intptr_int_int"
+  },
+  {
+    "offset": 402812,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_get_type_object_intptr"
+  },
+  {
+    "offset": 402897,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_isinst_with_cache_object_intptr_intptr"
+  },
+  {
+    "offset": 402998,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_set_last_error"
+  },
+  {
+    "offset": 403075,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_set_last_error_windows_int"
+  },
+  {
+    "offset": 403164,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_string_to_utf16_object"
+  },
+  {
+    "offset": 403249,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_string_to_utf16_copy_object"
+  },
+  {
+    "offset": 403339,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_monitor_enter_fast_object"
+  },
+  {
+    "offset": 403419,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_monitor_enter_internal_object"
+  },
+  {
+    "offset": 403503,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_monitor_enter_v4_fast_object_intptr"
+  },
+  {
+    "offset": 403593,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_monitor_enter_v4_internal_object_intptr"
+  },
+  {
+    "offset": 403687,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_object_castclass_unbox_object_intptr"
+  },
+  {
+    "offset": 403778,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_object_castclass_with_cache_object_intptr_intptr"
+  },
+  {
+    "offset": 403881,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_object_isinst_icall_object_intptr"
+  },
+  {
+    "offset": 403969,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_object_isinst_with_cache_object_intptr_intptr"
+  },
+  {
+    "offset": 404069,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_profiler_raise_exception_clause_intptr_int_int_object"
+  },
+  {
+    "offset": 404177,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_profiler_raise_gc_allocation_object"
+  },
+  {
+    "offset": 404267,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_profiler_raise_method_enter_intptr_intptr"
+  },
+  {
+    "offset": 404363,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_profiler_raise_method_leave_intptr_intptr"
+  },
+  {
+    "offset": 404459,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_profiler_raise_method_tail_call_intptr_intptr"
+  },
+  {
+    "offset": 404559,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_resume_unwind_intptr"
+  },
+  {
+    "offset": 404634,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_builder_to_utf16_object"
+  },
+  {
+    "offset": 404719,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_builder_to_utf8_object"
+  },
+  {
+    "offset": 404803,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_from_ansibstr_intptr"
+  },
+  {
+    "offset": 404885,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_from_bstr_icall_intptr"
+  },
+  {
+    "offset": 404969,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_from_byvalstr_intptr_int"
+  },
+  {
+    "offset": 405055,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_from_byvalwstr_intptr_int"
+  },
+  {
+    "offset": 405142,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_from_tbstr_intptr"
+  },
+  {
+    "offset": 405221,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_new_len_wrapper_intptr_int"
+  },
+  {
+    "offset": 405309,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_new_wrapper_internal_intptr"
+  },
+  {
+    "offset": 405398,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_ansibstr_object"
+  },
+  {
+    "offset": 405478,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_bstr_object"
+  },
+  {
+    "offset": 405554,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_byvalstr_intptr_intptr_int"
+  },
+  {
+    "offset": 405645,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_byvalwstr_intptr_intptr_int"
+  },
+  {
+    "offset": 405737,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_tbstr_object"
+  },
+  {
+    "offset": 405814,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_utf16_internal_object"
+  },
+  {
+    "offset": 405900,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_to_utf8str_object"
+  },
+  {
+    "offset": 405979,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_utf16_to_builder_intptr_intptr"
+  },
+  {
+    "offset": 406071,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_utf16_to_builder2_intptr"
+  },
+  {
+    "offset": 406157,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_utf8_to_builder_intptr_intptr"
+  },
+  {
+    "offset": 406248,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_string_utf8_to_builder2_intptr"
+  },
+  {
+    "offset": 406333,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_struct_delete_old_intptr_intptr"
+  },
+  {
+    "offset": 406419,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_thread_force_interruption_checkpoint_noraise"
+  },
+  {
+    "offset": 406518,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_thread_get_undeniable_exception"
+  },
+  {
+    "offset": 406604,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_thread_interruption_checkpoint"
+  },
+  {
+    "offset": 406689,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_attach_coop_intptr_intptr"
+  },
+  {
+    "offset": 406777,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_detach_coop_intptr_intptr"
+  },
+  {
+    "offset": 406865,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_enter_gc_safe_region_unbalanced_intptr"
+  },
+  {
+    "offset": 406966,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_enter_gc_unsafe_region_unbalanced_intptr"
+  },
+  {
+    "offset": 407069,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_exit_gc_safe_region_unbalanced_intptr_intptr"
+  },
+  {
+    "offset": 407176,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_exit_gc_unsafe_region_unbalanced_intptr_intptr"
+  },
+  {
+    "offset": 407285,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_threads_state_poll"
+  },
+  {
+    "offset": 407358,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_throw_method_access_intptr_intptr"
+  },
+  {
+    "offset": 407446,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_throw_ambiguous_implementation"
+  },
+  {
+    "offset": 407531,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_throw_bad_image"
+  },
+  {
+    "offset": 407601,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_throw_not_supported"
+  },
+  {
+    "offset": 407675,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_throw_platform_not_supported"
+  },
+  {
+    "offset": 407758,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_throw_invalid_program_intptr"
+  },
+  {
+    "offset": 407841,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_trace_enter_method_intptr_intptr_intptr"
+  },
+  {
+    "offset": 407935,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_trace_leave_method_intptr_intptr_intptr"
+  },
+  {
+    "offset": 408029,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_trace_tail_method_intptr_intptr_intptr"
+  },
+  {
+    "offset": 408122,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_value_copy_internal_intptr_intptr_intptr"
+  },
+  {
+    "offset": 408548,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_ves_icall_mono_delegate_ctor_object_object_intptr"
+  },
+  {
+    "offset": 408647,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_ves_icall_mono_delegate_ctor_interp_object_object_intptr"
+  },
+  {
+    "offset": 408753,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_ves_icall_mono_string_from_utf16_intptr"
+  },
+  {
+    "offset": 408842,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_ves_icall_mono_string_to_utf8_object"
+  },
+  {
+    "offset": 409422,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_marshal_lookup_pinvoke_intptr"
+  },
+  {
+    "offset": 409506,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_gsharedvt_constrained_call_fast_intptr_intptr_intptr"
+  },
+  {
+    "offset": 409613,
+    "text": "wrapper_managed_to_native_object___icall_wrapper_mono_dummy_runtime_init_callback"
+  },
+  {
+    "offset": 410060,
+    "text": "_throw_corlib_exception"
+  },
+  {
+    "offset": 410218,
+    "text": "_llvm_throw_corlib_exception_abs_trampoline"
+  },
+  {
+    "offset": 410262,
+    "text": "_llvm_throw_corlib_exception_trampoline"
+  },
+  {
+    "offset": 420632,
+    "text": "mono_aot_corlib_plt"
+  },
+  {
+    "offset": 420657,
+    "text": "plt__jit_icall_mono_interp_to_native_trampoline"
+  },
+  {
+    "offset": 420710,
+    "text": "plt__jit_icall_mono_interp_entry_from_trampoline"
+  },
+  {
+    "offset": 420764,
+    "text": "plt__jit_icall_mono_threads_state_poll"
+  },
+  {
+    "offset": 420808,
+    "text": "plt__jit_icall_mono_gc_alloc_obj"
+  },
+  {
+    "offset": 420846,
+    "text": "plt__jit_icall_mono_create_corlib_exception_0"
+  },
+  {
+    "offset": 420897,
+    "text": "plt__jit_icall_mono_arch_throw_exception"
+  },
+  {
+    "offset": 420993,
+    "text": "plt__jit_icall_mono_profiler_raise_gc_allocation"
+  },
+  {
+    "offset": 421091,
+    "text": "plt__jit_icall_mono_gc_alloc_vector"
+  },
+  {
+    "offset": 421133,
+    "text": "plt__jit_icall_mono_arch_throw_corlib_exception"
+  },
+  {
+    "offset": 421237,
+    "text": "plt__jit_icall_mono_gc_alloc_string"
+  },
+  {
+    "offset": 421323,
+    "text": "plt__jit_icall_native_mono_tls_get_domain_extern"
+  },
+  {
+    "offset": 421378,
+    "text": "plt__jit_icall_mono_arch_rethrow_exception"
+  },
+  {
+    "offset": 421427,
+    "text": "plt__jit_icall_mono_thread_interruption_checkpoint"
+  },
+  {
+    "offset": 421484,
+    "text": "plt__jit_icall_native_mono_tls_get_jit_tls_extern"
+  },
+  {
+    "offset": 421540,
+    "text": "plt__jit_icall_native_mono_tls_get_lmf_addr_extern"
+  },
+  {
+    "offset": 421597,
+    "text": "plt__jit_icall_native_mono_tls_get_sgen_thread_info_extern"
+  },
+  {
+    "offset": 421662,
+    "text": "plt__jit_icall_native_mono_tls_get_thread_extern"
+  },
+  {
+    "offset": 422482,
+    "text": "plt__jit_icall_native_monoeg_g_free"
+  },
+  {
+    "offset": 423511,
+    "text": "plt__jit_icall_native_mini_llvmonly_throw_corlib_exception"
+  },
+  {
+    "offset": 423644,
+    "text": "plt__jit_icall_native_mono_arch_rethrow_exception"
+  },
+  {
+    "offset": 423700,
+    "text": "plt__jit_icall_native_mono_arch_throw_corlib_exception"
+  },
+  {
+    "offset": 423761,
+    "text": "plt__jit_icall_native_mono_arch_throw_exception"
+  },
+  {
+    "offset": 423815,
+    "text": "plt__jit_icall_native_mono_array_new_1"
+  },
+  {
+    "offset": 423860,
+    "text": "plt__jit_icall_native_mono_array_new_2"
+  },
+  {
+    "offset": 423905,
+    "text": "plt__jit_icall_native_mono_array_new_3"
+  },
+  {
+    "offset": 423950,
+    "text": "plt__jit_icall_native_mono_array_new_4"
+  },
+  {
+    "offset": 423995,
+    "text": "plt__jit_icall_native_mono_array_new_n_icall"
+  },
+  {
+    "offset": 424046,
+    "text": "plt__jit_icall_native_mono_array_to_byte_byvalarray"
+  },
+  {
+    "offset": 424104,
+    "text": "plt__jit_icall_native_mono_array_to_lparray"
+  },
+  {
+    "offset": 424154,
+    "text": "plt__jit_icall_native_mono_array_to_savearray"
+  },
+  {
+    "offset": 424206,
+    "text": "plt__jit_icall_native_mono_break"
+  },
+  {
+    "offset": 424245,
+    "text": "plt__jit_icall_native_mono_byvalarray_to_byte_array"
+  },
+  {
+    "offset": 424303,
+    "text": "plt__jit_icall_native_mono_ckfinite"
+  },
+  {
+    "offset": 424345,
+    "text": "plt__jit_icall_native_mono_class_static_field_address"
+  },
+  {
+    "offset": 424405,
+    "text": "plt__jit_icall_native_mono_create_corlib_exception_0"
+  },
+  {
+    "offset": 424464,
+    "text": "plt__jit_icall_native_mono_create_corlib_exception_1"
+  },
+  {
+    "offset": 424523,
+    "text": "plt__jit_icall_native_mono_create_corlib_exception_2"
+  },
+  {
+    "offset": 424582,
+    "text": "plt__jit_icall_native_mono_debug_personality"
+  },
+  {
+    "offset": 424633,
+    "text": "plt__jit_icall_native_mono_debugger_agent_user_break"
+  },
+  {
+    "offset": 424692,
+    "text": "plt__jit_icall_native_mono_delegate_begin_invoke"
+  },
+  {
+    "offset": 424747,
+    "text": "plt__jit_icall_native_mono_delegate_end_invoke"
+  },
+  {
+    "offset": 424800,
+    "text": "plt__jit_icall_native_mono_delegate_to_ftnptr"
+  },
+  {
+    "offset": 424852,
+    "text": "plt__jit_icall_native_mono_domain_get"
+  },
+  {
+    "offset": 424896,
+    "text": "plt__jit_icall_native_mono_dummy_jit_icall"
+  },
+  {
+    "offset": 424945,
+    "text": "plt__jit_icall_native_mono_fill_class_rgctx"
+  },
+  {
+    "offset": 424995,
+    "text": "plt__jit_icall_native_mono_fill_method_rgctx"
+  },
+  {
+    "offset": 425046,
+    "text": "plt__jit_icall_native_mono_free_bstr"
+  },
+  {
+    "offset": 425089,
+    "text": "plt__jit_icall_native_mono_free_lparray"
+  },
+  {
+    "offset": 425135,
+    "text": "plt__jit_icall_native_mono_ftnptr_to_delegate"
+  },
+  {
+    "offset": 425187,
+    "text": "plt__jit_icall_native_mono_gc_alloc_obj"
+  },
+  {
+    "offset": 425233,
+    "text": "plt__jit_icall_native_mono_gc_alloc_string"
+  },
+  {
+    "offset": 425282,
+    "text": "plt__jit_icall_native_mono_gc_alloc_vector"
+  },
+  {
+    "offset": 425331,
+    "text": "plt__jit_icall_native_mono_gc_wbarrier_generic_nostore_internal"
+  },
+  {
+    "offset": 425401,
+    "text": "plt__jit_icall_native_mono_gc_wbarrier_range_copy"
+  },
+  {
+    "offset": 425457,
+    "text": "plt__jit_icall_native_mono_gchandle_get_target_internal"
+  },
+  {
+    "offset": 425519,
+    "text": "plt__jit_icall_native_mono_generic_class_init"
+  },
+  {
+    "offset": 425571,
+    "text": "plt__jit_icall_native_mono_get_addr_compiled_method"
+  },
+  {
+    "offset": 425629,
+    "text": "plt__jit_icall_native_mono_get_assembly_object"
+  },
+  {
+    "offset": 425682,
+    "text": "plt__jit_icall_native_mono_get_method_object"
+  },
+  {
+    "offset": 425733,
+    "text": "plt__jit_icall_native_mono_get_native_calli_wrapper"
+  },
+  {
+    "offset": 425791,
+    "text": "plt__jit_icall_native_mono_get_special_static_data"
+  },
+  {
+    "offset": 425848,
+    "text": "plt__jit_icall_native_mono_gsharedvt_constrained_call"
+  },
+  {
+    "offset": 425908,
+    "text": "plt__jit_icall_native_mono_gsharedvt_value_copy"
+  },
+  {
+    "offset": 425963,
+    "text": "plt__jit_icall_native_mono_helper_compile_generic_method"
+  },
+  {
+    "offset": 426027,
+    "text": "plt__jit_icall_native_mono_helper_ldstr"
+  },
+  {
+    "offset": 426074,
+    "text": "plt__jit_icall_native_mono_helper_ldstr_mscorlib"
+  },
+  {
+    "offset": 426130,
+    "text": "plt__jit_icall_native_mono_helper_newobj_mscorlib"
+  },
+  {
+    "offset": 426187,
+    "text": "plt__jit_icall_native_mono_helper_stelem_ref_check"
+  },
+  {
+    "offset": 426245,
+    "text": "plt__jit_icall_native_mono_interp_entry_from_trampoline"
+  },
+  {
+    "offset": 426308,
+    "text": "plt__jit_icall_native_mono_interp_to_native_trampoline"
+  },
+  {
+    "offset": 426370,
+    "text": "plt__jit_icall_native_mono_ldftn"
+  },
+  {
+    "offset": 426410,
+    "text": "plt__jit_icall_native_mono_ldtoken_wrapper"
+  },
+  {
+    "offset": 426460,
+    "text": "plt__jit_icall_native_mono_ldtoken_wrapper_generic_shared"
+  },
+  {
+    "offset": 426525,
+    "text": "plt__jit_icall_native_mono_ldvirtfn"
+  },
+  {
+    "offset": 426568,
+    "text": "plt__jit_icall_native_mono_ldvirtfn_gshared"
+  },
+  {
+    "offset": 426619,
+    "text": "plt__jit_icall_native_mono_marshal_asany"
+  },
+  {
+    "offset": 426667,
+    "text": "plt__jit_icall_native_mono_marshal_clear_last_error"
+  },
+  {
+    "offset": 426726,
+    "text": "plt__jit_icall_native_mono_marshal_free"
+  },
+  {
+    "offset": 426773,
+    "text": "plt__jit_icall_native_mono_marshal_free_array"
+  },
+  {
+    "offset": 426826,
+    "text": "plt__jit_icall_native_mono_marshal_free_asany"
+  },
+  {
+    "offset": 426879,
+    "text": "plt__jit_icall_native_mono_marshal_get_type_object"
+  },
+  {
+    "offset": 426937,
+    "text": "plt__jit_icall_native_mono_marshal_isinst_with_cache"
+  },
+  {
+    "offset": 426997,
+    "text": "plt__jit_icall_native_mono_marshal_set_last_error"
+  },
+  {
+    "offset": 427054,
+    "text": "plt__jit_icall_native_mono_marshal_set_last_error_windows"
+  },
+  {
+    "offset": 427119,
+    "text": "plt__jit_icall_native_mono_marshal_string_to_utf16"
+  },
+  {
+    "offset": 427177,
+    "text": "plt__jit_icall_native_mono_marshal_string_to_utf16_copy"
+  },
+  {
+    "offset": 427240,
+    "text": "plt__jit_icall_native_mono_monitor_enter_fast"
+  },
+  {
+    "offset": 427293,
+    "text": "plt__jit_icall_native_mono_monitor_enter_internal"
+  },
+  {
+    "offset": 427350,
+    "text": "plt__jit_icall_native_mono_monitor_enter_v4_fast"
+  },
+  {
+    "offset": 427406,
+    "text": "plt__jit_icall_native_mono_monitor_enter_v4_internal"
+  },
+  {
+    "offset": 427466,
+    "text": "plt__jit_icall_native_mono_object_castclass_unbox"
+  },
+  {
+    "offset": 427523,
+    "text": "plt__jit_icall_native_mono_object_castclass_with_cache"
+  },
+  {
+    "offset": 427585,
+    "text": "plt__jit_icall_native_mono_object_isinst_icall"
+  },
+  {
+    "offset": 427639,
+    "text": "plt__jit_icall_native_mono_object_isinst_with_cache"
+  },
+  {
+    "offset": 427698,
+    "text": "plt__jit_icall_native_mono_profiler_raise_exception_clause"
+  },
+  {
+    "offset": 427764,
+    "text": "plt__jit_icall_native_mono_profiler_raise_gc_allocation"
+  },
+  {
+    "offset": 427827,
+    "text": "plt__jit_icall_native_mono_profiler_raise_method_enter"
+  },
+  {
+    "offset": 427889,
+    "text": "plt__jit_icall_native_mono_profiler_raise_method_leave"
+  },
+  {
+    "offset": 427951,
+    "text": "plt__jit_icall_native_mono_profiler_raise_method_tail_call"
+  },
+  {
+    "offset": 428017,
+    "text": "plt__jit_icall_native_mono_resume_unwind"
+  },
+  {
+    "offset": 428065,
+    "text": "plt__jit_icall_native_mono_string_builder_to_utf16"
+  },
+  {
+    "offset": 428123,
+    "text": "plt__jit_icall_native_mono_string_builder_to_utf8"
+  },
+  {
+    "offset": 428180,
+    "text": "plt__jit_icall_native_mono_string_from_ansibstr"
+  },
+  {
+    "offset": 428235,
+    "text": "plt__jit_icall_native_mono_string_from_bstr_icall"
+  },
+  {
+    "offset": 428292,
+    "text": "plt__jit_icall_native_mono_string_from_byvalstr"
+  },
+  {
+    "offset": 428347,
+    "text": "plt__jit_icall_native_mono_string_from_byvalwstr"
+  },
+  {
+    "offset": 428403,
+    "text": "plt__jit_icall_native_mono_string_from_tbstr"
+  },
+  {
+    "offset": 428455,
+    "text": "plt__jit_icall_native_mono_string_new_len_wrapper"
+  },
+  {
+    "offset": 428512,
+    "text": "plt__jit_icall_native_mono_string_new_wrapper_internal"
+  },
+  {
+    "offset": 428574,
+    "text": "plt__jit_icall_native_mono_string_to_ansibstr"
+  },
+  {
+    "offset": 428627,
+    "text": "plt__jit_icall_native_mono_string_to_bstr"
+  },
+  {
+    "offset": 428676,
+    "text": "plt__jit_icall_native_mono_string_to_byvalstr"
+  },
+  {
+    "offset": 428729,
+    "text": "plt__jit_icall_native_mono_string_to_byvalwstr"
+  },
+  {
+    "offset": 428783,
+    "text": "plt__jit_icall_native_mono_string_to_tbstr"
+  },
+  {
+    "offset": 428833,
+    "text": "plt__jit_icall_native_mono_string_to_utf16_internal"
+  },
+  {
+    "offset": 428892,
+    "text": "plt__jit_icall_native_mono_string_to_utf8str"
+  },
+  {
+    "offset": 428944,
+    "text": "plt__jit_icall_native_mono_string_utf16_to_builder"
+  },
+  {
+    "offset": 429002,
+    "text": "plt__jit_icall_native_mono_string_utf16_to_builder2"
+  },
+  {
+    "offset": 429061,
+    "text": "plt__jit_icall_native_mono_string_utf8_to_builder"
+  },
+  {
+    "offset": 429118,
+    "text": "plt__jit_icall_native_mono_string_utf8_to_builder2"
+  },
+  {
+    "offset": 429176,
+    "text": "plt__jit_icall_native_mono_struct_delete_old"
+  },
+  {
+    "offset": 429228,
+    "text": "plt__jit_icall_native_mono_thread_force_interruption_checkpoint_noraise"
+  },
+  {
+    "offset": 429307,
+    "text": "plt__jit_icall_native_mono_thread_get_undeniable_exception"
+  },
+  {
+    "offset": 429373,
+    "text": "plt__jit_icall_native_mono_thread_interruption_checkpoint"
+  },
+  {
+    "offset": 429438,
+    "text": "plt__jit_icall_native_mono_threads_attach_coop"
+  },
+  {
+    "offset": 429492,
+    "text": "plt__jit_icall_native_mono_threads_detach_coop"
+  },
+  {
+    "offset": 429546,
+    "text": "plt__jit_icall_native_mono_threads_enter_gc_safe_region_unbalanced"
+  },
+  {
+    "offset": 429620,
+    "text": "plt__jit_icall_native_mono_threads_enter_gc_unsafe_region_unbalanced"
+  },
+  {
+    "offset": 429696,
+    "text": "plt__jit_icall_native_mono_threads_exit_gc_safe_region_unbalanced"
+  },
+  {
+    "offset": 429769,
+    "text": "plt__jit_icall_native_mono_threads_exit_gc_unsafe_region_unbalanced"
+  },
+  {
+    "offset": 429844,
+    "text": "plt__jit_icall_native_mono_threads_state_poll"
+  },
+  {
+    "offset": 429897,
+    "text": "plt__jit_icall_native_mono_throw_method_access"
+  },
+  {
+    "offset": 429951,
+    "text": "plt__jit_icall_native_mono_throw_ambiguous_implementation"
+  },
+  {
+    "offset": 430016,
+    "text": "plt__jit_icall_native_mono_throw_bad_image"
+  },
+  {
+    "offset": 430066,
+    "text": "plt__jit_icall_native_mono_throw_not_supported"
+  },
+  {
+    "offset": 430120,
+    "text": "plt__jit_icall_native_mono_throw_platform_not_supported"
+  },
+  {
+    "offset": 430183,
+    "text": "plt__jit_icall_native_mono_throw_invalid_program"
+  },
+  {
+    "offset": 430239,
+    "text": "plt__jit_icall_native_mono_trace_enter_method"
+  },
+  {
+    "offset": 430292,
+    "text": "plt__jit_icall_native_mono_trace_leave_method"
+  },
+  {
+    "offset": 430345,
+    "text": "plt__jit_icall_native_mono_trace_tail_method"
+  },
+  {
+    "offset": 430397,
+    "text": "plt__jit_icall_native_mono_value_copy_internal"
+  },
+  {
+    "offset": 430663,
+    "text": "plt__jit_icall_native_ves_icall_mono_delegate_ctor"
+  },
+  {
+    "offset": 430721,
+    "text": "plt__jit_icall_native_ves_icall_mono_delegate_ctor_interp"
+  },
+  {
+    "offset": 430786,
+    "text": "plt__jit_icall_native_ves_icall_mono_string_from_utf16"
+  },
+  {
+    "offset": 430848,
+    "text": "plt__jit_icall_native_ves_icall_mono_string_to_utf8"
+  },
+  {
+    "offset": 431249,
+    "text": "plt__jit_icall_native_mono_marshal_lookup_pinvoke"
+  },
+  {
+    "offset": 431306,
+    "text": "plt__jit_icall_native_mono_gsharedvt_constrained_call_fast"
+  },
+  {
+    "offset": 431372,
+    "text": "plt__jit_icall_native_mono_dummy_runtime_init_callback"
+  },
+  {
+    "offset": 431878,
+    "text": "_throw_corlib_exception_p"
+  },
+  {
+    "offset": 432048,
+    "text": "_llvm_throw_corlib_exception_abs_trampoline_p"
+  },
+  {
+    "offset": 432094,
+    "text": "_llvm_throw_corlib_exception_trampoline_p"
+  },
+  {
+    "offset": 448465,
+    "text": "runtime_version"
+  },
+  {
+    "offset": 448517,
+    "text": "_mono_aot_file_info"
+  },
+  {
+    "offset": 448537,
+    "text": "mono_aot_corlib_got"
+  },
+  {
+    "offset": 448700,
+    "text": "libcorlib-aot-55554944507affebd6313d899ac76891e600b96d"
+  }
+]

@@ -1,0 +1,1676 @@
+[
+  {
+    "name": "_CCCryptorCreateWithMode",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCCryptorRelease",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCCryptorReset",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCCryptorUpdate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCHmac",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCHmacFinal",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCHmacInit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCHmacUpdate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCKeyDerivationPBKDF",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CCRandomGenerateBytes",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_MD5",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_MD5_Final",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_MD5_Init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_MD5_Update",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA1",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA1_Final",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA1_Init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA1_Update",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA256",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA256_Final",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA256_Init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA256_Update",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA384",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA384_Final",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA384_Init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA384_Update",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA512",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA512_Final",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA512_Init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CC_SHA512_Update",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFArrayAppendValue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFArrayCreate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFArrayCreateMutable",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFArrayGetCount",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFArrayGetValueAtIndex",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFBundleGetVersionNumber",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDataCreateWithBytesNoCopy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryAddValue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryApplyFunction",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryCreate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryCreateMutable",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryGetTypeID",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryGetValue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionarySetValue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFEqual",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFErrorGetCode",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFGetTypeID",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFNumberCreate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFNumberGetValue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFRelease",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFRetain",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFStringCreateExternalRepresentation",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFStringCreateWithBytes",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFStringCreateWithFormat",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFStringGetTypeID",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLClose",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLCopyALPNProtocols",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLCopyDistinguishedNames",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLCopyPeerTrust",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLCreateContext",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLGetNegotiatedCipher",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLGetNegotiatedProtocolVersion",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLGetPeerDomainNameLength",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLGetSessionState",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLHandshake",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLRead",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetALPNProtocols",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetCertificate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetClientSideAuthenticate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetConnection",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetEnabledCiphers",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetIOFuncs",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetPeerDomainName",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetProtocolVersionMax",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetProtocolVersionMin",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLSetSessionOption",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SSLWrite",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCertificateCopyData",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCertificateCopyKey",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCertificateCopyPublicKey",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCertificateCopySubjectSummary",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCertificateCreateWithData",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCertificateGetTypeID",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecCopyErrorMessageString",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecIdentityCopyCertificate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecIdentityCopyPrivateKey",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecIdentityGetTypeID",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecItemAdd",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecItemCopyMatching",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecItemDelete",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCopyAttributes",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCopyExternalRepresentation",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCopyKeyExchangeResult",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCopyPublicKey",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCreateDecryptedData",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCreateEncryptedData",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCreateRandomKey",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCreateSignature",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyCreateWithData",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyGetBlockSize",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecKeyVerifySignature",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecPKCS12Import",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecPolicyCreateBasicX509",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecPolicyCreateRevocation",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecPolicyCreateSSL",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustCopyResult",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustCreateWithCertificates",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustEvaluate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustGetCertificateAtIndex",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustGetCertificateCount",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustSetAnchorCertificates",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustSetNetworkFetchAllowed",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SecTrustSetVerifyDate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_fail",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_guard",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__availability_version_check",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_calloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dispatch_once_f",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dlsym",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fclose",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fopen",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fread",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_free",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fseek",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_ftell",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kCFAllocatorDefault",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kCFAllocatorNull",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kCFBooleanTrue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kCFTypeArrayCallBacks",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kCFTypeDictionaryKeyCallBacks",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kCFTypeDictionaryValueCallBacks",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrApplicationLabel",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyClass",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyClassPrivate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyClassPublic",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeySizeInBits",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyType",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyTypeEC",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyTypeECSECPrimeRandom",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrKeyTypeRSA",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecAttrPublicKeyHash",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecClass",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecClassCertificate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecClassIdentity",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecClassKey",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecImportExportPassphrase",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecImportItemIdentity",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmECDHKeyExchangeStandard",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmECDSASignatureDigestX962",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSAEncryptionOAEPSHA1",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSAEncryptionOAEPSHA256",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSAEncryptionOAEPSHA384",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSAEncryptionOAEPSHA512",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSAEncryptionPKCS1",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSAEncryptionRaw",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPKCS1v15SHA1",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPKCS1v15SHA256",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPKCS1v15SHA384",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPKCS1v15SHA512",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPSSSHA1",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPSSSHA256",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPSSSHA384",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPSSSHA512",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureRaw",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecMatchLimit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecMatchLimitAll",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecReturnRef",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecUseDataProtectionKeychain",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kSecValueRef",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_malloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memcpy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_rewind",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sscanf",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "dyld_stub_binder",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_AppleCryptoNative_DigestFree",
+    "type": 15,
+    "sect": 1,
+    "value": 16384
+  },
+  {
+    "name": "_AppleCryptoNative_DigestCreate",
+    "type": 15,
+    "sect": 1,
+    "value": 16396
+  },
+  {
+    "name": "_AppleCryptoNative_DigestUpdate",
+    "type": 15,
+    "sect": 1,
+    "value": 16660
+  },
+  {
+    "name": "_AppleCryptoNative_DigestFinal",
+    "type": 15,
+    "sect": 1,
+    "value": 16780
+  },
+  {
+    "name": "_AppleCryptoNative_DigestReset",
+    "type": 15,
+    "sect": 1,
+    "value": 17160
+  },
+  {
+    "name": "_AppleCryptoNative_DigestCurrent",
+    "type": 15,
+    "sect": 1,
+    "value": 17272
+  },
+  {
+    "name": "_AppleCryptoNative_DigestOneShot",
+    "type": 15,
+    "sect": 1,
+    "value": 17452
+  },
+  {
+    "name": "_AppleCryptoNative_EccGenerateKey",
+    "type": 15,
+    "sect": 1,
+    "value": 17720
+  },
+  {
+    "name": "_AppleCryptoNative_EccGetKeySizeInBits",
+    "type": 15,
+    "sect": 1,
+    "value": 18112
+  },
+  {
+    "name": "_AppleCryptoNative_HmacFree",
+    "type": 15,
+    "sect": 1,
+    "value": 18288
+  },
+  {
+    "name": "_AppleCryptoNative_HmacCreate",
+    "type": 15,
+    "sect": 1,
+    "value": 18300
+  },
+  {
+    "name": "_AppleCryptoNative_HmacInit",
+    "type": 15,
+    "sect": 1,
+    "value": 18464
+  },
+  {
+    "name": "_AppleCryptoNative_HmacUpdate",
+    "type": 15,
+    "sect": 1,
+    "value": 18536
+  },
+  {
+    "name": "_AppleCryptoNative_HmacFinal",
+    "type": 15,
+    "sect": 1,
+    "value": 18596
+  },
+  {
+    "name": "_AppleCryptoNative_HmacCurrent",
+    "type": 15,
+    "sect": 1,
+    "value": 18640
+  },
+  {
+    "name": "_AppleCryptoNative_HmacOneShot",
+    "type": 15,
+    "sect": 1,
+    "value": 18780
+  },
+  {
+    "name": "_AppleCryptoNative_EcdhKeyAgree",
+    "type": 15,
+    "sect": 1,
+    "value": 18900
+  },
+  {
+    "name": "_AppleCryptoNative_Pbkdf2",
+    "type": 15,
+    "sect": 1,
+    "value": 19020
+  },
+  {
+    "name": "_AppleCryptoNative_GetRandomBytes",
+    "type": 15,
+    "sect": 1,
+    "value": 19264
+  },
+  {
+    "name": "_AppleCryptoNative_RsaGenerateKey",
+    "type": 15,
+    "sect": 1,
+    "value": 19332
+  },
+  {
+    "name": "_AppleCryptoNative_RsaDecryptOaep",
+    "type": 15,
+    "sect": 1,
+    "value": 19764
+  },
+  {
+    "name": "_AppleCryptoNative_RsaDecryptRaw",
+    "type": 15,
+    "sect": 1,
+    "value": 20024
+  },
+  {
+    "name": "_AppleCryptoNative_RsaDecryptPkcs",
+    "type": 15,
+    "sect": 1,
+    "value": 20252
+  },
+  {
+    "name": "_AppleCryptoNative_RsaEncryptOaep",
+    "type": 15,
+    "sect": 1,
+    "value": 20480
+  },
+  {
+    "name": "_AppleCryptoNative_RsaEncryptPkcs",
+    "type": 15,
+    "sect": 1,
+    "value": 20740
+  },
+  {
+    "name": "_AppleCryptoNative_RsaSignaturePrimitive",
+    "type": 15,
+    "sect": 1,
+    "value": 20968
+  },
+  {
+    "name": "_AppleCryptoNative_RsaEncryptionPrimitive",
+    "type": 15,
+    "sect": 1,
+    "value": 21196
+  },
+  {
+    "name": "_AppleCryptoNative_RsaVerificationPrimitive",
+    "type": 15,
+    "sect": 1,
+    "value": 21424
+  },
+  {
+    "name": "_AppleCryptoNative_SecCopyErrorMessageString",
+    "type": 15,
+    "sect": 1,
+    "value": 21652
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeyGetSimpleKeySizeInBytes",
+    "type": 15,
+    "sect": 1,
+    "value": 21764
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeyCreateWithData",
+    "type": 15,
+    "sect": 1,
+    "value": 21776
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeyCopyExternalRepresentation",
+    "type": 15,
+    "sect": 1,
+    "value": 22112
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeyCopyPublicKey",
+    "type": 15,
+    "sect": 1,
+    "value": 22168
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeyCreateSignature",
+    "type": 15,
+    "sect": 1,
+    "value": 22172
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeyVerifySignature",
+    "type": 15,
+    "sect": 1,
+    "value": 22632
+  },
+  {
+    "name": "_AppleCryptoNative_SslCreateContext",
+    "type": 15,
+    "sect": 1,
+    "value": 23212
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetConnection",
+    "type": 15,
+    "sect": 1,
+    "value": 23244
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetAcceptClientCert",
+    "type": 15,
+    "sect": 1,
+    "value": 23248
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetMinProtocolVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 23256
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetMaxProtocolVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 23368
+  },
+  {
+    "name": "_AppleCryptoNative_SslCopyCertChain",
+    "type": 15,
+    "sect": 1,
+    "value": 23480
+  },
+  {
+    "name": "_AppleCryptoNative_SslCopyCADistinguishedNames",
+    "type": 15,
+    "sect": 1,
+    "value": 23564
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetBreakOnServerAuth",
+    "type": 15,
+    "sect": 1,
+    "value": 23648
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetBreakOnCertRequested",
+    "type": 15,
+    "sect": 1,
+    "value": 23728
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetBreakOnClientAuth",
+    "type": 15,
+    "sect": 1,
+    "value": 23808
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetBreakOnClientHello",
+    "type": 15,
+    "sect": 1,
+    "value": 23888
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetCertificate",
+    "type": 15,
+    "sect": 1,
+    "value": 23968
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetTargetName",
+    "type": 15,
+    "sect": 1,
+    "value": 23972
+  },
+  {
+    "name": "_AppleCryptoNative_SSLSetALPNProtocols",
+    "type": 15,
+    "sect": 1,
+    "value": 24216
+  },
+  {
+    "name": "_AppleCryptoNative_SSLSetALPNProtocol",
+    "type": 15,
+    "sect": 1,
+    "value": 24284
+  },
+  {
+    "name": "_AppleCryptoNative_SslGetAlpnSelected",
+    "type": 15,
+    "sect": 1,
+    "value": 24608
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetIoCallbacks",
+    "type": 15,
+    "sect": 1,
+    "value": 24812
+  },
+  {
+    "name": "_AppleCryptoNative_SslHandshake",
+    "type": 15,
+    "sect": 1,
+    "value": 24816
+  },
+  {
+    "name": "_AppleCryptoNative_SslWrite",
+    "type": 15,
+    "sect": 1,
+    "value": 24940
+  },
+  {
+    "name": "_AppleCryptoNative_SslRead",
+    "type": 15,
+    "sect": 1,
+    "value": 25140
+  },
+  {
+    "name": "_AppleCryptoNative_SslIsHostnameMatch",
+    "type": 15,
+    "sect": 1,
+    "value": 25372
+  },
+  {
+    "name": "_AppleCryptoNative_SslShutdown",
+    "type": 15,
+    "sect": 1,
+    "value": 26292
+  },
+  {
+    "name": "_AppleCryptoNative_SslGetProtocolVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 26296
+  },
+  {
+    "name": "_AppleCryptoNative_SslGetCipherSuite",
+    "type": 15,
+    "sect": 1,
+    "value": 26504
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetEnabledCipherSuites",
+    "type": 15,
+    "sect": 1,
+    "value": 26632
+  },
+  {
+    "name": "_AppleCryptoNative_SslSetCertificateAuthorities",
+    "type": 15,
+    "sect": 1,
+    "value": 26876
+  },
+  {
+    "name": "_AppleCryptoNative_CryptorFree",
+    "type": 15,
+    "sect": 1,
+    "value": 26884
+  },
+  {
+    "name": "_AppleCryptoNative_CryptorCreate",
+    "type": 15,
+    "sect": 1,
+    "value": 26896
+  },
+  {
+    "name": "_AppleCryptoNative_CryptorUpdate",
+    "type": 15,
+    "sect": 1,
+    "value": 27084
+  },
+  {
+    "name": "_AppleCryptoNative_CryptorReset",
+    "type": 15,
+    "sect": 1,
+    "value": 27260
+  },
+  {
+    "name": "_AppleCryptoNative_X509DemuxAndRetainHandle",
+    "type": 15,
+    "sect": 1,
+    "value": 27336
+  },
+  {
+    "name": "_AppleCryptoNative_X509GetPublicKey",
+    "type": 15,
+    "sect": 1,
+    "value": 27500
+  },
+  {
+    "name": "_AppleCryptoNative_X509GetContentType",
+    "type": 15,
+    "sect": 1,
+    "value": 27636
+  },
+  {
+    "name": "_AppleCryptoNative_X509CopyCertFromIdentity",
+    "type": 15,
+    "sect": 1,
+    "value": 27760
+  },
+  {
+    "name": "_AppleCryptoNative_X509CopyPrivateKeyFromIdentity",
+    "type": 15,
+    "sect": 1,
+    "value": 27772
+  },
+  {
+    "name": "_AppleCryptoNative_X509GetRawData",
+    "type": 15,
+    "sect": 1,
+    "value": 27784
+  },
+  {
+    "name": "_AppleCryptoNative_X509GetSubjectSummary",
+    "type": 15,
+    "sect": 1,
+    "value": 27888
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainCreateDefaultPolicy",
+    "type": 15,
+    "sect": 1,
+    "value": 27968
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainCreateRevocationPolicy",
+    "type": 15,
+    "sect": 1,
+    "value": 27972
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainCreate",
+    "type": 15,
+    "sect": 1,
+    "value": 27980
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainEvaluate",
+    "type": 15,
+    "sect": 1,
+    "value": 28072
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainGetChainSize",
+    "type": 15,
+    "sect": 1,
+    "value": 28336
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainGetCertificateAtIndex",
+    "type": 15,
+    "sect": 1,
+    "value": 28352
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainGetTrustResults",
+    "type": 15,
+    "sect": 1,
+    "value": 28372
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainGetStatusAtIndex",
+    "type": 15,
+    "sect": 1,
+    "value": 28496
+  },
+  {
+    "name": "_MergeStatusCodes",
+    "type": 14,
+    "sect": 1,
+    "value": 28688
+  },
+  {
+    "name": "_AppleCryptoNative_GetOSStatusForChainStatus",
+    "type": 15,
+    "sect": 1,
+    "value": 29516
+  },
+  {
+    "name": "_AppleCryptoNative_X509ChainSetTrustAnchorCertificates",
+    "type": 15,
+    "sect": 1,
+    "value": 29736
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeychainEnumerateCerts",
+    "type": 15,
+    "sect": 1,
+    "value": 29756
+  },
+  {
+    "name": "_EnumerateKeychain",
+    "type": 14,
+    "sect": 1,
+    "value": 29776
+  },
+  {
+    "name": "_AppleCryptoNative_SecKeychainEnumerateIdentities",
+    "type": 15,
+    "sect": 1,
+    "value": 30084
+  },
+  {
+    "name": "_AppleCryptoNative_X509StoreAddCertificate",
+    "type": 15,
+    "sect": 1,
+    "value": 30104
+  },
+  {
+    "name": "_AppleCryptoNative_X509StoreRemoveCertificate",
+    "type": 15,
+    "sect": 1,
+    "value": 30284
+  },
+  {
+    "name": "_AppleCryptoNative_X509ImportCertificate",
+    "type": 15,
+    "sect": 1,
+    "value": 30928
+  },
+  {
+    "name": "_AppleCryptoNative_X509ImportCollection",
+    "type": 15,
+    "sect": 1,
+    "value": 31356
+  },
+  {
+    "name": "___isOSVersionAtLeast",
+    "type": 30,
+    "sect": 1,
+    "value": 31888
+  },
+  {
+    "name": "_compatibilityInitializeAvailabilityCheck",
+    "type": 14,
+    "sect": 1,
+    "value": 32064
+  },
+  {
+    "name": "___isPlatformVersionAtLeast",
+    "type": 30,
+    "sect": 1,
+    "value": 32072
+  },
+  {
+    "name": "_initializeAvailabilityCheck",
+    "type": 14,
+    "sect": 1,
+    "value": 32464
+  },
+  {
+    "name": "__initializeAvailabilityCheck",
+    "type": 14,
+    "sect": 1,
+    "value": 32472
+  },
+  {
+    "name": "_OUTLINED_FUNCTION_0",
+    "type": 14,
+    "sect": 1,
+    "value": 33272
+  },
+  {
+    "name": "___clang_at_available_requires_core_foundation_framework",
+    "type": 30,
+    "sect": 1,
+    "value": 33280
+  },
+  {
+    "name": "___isPlatformVersionAtLeast.cold.2",
+    "type": 14,
+    "sect": 1,
+    "value": 33296
+  },
+  {
+    "name": "___isOSVersionAtLeast.cold.1",
+    "type": 14,
+    "sect": 1,
+    "value": 33296
+  },
+  {
+    "name": "___isPlatformVersionAtLeast.cold.1",
+    "type": 14,
+    "sect": 1,
+    "value": 33316
+  },
+  {
+    "name": "_kSecKeyAlgorithmRSASignatureDigestPKCS1v15MD5",
+    "type": 30,
+    "sect": 9,
+    "value": 49496
+  },
+  {
+    "name": "__dyld_private",
+    "type": 14,
+    "sect": 12,
+    "value": 51680
+  },
+  {
+    "name": "_sccsid",
+    "type": 14,
+    "sect": 12,
+    "value": 51688
+  },
+  {
+    "name": "__MergedGlobals",
+    "type": 14,
+    "sect": 13,
+    "value": 51768
+  }
+]

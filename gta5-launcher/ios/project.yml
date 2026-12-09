@@ -1,0 +1,36 @@
+# xcodegen 工程描述：生成 GTA5Launcher.xcodeproj
+# 用法（在 Mac 上）：
+#   brew install xcodegen
+#   cd ios && xcodegen generate
+#   open GTA5Launcher.xcodeproj
+name: GTA5Launcher
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "14.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "12.3"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  GTA5Launcher:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: GTA5Launcher
+      # 把已验证的启动器 UI（web/）作为蓝色文件夹资源打包，保留 data/ 子目录结构
+      - path: ../web
+        type: folder
+        buildPhase: resources
+    info:
+      path: GTA5Launcher/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.gta5launcher
+        TARGETED_DEVICE_FAMILY: "1,2"   # iPhone + iPad
+        SUPPORTS_MACCATALYST: NO

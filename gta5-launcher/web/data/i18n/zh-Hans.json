@@ -1,0 +1,106 @@
+{
+  "page.launcher": "启动器",
+  "page.online": "GTA Online",
+  "page.trainer": "训练器",
+  "page.mods": "MODS",
+  "page.settings": "设置",
+
+  "hero.online.title": "GTA Online",
+  "hero.online.subtitle": "沙盒：你的在线角色，无剧情，训练器，以及与其他玩家的会话。",
+  "hero.online.action": "进入 GTA Online",
+
+  "group.story": "故事模式",
+  "group.gta6": "Grand Theft Auto VI（Beta）",
+  "group.online.settings": "在线设置",
+  "group.trainer.toggles": "训练器开关",
+  "group.trainer.cmd": "训练器命令",
+  "group.s.general": "通用",
+  "group.s.graphics": "图形",
+
+  "card.franklin": "富兰克林",
+  "card.franklin.desc": "故事 · 洛圣都",
+  "card.trevor": "崔佛",
+  "card.trevor.desc": "故事 · 布雷恩郡",
+  "card.michael": "麦克",
+  "card.michael.desc": "故事 · 罗克福德山",
+  "card.heist": "抢劫任务",
+  "card.heist.desc": "故事 · 序章劫案",
+
+  "card.gta6.beta": "GTA VI Beta",
+  "card.gta6.desc": "Jason 与 Lucia",
+  "card.gta6.jason": "Jason",
+  "card.gta6.lucia": "Lucia",
+  "card.gta6.jluc": "可切换角色",
+  "card.gta6.map": "South Beach 地图",
+  "card.gta6.save": "100% 存档启动",
+
+  "chip.freemode": "自由模式",
+  "chip.host": "主持",
+  "chip.join": "加入",
+  "chip.nearby": "附近",
+  "chip.creator": "创作者",
+  "chip.jobs": "差事",
+  "chip.heists": "抢劫",
+  "chip.work": "工作",
+
+  "online.freeroam.title": "自由模式沙盒",
+  "online.freeroam.subtitle": "会话运行在玩家自己的设备上：好友用主持人的加入码加入；同一 Wi-Fi 下在启动器里用“附近”。",
+
+  "set.community": "社区服务器",
+  "set.sessionPwd": "会话密码",
+  "set.joinPwd": "加入密码",
+  "set.mic": "语音麦克风",
+  "set.listed": "在服务器上公开",
+
+  "set.language": "语言",
+  "set.fullscreen": "全屏",
+  "set.vertical": "竖屏模式",
+  "set.renderer": "渲染器",
+  "set.dx": "DirectX 版本",
+  "set.msaa": "MSAA",
+  "set.tier": "GPU / 内存档位",
+
+  "lang.zh": "简体中文",
+  "lang.en": "English",
+  "tier.high": "高端（DX11）",
+  "tier.2gb": "2 GB（DX10，低档位）",
+
+  "chip.t.player": "玩家",
+  "chip.t.vehicle": "载具",
+  "chip.t.world": "世界",
+  "chip.t.online": "在线",
+  "chip.t.teleport": "传送",
+  "chip.t.weapon": "武器",
+
+  "t.god": "无敌",
+  "t.infinite": "无限生命/护甲",
+  "t.noclip": "穿墙",
+  "t.wanted": "消除通缉",
+  "t.noReload": "无需换弹",
+  "t.fastRun": "疾跑",
+
+  "cmd.placeholder": "输入命令，如：spawn adder / tp waypoint / skin michael / radio ...",
+  "cmd.send": "发送",
+
+  "action.start": "开始游戏",
+  "action.quit": "退出",
+  "action.launchOnline": "启动 GTA Online",
+
+  "mods.title": "MODS",
+  "mods.subtitle": "在启动器的 MODS 标签导入脚本。外部脚本在单机游玩中运行。",
+  "mods.importOiv": "导入 OIV 整合包",
+  "mods.importSave": "导入存档",
+  "mods.importMusic": "导入用户音乐",
+
+  "state.boot": "正在启动…",
+  "state.idle": "启动器就绪",
+  "state.launching": "正在启动游戏…",
+  "state.running": "游戏运行中",
+  "state.resuming": "已返回启动器（游戏挂起）",
+
+  "overlay.exit": "退出游戏",
+  "overlay.resume": "继续游戏",
+  "overlay.title": "GTA V 运行中",
+
+  "log.title": "启动器日志"
+}

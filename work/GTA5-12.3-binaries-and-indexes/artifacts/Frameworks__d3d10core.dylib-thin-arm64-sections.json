@@ -1,0 +1,75 @@
+{
+  "slice": "thin-arm64",
+  "sections": [
+    {
+      "seg": "__TEXT",
+      "name": "__text",
+      "addr": "0x4000",
+      "offset": 16384,
+      "size": 2944
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stubs",
+      "addr": "0x4b80",
+      "offset": 19328,
+      "size": 360
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__init_offsets",
+      "addr": "0x4ce8",
+      "offset": 19688,
+      "size": 4
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__const",
+      "addr": "0x4cf0",
+      "offset": 19696,
+      "size": 32
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__gcc_except_tab",
+      "addr": "0x4d10",
+      "offset": 19728,
+      "size": 272
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__cstring",
+      "addr": "0x4e20",
+      "offset": 20000,
+      "size": 57
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__unwind_info",
+      "addr": "0x4e5c",
+      "offset": 20060,
+      "size": 224
+    },
+    {
+      "seg": "__DATA_CONST",
+      "name": "__got",
+      "addr": "0x8000",
+      "offset": 32768,
+      "size": 328
+    },
+    {
+      "seg": "__DATA",
+      "name": "__common",
+      "addr": "0xc000",
+      "offset": 0,
+      "size": 680
+    }
+  ],
+  "strings": {
+    "__TEXT.__cstring": [
+      "d3d10core.log",
+      "D3D10CoreRegisterLayers: stub",
+      "basic_string"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "file": "GTA5-12.3号版.ipa",
+  "bytes": 102531128,
+  "sha256": "f88ffc709649f3195a00b77c35e45e399520ce80471b73d3e1a9c2d7206877ec",
+  "entries": 80,
+  "declared": 80,
+  "payloadApps": [
+    "GTAV.app"
+  ],
+  "uncompressedBytes": 232380821,
+  "extensions": [
+    {
+      "ext": "png",
+      "n": 27
+    },
+    {
+      "ext": "jpg",
+      "n": 19
+    },
+    {
+      "ext": "dylib",
+      "n": 15
+    },
+    {
+      "ext": "(none)",
+      "n": 7
+    },
+    {
+      "ext": "webp",
+      "n": 4
+    },
+    {
+      "ext": "json",
+      "n": 2
+    },
+    {
+      "ext": "plist",
+      "n": 1
+    },
+    {
+      "ext": "dll",
+      "n": 1
+    },
+    {
+      "ext": "txt",
+      "n": 1
+    },
+    {
+      "ext": "pack",
+      "n": 1
+    },
+    {
+      "ext": "car",
+      "n": 1
+    },
+    {
+      "ext": "sav",
+      "n": 1
+    }
+  ],
+  "engine": [],
+  "generatedAt": "2026-12-08T10:25:01.675Z"
+}

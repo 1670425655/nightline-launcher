@@ -1,0 +1,726 @@
+{
+  "binary": "Frameworks__Menyoo.shv.dylib",
+  "count": 120,
+  "targets": [
+    {
+      "name": "__ZL17ios_entityAddressi",
+      "address": "0x42dc",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory24GenerateVehicleModelListEv",
+      "address": "0x451c",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory20LoadGlobalGXTEntriesEv",
+      "address": "0x4814",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory16GetEntityAddressEi",
+      "address": "0x481c",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory18GetEntityBoneCountEi",
+      "address": "0x4838",
+      "bytes": 64,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory26GetEntityBoneMatrixAddressEii",
+      "address": "0x4878",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory17GetVehicleHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEE",
+      "address": "0x4898",
+      "bytes": 208,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory17GetVehicleHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEENS1_IjNS2_IjEEEE",
+      "address": "0x4bb4",
+      "bytes": 420,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory17GetVehicleHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEERK7Vector3f",
+      "address": "0x4d58",
+      "bytes": 376,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory17GetVehicleHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEERK7Vector3fNS1_IjNS2_IjEEEE",
+      "address": "0x4ed0",
+      "bytes": 28,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory16GetEntityHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEE",
+      "address": "0x56fc",
+      "bytes": 44,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory16GetEntityHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEENS1_IjNS2_IjEEEE",
+      "address": "0x5728",
+      "bytes": 380,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory16GetEntityHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEERK7Vector3f",
+      "address": "0x58a4",
+      "bytes": 76,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory16GetEntityHandlesERNSt3__16vectorIiNS0_9allocatorIiEEEERK7Vector3fNS1_IjNS2_IjEEEE",
+      "address": "0x58f0",
+      "bytes": 464,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9GTAmemory19GetNumberOfVehiclesEv",
+      "address": "0x5d0c",
+      "bytes": 92,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN16GeneralGlobalHax27EnableBlockedMpVehiclesInSpEb",
+      "address": "0x61f0",
+      "bytes": 160,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN16GeneralGlobalHax20GetVehicleBoostStateEv",
+      "address": "0x63e4",
+      "bytes": 152,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN16GeneralGlobalHax20SetVehicleBoostStateEi",
+      "address": "0x647c",
+      "bytes": 200,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN16GeneralGlobalHax24GetVehicleBoostChargePtrEv",
+      "address": "0x6544",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z28get_xcoord_at_menu_rightEdgeffb",
+      "address": "0x1715c",
+      "bytes": 84,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z27get_xcoord_at_menu_leftEdgefb",
+      "address": "0x171b0",
+      "bytes": 80,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN14MenuPressTimer6UpdateEv",
+      "address": "0x17200",
+      "bytes": 292,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN14MenuPressTimer12IsButtonHeldERKNS_6ButtonE",
+      "address": "0x17370",
+      "bytes": 64,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN14MenuPressTimer14IsButtonTappedERKNS_6ButtonE",
+      "address": "0x173b0",
+      "bytes": 424,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN14MenuPressTimer20IsButtonHeldOrTappedERKNS_6ButtonE",
+      "address": "0x17558",
+      "bytes": 84,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9MenuInput17IsUsingControllerEv",
+      "address": "0x175ac",
+      "bytes": 60,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9MenuInput23UpdateDeltaCursorNormalEv",
+      "address": "0x175e8",
+      "bytes": 160,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu15SetInputMethodsEv",
+      "address": "0x17740",
+      "bytes": 68,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu15DisableControlsEv",
+      "address": "0x17784",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu4baseEv",
+      "address": "0x183c0",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu10backgroundEv",
+      "address": "0x18868",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu13titlebox_drawEv",
+      "address": "0x18f08",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu8optionhiEv",
+      "address": "0x19478",
+      "bytes": 420,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu7draw_IBEv",
+      "address": "0x1961c",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu10glare_testEv",
+      "address": "0x19c74",
+      "bytes": 412,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu7isBindsEv",
+      "address": "0x19e10",
+      "bytes": 188,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu12while_closedEv",
+      "address": "0x19ecc",
+      "bytes": 296,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu12while_openedEv",
+      "address": "0x19ff4",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu13SetSub_closedEv",
+      "address": "0x1a4e8",
+      "bytes": 184,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu13set_opened_IBEv",
+      "address": "0x1a5a0",
+      "bytes": 204,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu6BottomEb",
+      "address": "0x1a66c",
+      "bytes": 164,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu2UpEb",
+      "address": "0x1a710",
+      "bytes": 172,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu3TopEb",
+      "address": "0x1a7bc",
+      "bytes": 160,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu4DownEb",
+      "address": "0x1a85c",
+      "bytes": 172,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu15SetSub_previousEv",
+      "address": "0x1a908",
+      "bytes": 284,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu10SetSub_newEi",
+      "address": "0x1aa24",
+      "bytes": 124,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu6add_IBE15ControllerInputNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "address": "0x1aaa0",
+      "bytes": 224,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu6add_IBEN10VirtualKey10VirtualKeyENSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "address": "0x1ab80",
+      "bytes": 228,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu6add_IBE15ScaleformButtonNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "address": "0x1ac64",
+      "bytes": 228,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu10get_key_IBERK13Scaleform_IbT",
+      "address": "0x1ad48",
+      "bytes": 344,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu11sub_handlerEv",
+      "address": "0x1aea0",
+      "bytes": 352,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__GLOBAL__sub_I_Menu.cpp",
+      "address": "0x1f544",
+      "bytes": 292,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN10MenuConfig10ConfigInitEv",
+      "address": "0x1f66c",
+      "bytes": 456,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN10MenuConfig10ConfigReadEv",
+      "address": "0x1f834",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN10MenuConfig10ConfigSaveEv",
+      "address": "0x23680",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN10MenuConfig20ConfigResetHaxValuesEv",
+      "address": "0x28efc",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__GLOBAL__sub_I_MenuConfig.cpp",
+      "address": "0x2c498",
+      "bytes": 72,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu10justopenedEv",
+      "address": "0x2c4e0",
+      "bytes": 372,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZNSt3__16vectorI10GTAvehicleNS_9allocatorIS1_EEED1B9nqe220106Ev",
+      "address": "0x2cae8",
+      "bytes": 52,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z27SetPauseMenuTeleToWpCommandv",
+      "address": "0x2d0a4",
+      "bytes": 400,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN6ENTITYL21APPLY_FORCE_TO_ENTITYEiiffffffiiiiii",
+      "address": "0x2dd5c",
+      "bytes": 240,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z23set_explosion_at_coords9GTAentity7Vector3hffbbS_",
+      "address": "0x2e50c",
+      "bytes": 428,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN3sub7Spooner13SpoonerEntityD1Ev",
+      "address": "0x30074",
+      "bytes": 116,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z16set_teleport_gunv",
+      "address": "0x300e8",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN6ENTITYL22FREEZE_ENTITY_POSITIONEii",
+      "address": "0x32098",
+      "bytes": 68,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z31set_vehicle_nos_ptfx_this_frame10GTAvehicle",
+      "address": "0x344d8",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN8GRAPHICSL48START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_ENTITYEPKcifffffffiii",
+      "address": "0x349ac",
+      "bytes": 168,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z31draw_vehicle_ambientlight_neonsRK10GTAvehicleRK4RgbS",
+      "address": "0x35628",
+      "bytes": 340,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z14drive_on_water6GTApedRi",
+      "address": "0x359c4",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z25set_vehicle_invincible_oni",
+      "address": "0x3604c",
+      "bytes": 324,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z26set_vehicle_invincible_offi",
+      "address": "0x36190",
+      "bytes": 324,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z20set_vehicle_fliploop10GTAvehicle",
+      "address": "0x362d4",
+      "bytes": 232,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z29set_vehicle_rainbow_mode_tick10GTAvehicleb",
+      "address": "0x363bc",
+      "bytes": 212,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z27set_vehicle_heavy_mass_tick10GTAvehicle",
+      "address": "0x36490",
+      "bytes": 496,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z24store_vehicle_weapon_posRK9GTAentity",
+      "address": "0x36680",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z23set_vehicle_weapon_firejf",
+      "address": "0x368e8",
+      "bytes": 180,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z28set_vehicle_weapon_explosionRKN9EXPLOSION9EXPLOSIONE",
+      "address": "0x3699c",
+      "bytes": 332,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z24set_vehicle_weapon_linesv",
+      "address": "0x36ae8",
+      "bytes": 124,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z19set_vehicle_weaponsv",
+      "address": "0x36b64",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z22set_self_vehicle_boostv",
+      "address": "0x375fc",
+      "bytes": 260,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z35set_PVops_vehicle_text_world2Screenv",
+      "address": "0x37700",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z24vehicle_torque_mult_tickv",
+      "address": "0x379c0",
+      "bytes": 336,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z26vehicle_maxSpeed_mult_tickv",
+      "address": "0x37b10",
+      "bytes": 336,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z29get_vehicle_engine_sound_nameRK10GTAvehicle",
+      "address": "0x37ca0",
+      "bytes": 156,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z29set_vehicle_engine_sound_name10GTAvehicleRKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+      "address": "0x37d3c",
+      "bytes": 240,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z28are_vehicle_wheels_invisibleRK10GTAvehicle",
+      "address": "0x37e74",
+      "bytes": 208,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z28set_vehicle_wheels_invisible10GTAvehicleb",
+      "address": "0x37f44",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z19get_ped_facial_mood9GTAentity",
+      "address": "0x38778",
+      "bytes": 160,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z19set_ped_facial_mood9GTAentityRKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+      "address": "0x38818",
+      "bytes": 304,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z21clear_ped_facial_mood9GTAentity",
+      "address": "0x38948",
+      "bytes": 268,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z18Set_Walkunderwateri",
+      "address": "0x38a54",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu5loopsEv",
+      "address": "0x38e74",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z18Thread_menu_loops2v",
+      "address": "0x3b134",
+      "bytes": 316,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z17menu_AllPlayerOpsv",
+      "address": "0x3b270",
+      "bytes": 428,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__Z28set_self_vehicle_nativeboostv",
+      "address": "0x3b41c",
+      "bytes": 264,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZZNSt3__16vectorI10GTAvehicleNS_9allocatorIS1_EEE12emplace_backIJS1_EEERS1_DpOT_ENKUlvE0_clEv",
+      "address": "0x3be34",
+      "bytes": 268,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZNSt3__16vectorI10GTAvehicleNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev",
+      "address": "0x3bf40",
+      "bytes": 20,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN4Menu14submenu_switchEv",
+      "address": "0x3c928",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9_Gta2Cam_7Gta2Cam13CreateMainCamE9GTAentity",
+      "address": "0x3da0c",
+      "bytes": 228,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN6ENTITYL21APPLY_FORCE_TO_ENTITYEiiffffffiiiiii",
+      "address": "0x3e610",
+      "bytes": 176,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9_RopeGun_15EntitiesAndRopeC2ERK4RopeRK9GTAentityS6_f",
+      "address": "0x40ff0",
+      "bytes": 88,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9_RopeGun_15EntitiesAndRopeC1ERK4RopeRK9GTAentityS6_f",
+      "address": "0x41048",
+      "bytes": 88,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN9_RopeGun_7RopeGun14CreateRopeFor2ER9GTAentityS2_",
+      "address": "0x41d78",
+      "bytes": 372,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruiseC2Ev",
+      "address": "0x429e8",
+      "bytes": 36,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruiseC1Ev",
+      "address": "0x42a0c",
+      "bytes": 36,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise6TurnOnEv",
+      "address": "0x42a30",
+      "bytes": 112,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise11BeginCruiseEv",
+      "address": "0x42aa0",
+      "bytes": 108,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise7TurnOffEv",
+      "address": "0x42b0c",
+      "bytes": 40,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise9EndCruiseEv",
+      "address": "0x42b34",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise4TickEv",
+      "address": "0x42b40",
+      "bytes": 144,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise12DoCruiseTickEv",
+      "address": "0x42bd0",
+      "bytes": 484,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_13VehicleCruise15PrintCruiseTextEb",
+      "address": "0x42db4",
+      "bytes": 508,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN15_VehicleCruise_11ToggleOnOffEv",
+      "address": "0x42fb0",
+      "bytes": 16,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__GLOBAL__sub_I_VehicleCruise.cpp",
+      "address": "0x42fbc",
+      "bytes": 44,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN12_VehicleFly_10VehicleFly6TurnOnEv",
+      "address": "0x42fe8",
+      "bytes": 20,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN12_VehicleFly_10VehicleFly20PrintFlyInstructionsEv",
+      "address": "0x42ffc",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN12_VehicleFly_10VehicleFly4GoUpERKf",
+      "address": "0x43340",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN12_VehicleFly_10VehicleFly6GoDownERKf",
+      "address": "0x4361c",
+      "bytes": 76,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN12_VehicleFly_10VehicleFly9GoForwardERKf",
+      "address": "0x43668",
+      "bytes": 512,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    },
+    {
+      "name": "__ZN12_VehicleFly_10VehicleFly10GoBackwardERKf",
+      "address": "0x4396c",
+      "bytes": 76,
+      "group": "Menu(Input|PressTimer|)|Teleport|Mission|Water|Spooner|CustomHelp|IsInWater|DrownsInWater|DiesInstantlyInWater|Vehicle|Entity|Cutscene|LoadGlobalGXT"
+    }
+  ]
+}

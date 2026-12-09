@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20)
+project(gtav_recovered_metadata LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(gtav_recovered_metadata STATIC src/recovered_registry.cpp)
+target_include_directories(gtav_recovered_metadata PUBLIC include)
+add_executable(gtav_recovered_dump src/main.cpp)
+target_link_libraries(gtav_recovered_dump PRIVATE gtav_recovered_metadata)

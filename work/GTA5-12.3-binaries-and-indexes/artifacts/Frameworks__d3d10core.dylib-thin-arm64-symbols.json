@@ -1,0 +1,380 @@
+[
+  {
+    "name": "_D3D11CoreCreateDevice",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__Unwind_Resume",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZN4dxmt6Logger3errERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZN4dxmt6LoggerC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZN4dxmt6LoggerD1Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNKSt3__16locale9use_facetERNS0_2idE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNKSt3__18ios_base6getlocEv",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt11logic_errorC2EPKc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt12length_errorD1Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__114basic_iostreamIcNS_11char_traitsIcEEED2Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__15ctypeIcE2idE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__16localeC1Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__16localeD1Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__18ios_base33__set_badbit_and_consider_rethrowEv",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__18ios_base4initEPv",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__18ios_base5clearEj",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZSt9terminatev",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZTISt12length_error",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZTTNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZTVNSt3__115basic_streambufIcNS_11char_traitsIcEEEE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZTVNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEEE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZTVSt12length_error",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__ZdlPv",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__Znwm",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___cxa_allocate_exception",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___cxa_atexit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___cxa_begin_catch",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___cxa_end_catch",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___cxa_free_exception",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___cxa_throw",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___gxx_personality_v0",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_fail",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_guard",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memmove",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memset",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strlen",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_D3D10CoreCreateDevice",
+    "type": 15,
+    "sect": 1,
+    "value": 16384
+  },
+  {
+    "name": "_D3D10CoreRegisterLayers",
+    "type": 15,
+    "sect": 1,
+    "value": 16844
+  },
+  {
+    "name": "__ZN4dxmt3str6formatIJA30_cEEENSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEEDpRKT_",
+    "type": 30,
+    "sect": 1,
+    "value": 16976
+  },
+  {
+    "name": "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev",
+    "type": 30,
+    "sect": 1,
+    "value": 17404
+  },
+  {
+    "name": "__ZNSt3__120__throw_length_errorB9nqe220106EPKc",
+    "type": 30,
+    "sect": 1,
+    "value": 17424
+  },
+  {
+    "name": "__ZNSt12length_errorC1B9nqe220106EPKc",
+    "type": 30,
+    "sect": 1,
+    "value": 17504
+  },
+  {
+    "name": "___clang_call_terminate",
+    "type": 30,
+    "sect": 1,
+    "value": 17540
+  },
+  {
+    "name": "__ZNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B9nqe220106Ev",
+    "type": 30,
+    "sect": 1,
+    "value": 17556
+  },
+  {
+    "name": "__ZNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev",
+    "type": 30,
+    "sect": 1,
+    "value": 17924
+  },
+  {
+    "name": "__ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE15__init_buf_ptrsB9nqe220106Ev",
+    "type": 30,
+    "sect": 1,
+    "value": 18060
+  },
+  {
+    "name": "__ZNSt3__124__put_character_sequenceB9nqe220106IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m",
+    "type": 30,
+    "sect": 1,
+    "value": 18384
+  },
+  {
+    "name": "__ZNSt3__116__pad_and_outputB9nqe220106IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_",
+    "type": 30,
+    "sect": 1,
+    "value": 18748
+  },
+  {
+    "name": "__GLOBAL__sub_I_d3d10core.cpp",
+    "type": 14,
+    "sect": 1,
+    "value": 19172
+  },
+  {
+    "name": "GCC_except_table0",
+    "type": 14,
+    "sect": 5,
+    "value": 19728
+  },
+  {
+    "name": "GCC_except_table1",
+    "type": 14,
+    "sect": 5,
+    "value": 19808
+  },
+  {
+    "name": "GCC_except_table2",
+    "type": 14,
+    "sect": 5,
+    "value": 19824
+  },
+  {
+    "name": "GCC_except_table4",
+    "type": 14,
+    "sect": 5,
+    "value": 19856
+  },
+  {
+    "name": "GCC_except_table7",
+    "type": 14,
+    "sect": 5,
+    "value": 19872
+  },
+  {
+    "name": "GCC_except_table10",
+    "type": 14,
+    "sect": 5,
+    "value": 19892
+  },
+  {
+    "name": "GCC_except_table11",
+    "type": 14,
+    "sect": 5,
+    "value": 19960
+  },
+  {
+    "name": "GCC_except_table12",
+    "type": 14,
+    "sect": 5,
+    "value": 19984
+  },
+  {
+    "name": "__ZN4dxmt6Logger10s_instanceE",
+    "type": 15,
+    "sect": 9,
+    "value": 49152
+  }
+]

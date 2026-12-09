@@ -1,0 +1,1532 @@
+[
+  {
+    "stringVA": "0x83556",
+    "text": "[addon] ScriptHook add-on (posthook 3.4 by hihellohejo, port build %s): pack %s",
+    "refVA": "0x43e8",
+    "function": {
+      "name": "_macport_addon_ui",
+      "va": "0x4308"
+    }
+  },
+  {
+    "stringVA": "0x835b2",
+    "text": "[addon] Grand Theft Auto VI: its own ScriptHook pack, %s",
+    "refVA": "0x4484",
+    "function": {
+      "name": "_macport_addon_repack",
+      "va": "0x4424"
+    }
+  },
+  {
+    "stringVA": "0x83610",
+    "text": "posthook/scripthook-off",
+    "refVA": "0x4b30",
+    "function": {
+      "name": "_sh_set_enabled",
+      "va": "0x4b20"
+    }
+  },
+  {
+    "stringVA": "0x83610",
+    "text": "posthook/scripthook-off",
+    "refVA": "0x4b60",
+    "function": {
+      "name": "_sh_set_enabled",
+      "va": "0x4b20"
+    }
+  },
+  {
+    "stringVA": "0x83610",
+    "text": "posthook/scripthook-off",
+    "refVA": "0x4bb0",
+    "function": {
+      "name": "_sh_enabled_setting",
+      "va": "0x4ba4"
+    }
+  },
+  {
+    "stringVA": "0x83610",
+    "text": "posthook/scripthook-off",
+    "refVA": "0x4c1c",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0x837c6",
+    "text": "[shv] global %d isn't loaded (its script isn't running): a scratch slot instead",
+    "refVA": "0x5c1c",
+    "function": {
+      "name": "_getGlobalPtr",
+      "va": "0x5bcc"
+    }
+  },
+  {
+    "stringVA": "0x8bc06",
+    "text": "GET_FRAME_TIME",
+    "refVA": "0x7a2c",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0x9092a",
+    "text": "HAS_MODEL_LOADED",
+    "refVA": "0x6e04",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0x9092a",
+    "text": "HAS_MODEL_LOADED",
+    "refVA": "0x6e40",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0x9092a",
+    "text": "HAS_MODEL_LOADED",
+    "refVA": "0x6ed0",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xaa68b",
+    "text": "SET_SUPER_JUMP_THIS_FRAME",
+    "refVA": "0x7508",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xb199d",
+    "text": "Menyoo.shv.dylib",
+    "refVA": "0x4ce4",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0xb19ae",
+    "text": "[shv] Grand Theft Auto VI: no Menyoo",
+    "refVA": "0x4cf0",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0xb19d3",
+    "text": "[shv] couldn't load plugin %s: %s",
+    "refVA": "0x4e44",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0xb19fd",
+    "text": "[shv] loaded plugin %s (%d scripts)",
+    "refVA": "0x4dbc",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0xb1a21",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x4cd8",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0xb1a2e",
+    "text": "/GTA VI/Installed/scripthook",
+    "refVA": "0x4e28",
+    "function": {
+      "name": "_sh_game_start",
+      "va": "0x4bec"
+    }
+  },
+  {
+    "stringVA": "0xb1a98",
+    "text": "~g~Script Hook~s~ ready: open the trainer for the menu",
+    "refVA": "0x6500",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xb1fea",
+    "text": "~r~That vehicle isn't in this game version",
+    "refVA": "0x6d94",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xb2015",
+    "text": "%s isn't a vehicle in this version",
+    "refVA": "0x6d9c",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xb2038",
+    "text": "~r~Vehicle didn't load",
+    "refVA": "0x6ef0",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xb204f",
+    "text": "%s didn't load in 8 s",
+    "refVA": "0x6ef8",
+    "function": {
+      "name": "_menu_script",
+      "va": "0x64b0"
+    }
+  },
+  {
+    "stringVA": "0xb21fe",
+    "text": "[shv] minimap drawn in the game's frame (%dx%d of %.0fx%.0f)",
+    "refVA": "0x982c",
+    "function": {
+      "name": "_sprites_draw",
+      "va": "0x8440"
+    }
+  },
+  {
+    "stringVA": "0xb2271",
+    "text": "[shv] minimap: a %dx%d frame for a %.3f screen: left edge %.3f of the width, %.3f wide",
+    "refVA": "0x9664",
+    "function": {
+      "name": "_sprites_draw",
+      "va": "0x8440"
+    }
+  },
+  {
+    "stringVA": "0xb2334",
+    "text": "[shv] texture %d: GPU upload failed",
+    "refVA": "0x918c",
+    "function": {
+      "name": "_sprites_draw",
+      "va": "0x8440"
+    }
+  },
+  {
+    "stringVA": "0xb23ab",
+    "text": "%s/metalshade-off",
+    "refVA": "0x9c8c",
+    "function": {
+      "name": "_fx_set",
+      "va": "0x9b70"
+    }
+  },
+  {
+    "stringVA": "0xb23ab",
+    "text": "%s/metalshade-off",
+    "refVA": "0xa22c",
+    "function": {
+      "name": "_fx_toggle_all",
+      "va": "0xa1c8"
+    }
+  },
+  {
+    "stringVA": "0xb23ab",
+    "text": "%s/metalshade-off",
+    "refVA": "0xc0b0",
+    "function": {
+      "name": "_read_settings",
+      "va": "0xc068"
+    }
+  },
+  {
+    "stringVA": "0xb24f3",
+    "text": "[fx] last 30s: %lu frames processed (%.1f fps)%s%s",
+    "refVA": "0xa4d4",
+    "function": {
+      "name": "_fx_on_present",
+      "va": "0xa35c"
+    }
+  },
+  {
+    "stringVA": "0xb264f",
+    "text": "%s/metalshade.ini",
+    "refVA": "0x9d4c",
+    "function": {
+      "name": "_ini_set",
+      "va": "0x9cf8"
+    }
+  },
+  {
+    "stringVA": "0xb264f",
+    "text": "%s/metalshade.ini",
+    "refVA": "0xc0dc",
+    "function": {
+      "name": "_read_settings",
+      "va": "0xc068"
+    }
+  },
+  {
+    "stringVA": "0xb26f5",
+    "text": "[fx] bloom shaders failed - bloom off",
+    "refVA": "0xa9bc",
+    "function": {
+      "name": "_fx_on_present",
+      "va": "0xa35c"
+    }
+  },
+  {
+    "stringVA": "0xb2763",
+    "text": "[fx] shader pack %s rejected - using built-in",
+    "refVA": "0xcd28",
+    "function": {
+      "name": "_make_ps",
+      "va": "0xcbb8"
+    }
+  },
+  {
+    "stringVA": "0xb2791",
+    "text": "%s/posthook/shaders/%s.dxbc",
+    "refVA": "0xcbfc",
+    "function": {
+      "name": "_make_ps",
+      "va": "0xcbb8"
+    }
+  },
+  {
+    "stringVA": "0xb27b5",
+    "text": "[fx] using shader pack file %s.dxbc (%ld bytes)",
+    "refVA": "0xccb8",
+    "function": {
+      "name": "_make_ps",
+      "va": "0xcbb8"
+    }
+  },
+  {
+    "stringVA": "0xb27e5",
+    "text": "[fx] %s.dxbc is not a valid compiled shader - using built-in",
+    "refVA": "0xcce0",
+    "function": {
+      "name": "_make_ps",
+      "va": "0xcbb8"
+    }
+  },
+  {
+    "stringVA": "0xb2831",
+    "text": "[fx] moved reshade.ini to metalshade.ini",
+    "refVA": "0xc184",
+    "function": {
+      "name": "_read_settings",
+      "va": "0xc068"
+    }
+  },
+  {
+    "stringVA": "0xb285a",
+    "text": "[fx] wrote default metalshade.ini",
+    "refVA": "0xc160",
+    "function": {
+      "name": "_read_settings",
+      "va": "0xc068"
+    }
+  },
+  {
+    "stringVA": "0xb28b1",
+    "text": "OFF (metalshade-off folder)",
+    "refVA": "0xcb48",
+    "function": {
+      "name": "_read_settings",
+      "va": "0xc068"
+    }
+  },
+  {
+    "stringVA": "0xb28cd",
+    "text": "# MetalShade settings. Saved changes apply within 2 seconds.\n# 1 = on, 0 = off. Create a folder named metalshade-off to switch everything off.\n# (the port's ScriptHook pack: off until you switch it on, trainer > Add-ons > MetalShade)\nenabled=0\nsharpen=1\nstrength=0.65\nclamp=0.035\ncolor=1\nvibrance=0.15\n# simple&colorful: Technicolor2 + Curves\ntc_red=0.2\ntc_green=0.2\ntc_blue=0.3\ntc_brightness=0.6\ntc_amount=1.0\ntc_saturation=0.77\ncurves=-0.37\nvignette=0.35\n# heat haze also bends the HUD/minimap, so ",
+    "refVA": "0xc148",
+    "function": {
+      "name": "_read_settings",
+      "va": "0xc068"
+    }
+  },
+  {
+    "stringVA": "0xb2cf0",
+    "text": "[fx] scene depth can't be read (%ux MSAA, %u slices, bind 0x%x) - AO off",
+    "refVA": "0xadd4",
+    "function": {
+      "name": "_fx_on_present",
+      "va": "0xa35c"
+    }
+  },
+  {
+    "stringVA": "0xb2e1d",
+    "text": "[fx] AO texture %s: CreateRenderTargetView 0x%08x",
+    "refVA": "0xd264",
+    "function": {
+      "name": "_ensure_ao",
+      "va": "0xcf48"
+    }
+  },
+  {
+    "stringVA": "0xb2e4f",
+    "text": "[fx] AO texture %s: CreateShaderResourceView 0x%08x",
+    "refVA": "0xd320",
+    "function": {
+      "name": "_ensure_ao",
+      "va": "0xcf48"
+    }
+  },
+  {
+    "stringVA": "0xb2f58",
+    "text": "posthook-lighttune.crashed",
+    "refVA": "0xd948",
+    "function": {
+      "name": "_tune_on_frame",
+      "va": "0xd7a0"
+    }
+  },
+  {
+    "stringVA": "0xb2f58",
+    "text": "posthook-lighttune.crashed",
+    "refVA": "0xda58",
+    "function": {
+      "name": "_tune_on_frame",
+      "va": "0xd7a0"
+    }
+  },
+  {
+    "stringVA": "0xb2f58",
+    "text": "posthook-lighttune.crashed",
+    "refVA": "0xda98",
+    "function": {
+      "name": "_tune_on_frame",
+      "va": "0xd7a0"
+    }
+  },
+  {
+    "stringVA": "0xb3021",
+    "text": "Light tuning turned itself off after a crash. Delete posthook-lighttune.crashed in the app's files to retry.",
+    "refVA": "0xdb0c",
+    "function": {
+      "name": "_tune_on_frame",
+      "va": "0xd7a0"
+    }
+  },
+  {
+    "stringVA": "0xb308e",
+    "text": "[tune] OFF: the game crashed during an earlier light update (posthook-lighttune.crashed is present)",
+    "refVA": "0xdb3c",
+    "function": {
+      "name": "_tune_on_frame",
+      "va": "0xd7a0"
+    }
+  },
+  {
+    "stringVA": "0xb30f2",
+    "text": "Light tuning: visual settings not loaded yet",
+    "refVA": "0xdcd4",
+    "function": {
+      "name": "_tune_on_frame",
+      "va": "0xd7a0"
+    }
+  },
+  {
+    "stringVA": "0xb3568",
+    "text": "[net] game script never started; ScriptHookV .NET not loaded",
+    "refVA": "0xf728",
+    "function": {
+      "name": "_net_shvdn_run",
+      "va": "0xef48"
+    }
+  },
+  {
+    "stringVA": "0xb35a5",
+    "text": "ScriptHookV .NET start",
+    "refVA": "0xf0c8",
+    "function": {
+      "name": "_net_shvdn_run",
+      "va": "0xef48"
+    }
+  },
+  {
+    "stringVA": "0xb35bc",
+    "text": "[net] ScriptHookV .NET start threw (uncaught)",
+    "refVA": "0xf0f8",
+    "function": {
+      "name": "_net_shvdn_run",
+      "va": "0xef48"
+    }
+  },
+  {
+    "stringVA": "0xb35ea",
+    "text": "[net] ScriptHookV .NET started in %.0f ms (its log: ScriptHookVDotNet.log in the pack's folder)",
+    "refVA": "0xf160",
+    "function": {
+      "name": "_net_shvdn_run",
+      "va": "0xef48"
+    }
+  },
+  {
+    "stringVA": "0xb364a",
+    "text": "(ScriptHookV .NET tick starting)",
+    "refVA": "0xf1b0",
+    "function": {
+      "name": "_net_shvdn_run",
+      "va": "0xef48"
+    }
+  },
+  {
+    "stringVA": "0xb367a",
+    "text": "[net] last 30s (qos %d): %u ticks, %.2f ms per tick (%.2f in the game's natives), %d frames where scripts ran past the frame budget; %llu game calls, %.0f%% answered by the read cache",
+    "refVA": "0xf23c",
+    "function": {
+      "name": "_net_shvdn_run",
+      "va": "0xef48"
+    }
+  },
+  {
+    "stringVA": "0xb37de",
+    "text": "[net] the precompiled .NET libraries crashed the last start: back to the interpreter (delete posthook/no-full-aot to try again)",
+    "refVA": "0xfab8",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb385e",
+    "text": "[net] skipped: the last .NET start crashed the game (delete posthook/dotnet-failed-5 in Files to retry)",
+    "refVA": "0xff88",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb399a",
+    "text": "loading the runtime library",
+    "refVA": "0xfc08",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb39c5",
+    "text": "%s/libmonosgen-2.0.dylib",
+    "refVA": "0xfc3c",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb39de",
+    "text": "[net] .NET runtime not loaded: %s",
+    "refVA": "0xffb4",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a00",
+    "text": "monovm_initialize",
+    "refVA": "0xfc64",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a2e",
+    "text": "mono_jit_set_aot_mode",
+    "refVA": "0xfc80",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a44",
+    "text": "mono_jit_init_version",
+    "refVA": "0xfca0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a5a",
+    "text": "mono_set_signal_chaining",
+    "refVA": "0xfcc0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a73",
+    "text": "mono_set_crash_chaining",
+    "refVA": "0xfce0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a8b",
+    "text": "mono_get_corlib",
+    "refVA": "0xfd00",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3a9b",
+    "text": "mono_class_from_name",
+    "refVA": "0xfd20",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3ab0",
+    "text": "mono_class_get_method_from_name",
+    "refVA": "0xfd40",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3ad0",
+    "text": "mono_runtime_invoke",
+    "refVA": "0xfd60",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3ae4",
+    "text": "mono_string_to_utf8",
+    "refVA": "0xfd80",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3af8",
+    "text": "mono_string_new",
+    "refVA": "0xfda0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3b08",
+    "text": "mono_object_to_string",
+    "refVA": "0xfdc0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3b1e",
+    "text": "mono_free",
+    "refVA": "0xfde0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3b28",
+    "text": "mono_aot_register_module",
+    "refVA": "0xfe00",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3b41",
+    "text": "mono_trace_set_log_handler",
+    "refVA": "0xfe20",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3b5c",
+    "text": "mono_threads_enter_gc_unsafe_region",
+    "refVA": "0xfe40",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3b80",
+    "text": "mono_threads_exit_gc_unsafe_region",
+    "refVA": "0xfe60",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3ba3",
+    "text": "mono_domain_assembly_open",
+    "refVA": "0xfe80",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3bbd",
+    "text": "mono_assembly_get_image",
+    "refVA": "0xfea0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3bd5",
+    "text": "mono_install_unhandled_exception_hook",
+    "refVA": "0xfec0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3bfb",
+    "text": "mono_threads_enter_gc_safe_region",
+    "refVA": "0xfee0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3c1d",
+    "text": "loading the precompiled CoreLib",
+    "refVA": "0xff30",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3c3d",
+    "text": "%s/libcorlib-full.dylib",
+    "refVA": "0xff54",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3c55",
+    "text": "%s/libcorlib-aot.dylib",
+    "refVA": "0x10020",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3c6c",
+    "text": "mono_aot_module_System_Private_CoreLib_info",
+    "refVA": "0x1004c",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3c98",
+    "text": "[net] precompiled CoreLib not loaded: %s",
+    "refVA": "0x100a4",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3d0d",
+    "text": "mono_aot_module_System_Collections_info",
+    "refVA": "0x100c0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3d35",
+    "text": "mono_aot_module_System_Collections_Concurrent_info",
+    "refVA": "0x100e8",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3d68",
+    "text": "mono_aot_module_System_Linq_info",
+    "refVA": "0x10110",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3d89",
+    "text": "mono_aot_module_System_Drawing_Primitives_info",
+    "refVA": "0x10138",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3db8",
+    "text": "mono_aot_module_System_Memory_info",
+    "refVA": "0x10160",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3ddb",
+    "text": "mono_aot_module_System_Threading_info",
+    "refVA": "0x10188",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb3e01",
+    "text": "mono_aot_module_System_Runtime_InteropServices_info",
+    "refVA": "0x101b0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb4021",
+    "text": "mono_threads_set_default_stacksize",
+    "refVA": "0x10434",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb4067",
+    "text": "MONO_GC_PARAMS",
+    "refVA": "0x10460",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb40bb",
+    "text": "starting the runtime (mono_jit_init)",
+    "refVA": "0x104a0",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb4164",
+    "text": "get_FrameworkDescription",
+    "refVA": "0x10574",
+    "function": {
+      "name": "_boot",
+      "va": "0xf8e4"
+    }
+  },
+  {
+    "stringVA": "0xb4331",
+    "text": "[net] mono %s%s: %s",
+    "refVA": "0x1082c",
+    "function": {
+      "name": "_mono_log",
+      "va": "0x107f0"
+    }
+  },
+  {
+    "stringVA": "0xb434e",
+    "text": "%s/posthook/errors.txt",
+    "refVA": "0x10868",
+    "function": {
+      "name": "_on_unhandled",
+      "va": "0x10844"
+    }
+  },
+  {
+    "stringVA": "0xb4365",
+    "text": "[native] a .NET thread hit an error nobody caught; stopping that thread\n",
+    "refVA": "0x10894",
+    "function": {
+      "name": "_on_unhandled",
+      "va": "0x10844"
+    }
+  },
+  {
+    "stringVA": "0xb43ae",
+    "text": "[net] a mod's thread hit an error nobody caught; that thread is stopped, the game keeps running:\n%.800s",
+    "refVA": "0x10904",
+    "function": {
+      "name": "_on_unhandled",
+      "va": "0x10844"
+    }
+  },
+  {
+    "stringVA": "0xb43ae",
+    "text": "[net] a mod's thread hit an error nobody caught; that thread is stopped, the game keeps running:\n%.800s",
+    "refVA": "0x10938",
+    "function": {
+      "name": "_on_unhandled",
+      "va": "0x10844"
+    }
+  },
+  {
+    "stringVA": "0xb44ad",
+    "text": "PH_D3D11",
+    "refVA": "0x10c18",
+    "function": {
+      "name": "_start_shvdn",
+      "va": "0x10b48"
+    }
+  },
+  {
+    "stringVA": "0xb44f2",
+    "text": "[net] ScriptHookV .NET bridge not found (%s)",
+    "refVA": "0x10da8",
+    "function": {
+      "name": "_start_shvdn",
+      "va": "0x10b48"
+    }
+  },
+  {
+    "stringVA": "0xb4589",
+    "text": "[net] loading ScriptHookV .NET (script mods: the pack's scripts folder, mods/scripthook/scripts)",
+    "refVA": "0x10db8",
+    "function": {
+      "name": "_start_shvdn",
+      "va": "0x10b48"
+    }
+  },
+  {
+    "stringVA": "0xb4667",
+    "text": "library not loaded",
+    "refVA": "0x10e5c",
+    "function": {
+      "name": "_pathfix_install",
+      "va": "0x10e04"
+    }
+  },
+  {
+    "stringVA": "0xb4667",
+    "text": "library not loaded",
+    "refVA": "0x11170",
+    "function": {
+      "name": "_pathfix_install",
+      "va": "0x10e04"
+    }
+  },
+  {
+    "stringVA": "0xb47ca",
+    "text": "[stall] scripts that were turned off after earlier crashes are back on",
+    "refVA": "0x12e4c",
+    "function": {
+      "name": "_stall_start",
+      "va": "0x12d44"
+    }
+  },
+  {
+    "stringVA": "0xb483d",
+    "text": "[stall] the last launch ended without a crash report. Its last moments:\n%s",
+    "refVA": "0x12ecc",
+    "function": {
+      "name": "_stall_start",
+      "va": "0x12d44"
+    }
+  },
+  {
+    "stringVA": "0xb48d2",
+    "text": "[stall] it ended %.1f s after the .NET mods started, while running the mod script %s. That script is now turned off (the others still load). List: posthook/disabled-scripts.txt in the pack's folder (mods/scripthook)",
+    "refVA": "0x130d4",
+    "function": {
+      "name": "_stall_start",
+      "va": "0x12d44"
+    }
+  },
+  {
+    "stringVA": "0xb4a8d",
+    "text": "the game hasn't drawn a frame for 6 s",
+    "refVA": "0x1382c",
+    "function": {
+      "name": "_watch",
+      "va": "0x131b0"
+    }
+  },
+  {
+    "stringVA": "0xb4cef",
+    "text": "MetalShade freeze report: %s\n",
+    "refVA": "0x14568",
+    "function": {
+      "name": "_report",
+      "va": "0x14214"
+    }
+  },
+  {
+    "stringVA": "0xb4d0d",
+    "text": "game frames drawn: %u; game-side script beats: %llu; .NET ticks done: %llu; game calls served: %llu\n",
+    "refVA": "0x145a4",
+    "function": {
+      "name": "_report",
+      "va": "0x14214"
+    }
+  },
+  {
+    "stringVA": "0xb4ea9",
+    "text": "Menyoo",
+    "refVA": "0x148b0",
+    "function": {
+      "name": "_report",
+      "va": "0x14214"
+    }
+  },
+  {
+    "stringVA": "0xb4ea9",
+    "text": "Menyoo",
+    "refVA": "0x33614",
+    "function": {
+      "name": "_menyooFirstOpen",
+      "va": "0x33600"
+    }
+  },
+  {
+    "stringVA": "0xb4eb0",
+    "text": "corlib",
+    "refVA": "0x148c4",
+    "function": {
+      "name": "_report",
+      "va": "0x14214"
+    }
+  },
+  {
+    "stringVA": "0xb4ec4",
+    "text": "%s/crash-%04d%02d%02d-%02d%02d%02d-stack-overflow.txt",
+    "refVA": "0x13ca8",
+    "function": {
+      "name": "_on_fault",
+      "va": "0x13b44"
+    }
+  },
+  {
+    "stringVA": "0xb4f6b",
+    "text": "  ... (%d frames in total; the last ones:)\n",
+    "refVA": "0x13e40",
+    "function": {
+      "name": "_on_fault",
+      "va": "0x13b44"
+    }
+  },
+  {
+    "stringVA": "0xb4f6b",
+    "text": "  ... (%d frames in total; the last ones:)\n",
+    "refVA": "0x14c78",
+    "function": {
+      "name": "_write_note",
+      "va": "0x14a80"
+    }
+  },
+  {
+    "stringVA": "0xb5008",
+    "text": "bus error",
+    "refVA": "0x13bdc",
+    "function": {
+      "name": "_on_fault",
+      "va": "0x13b44"
+    }
+  },
+  {
+    "stringVA": "0xb5023",
+    "text": "%s/crash-%04d%02d%02d-%02d%02d%02d-%s.txt",
+    "refVA": "0x14b00",
+    "function": {
+      "name": "_write_note",
+      "va": "0x14a80"
+    }
+  },
+  {
+    "stringVA": "0xb5195",
+    "text": "A math error (like dividing by zero) and the app closed.",
+    "refVA": "0x13f8c",
+    "function": {
+      "name": "_on_other",
+      "va": "0x13f40"
+    }
+  },
+  {
+    "stringVA": "0xb53e1",
+    "text": "Read/write error (is there enough free space?)",
+    "refVA": "0x154c8",
+    "function": {
+      "name": "_shrink_file",
+      "va": "0x14df8"
+    }
+  },
+  {
+    "stringVA": "0xb5517",
+    "text": " Switched off %lld file%s that crash this game version: %.300s%s",
+    "refVA": "0x15628",
+    "function": {
+      "name": "_shrink_file",
+      "va": "0x14df8"
+    }
+  },
+  {
+    "stringVA": "0xb56b8",
+    "text": "OpenIV's PC patcher (not needed on iPhone)",
+    "refVA": "0x1b054",
+    "function": {
+      "name": "_skip_reason",
+      "va": "0x1aef4"
+    }
+  },
+  {
+    "stringVA": "0xb56ff",
+    "text": "ScriptHookVDotNet",
+    "refVA": "0x1afa8",
+    "function": {
+      "name": "_skip_reason",
+      "va": "0x1aef4"
+    }
+  },
+  {
+    "stringVA": "0xb56ff",
+    "text": "ScriptHookVDotNet",
+    "refVA": "0x2190c",
+    "function": {
+      "name": "_asi_start",
+      "va": "0x21878"
+    }
+  },
+  {
+    "stringVA": "0xb5711",
+    "text": "ScriptHookV.dll",
+    "refVA": "0x1afc0",
+    "function": {
+      "name": "_skip_reason",
+      "va": "0x1aef4"
+    }
+  },
+  {
+    "stringVA": "0xb5721",
+    "text": "ScriptHookV / ScriptHookV .NET itself (the iPhone version is built in)",
+    "refVA": "0x1b060",
+    "function": {
+      "name": "_skip_reason",
+      "va": "0x1aef4"
+    }
+  },
+  {
+    "stringVA": "0xb5787",
+    "text": "a Windows loader (not needed on iPhone)",
+    "refVA": "0x1b06c",
+    "function": {
+      "name": "_skip_reason",
+      "va": "0x1aef4"
+    }
+  },
+  {
+    "stringVA": "0xb5942",
+    "text": "[asi] %s: not needed here (a Windows loader or the VI HUD's minimap); not loaded",
+    "refVA": "0x219dc",
+    "function": {
+      "name": "_asi_start",
+      "va": "0x21878"
+    }
+  },
+  {
+    "stringVA": "0xb59f4",
+    "text": "[asi] %d of %d Windows script mods loaded (interpreted)",
+    "refVA": "0x21bfc",
+    "function": {
+      "name": "_asi_start",
+      "va": "0x21878"
+    }
+  },
+  {
+    "stringVA": "0xb5a2c",
+    "text": "[asi] %.2f ms and %llu instructions a frame on average",
+    "refVA": "0x21ea8",
+    "function": {
+      "name": "_asi_frame",
+      "va": "0x21de0"
+    }
+  },
+  {
+    "stringVA": "0xb5a63",
+    "text": "MACPORT_ASI_ALL",
+    "refVA": "0x21904",
+    "function": {
+      "name": "_asi_start",
+      "va": "0x21878"
+    }
+  },
+  {
+    "stringVA": "0xb7645",
+    "text": "[fx] mods: saved %s%s",
+    "refVA": "0x28568",
+    "function": {
+      "name": "-[PHTextEditor save]",
+      "va": "0x28498"
+    }
+  },
+  {
+    "stringVA": "0xb7da4",
+    "text": "[fx] trainer: opening Menyoo",
+    "refVA": "0x2abe8",
+    "function": {
+      "name": "-[PHAddonsController tableView:didSelectRowAtIndexPath:]",
+      "va": "0x2aba0"
+    }
+  },
+  {
+    "stringVA": "0xb7dcc",
+    "text": "[fx] trainer: Add-ons in the trainer's sidebar (touch and controller)",
+    "refVA": "0x2add4",
+    "function": {
+      "name": "___ph_ui_start_block_invoke",
+      "va": "0x2ad48"
+    }
+  },
+  {
+    "stringVA": "0xb7eeb",
+    "text": "[fx] trainer: pressing key 0x%02x in the game",
+    "refVA": "0x27578",
+    "function": {
+      "name": "-[SHMenuController tableView:didSelectRowAtIndexPath:]",
+      "va": "0x273e4"
+    }
+  },
+  {
+    "stringVA": "0xb7eeb",
+    "text": "[fx] trainer: pressing key 0x%02x in the game",
+    "refVA": "0x2a048",
+    "function": {
+      "name": "-[PHModsController tableView:didSelectRowAtIndexPath:]",
+      "va": "0x29e54"
+    }
+  },
+  {
+    "stringVA": "0xb7eeb",
+    "text": "[fx] trainer: pressing key 0x%02x in the game",
+    "refVA": "0x2a6bc",
+    "function": {
+      "name": "___54-[PHModsController tableView:didSelectRowAtIndexPath:]_block_invoke",
+      "va": "0x2a668"
+    }
+  },
+  {
+    "stringVA": "0xb7eeb",
+    "text": "[fx] trainer: pressing key 0x%02x in the game",
+    "refVA": "0x2ac08",
+    "function": {
+      "name": "-[PHAddonsController tableView:didSelectRowAtIndexPath:]",
+      "va": "0x2aba0"
+    }
+  },
+  {
+    "stringVA": "0xb8520",
+    "text": "[launcher] IMPORT SCRIPT: %d file(s) installed from %lu pick(s)",
+    "refVA": "0x2ea84",
+    "function": {
+      "name": "-[PHScriptImportFlow documentPicker:didPickDocumentsAtURLs:]",
+      "va": "0x2e830"
+    }
+  },
+  {
+    "stringVA": "0xb8602",
+    "text": "[launcher] %sIMPORT SCRIPT and AUTO HEAT on the Mods page",
+    "refVA": "0x2ece0",
+    "function": {
+      "name": "_ph_launcher_start",
+      "va": "0x2ec34"
+    }
+  },
+  {
+    "stringVA": "0xb867f",
+    "text": "[launcher] auto heat mode %s",
+    "refVA": "0x2ef34",
+    "function": {
+      "name": "_heat_tapped",
+      "va": "0x2ee68"
+    }
+  },
+  {
+    "stringVA": "0xb8811",
+    "text": "ASI %s: %s; not loaded.",
+    "refVA": "0x3207c",
+    "function": {
+      "name": "_pg_asi_load",
+      "va": "0x31fdc"
+    }
+  },
+  {
+    "stringVA": "0xb88d7",
+    "text": "ASI %s: loaded at 0x%llx (%u KB).",
+    "refVA": "0x32b5c",
+    "function": {
+      "name": "_pg_asi_load",
+      "va": "0x31fdc"
+    }
+  },
+  {
+    "stringVA": "0xb88f9",
+    "text": "ASI %s: its start-up (DllMain) reported failure; not loaded.",
+    "refVA": "0x32ba4",
+    "function": {
+      "name": "_pg_asi_load",
+      "va": "0x31fdc"
+    }
+  },
+  {
+    "stringVA": "0xb8946",
+    "text": "ASI: frame %u: a mod menu is %s (%u draws).",
+    "refVA": "0x33968",
+    "function": {
+      "name": "_pg_asi_tick",
+      "va": "0x33808"
+    }
+  },
+  {
+    "stringVA": "0xb8ddf",
+    "text": "unknown error",
+    "refVA": "0x30ee0",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xb9359",
+    "text": "<error_category::~error_category>",
+    "refVA": "0x3070c",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xb937b",
+    "text": "<error_category::name>",
+    "refVA": "0x3076c",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xb9392",
+    "text": "<error_category::message>",
+    "refVA": "0x307c4",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xb93ac",
+    "text": "<error_category::default_error_condition>",
+    "refVA": "0x30824",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xb93d6",
+    "text": "<error_category::equivalent>",
+    "refVA": "0x3087c",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xb93f3",
+    "text": "<error_category::equivalent 2>",
+    "refVA": "0x308dc",
+    "function": {
+      "name": "_pg_asi_init",
+      "va": "0x2f27c"
+    }
+  },
+  {
+    "stringVA": "0xbb480",
+    "text": "__CxxFrameHandler4",
+    "refVA": "0x40124",
+    "function": {
+      "name": "_runThrow",
+      "va": "0x3f1e4"
+    }
+  },
+  {
+    "stringVA": "0xbb480",
+    "text": "__CxxFrameHandler4",
+    "refVA": "0x401ec",
+    "function": {
+      "name": "_runThrow",
+      "va": "0x3f1e4"
+    }
+  },
+  {
+    "stringVA": "0xbb493",
+    "text": "__CxxFrameHandler3",
+    "refVA": "0x40138",
+    "function": {
+      "name": "_runThrow",
+      "va": "0x3f1e4"
+    }
+  },
+  {
+    "stringVA": "0xbb493",
+    "text": "__CxxFrameHandler3",
+    "refVA": "0x40200",
+    "function": {
+      "name": "_runThrow",
+      "va": "0x3f1e4"
+    }
+  },
+  {
+    "stringVA": "0xbb63d",
+    "text": "length error",
+    "refVA": "0x3df14",
+    "function": {
+      "name": "_p_Xlength_error",
+      "va": "0x3defc"
+    }
+  },
+  {
+    "stringVA": "0xbb657",
+    "text": "runtime error",
+    "refVA": "0x3df8c",
+    "function": {
+      "name": "_p_Xruntime_error",
+      "va": "0x3df74"
+    }
+  },
+  {
+    "stringVA": "0xbc229",
+    "text": "scripthookv",
+    "refVA": "0x4c120",
+    "function": {
+      "name": "_moduleByName",
+      "va": "0x4c024"
+    }
+  },
+  {
+    "stringVA": "0xbc2ca",
+    "text": "ASI: a mod started a background thread; it runs between game frames.",
+    "refVA": "0x46a1c",
+    "function": {
+      "name": "_k_CreateThread",
+      "va": "0x4691c"
+    }
+  },
+  {
+    "stringVA": "0xbc510",
+    "text": "ASI: game command 0x%016llx isn't in this game version; it does nothing.",
+    "refVA": "0x4bb30",
+    "function": {
+      "name": "_v_nativeCall",
+      "va": "0x4b654"
+    }
+  },
+  {
+    "stringVA": "0xbd816",
+    "text": "the mod called terminate() (a C++ error it could not handle)",
+    "refVA": "0x4ef60",
+    "function": {
+      "name": "_c_terminate",
+      "va": "0x4eeb8"
+    }
+  },
+  {
+    "stringVA": "0xbdc3e",
+    "text": "ASI %s: a script is busy for longer than a frame; it goes on over the next frames.",
+    "refVA": "0x34598",
+    "function": {
+      "name": "_run",
+      "va": "0x34110"
+    }
+  },
+  {
+    "stringVA": "0xbdce9",
+    "text": "ASI_TRACE_FRAME",
+    "refVA": "0x31d4c",
+    "function": {
+      "name": "_onSyscall",
+      "va": "0x31c1c"
+    }
+  },
+  {
+    "stringVA": "0xbdce9",
+    "text": "ASI_TRACE_FRAME",
+    "refVA": "0x34b98",
+    "function": {
+      "name": "_pg_asi_key",
+      "va": "0x347dc"
+    }
+  },
+  {
+    "stringVA": "0xbdce9",
+    "text": "ASI_TRACE_FRAME",
+    "refVA": "0x4bb54",
+    "function": {
+      "name": "_v_nativeCall",
+      "va": "0x4b654"
+    }
+  }
+]

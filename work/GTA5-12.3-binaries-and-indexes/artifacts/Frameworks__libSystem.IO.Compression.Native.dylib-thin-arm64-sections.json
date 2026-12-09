@@ -1,0 +1,136 @@
+{
+  "slice": "thin-arm64",
+  "sections": [
+    {
+      "seg": "__TEXT",
+      "name": "__text",
+      "addr": "0x4000",
+      "offset": 16384,
+      "size": 303492
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stubs",
+      "addr": "0x4e184",
+      "offset": 319876,
+      "size": 240
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stub_helper",
+      "addr": "0x4e274",
+      "offset": 320116,
+      "size": 264
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__cstring",
+      "addr": "0x4e37c",
+      "offset": 320380,
+      "size": 931
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__const",
+      "addr": "0x4e720",
+      "offset": 321312,
+      "size": 447948
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__unwind_info",
+      "addr": "0xbbcec",
+      "offset": 769260,
+      "size": 688
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__eh_frame",
+      "addr": "0xbbfa0",
+      "offset": 769952,
+      "size": 640
+    },
+    {
+      "seg": "__DATA",
+      "name": "__got",
+      "addr": "0xc0000",
+      "offset": 786432,
+      "size": 16
+    },
+    {
+      "seg": "__DATA",
+      "name": "__const",
+      "addr": "0xc0010",
+      "offset": 786448,
+      "size": 816
+    },
+    {
+      "seg": "__DATA",
+      "name": "__la_symbol_ptr",
+      "addr": "0xc0340",
+      "offset": 787264,
+      "size": 160
+    },
+    {
+      "seg": "__DATA",
+      "name": "__data",
+      "addr": "0xc03e0",
+      "offset": 787424,
+      "size": 85
+    }
+  ],
+  "strings": {
+    "__TEXT.__cstring": [
+      "1.2.12",
+      "NO_ERROR",
+      "SUCCESS",
+      "NEEDS_MORE_INPUT",
+      "NEEDS_MORE_OUTPUT",
+      "EXUBERANT_NIBBLE",
+      "RESERVED",
+      "EXUBERANT_META_NIBBLE",
+      "SIMPLE_HUFFMAN_ALPHABET",
+      "SIMPLE_HUFFMAN_SAME",
+      "CL_SPACE",
+      "HUFFMAN_SPACE",
+      "CONTEXT_MAP_REPEAT",
+      "BLOCK_LENGTH_1",
+      "BLOCK_LENGTH_2",
+      "TRANSFORM",
+      "DICTIONARY",
+      "WINDOW_BITS",
+      "PADDING_1",
+      "PADDING_2",
+      "DISTANCE",
+      "BLOCK_SWITCH",
+      "DICTIONARY_NOT_SET",
+      "INVALID_ARGUMENTS",
+      "CONTEXT_MODES",
+      "TREE_GROUPS",
+      "CONTEXT_MAP",
+      "RING_BUFFER_1",
+      "RING_BUFFER_2",
+      "BLOCK_TYPE_TREES",
+      "UNREACHABLE",
+      "INVALID",
+      "BrotliDecoderCreateInstance",
+      "BrotliDecoderDecompress",
+      "BrotliDecoderDecompressStream",
+      "BrotliDecoderDestroyInstance",
+      "BrotliDecoderIsFinished",
+      "BrotliEncoderCompress",
+      "BrotliEncoderCompressStream",
+      "BrotliEncoderCreateInstance",
+      "BrotliEncoderDestroyInstance",
+      "BrotliEncoderHasMoreOutput",
+      "BrotliEncoderSetParameter",
+      "CompressionNative_Crc32",
+      "CompressionNative_Deflate",
+      "CompressionNative_DeflateEnd",
+      "CompressionNative_DeflateInit2_",
+      "CompressionNative_Inflate",
+      "CompressionNative_InflateEnd",
+      "CompressionNative_InflateInit2_"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+d3d10core.log
+D3D10CoreRegisterLayers: stub
+basic_string

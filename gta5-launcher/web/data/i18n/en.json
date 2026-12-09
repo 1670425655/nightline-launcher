@@ -1,0 +1,106 @@
+{
+  "page.launcher": "Launcher",
+  "page.online": "GTA Online",
+  "page.trainer": "Trainer",
+  "page.mods": "Mods",
+  "page.settings": "Settings",
+
+  "hero.online.title": "GTA Online",
+  "hero.online.subtitle": "The sandbox: your Online character, no story, the trainer, and sessions with other players.",
+  "hero.online.action": "Enter GTA Online",
+
+  "group.story": "Story Mode",
+  "group.gta6": "Grand Theft Auto VI (Beta)",
+  "group.online.settings": "Online Settings",
+  "group.trainer.toggles": "Trainer Toggles",
+  "group.trainer.cmd": "Trainer Command",
+  "group.s.general": "General",
+  "group.s.graphics": "Graphics",
+
+  "card.franklin": "Franklin",
+  "card.franklin.desc": "Story · Los Santos",
+  "card.trevor": "Trevor",
+  "card.trevor.desc": "Story · Blaine County",
+  "card.michael": "Michael",
+  "card.michael.desc": "Story · Rockford Hills",
+  "card.heist": "Heist",
+  "card.heist.desc": "Story · Prologue",
+
+  "card.gta6.beta": "GTA VI Beta",
+  "card.gta6.desc": "Jason and Lucia",
+  "card.gta6.jason": "Jason",
+  "card.gta6.lucia": "Lucia",
+  "card.gta6.jluc": "Switchable characters",
+  "card.gta6.map": "South Beach map",
+  "card.gta6.save": "Start on 100% save",
+
+  "chip.freemode": "Freeroam",
+  "chip.host": "Host",
+  "chip.join": "Join",
+  "chip.nearby": "Nearby",
+  "chip.creator": "Creator",
+  "chip.jobs": "Jobs",
+  "chip.heists": "Heists",
+  "chip.work": "Work",
+
+  "online.freeroam.title": "Freeroam Sandbox",
+  "online.freeroam.subtitle": "Sessions run on players' own devices: friends join with the host's code; on the same Wi-Fi, Nearby in the launcher.",
+
+  "set.community": "Community server",
+  "set.sessionPwd": "Session password",
+  "set.joinPwd": "Join password",
+  "set.mic": "Voice microphone",
+  "set.listed": "Listed on the server",
+
+  "set.language": "Language",
+  "set.fullscreen": "Fullscreen",
+  "set.vertical": "Vertical mode",
+  "set.renderer": "Renderer",
+  "set.dx": "DirectX version",
+  "set.msaa": "MSAA",
+  "set.tier": "GPU / memory tier",
+
+  "lang.zh": "简体中文",
+  "lang.en": "English",
+  "tier.high": "High (DX11)",
+  "tier.2gb": "2 GB (DX10, low tier)",
+
+  "chip.t.player": "Player",
+  "chip.t.vehicle": "Vehicle",
+  "chip.t.world": "World",
+  "chip.t.online": "Online",
+  "chip.t.teleport": "Teleport",
+  "chip.t.weapon": "Weapon",
+
+  "t.god": "God mode",
+  "t.infinite": "Infinite health/armor",
+  "t.noclip": "Noclip",
+  "t.wanted": "Clear wanted",
+  "t.noReload": "No reload",
+  "t.fastRun": "Fast run",
+
+  "cmd.placeholder": "Command, e.g. spawn adder / tp waypoint / skin michael / radio ...",
+  "cmd.send": "Send",
+
+  "action.start": "Start Game",
+  "action.quit": "Quit",
+  "action.launchOnline": "Launch GTA Online",
+
+  "mods.title": "MODS",
+  "mods.subtitle": "Import scripts from Mods in the launcher. External scripts run in solo play.",
+  "mods.importOiv": "Import OIV pack",
+  "mods.importSave": "Import save",
+  "mods.importMusic": "Import user music",
+
+  "state.boot": "Starting…",
+  "state.idle": "Launcher ready",
+  "state.launching": "Launching game…",
+  "state.running": "Game running",
+  "state.resuming": "Back to launcher (game suspended)",
+
+  "overlay.exit": "Exit Game",
+  "overlay.resume": "Resume Game",
+  "overlay.title": "GTA V running",
+
+  "log.title": "Launcher log"
+}

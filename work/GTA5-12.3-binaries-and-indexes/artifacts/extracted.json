@@ -1,0 +1,137 @@
+{
+  "count": 4,
+  "entries": [
+    {
+      "path": "Payload/GTAV.app/Info.plist",
+      "out": "source-verbatim/Info.plist",
+      "bytes": 4638
+    },
+    {
+      "path": "Payload/GTAV.app/metal_pipelines.txt",
+      "out": "source-verbatim/metal_pipelines.txt",
+      "bytes": 200871
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libSystem.Native.dylib",
+      "out": "binaries/Frameworks__libSystem.Native.dylib",
+      "bytes": 143344,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libSystem.IO.Compression.Native.dylib",
+      "out": "binaries/Frameworks__libSystem.IO.Compression.Native.dylib",
+      "bytes": 835536,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libcorlib-aot.dylib",
+      "out": "binaries/Frameworks__libcorlib-aot.dylib",
+      "bytes": 467744,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/ScriptHookV.dylib",
+      "out": "binaries/Frameworks__ScriptHookV.dylib",
+      "bytes": 1192016,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libcorlib-full.dylib",
+      "out": "binaries/Frameworks__libcorlib-full.dylib",
+      "bytes": 55732560,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libgtacompat.dylib",
+      "out": "binaries/Frameworks__libgtacompat.dylib",
+      "bytes": 3570960,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libgtamsl.dylib",
+      "out": "binaries/Frameworks__libgtamsl.dylib",
+      "bytes": 2719776,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libSystem.Net.Security.Native.dylib",
+      "out": "binaries/Frameworks__libSystem.Net.Security.Native.dylib",
+      "bytes": 71344,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/Menyoo.shv.dylib",
+      "out": "binaries/Frameworks__Menyoo.shv.dylib",
+      "bytes": 3150288,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/d3d11.dylib",
+      "out": "binaries/Frameworks__d3d11.dylib",
+      "bytes": 3326528,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/winemetal.dylib",
+      "out": "binaries/Frameworks__winemetal.dylib",
+      "bytes": 26678480,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/dxgi.dylib",
+      "out": "binaries/Frameworks__dxgi.dylib",
+      "bytes": 348000,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libmonosgen-2.0.dylib",
+      "out": "binaries/Frameworks__libmonosgen-2.0.dylib",
+      "bytes": 4297936,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/d3d10core.dylib",
+      "out": "binaries/Frameworks__d3d10core.dylib",
+      "bytes": 73056,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/Frameworks/libSystem.Security.Cryptography.Native.Apple.dylib",
+      "out": "binaries/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib",
+      "bytes": 104496,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    },
+    {
+      "path": "Payload/GTAV.app/launcher_zh-Hans.json",
+      "out": "source-verbatim/launcher_zh-Hans.json",
+      "bytes": 369501
+    },
+    {
+      "path": "Payload/GTAV.app/launcher_template.json",
+      "out": "source-verbatim/launcher_template.json",
+      "bytes": 267241
+    },
+    {
+      "path": "Payload/GTAV.app/GTA5",
+      "out": "binaries/GTA5",
+      "bytes": 60221744,
+      "kind": "mach-o",
+      "magic": "cffaedfe"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "app": {
+    "name": "GTA V",
+    "subtitle": "12.3 号版 · Macport Launcher",
+    "version": "12.3",
+    "background": "launcher-background",
+    "logos": {
+      "main": "launcher-logo",
+      "online": "launcher-online-logo",
+      "gta6": "launcher-gta6-logo"
+    }
+  },
+  "pages": [
+    {
+      "id": "launcher",
+      "titleKey": "page.launcher",
+      "sections": [
+        { "type": "hero", "art": "online-hero", "titleKey": "hero.online.title", "subtitleKey": "hero.online.subtitle", "actionKey": "hero.online.action", "goto": "online" },
+        {
+          "type": "group", "titleKey": "group.story",
+          "sections": [
+            { "type": "cards", "columns": 4, "cards": [
+              { "id": "franklin", "art": "card-franklin", "labelKey": "card.franklin", "descKey": "card.franklin.desc", "mode": "story", "account": "franklin" },
+              { "id": "trevor",   "art": "card-trevor",   "labelKey": "card.trevor",   "descKey": "card.trevor.desc",   "mode": "story", "account": "trevor" },
+              { "id": "michael",  "art": "card-michael",  "labelKey": "card.michael",  "descKey": "card.michael.desc",  "mode": "story", "account": "michael" },
+              { "id": "heist",    "art": "card-heist",    "labelKey": "card.heist",    "descKey": "card.heist.desc",    "mode": "story", "account": "heist" }
+            ]}
+          ]
+        },
+        {
+          "type": "group", "titleKey": "group.gta6",
+          "sections": [
+            { "type": "cards", "columns": 5, "cards": [
+              { "id": "gta6-1", "art": "gta6-1", "labelKey": "card.gta6.beta",  "descKey": "card.gta6.desc", "mode": "gta6", "account": "gta6-beta" },
+              { "id": "gta6-2", "art": "gta6-2", "labelKey": "card.gta6.jason", "descKey": "card.gta6.jluc", "mode": "gta6", "account": "gta6-jason" },
+              { "id": "gta6-3", "art": "gta6-3", "labelKey": "card.gta6.lucia", "descKey": "card.gta6.jluc", "mode": "gta6", "account": "gta6-lucia" },
+              { "id": "gta6-4", "art": "gta6-4", "labelKey": "card.gta6.map",   "descKey": "card.gta6.map",  "mode": "gta6", "account": "gta6-map" },
+              { "id": "gta6-5", "art": "gta6-5", "labelKey": "card.gta6.save",  "descKey": "card.gta6.save", "mode": "gta6", "account": "gta6-save" }
+            ]}
+          ]
+        },
+        {
+          "type": "actions", "actions": [
+            { "id": "start", "labelKey": "action.start", "primary": true, "onClick": "startGame" },
+            { "id": "quit",  "labelKey": "action.quit",  "onClick": "quit" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "titleKey": "page.online",
+      "chips": [
+        { "id": "freemode", "labelKey": "chip.freemode" },
+        { "id": "host",     "labelKey": "chip.host" },
+        { "id": "join",     "labelKey": "chip.join" },
+        { "id": "nearby",   "labelKey": "chip.nearby" },
+        { "id": "creator",  "labelKey": "chip.creator" },
+        { "id": "jobs",     "labelKey": "chip.jobs" },
+        { "id": "heists",   "labelKey": "chip.heists" },
+        { "id": "work",     "labelKey": "chip.work" }
+      ],
+      "sections": [
+        { "type": "hero", "art": "online-freeroam", "titleKey": "online.freeroam.title", "subtitleKey": "online.freeroam.subtitle" },
+        {
+          "type": "settings", "titleKey": "group.online.settings",
+          "rows": [
+            { "id": "server",   "labelKey": "set.community", "control": "text",  "env": "MACPORT_ONLINE_SERVER", "default": "" },
+            { "id": "password", "labelKey": "set.sessionPwd","control": "text",  "env": "MACPORT_ONLINE_PASSWORD", "default": "", "secure": true },
+            { "id": "joinpwd",  "labelKey": "set.joinPwd",   "control": "text",  "env": "MACPORT_ONLINE_JOIN_PASSWORD", "default": "", "secure": true },
+            { "id": "mic",      "labelKey": "set.mic",       "control": "toggle","env": "MACPORT_ONLINE_MIC", "default": false },
+            { "id": "listed",   "labelKey": "set.listed",    "control": "toggle","env": "MACPORT_ONLINE_LISTED", "default": true }
+          ]
+        },
+        { "type": "actions", "actions": [
+          { "id": "launch", "labelKey": "action.launchOnline", "primary": true, "onClick": "launchOnline" }
+        ]}
+      ]
+    },
+    {
+      "id": "trainer",
+      "titleKey": "page.trainer",
+      "chips": [
+        { "id": "player",  "labelKey": "chip.t.player" },
+        { "id": "vehicle", "labelKey": "chip.t.vehicle" },
+        { "id": "world",   "labelKey": "chip.t.world" },
+        { "id": "online",  "labelKey": "chip.t.online" },
+        { "id": "teleport","labelKey": "chip.t.teleport" },
+        { "id": "weapon",  "labelKey": "chip.t.weapon" }
+      ],
+      "sections": [
+        {
+          "type": "settings", "titleKey": "group.trainer.toggles",
+          "rows": [
+            { "id": "god",       "labelKey": "t.god",       "control": "toggle", "default": false, "bit": 0 },
+            { "id": "infinite",  "labelKey": "t.infinite",  "control": "toggle", "default": false, "bit": 1 },
+            { "id": "noclip",    "labelKey": "t.noclip",    "control": "toggle", "default": false, "bit": 2 },
+            { "id": "wanted",    "labelKey": "t.wanted",    "control": "toggle", "default": false, "bit": 3 },
+            { "id": "noReload",  "labelKey": "t.noReload",  "control": "toggle", "default": false, "bit": 4 },
+            { "id": "fastRun",   "labelKey": "t.fastRun",   "control": "toggle", "default": false, "bit": 5 }
+          ]
+        },
+        {
+          "type": "command", "titleKey": "group.trainer.cmd", "placeholderKey": "cmd.placeholder",
+          "buttonKey": "cmd.send", "onClick": "sendTrainerCommand"
+        }
+      ]
+    },
+    {
+      "id": "mods",
+      "titleKey": "page.mods",
+      "sections": [
+        { "type": "hero", "art": "mods", "titleKey": "mods.title", "subtitleKey": "mods.subtitle" },
+        { "type": "actions", "actions": [
+          { "id": "importOiv", "labelKey": "mods.importOiv", "primary": true, "onClick": "importOiv" },
+          { "id": "importSave","labelKey": "mods.importSave","onClick": "importSave" },
+          { "id": "importMusic","labelKey": "mods.importMusic","onClick": "importMusic" }
+        ]}
+      ]
+    },
+    {
+      "id": "settings",
+      "titleKey": "page.settings",
+      "sections": [
+        {
+          "type": "settings", "titleKey": "group.s.general",
+          "rows": [
+            { "id": "language", "labelKey": "set.language", "control": "select", "env": "MACPORT_LAUNCHER_LANGUAGE",
+              "options": [ {"value":"zh-Hans","labelKey":"lang.zh"}, {"value":"en","labelKey":"lang.en"} ], "default": "zh-Hans" },
+            { "id": "fullscreen", "labelKey": "set.fullscreen", "control": "toggle", "default": true },
+            { "id": "vertical",   "labelKey": "set.vertical",   "control": "toggle", "default": false }
+          ]
+        },
+        {
+          "type": "settings", "titleKey": "group.s.graphics",
+          "rows": [
+            { "id": "renderer", "labelKey": "set.renderer", "control": "select", "env": "MACPORT_RENDERER",
+              "options": [ {"value":"dxmt","label":"DXMT (DirectX → Metal)"}, {"value":"native","label":"Native Metal"} ], "default": "dxmt" },
+            { "id": "dx",       "labelKey": "set.dx",       "control": "select",
+              "options": [ {"value":"11","label":"DirectX 11"}, {"value":"10","label":"DirectX 10"} ], "default": "11" },
+            { "id": "msaa",     "labelKey": "set.msaa",     "control": "toggle", "default": false },
+            { "id": "tier",     "labelKey": "set.tier",     "control": "select", "env": "MACPORT_LAUNCHER_TIER",
+              "options": [ {"value":"high","labelKey":"tier.high"}, {"value":"2gb","labelKey":"tier.2gb"} ], "default": "high" }
+          ]
+        }
+      ]
+    }
+  ]
+}

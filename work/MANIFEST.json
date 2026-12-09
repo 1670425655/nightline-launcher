@@ -1,0 +1,556 @@
+{
+  "package": "GTA5-12.3-binaries-and-indexes",
+  "generatedAt": "2026-12-08T12:53:55.921Z",
+  "entries": [
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/extracted.json",
+      "bytes": 3946,
+      "sha256": "c777a373f4805ceef2bc5dc88e3915ade03919a30a5d1c5df4dfa603d1812d7d"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d10core.dylib-printable-strings.json",
+      "bytes": 1932,
+      "sha256": "05cef76e437156b20095f16deb4ec5ecb753436c0ac9847d05135560e98f0bc3"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d10core.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 57,
+      "sha256": "8160291cb03ed0e5eff98836c66782e10246a656d1b9c1446dcb221d10abfcce"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d10core.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 371,
+      "sha256": "450f45742c6ca56e6b4c269f092fa28680d4618a53f8431d2e520c5841a03351"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d10core.dylib-thin-arm64-sections.json",
+      "bytes": 1337,
+      "sha256": "1986026fb8da8b04d319392131d5697a168f7d363e4b94f5247418c3715307b0"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d10core.dylib-thin-arm64-symbols.json",
+      "bytes": 6898,
+      "sha256": "51edd7b53005dd033a32e02fb43587f31ad851dc18d7bc09c3bc29ddf2d25cbc"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d11.dylib-printable-strings.json",
+      "bytes": 1654426,
+      "sha256": "aa1f712fce8321b74db7c23642b0ad1dc7fd5f82babc8b828f94faf22dc18a1e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d11.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 23043,
+      "sha256": "4d82f09f14c717bdea75a57ba9575cb5e2e4b39d698ac1c6b40fd0aa37acd6f9"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d11.dylib-thin-arm64-__TEXT.__ustring.txt",
+      "bytes": 60,
+      "sha256": "82fa01e5ffbc192a241f06ab91956d5cbb20452adac5ab593c1497377f699a60"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d11.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 116967,
+      "sha256": "d87cd3d6c521bd9361baaae0f1c3d61feb8a8544baec7b60ed04929f39ab640d"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d11.dylib-thin-arm64-sections.json",
+      "bytes": 32425,
+      "sha256": "3d214c631a5ba5f9d202adb231068ba65139e17d63ecc7e66a52702bb781020e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__d3d11.dylib-thin-arm64-symbols.json",
+      "bytes": 2134330,
+      "sha256": "c20ac8e5021c59a642678d4383e18e942468c9cde24b4630ec9297cdc9070702"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__dxgi.dylib-printable-strings.json",
+      "bytes": 31203,
+      "sha256": "6214c5ab80d391e4d516711f1307887547350290696c7af1d75b99d57d0a44f3"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__dxgi.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 1742,
+      "sha256": "4c38cc5d31082dcdf5f740de94a0fb6c93842dd2a3340a970e3f4628085e3d69"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__dxgi.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 5255,
+      "sha256": "4fa0251fa306230102fd32291e39b071f3eaf49731fd85fdb13218c20f9083bc"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__dxgi.dylib-thin-arm64-sections.json",
+      "bytes": 4140,
+      "sha256": "019f4b9b4a3109f4f804b3de7f1f701218175463da9d7b72fe1df666673be402"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__dxgi.dylib-thin-arm64-symbols.json",
+      "bytes": 130156,
+      "sha256": "35dfb40dcdb1937d5fc6f974f1b9b909aa5d5cbba27bae2bbf087ddae2a69d36"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-aot.dylib-printable-strings.json",
+      "bytes": 33728,
+      "sha256": "8b87d21b0ce008d29a65765bfb2e0e5fe17ab6397289b8ed844f2a7207e09277"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-aot.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-aot.dylib-thin-arm64-sections.json",
+      "bytes": 574,
+      "sha256": "69ff5c2afc0a25b718197f68d3d7c89cb2c271645e310870493eb87a125a9060"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-aot.dylib-thin-arm64-symbols.json",
+      "bytes": 200543,
+      "sha256": "8cfff06cafec871449c4efcf46fa80bbdee123511692b25fd76cfd12027a695e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-full.dylib-printable-strings.json",
+      "bytes": 640254,
+      "sha256": "dca2db819bd480936474f406d6614393ddd5ed895585e69c9b4a41e87a8d32e6"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-full.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-full.dylib-thin-arm64-sections.json",
+      "bytes": 590,
+      "sha256": "726f6dcedad4b8d065c4ad3b8358bbec4f45de488bd92e0a12d13c857a6365e1"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libcorlib-full.dylib-thin-arm64-symbols.json",
+      "bytes": 20556835,
+      "sha256": "5fddabc527dce77f0b4c20c6ccfdb288498ff2434fe5a99adc6b6d9e132d8c9b"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-printable-strings.json",
+      "bytes": 421382,
+      "sha256": "ecc4c268cac182551860b6089681c9d34ca1acb514bba000841df41250edba1d"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 222365,
+      "sha256": "665da4c3118cea7db95bd222c3e7b95fbd940ea4999212de6538bf5114437e73"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-thin-arm64-__TEXT.__objc_classname.txt",
+      "bytes": 1277,
+      "sha256": "077e5e71fe225da572ec4980c6ff84b2872282f0247c618bd14d9bcef789f475"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-thin-arm64-__TEXT.__ustring.txt",
+      "bytes": 16857,
+      "sha256": "d9017c97ac827736d84eeabf3e8b6714b05648cc9c829e30ca8288dd9eb86eaa"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 90567,
+      "sha256": "ef5ce45d959225408b01d7f479c64cef0c5c217447f8a2e891d0ea94ffa69e95"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-thin-arm64-sections.json",
+      "bytes": 389976,
+      "sha256": "1e868caa628492d50fa72b95c3e64b012819282abeed481050e99d217f7c32e5"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtacompat.dylib-thin-arm64-symbols.json",
+      "bytes": 1292210,
+      "sha256": "4f704a60547fb8fef6f2897a3ba811ad1a92b05f21d0a38349d293ae4c5401a5"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtamsl.dylib-printable-strings.json",
+      "bytes": 150396,
+      "sha256": "2b2632c5e7fe18b1c0b5cfdc824a00a542d071f965a0ce6738a38e92cf728cf0"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtamsl.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 110298,
+      "sha256": "562b3bbfead9a702fd86df5e62fc5e84e972f2a9a4621a78345efbdd2dc281f3"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtamsl.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 95746,
+      "sha256": "18c88ffbff03ecf52fc9ab5e47ba462d7d283ebf83992ac8c843e94b0efd948a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtamsl.dylib-thin-arm64-sections.json",
+      "bytes": 146544,
+      "sha256": "d06a689f2c136390cfc018b1cbbff875760d0491ec8df31e5099d0f6c7334d45"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libgtamsl.dylib-thin-arm64-symbols.json",
+      "bytes": 1039435,
+      "sha256": "24cfe08222eba5351f48c13e366157ea96fb9b894a1401f3de0f829a523911de"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libmonosgen-2.0.dylib-printable-strings.json",
+      "bytes": 225455,
+      "sha256": "584fb695e1da60b9a1de87f843cfce56aca829138d30e509e0f03391d0d48a0a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libmonosgen-2.0.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 190709,
+      "sha256": "29260aa6a9e8041770da980052d564a5e282dbbe5439655b88f1874dfe054cef"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libmonosgen-2.0.dylib-thin-arm64-__TEXT.__ustring.txt",
+      "bytes": 5905,
+      "sha256": "78454ab37bd8e1a02e62be28783d3c86e5b2d088996cfb85055db683a5bd1fd7"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libmonosgen-2.0.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 1011938,
+      "sha256": "47a293acf14aa6c5b5b1a3fb142f8a8594e520ab64f4e68dc91c2df3b4115ab4"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libmonosgen-2.0.dylib-thin-arm64-sections.json",
+      "bytes": 302505,
+      "sha256": "ece2eccd776723b737dc8a7de5fc1a9ec437e6a305119f1e95b0988f4ee28373"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libmonosgen-2.0.dylib-thin-arm64-symbols.json",
+      "bytes": 237728,
+      "sha256": "57faa57848d2c07bed20c8c5af93868ed5c3e2a528f085b9fbd98368e44840c8"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.IO.Compression.Native.dylib-printable-strings.json",
+      "bytes": 57533,
+      "sha256": "b67bd30742fc3a747f18ef540a6241d75d2534f5220c0995f4a625d5b99ec16d"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.IO.Compression.Native.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 931,
+      "sha256": "350abf46de9690a488c8c0bcceb5ce17574e916894e7228a6a9ac30516fa4136"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.IO.Compression.Native.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.IO.Compression.Native.dylib-thin-arm64-sections.json",
+      "bytes": 2910,
+      "sha256": "38439428a4e3bda9dc440b9cea2305de311a11d8cf94098c3c74a58ccf887663"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.IO.Compression.Native.dylib-thin-arm64-symbols.json",
+      "bytes": 26683,
+      "sha256": "c00d6f2aa248422286f34e8f489888c41ee56efd0cc9e587a686b52f23367af0"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Native.dylib-printable-strings.json",
+      "bytes": 2006,
+      "sha256": "f6fc60855335cf43b33fd322e4759038c48d9689e11aece1568bdafb5174160e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Native.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 1018,
+      "sha256": "a6567d8e7913a803d2e0582855561178917969a61136fbd9447cc42fff8d9c99"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Native.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 183,
+      "sha256": "937e330266bf0f72312387a5ef245b47404eb2004f7db36f9ebfa9f2a846f75d"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Native.dylib-thin-arm64-sections.json",
+      "bytes": 4201,
+      "sha256": "bdabaeaab6c4686964c9ce023bfbb47f39a5408ca46a5e968c0be3139ec41aaa"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Native.dylib-thin-arm64-symbols.json",
+      "bytes": 40857,
+      "sha256": "cc767bc15bb62d019402ac0ec7a94ebd91222af15f6640f312892173327b11d3"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Net.Security.Native.dylib-printable-strings.json",
+      "bytes": 211,
+      "sha256": "be61940a860763ad506803eb20d5368ae3434ecc7558b3f0edc13355694f8133"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Net.Security.Native.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Net.Security.Native.dylib-thin-arm64-sections.json",
+      "bytes": 1086,
+      "sha256": "fc855f40c50890bf68288c03313b560aacea6474269fee3d819ea08c1be60215"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Net.Security.Native.dylib-thin-arm64-symbols.json",
+      "bytes": 5268,
+      "sha256": "55d31f467f614dcb61269bec1b07bcd42ed1bf50e91049050d32fa5f8fab2957"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib-printable-strings.json",
+      "bytes": 4136,
+      "sha256": "312bd359ca998739230d8163f8463ba096635cdc327cb5003fd9ea582cf1d80a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 852,
+      "sha256": "42233b8a67f41c5ca9a3e84061972f31f2aaf7459213597e759f08b2dddc8e6c"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 396,
+      "sha256": "413f3ca10cc6799d844b6eb3608f16ed12840eb6e2319c4dff139912cd68da95"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib-thin-arm64-sections.json",
+      "bytes": 3050,
+      "sha256": "f8f858f09241d734ec023a11ca7a2870540e78a1166f6266046f63451dead67a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib-thin-arm64-symbols.json",
+      "bytes": 27455,
+      "sha256": "ee010d163e314f151aaf9def6d8372b1c2de9c16535ef688b517631b4af30c1e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__Menyoo.shv.dylib-printable-strings.json",
+      "bytes": 64193,
+      "sha256": "b87e9121ad6c835daf1d5813f8a00414d80ffb4ad6f4709428f5e39d8f3f5fe3"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__Menyoo.shv.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 155337,
+      "sha256": "4d1173ef503fc72a52c15c2d779b8f56a873920ed2bc946b2bba38b4cef29e71"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__Menyoo.shv.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 89624,
+      "sha256": "2fafbf5b6b1c9b2c70a3b88fe671accc533473198e7e1ae350f97c62639373d9"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__Menyoo.shv.dylib-thin-arm64-sections.json",
+      "bytes": 235950,
+      "sha256": "8664e0d7f1617ea37d2e09696b9a7b410f7ee97dd326967b87b08aa330d33418"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__Menyoo.shv.dylib-thin-arm64-symbols.json",
+      "bytes": 955728,
+      "sha256": "a04047f002841bbfa9997c5f632947e242ed02b81bb84e31016c2781c3fb50e6"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-printable-strings.json",
+      "bytes": 94036,
+      "sha256": "4b7d36974d642906d9057a0c858904ed455ce125b0ae02c1c4c1a3d3d7eec45c"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 239724,
+      "sha256": "fb491626e60e7dfe5334f42531ec495d33b80458dd1a7886acad0daac22ee030"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-thin-arm64-__TEXT.__objc_classname.txt",
+      "bytes": 223,
+      "sha256": "96c85de77e08c2e101ea284219e8808c94bd31876850fbdf64ed147d0ea7295e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-thin-arm64-__TEXT.__ustring.txt",
+      "bytes": 602,
+      "sha256": "ee16b49eb96829b855e7a8cba257c6a7fbfc87a9d2f5eee76b954a5e1437e65e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 32911,
+      "sha256": "b7488dc65305d81d3fe9528fb41e9be92386cc933d49080e462771f2c37a85ee"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-thin-arm64-sections.json",
+      "bytes": 326678,
+      "sha256": "7e2bd80e4cfd810c4f6240675ddda71dbad1a34815db0e2d60ba2c4e5274fdaa"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__ScriptHookV.dylib-thin-arm64-symbols.json",
+      "bytes": 328209,
+      "sha256": "fa206e10c153640be12a274fc9d720670f6a80c5367e9870e6fc8a9aeff6bb23"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__winemetal.dylib-printable-strings.json",
+      "bytes": 1401106,
+      "sha256": "3d5398f710ca26302db1ee218f39ffcb2b111a5e335567f61948f91ee92784b2"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__winemetal.dylib-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 783463,
+      "sha256": "c21486a9775a16a19912b264850413f4ac941d2b0272cda990e6d7caf5c8d6e8"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__winemetal.dylib-thin-arm64-__TEXT.__objc_classname.txt",
+      "bytes": 24,
+      "sha256": "8ce97edf323d8b6ac650a4abd793af2285b28f43569cbec4b79103c946f43d97"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__winemetal.dylib-thin-arm64-key-xrefs.json",
+      "bytes": 277725,
+      "sha256": "75c9ead5b76dc718a74b6b40194c92a709885aae8959cd2337e4bb7d8beb04a9"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__winemetal.dylib-thin-arm64-sections.json",
+      "bytes": 1068271,
+      "sha256": "6927345ed5848af2486c5e10ce9d07797124d59ae14589a9033a25fb121ff16a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/Frameworks__winemetal.dylib-thin-arm64-symbols.json",
+      "bytes": 8777097,
+      "sha256": "68e9876ddfe4b0a147bdc8364f96c301fd47d5dacbf78984db2ed6238ef2738a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-printable-strings.json",
+      "bytes": 2132628,
+      "sha256": "a8ab785e101698f4c154ccab3bad8749615f4ece1eb8a9b7c0f846f84ea6e7ae"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-thin-arm64-__TEXT.__cstring.txt",
+      "bytes": 2395767,
+      "sha256": "613675b2a3c58f00a3879a92c5a87b4dc2ed5d932fca3fdb60894f4ee837edfe"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-thin-arm64-__TEXT.__objc_classname.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-thin-arm64-__TEXT.__ustring.txt",
+      "bytes": 67943,
+      "sha256": "efc85739e654ce876a08ae464b3e29c1bb06574f62883353c5d2f47e1a25aae3"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-thin-arm64-key-xrefs.json",
+      "bytes": 2557246,
+      "sha256": "5084e4dfedd189b9490bbfab018aa5e2216c92841b250b104b93e9e7b61574e4"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-thin-arm64-sections.json",
+      "bytes": 3172028,
+      "sha256": "4d2814dee1f3aefc9b7fe9ce25bc3739be254e3ca173427a64195eae0bc4fb6e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/GTA5-thin-arm64-symbols.json",
+      "bytes": 30011333,
+      "sha256": "37afa4ad88ed873eece6b8697e7f3b00904fadea612f203449d1681d0b0af1da"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/info-plist.full.json",
+      "bytes": 20,
+      "sha256": "4deffa830cfdf999a66739e4d22ccd069ebe1c82e18c4b23f1eb3940473bae1a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/info-plist.json",
+      "bytes": 54,
+      "sha256": "ffc9e11233b33dc9f181ede46f9b3186fdfde8ec2726b3c64ad44e39e4fc28f6"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/inventory.json",
+      "bytes": 893,
+      "sha256": "f3c7f8fbd27d451e889703a18bb38feab746f1e4fc76fccc230f3d6e57f2d842"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/artifacts/mach-o-summary.json",
+      "bytes": 2500034,
+      "sha256": "f9baff7257045c0214422e78cf3c1ed3a36eb6ec0e640f137d0025dcb75b119e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__d3d10core.dylib",
+      "bytes": 73056,
+      "sha256": "f084260902a0d8a5719607397931c089ba7cd3689b6d9c43f074484ece0272ba"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__d3d11.dylib",
+      "bytes": 3326528,
+      "sha256": "72bfb7a69e56815429855fc17607b9fd8630ab74808fa45b49d9793503046537"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__dxgi.dylib",
+      "bytes": 348000,
+      "sha256": "fb78a37a861fa76d4e2679577a864f1040c5695624b4f48abc679dac1bafe02b"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libcorlib-aot.dylib",
+      "bytes": 467744,
+      "sha256": "89049e8c7fe522e6aeb7c485ef79ccb42bbed2ea8a516c018e4262ce523f62b9"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libcorlib-full.dylib",
+      "bytes": 55732560,
+      "sha256": "889d42a08951ecf690104786fb4fe35f0260f8c7a27b57f7d89c64fd6653d648"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libgtacompat.dylib",
+      "bytes": 3570960,
+      "sha256": "71913829b829d73ce88d93a515c1b46f7f48752e419a4ebe696d2733d36095eb"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libgtamsl.dylib",
+      "bytes": 2719776,
+      "sha256": "647a1b6fd860661599b8b208760b5a0a9f0e7671128f3bd9c81c2bc99d41f909"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libmonosgen-2.0.dylib",
+      "bytes": 4297936,
+      "sha256": "32fde1ad40fab86db936f384efc8f7d76d45376df627b0e200587baa48f4ea9c"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libSystem.IO.Compression.Native.dylib",
+      "bytes": 835536,
+      "sha256": "228d9cd060fb4a08eca9882c3663ed7f3b2cdd9b57d97141a98e38f345ec444a"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libSystem.Native.dylib",
+      "bytes": 143344,
+      "sha256": "bc9a787c67c28c061a5dad68d44686a1468bffdfa557243f4cbcc5a6aec8b8a5"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libSystem.Net.Security.Native.dylib",
+      "bytes": 71344,
+      "sha256": "eede932f0afca4fe687e698da46b81caeb49969ddf8e5096cc9f3465a85f2f1c"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__libSystem.Security.Cryptography.Native.Apple.dylib",
+      "bytes": 104496,
+      "sha256": "f0e5a07ed8506c19ab0cbacad308e7ebabc443d9ffe3afdafda33c44e7d207c6"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__Menyoo.shv.dylib",
+      "bytes": 3150288,
+      "sha256": "5b42e398106125aea6adf8d888b9cc1cc034d199b4ec7e21ad710e508c9d6bfa"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__ScriptHookV.dylib",
+      "bytes": 1192016,
+      "sha256": "8ef03940217d774b964acdf0f697e73f607b442ee1265e91344d0dd358a49ddc"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/Frameworks__winemetal.dylib",
+      "bytes": 26678480,
+      "sha256": "00e8b8fadf8958a17a6a9f154201e200257f05cf5fff621d08899b5c8bee33b9"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/binaries/GTA5",
+      "bytes": 60221744,
+      "sha256": "1057e69ef251fccba2e2013abfad33ee1e7ffd5d592953771b781a8ad65c9553"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/report/inventory.md",
+      "bytes": 2259,
+      "sha256": "1fec82a0e7eef336e85bd2b361f0ab5b592347e07165fc9f6f58cc975019047e"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/report/reverse-analysis.md",
+      "bytes": 3125,
+      "sha256": "31ac4ba4422ce15e19f0b89fce277fc9b23e6d9f92cba748c9c8f3027881d8b7"
+    },
+    {
+      "path": "GTA5-12.3-binaries-and-indexes/SOURCE-RECOVERY.md",
+      "bytes": 6100,
+      "sha256": "40f099d9c5d949f4991e7f2bed7d1e069b61db1b495e8545555bfc3d6dfa29f6"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>GTA V · Launcher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Boot logo (bootlogo_show) -->
+  <div id="boot" class="boot">
+    <div class="boot-logo" id="bootLogo"></div>
+    <div class="boot-progress"><div id="bootBar"></div></div>
+  </div>
+
+  <!-- Main app shell: MPLauncherViewController -->
+  <div id="app" class="app hidden">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" id="brandLogo"></div>
+        <div class="brand-text">
+          <div class="brand-name" id="brandName">GTA V</div>
+          <div class="brand-sub" id="brandSub">12.3</div>
+        </div>
+      </div>
+      <nav class="tabs" id="tabs"></nav>
+      <div class="state" id="stateChip">启动器</div>
+    </header>
+
+    <main class="stage" id="stage"></main>
+
+    <footer class="logbar" id="logbar">
+      <div class="log-title" id="logTitle">启动器日志</div>
+      <button class="log-toggle" id="logToggle" title="展开/收起">▾</button>
+      <div class="log" id="log" aria-live="polite"></div>
+    </footer>
+  </div>
+
+  <!-- Game running overlay (game process alive; launcher can resume) -->
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-inner">
+      <div class="overlay-title" id="overlayTitle">GTA V 运行中</div>
+      <div class="overlay-sub" id="overlaySub">游戏主循环运行中（_compat_RunMainEventLoop）</div>
+      <div class="overlay-actions">
+        <button id="btnResume" class="btn primary">继续游戏</button>
+        <button id="btnExit" class="btn">退出游戏</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

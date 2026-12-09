@@ -1,0 +1,966 @@
+{
+  "binary": "GTA5",
+  "count": 160,
+  "targets": [
+    {
+      "name": "__Z13Main_Prologuev",
+      "address": "0x100004660",
+      "bytes": 276,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z13Main_Epiloguev",
+      "address": "0x1000047e8",
+      "bytes": 16,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z19MacportIsStoryModelj",
+      "address": "0x10003b72c",
+      "bytes": 104,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z24MacportTrainerStoryModelv",
+      "address": "0x10003b794",
+      "bytes": 16,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z18MacportTrainerAmmoPK4CPedj",
+      "address": "0x10003b7a0",
+      "bytes": 44,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z18MacportSandboxModev",
+      "address": "0x10003b7cc",
+      "bytes": 52,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z21MacportSandboxProgramv",
+      "address": "0x10003b800",
+      "bytes": 172,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZL20MacportSandboxNativeRN4rage9scrThread4InfoE",
+      "address": "0x10003b8ac",
+      "bytes": 16,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "_MacportSandboxFreemodeCaller",
+      "address": "0x10003b8e8",
+      "bytes": 460,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "_blackport_character_wait_before_launcher",
+      "address": "0x10003f8e4",
+      "bytes": 244,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZL20MacportTrainerThreadv",
+      "address": "0x100044ac4",
+      "bytes": 356,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z18MacportSandboxCashv",
+      "address": "0x100045488",
+      "bytes": 64,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z21MacportSandboxAddCashx",
+      "address": "0x1000454c8",
+      "bytes": 108,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZL20MacportTrainerTickerPKcz",
+      "address": "0x100046448",
+      "bytes": 512,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZL18MacportTrainerPeeri",
+      "address": "0x100046b48",
+      "bytes": 164,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "_MacportNativeMenuOpen",
+      "address": "0x10004780c",
+      "bytes": 228,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_PrologueEiPPc",
+      "address": "0x101b92d20",
+      "bytes": 512,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_EpilogueEv",
+      "address": "0x101b94c1c",
+      "bytes": 432,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__Z19MacportIsStoryModelj.cold.1",
+      "address": "0x1023c83f0",
+      "bytes": 96,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZL20MacportTrainerThreadv.cold.1",
+      "address": "0x1023c8d50",
+      "bytes": 96,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "_MacportNativeMenuOpen.cold.1",
+      "address": "0x1023c8f60",
+      "bytes": 68,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "_MacportNativeMenuOpen.cold.2",
+      "address": "0x1023c8fa4",
+      "bytes": 68,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_PrologueEiPPc.cold.1",
+      "address": "0x1023fc7ac",
+      "bytes": 44,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_PrologueEiPPc.cold.2",
+      "address": "0x1023fc7d8",
+      "bytes": 56,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_PrologueEiPPc.cold.3",
+      "address": "0x1023fc810",
+      "bytes": 56,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_PrologueEiPPc.cold.4",
+      "address": "0x1023fc848",
+      "bytes": 56,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN4rage19CommonMain_PrologueEiPPc.cold.5",
+      "address": "0x1023fc880",
+      "bytes": 56,
+      "group": "Main_Prologue|Main_Epilogue|MacportSandbox|MacportIsStoryModel|MacportTrainerStoryModel|MacportTrainerAmmo|MacportTrainer(Thread|Ticker|Peer)|MacportNativeMenu|blackport_"
+    },
+    {
+      "name": "__ZN6CCheat15PoorWeaponCheatEv",
+      "address": "0x1000478f0",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat19AdvancedWeaponCheatEv",
+      "address": "0x1000478f4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat11HealthCheatEv",
+      "address": "0x1000478f8",
+      "bytes": 512,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat18WantedLevelUpCheatEv",
+      "address": "0x100047c6c",
+      "bytes": 320,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat20WantedLevelDownCheatEv",
+      "address": "0x100047dac",
+      "bytes": 312,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat12MoneyUpCheatEv",
+      "address": "0x100047ee4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat18ChangeWeatherCheatEv",
+      "address": "0x100047ee8",
+      "bytes": 288,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat16AnnihilatorCheatEv",
+      "address": "0x100048008",
+      "bytes": 252,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat11Nrg900CheatEv",
+      "address": "0x100048104",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat8FbiCheatEv",
+      "address": "0x1000481c0",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat11JetmaxCheatEv",
+      "address": "0x10004827c",
+      "bytes": 252,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat10CometCheatEv",
+      "address": "0x100048378",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat12TurismoCheatEv",
+      "address": "0x100048434",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat16CognoscentiCheatEv",
+      "address": "0x1000484f0",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat12SuperGTCheatEv",
+      "address": "0x1000485ac",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat12SanchezCheatEv",
+      "address": "0x100048668",
+      "bytes": 188,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat4InitEj",
+      "address": "0x100048724",
+      "bytes": 84,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat17HasCheatActivatedEjj",
+      "address": "0x100048778",
+      "bytes": 164,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat17HasCheatActivatedEPKc",
+      "address": "0x10004881c",
+      "bytes": 192,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat19HasPcCheatActivatedEj",
+      "address": "0x1000488dc",
+      "bytes": 108,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat8DoCheatsEv",
+      "address": "0x100048948",
+      "bytes": 512,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZL14MacportTrainerv",
+      "address": "0x10004b718",
+      "bytes": 512,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat12WeaponCheat1Ev",
+      "address": "0x10004c718",
+      "bytes": 244,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat11ResetCheatsEv",
+      "address": "0x10004c83c",
+      "bytes": 76,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat22CreateVehicleAdminIntfEPKc",
+      "address": "0x10004cce8",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat12VehicleCheatEPKcb",
+      "address": "0x10004ccf0",
+      "bytes": 512,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat20ScriptActivatedCheatEi",
+      "address": "0x10004d820",
+      "bytes": 300,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZL21MacportTrainerTogglesmmP4CPed",
+      "address": "0x10013c8e4",
+      "bytes": 512,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZL21MacportTrainerCommandPKcP4CPedm",
+      "address": "0x100150934",
+      "bytes": 512,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK19MacportModelCatalog8eachLineIZL21MacportTrainerCommandPKcP4CPedmE3$_2EEvT_",
+      "address": "0x10016ed18",
+      "bytes": 324,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK19MacportModelCatalog8eachLineIZL21MacportTrainerCommandPKcP4CPedmE3$_3EEvT_",
+      "address": "0x10016ee5c",
+      "bytes": 324,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZZL21MacportTrainerCommandPKcP4CPedmENK3$_4clEP7CEntity",
+      "address": "0x10016efa0",
+      "bytes": 164,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN13misc_commands39CommandHasPcCheatWithHashBeeonActivatedEi",
+      "address": "0x100ccfc58",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN11MetricCHEATD1Ev",
+      "address": "0x1017c211c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN17MetricCheatScriptD1Ev",
+      "address": "0x1017d1bc8",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN25MetricCheatCRCCompromisedC1EPKcjjj",
+      "address": "0x1017d1ee8",
+      "bytes": 120,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN25MetricCheatCRCCompromisedD1Ev",
+      "address": "0x1017d1f60",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN24MetricCheatCRCNotRepliedC1EPKcjj",
+      "address": "0x1017d1f64",
+      "bytes": 112,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN24MetricCheatCRCNotRepliedD1Ev",
+      "address": "0x1017d1fd4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN26MetricCheatCRCRequestFloodC1EPKcjj",
+      "address": "0x1017d1fd8",
+      "bytes": 112,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN26MetricCheatCRCRequestFloodD1Ev",
+      "address": "0x1017d2048",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN11MetricCHEATD0Ev",
+      "address": "0x1017f2f10",
+      "bytes": 20,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT19GetMetricLogChannelEv",
+      "address": "0x1017f2f24",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT17GetMetricLogLevelEv",
+      "address": "0x1017f2f2c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT15GetSamplingModeEv",
+      "address": "0x1017f2f34",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT13GetMetricNameEv",
+      "address": "0x1017f2f3c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT13GetMetricSizeEv",
+      "address": "0x1017f2f48",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT11GetMetricIdEv",
+      "address": "0x1017f2f50",
+      "bytes": 48,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT19IsDisabledByDefaultEv",
+      "address": "0x1017f2f80",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN17MetricCheatScriptD0Ev",
+      "address": "0x1017fb828",
+      "bytes": 20,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript19GetMetricLogChannelEv",
+      "address": "0x1017fb83c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript17GetMetricLogLevelEv",
+      "address": "0x1017fb844",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript15GetSamplingModeEv",
+      "address": "0x1017fb84c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript13GetMetricNameEv",
+      "address": "0x1017fb854",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript13GetMetricSizeEv",
+      "address": "0x1017fb92c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript11GetMetricIdEv",
+      "address": "0x1017fb934",
+      "bytes": 48,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript19IsDisabledByDefaultEv",
+      "address": "0x1017fb964",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript14GetCheatNameIdEv",
+      "address": "0x1017fb96c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript12WriteContextEPN4rage10RsonWriterE",
+      "address": "0x1017fb978",
+      "bytes": 124,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN25MetricCheatCRCCompromisedD0Ev",
+      "address": "0x1017fba80",
+      "bytes": 20,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised19GetMetricLogChannelEv",
+      "address": "0x1017fba94",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised17GetMetricLogLevelEv",
+      "address": "0x1017fba9c",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised15GetSamplingModeEv",
+      "address": "0x1017fbaa4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised13GetMetricNameEv",
+      "address": "0x1017fbaac",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised13GetMetricSizeEv",
+      "address": "0x1017fbab8",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised11GetMetricIdEv",
+      "address": "0x1017fbac0",
+      "bytes": 48,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised19IsDisabledByDefaultEv",
+      "address": "0x1017fbaf0",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised14GetCheatNameIdEv",
+      "address": "0x1017fbaf8",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised12WriteContextEPN4rage10RsonWriterE",
+      "address": "0x1017fbb04",
+      "bytes": 148,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN24MetricCheatCRCNotRepliedD0Ev",
+      "address": "0x1017fbb98",
+      "bytes": 20,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied19GetMetricLogChannelEv",
+      "address": "0x1017fbbac",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied17GetMetricLogLevelEv",
+      "address": "0x1017fbbb4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied15GetSamplingModeEv",
+      "address": "0x1017fbbbc",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied13GetMetricNameEv",
+      "address": "0x1017fbbc4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied13GetMetricSizeEv",
+      "address": "0x1017fbbd0",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied11GetMetricIdEv",
+      "address": "0x1017fbbd8",
+      "bytes": 48,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied19IsDisabledByDefaultEv",
+      "address": "0x1017fbc08",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied14GetCheatNameIdEv",
+      "address": "0x1017fbc10",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied12WriteContextEPN4rage10RsonWriterE",
+      "address": "0x1017fbc1c",
+      "bytes": 124,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN26MetricCheatCRCRequestFloodD0Ev",
+      "address": "0x1017fbc98",
+      "bytes": 20,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood19GetMetricLogChannelEv",
+      "address": "0x1017fbcac",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood17GetMetricLogLevelEv",
+      "address": "0x1017fbcb4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood15GetSamplingModeEv",
+      "address": "0x1017fbcbc",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood13GetMetricNameEv",
+      "address": "0x1017fbcc4",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood13GetMetricSizeEv",
+      "address": "0x1017fbcd0",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood11GetMetricIdEv",
+      "address": "0x1017fbcd8",
+      "bytes": 48,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood19IsDisabledByDefaultEv",
+      "address": "0x1017fbd08",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood14GetCheatNameIdEv",
+      "address": "0x1017fbd10",
+      "bytes": 16,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood12WriteContextEPN4rage10RsonWriterE",
+      "address": "0x1017fbd1c",
+      "bytes": 124,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN6CCheat8DoCheatsEv.cold.1",
+      "address": "0x1023c8fe8",
+      "bytes": 52,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZL14MacportTrainerv.cold.1",
+      "address": "0x1023c901c",
+      "bytes": 68,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZL14MacportTrainerv.cold.2",
+      "address": "0x1023c9060",
+      "bytes": 64,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK11MetricCHEAT11GetMetricIdEv.cold.1",
+      "address": "0x1023f430c",
+      "bytes": 68,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK17MetricCheatScript11GetMetricIdEv.cold.1",
+      "address": "0x1023f5068",
+      "bytes": 68,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK25MetricCheatCRCCompromised11GetMetricIdEv.cold.1",
+      "address": "0x1023f50f0",
+      "bytes": 68,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK24MetricCheatCRCNotReplied11GetMetricIdEv.cold.1",
+      "address": "0x1023f5134",
+      "bytes": 68,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZNK26MetricCheatCRCRequestFlood11GetMetricIdEv.cold.1",
+      "address": "0x1023f5178",
+      "bytes": 68,
+      "group": "CCheat|MacportTrainer"
+    },
+    {
+      "name": "__ZN4rage13scriptHandler13NetworkUpdateEv",
+      "address": "0x100024bd0",
+      "bytes": 24,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage13msgScriptJoin12AutoIdDesc__D1Ev",
+      "address": "0x100025eb4",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16msgScriptJoinAck12AutoIdDesc__D1Ev",
+      "address": "0x100025f08",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage20msgScriptJoinHostAck12AutoIdDesc__D1Ev",
+      "address": "0x100025f5c",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16msgScriptBotJoin12AutoIdDesc__D1Ev",
+      "address": "0x100026100",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage19msgScriptBotJoinAck12AutoIdDesc__D1Ev",
+      "address": "0x100026154",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZNK4rage20msgScriptJoinHostAck3LogERNS_19netLoggingInterfaceE",
+      "address": "0x10002649c",
+      "bytes": 420,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr13NetworkUpdateEv",
+      "address": "0x10002703c",
+      "bytes": 340,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr19HandleScriptJoinMsgERKNS_19ReceivedMessageDataE",
+      "address": "0x100027ba0",
+      "bytes": 276,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr22HandleScriptJoinAckMsgERKNS_19ReceivedMessageDataE",
+      "address": "0x100027cb4",
+      "bytes": 508,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr26HandleScriptJoinHostAckMsgERKNS_19ReceivedMessageDataE",
+      "address": "0x100027eb0",
+      "bytes": 316,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr22HandleScriptBotJoinMsgERKNS_19ReceivedMessageDataE",
+      "address": "0x10002856c",
+      "bytes": 220,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr25HandleScriptBotJoinAckMsgERKNS_19ReceivedMessageDataE",
+      "address": "0x100028648",
+      "bytes": 384,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage13msgScriptJoin6ImportEPKvjPj",
+      "address": "0x100029424",
+      "bytes": 256,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_16msgScriptJoinAckEEEbRKNS_9netPlayerERKT_PS4_",
+      "address": "0x100029524",
+      "bytes": 268,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16msgScriptBotJoin6ImportEPKvjPj",
+      "address": "0x100029854",
+      "bytes": 236,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr15PlayerHasJoinedERKNS_9netPlayerE",
+      "address": "0x100029b68",
+      "bytes": 208,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent15PlayerHasJoinedERKNS_9netPlayerE",
+      "address": "0x10002a6ac",
+      "bytes": 276,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent13HandleJoinMsgERKNS_13msgScriptJoinERKNS_19ReceivedMessageDataE",
+      "address": "0x10002bcfc",
+      "bytes": 512,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_20msgScriptJoinHostAckEEEbRKNS_9netPlayerERKT_PS4_",
+      "address": "0x10002c00c",
+      "bytes": 268,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent16HandleJoinAckMsgERKNS_16msgScriptJoinAckERKNS_19ReceivedMessageDataE",
+      "address": "0x10002c118",
+      "bytes": 328,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_13msgScriptJoinEEEbRKNS_9netPlayerERKT_PS4_",
+      "address": "0x10002c260",
+      "bytes": 216,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent20HandleJoinHostAckMsgERKNS_20msgScriptJoinHostAckERKNS_19ReceivedMessageDataE",
+      "address": "0x10002c338",
+      "bytes": 364,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent16HandleBotJoinMsgERKNS_16msgScriptBotJoinERKNS_19ReceivedMessageDataE",
+      "address": "0x10002c9ec",
+      "bytes": 364,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_19msgScriptBotJoinAckEEEbRKNS_9netPlayerERKT_PS4_",
+      "address": "0x10002cb58",
+      "bytes": 268,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent19HandleBotJoinAckMsgERKNS_19msgScriptBotJoinAckERKNS_19ReceivedMessageDataE",
+      "address": "0x10002cc64",
+      "bytes": 512,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_16msgScriptBotJoinEEEbRKNS_9netPlayerERKT_PS4_",
+      "address": "0x10002d800",
+      "bytes": 292,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent15CanStartJoiningEv",
+      "address": "0x10002dcf4",
+      "bytes": 132,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage25scriptHandlerNetComponent21RestartJoiningProcessEv",
+      "address": "0x10002edec",
+      "bytes": 220,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage13msgScriptJoin12AutoIdDesc__D0Ev",
+      "address": "0x10003672c",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16msgScriptJoinAck12AutoIdDesc__D0Ev",
+      "address": "0x100036828",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage20msgScriptJoinHostAck12AutoIdDesc__D0Ev",
+      "address": "0x10003687c",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16msgScriptBotJoin12AutoIdDesc__D0Ev",
+      "address": "0x100036a20",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage19msgScriptBotJoinAck12AutoIdDesc__D0Ev",
+      "address": "0x100036a74",
+      "bytes": 84,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage16msgScriptJoinAck13SerMsgPayloadINS_15datImportBufferES0_EEbRT_RT0_",
+      "address": "0x1000372a8",
+      "bytes": 408,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    },
+    {
+      "name": "__ZN4rage20msgScriptJoinHostAck13SerMsgPayloadINS_15datImportBufferES0_EEbRT_RT0_",
+      "address": "0x100037440",
+      "bytes": 512,
+      "group": "Online|Session|Join|Mission|FiveM|Job|scriptHandler.*NetworkUpdate|net.*Join"
+    }
+  ]
+}

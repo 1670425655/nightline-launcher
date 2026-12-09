@@ -1,0 +1,11 @@
+[
+  {
+    "stringVA": "0x10390",
+    "text": "Unknown socket error",
+    "refVA": "0x43c0",
+    "function": {
+      "name": "_SystemNative_StrErrorR",
+      "va": "0x430c"
+    }
+  }
+]
