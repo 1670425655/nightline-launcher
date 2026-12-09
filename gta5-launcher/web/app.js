@@ -437,6 +437,11 @@ function applyPersistedToggles(){
   $('#btnExit').onclick = ()=> Chain.returnToLauncher();
   $('#btnResume').onclick = ()=> Chain.resumeGame();
 
+  // PWA：注册 service worker（http/https 下生效；file:// 自动跳过）
+  if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+    navigator.serviceWorker.register('sw.js').catch(()=>{});
+  }
+
   (async ()=>{
     try{
       TPL = await loadJSON('data/launcher_template.json');

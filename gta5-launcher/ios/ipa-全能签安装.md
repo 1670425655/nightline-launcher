@@ -1,6 +1,12 @@
 # 打包 IPA 并用「全能签」侧载安装
 
-本工程的 iOS 端是一个 UIKit App（`MPLauncherViewController`），用 WKWebView 承载已验证的启动器 UI，原生侧 `LaunchChain` 镜像启动调用链。下面是从源码到装上手机的完整流程。
+> **重要（当前已为你完成的方式）**：真正的 `.ipa` 必须用 macOS + Xcode 编译、并用 Apple 证书签名，这一步无法在没有 Mac 的环境里完成。因此已把启动器做成了 **PWA 并部署到公网**，你在 iPhone 上无需 Mac / Xcode / Apple ID 就能安装：
+>
+> 1. iPhone 用 **Safari** 打开：**https://37opmpq7fd3wsyoj5tk.traesite.cn**
+> 2. 点底部 **分享** → **添加到主屏幕** → 添加
+> 3. 桌面会出现「GTA V」图标，点开即全屏启动器（支持离线，无地址栏）
+>
+> 下面第 1~6 节是在你**以后有了 Mac** 时打包真 `.ipa` 的完整步骤。
 
 ## 0. 你需要
 

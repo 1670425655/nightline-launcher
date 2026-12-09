@@ -30,6 +30,9 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
     radial-gradient(900px 500px at 0% 110%,rgba(245,166,35,.08),transparent 55%),
     linear-gradient(180deg,#0c1116 0%,#070a0d 100%)}
 .topbar{display:flex;align-items:center;gap:18px;padding:12px 22px;border-bottom:1px solid var(--line);
+  padding-top:calc(12px + env(safe-area-inset-top));
+  padding-left:calc(22px + env(safe-area-inset-left));
+  padding-right:calc(22px + env(safe-area-inset-right));
   background:linear-gradient(180deg,rgba(10,14,18,.95),rgba(10,14,18,.6));backdrop-filter:blur(8px)}
 .brand{display:flex;align-items:center;gap:12px;min-width:200px}
 .brand-logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#1c2a36,#0b0f13);
@@ -126,7 +129,8 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
 .overlay-actions{display:flex;gap:12px;justify-content:center}
 
 /* ---------- Log bar ---------- */
-.logbar{border-top:1px solid var(--line);background:rgba(8,11,14,.96);max-height:38px;transition:max-height .3s}
+.logbar{border-top:1px solid var(--line);background:rgba(8,11,14,.96);max-height:38px;transition:max-height .3s;
+  padding-bottom:env(safe-area-inset-bottom)}
 .logbar.open{max-height:200px}
 .log-title{display:inline-block;padding:10px 16px 0;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
 .log-toggle{float:right;background:none;border:none;color:var(--muted);cursor:pointer;font-size:14px;padding:8px 14px}
