@@ -75,7 +75,60 @@
         { "type": "actions", "actions": [
           { "id": "launch", "labelKey": "action.launchOnline", "primary": true, "onClick": "launchOnline" }
         ]}
-      ]
+      ],
+      "perChip": {
+        "host": [
+          { "type": "hero", "art": "online-host", "titleKey": "online.host.title", "subtitleKey": "online.host.subtitle" },
+          { "type": "settings", "titleKey": "group.online.settings", "rows": [
+            { "id": "sessionPwd", "labelKey": "set.sessionPwd", "control": "text", "env": "MACPORT_ONLINE_PASSWORD", "default": "", "secure": true },
+            { "id": "listed",     "labelKey": "set.listed",     "control": "toggle", "env": "MACPORT_ONLINE_LISTED", "default": true }
+          ]},
+          { "type": "actions", "actions": [
+            { "id": "host", "labelKey": "action.hostSession", "primary": true, "onClick": "launchOnline" }
+          ]}
+        ],
+        "join": [
+          { "type": "hero", "art": "online-join", "titleKey": "online.join.title", "subtitleKey": "online.join.subtitle" },
+          { "type": "settings", "titleKey": "group.online.join", "rows": [
+            { "id": "joinCode", "labelKey": "set.joinCode", "control": "text", "env": "MACPORT_ONLINE_CODE", "default": "" },
+            { "id": "joinPwd",  "labelKey": "set.joinPwd",  "control": "text", "env": "MACPORT_ONLINE_JOIN_PASSWORD", "default": "", "secure": true }
+          ]},
+          { "type": "actions", "actions": [
+            { "id": "join", "labelKey": "action.joinSession", "primary": true, "onClick": "launchOnline" }
+          ]}
+        ],
+        "nearby": [
+          { "type": "hero", "art": "online-nearby", "titleKey": "online.nearby.title", "subtitleKey": "online.nearby.subtitle" },
+          { "type": "actions", "actions": [
+            { "id": "scan", "labelKey": "action.scanNearby", "onClick": "scanNearby" },
+            { "id": "nearby", "labelKey": "action.joinNearby", "primary": true, "onClick": "launchOnline" }
+          ]}
+        ],
+        "creator": [
+          { "type": "hero", "art": "online-creator", "titleKey": "online.creator.title", "subtitleKey": "online.creator.subtitle" },
+          { "type": "actions", "actions": [
+            { "id": "creator", "labelKey": "action.openCreator", "primary": true, "onClick": "launchCreator" }
+          ]}
+        ],
+        "jobs": [
+          { "type": "hero", "art": "online-jobs", "titleKey": "online.jobs.title", "subtitleKey": "online.jobs.subtitle" },
+          { "type": "actions", "actions": [
+            { "id": "jobs", "labelKey": "action.startJob", "primary": true, "onClick": "launchOnline" }
+          ]}
+        ],
+        "heists": [
+          { "type": "hero", "art": "online-heist", "titleKey": "online.heists.title", "subtitleKey": "online.heists.subtitle" },
+          { "type": "actions", "actions": [
+            { "id": "heists", "labelKey": "action.startHeist", "primary": true, "onClick": "launchOnline" }
+          ]}
+        ],
+        "work": [
+          { "type": "hero", "art": "online-work", "titleKey": "online.work.title", "subtitleKey": "online.work.subtitle" },
+          { "type": "actions", "actions": [
+            { "id": "work", "labelKey": "action.startWork", "primary": true, "onClick": "launchOnline" }
+          ]}
+        ]
+      }
     },
     {
       "id": "trainer",
@@ -92,12 +145,44 @@
         {
           "type": "settings", "titleKey": "group.trainer.toggles",
           "rows": [
-            { "id": "god",       "labelKey": "t.god",       "control": "toggle", "default": false, "bit": 0 },
-            { "id": "infinite",  "labelKey": "t.infinite",  "control": "toggle", "default": false, "bit": 1 },
-            { "id": "noclip",    "labelKey": "t.noclip",    "control": "toggle", "default": false, "bit": 2 },
-            { "id": "wanted",    "labelKey": "t.wanted",    "control": "toggle", "default": false, "bit": 3 },
-            { "id": "noReload",  "labelKey": "t.noReload",  "control": "toggle", "default": false, "bit": 4 },
-            { "id": "fastRun",   "labelKey": "t.fastRun",   "control": "toggle", "default": false, "bit": 5 }
+            { "id": "god",        "cat": "player",  "labelKey": "t.god",        "control": "toggle", "default": false, "bit": 0 },
+            { "id": "infinite",   "cat": "player",  "labelKey": "t.infinite",   "control": "toggle", "default": false, "bit": 1 },
+            { "id": "fastRun",    "cat": "player",  "labelKey": "t.fastRun",    "control": "toggle", "default": false, "bit": 2 },
+            { "id": "superJump",  "cat": "player",  "labelKey": "t.superJump",  "control": "toggle", "default": false, "bit": 3 },
+            { "id": "invisible",  "cat": "player",  "labelKey": "t.invisible",  "control": "toggle", "default": false, "bit": 4 },
+
+            { "id": "vehGod",     "cat": "vehicle", "labelKey": "t.vehGod",     "control": "toggle", "default": false, "bit": 5 },
+            { "id": "seatbelt",   "cat": "vehicle", "labelKey": "t.seatbelt",   "control": "toggle", "default": false, "bit": 6 },
+            { "id": "boost",      "cat": "vehicle", "labelKey": "t.boost",      "control": "toggle", "default": false, "bit": 7 },
+
+            { "id": "clearWanted","cat": "world",   "labelKey": "t.clearWanted","control": "toggle", "default": false, "bit": 8 },
+            { "id": "freezeTime", "cat": "world",   "labelKey": "t.freezeTime", "control": "toggle", "default": false, "bit": 9 },
+            { "id": "noclip",     "cat": "world",   "labelKey": "t.noclip",     "control": "toggle", "default": false, "bit": 10 },
+
+            { "id": "onlineTrainer","cat": "online","labelKey": "t.onlineTrainer","control": "toggle", "default": false, "bit": 11 },
+            { "id": "onlineSpawn",  "cat": "online","labelKey": "t.onlineSpawn",  "control": "toggle", "default": false, "bit": 12 },
+
+            { "id": "noReload",   "cat": "weapon",  "labelKey": "t.noReload",   "control": "toggle", "default": false, "bit": 13 },
+            { "id": "infAmmo",    "cat": "weapon",  "labelKey": "t.infAmmo",    "control": "toggle", "default": false, "bit": 14 }
+          ]
+        },
+        {
+          "type": "quick", "chip": "teleport", "titleKey": "group.trainer.tp",
+          "items": [
+            { "labelKey": "tp.waypoint",   "cmd": "tp waypoint" },
+            { "labelKey": "tp.airport",    "cmd": "tp airport" },
+            { "labelKey": "tp.mazeBank",   "cmd": "tp mazebank" },
+            { "labelKey": "tp.fort",       "cmd": "tp fort" },
+            { "labelKey": "tp.mountChiliad","cmd": "tp mountchiliad" }
+          ]
+        },
+        {
+          "type": "quick", "chip": "vehicle", "titleKey": "group.trainer.spawn",
+          "items": [
+            { "labelKey": "spawn.adder",    "cmd": "spawn adder" },
+            { "labelKey": "spawn.lazer",    "cmd": "spawn lazer" },
+            { "labelKey": "spawn.buzzard",  "cmd": "spawn buzzard" },
+            { "labelKey": "spawn.insurgent","cmd": "spawn insurgent" }
           ]
         },
         {

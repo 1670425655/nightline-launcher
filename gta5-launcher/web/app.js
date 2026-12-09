@@ -21,6 +21,10 @@ function t(key){
 /* ===================== 美术占位（纯 CSS 渐变 + 首字母，代替原图） ===================== */
 const ART_THEME = {
   'online-hero':['#0e5f7a','#5cd0ff'], 'online-freeroam':['#0c556b','#5cd0ff'],
+  'online-host':['#0c556b','#5cd0ff'], 'online-join':['#125a7a','#7fe3c4'],
+  'online-nearby':['#0c6b5e','#6ee7a8'], 'online-creator':['#4d1f8a','#b07aff'],
+  'online-jobs':['#1f5a99','#4aa8ff'], 'online-heist':['#8a1f24','#ff6b6b'],
+  'online-work':['#8a5a1f','#f5a623'],
   'card-franklin':['#1f7a4d','#7fe3c4'], 'card-trevor':['#9a5a12','#f5a623'],
   'card-michael':['#1f5a99','#4aa8ff'], 'card-heist':['#8a1f24','#ff6b6b'],
   'gta6-1':['#8a1f4d','#ff7ab0'], 'gta6-2':['#6a1f4d','#e05757'], 'gta6-3':['#8a3f1f','#ff9a6b'],
@@ -279,6 +283,7 @@ function rowControl(row){
   return `<input type="${row.secure?'password':'text'}" data-row="${row.id}" data-env="${row.env||''}" value="${val??''}" placeholder="…"/>`;
 }
 function renderSection(sec){
+  if(sec.chip && sec.chip !== RENDER_CHIP) return '';
   if(sec.type==='group'){
     return `<div class="group-title">${t(sec.titleKey)}</div>` + sec.sections.map(renderSection).join('');
   }
@@ -309,12 +314,18 @@ function renderSection(sec){
     ).join('') + `</div>`;
   }
   if(sec.type==='settings'){
-    const rows = sec.rows.map(r=>`
+    const rows = sec.rows.filter(r=>!r.cat || r.cat===RENDER_CHIP).map(r=>`
       <div class="row">
         <div><div class="row-label">${t(r.labelKey)}</div>${r.env?`<div class="row-hint">${r.env}</div>`:''}</div>
         ${rowControl(r)}
       </div>`).join('');
     return `<div class="group-title">${t(sec.titleKey)}</div><div class="settings">${rows}</div>`;
+  }
+  if(sec.type==='quick'){
+    return `<div class="group-title">${t(sec.titleKey)}</div>
+      <div class="actions">` + sec.items.map(it=>
+        `<button class="btn" data-cmd="${it.cmd}">${t(it.labelKey)}</button>`
+      ).join('') + `</div>`;
   }
   if(sec.type==='command'){
     return `<div class="group-title">${t(sec.titleKey)}</div>
@@ -325,12 +336,17 @@ function renderSection(sec){
   }
   return '';
 }
+let RENDER_CHIP = null;   // 当前页激活的 chip（用于训练器分类过滤 / 在线页内容切换）
 function renderPage(){
   const page = TPL.pages.find(p=>p.id===Chain.page);
   const stage = $('#stage');
+  const chipId = page.chips ? (Chain.chips[page.id] || page.chips[0].id) : null;
+  RENDER_CHIP = chipId;
+  if(page.id==='online' && chipId) Chain.onlineChip = chipId;
+  const sections = (page.perChip && chipId && page.perChip[chipId]) || page.sections;
   let html = `<div class="page-title">${t(page.titleKey)}</div>`;
   html += renderChips(page);
-  html += page.sections.map(renderSection).join('');
+  html += sections.map(renderSection).join('');
   stage.innerHTML = html;
   bindChips(page);
   bindStage(page);
@@ -366,10 +382,18 @@ function bindStage(page){
     };
   });
   $$('#stage select').forEach(el=>{
-    el.onchange = ()=>{
+    el.onchange = async ()=>{
       const env = el.dataset.env, val = el.value;
       if(env) setEnv(env, val);
-      if(el.dataset.row==='language'){ location.reload(); }
+      if(el.dataset.row==='language'){
+        // 即时切换语言，不整页刷新
+        try{ I18N = await loadJSON(`data/i18n/${val}.json`); LANG = val; }
+        catch(e){ Chain.err(`language ${val}: ${e.message}`); return; }
+        document.documentElement.lang = val;
+        Chain.launcher(`language: ${val}`);
+        $('#brandSub').textContent = TPL.app.subtitle;
+        renderTabs(); renderPage();
+      }
       if(el.dataset.row==='renderer') Chain.launcher(`renderer: ${val}`);
       if(el.dataset.row==='tier') Chain.launcher(`tier: ${val}`);
     };
@@ -381,12 +405,18 @@ function bindStage(page){
       if(el.dataset.row==='password') Chain.launcher(`session password: ${el.value?'set':'(none)'}`);
     };
   });
+  // quick 命令按钮（训练器传送/刷车等）
+  $$('#stage [data-cmd]').forEach(el=>{
+    el.onclick = ()=> Chain.trainerCommand(el.dataset.cmd);
+  });
   // actions
   $$('#stage [data-action]').forEach(el=>{
     el.onclick = ()=>{
       const a = el.dataset.action;
       if(a==='startGame') Chain.launchWithAccount();
       else if(a==='launchOnline') Chain.launchOnline(false);
+      else if(a==='launchCreator') Chain.launchOnline(true);
+      else if(a==='scanNearby') Chain.launcher(`nearby: ${Math.floor(Math.random()*3+1)} session(s) found on this Wi-Fi`);
       else if(a==='sendTrainerCommand') Chain.trainerCommand($('#cmdInput')?.value);
       else if(a==='quit') Chain.quit();
       else if(a==='importOiv') Chain.launcher(`import: OIV pack scan queued`);
