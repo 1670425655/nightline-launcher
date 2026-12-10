@@ -1,0 +1,118 @@
+[
+  {
+    "offset": 1760,
+    "text": "/System/Library/Frameworks/Foundation.framework/Foundation"
+  },
+  {
+    "offset": 1904,
+    "text": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+  },
+  {
+    "offset": 66448,
+    "text": "Unknown socket error"
+  },
+  {
+    "offset": 67483,
+    "text": "URLsForDirectory:inDomains:"
+  },
+  {
+    "offset": 83768,
+    "text": "@(#)Version 8.0.3326.52219 @Commit: da7a9beabf4cccc624399d583f52f080a4c858c2"
+  },
+  {
+    "offset": 98832,
+    "text": "@___error"
+  },
+  {
+    "offset": 99174,
+    "text": "@_dlerror"
+  },
+  {
+    "offset": 99484,
+    "text": "@_gai_strerror"
+  },
+  {
+    "offset": 101467,
+    "text": "@_strerror_r"
+  },
+  {
+    "offset": 102002,
+    "text": "vertErrorP"
+  },
+  {
+    "offset": 103683,
+    "text": "oadLibraryError"
+  },
+  {
+    "offset": 104147,
+    "text": "ErrorOption"
+  },
+  {
+    "offset": 104354,
+    "text": "Version"
+  },
+  {
+    "offset": 104761,
+    "text": "Error"
+  },
+  {
+    "offset": 106160,
+    "text": "\"rErrorR"
+  },
+  {
+    "offset": 106612,
+    "text": "%iOSSupportVersion"
+  },
+  {
+    "offset": 115655,
+    "text": "_SystemNative_ConvertErrorPalToPlatform"
+  },
+  {
+    "offset": 115695,
+    "text": "_SystemNative_ConvertErrorPlatformToPal"
+  },
+  {
+    "offset": 118028,
+    "text": "_SystemNative_GetLoadLibraryError"
+  },
+  {
+    "offset": 118777,
+    "text": "_SystemNative_GetSocketErrorOption"
+  },
+  {
+    "offset": 119075,
+    "text": "_SystemNative_GetUnixVersion"
+  },
+  {
+    "offset": 119482,
+    "text": "_SystemNative_LoadLibrary"
+  },
+  {
+    "offset": 119555,
+    "text": "_SystemNative_LogError"
+  },
+  {
+    "offset": 121563,
+    "text": "_SystemNative_StrErrorR"
+  },
+  {
+    "offset": 121954,
+    "text": "_SystemNative_iOSSupportVersion"
+  },
+  {
+    "offset": 122332,
+    "text": "___error"
+  },
+  {
+    "offset": 122553,
+    "text": "_dlerror"
+  },
+  {
+    "offset": 122723,
+    "text": "_gai_strerror"
+  },
+  {
+    "offset": 123971,
+    "text": "_strerror_r"
+  }
+]

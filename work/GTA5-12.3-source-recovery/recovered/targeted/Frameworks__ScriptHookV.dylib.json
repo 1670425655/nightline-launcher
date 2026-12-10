@@ -1,0 +1,252 @@
+{
+  "binary": "Frameworks__ScriptHookV.dylib",
+  "count": 41,
+  "targets": [
+    {
+      "name": "_macport_addon_ui",
+      "address": "0x4308",
+      "bytes": 280,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_macport_addon_repack",
+      "address": "0x4424",
+      "bytes": 124,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_macport_addon_game",
+      "address": "0x44a0",
+      "bytes": 96,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_menu_script",
+      "address": "0x64b0",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_ph_present_frame",
+      "address": "0x7ad8",
+      "bytes": 16,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_fx_set",
+      "address": "0x9b70",
+      "bytes": 392,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_fx_set_color_preset",
+      "address": "0x9fd8",
+      "bytes": 316,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_tune_on_frame",
+      "address": "0xd7a0",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_net_menu_active",
+      "address": "0xdf24",
+      "bytes": 116,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_crash_guard_start",
+      "address": "0x13924",
+      "bytes": 292,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_fx_apply_preset_text",
+      "address": "0x21ee8",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___fx_apply_preset_text_block_invoke",
+      "address": "0x23240",
+      "bytes": 380,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___fx_apply_preset_text_block_invoke.24",
+      "address": "0x2340c",
+      "bytes": 156,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___fx_apply_preset_text_block_invoke.28",
+      "address": "0x234b8",
+      "bytes": 464,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController init]",
+      "address": "0x26888",
+      "bytes": 92,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController build]",
+      "address": "0x268e4",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController viewWillAppear:]",
+      "address": "0x26b20",
+      "bytes": 208,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___35-[SHMenuController viewWillAppear:]_block_invoke",
+      "address": "0x26bf0",
+      "bytes": 136,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController viewWillDisappear:]",
+      "address": "0x26c78",
+      "bytes": 92,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController numberOfSectionsInTableView:]",
+      "address": "0x26cd4",
+      "bytes": 36,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController tableView:numberOfRowsInSection:]",
+      "address": "0x26cf8",
+      "bytes": 116,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController tableView:titleForHeaderInSection:]",
+      "address": "0x26d6c",
+      "bytes": 92,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController tableView:titleForFooterInSection:]",
+      "address": "0x26dc8",
+      "bytes": 176,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController tableView:cellForRowAtIndexPath:]",
+      "address": "0x26e78",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController toggled:]",
+      "address": "0x271ec",
+      "bytes": 128,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController timePicked:]",
+      "address": "0x2726c",
+      "bytes": 216,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___31-[SHMenuController timePicked:]_block_invoke",
+      "address": "0x27344",
+      "bytes": 16,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController say:msg:]",
+      "address": "0x27350",
+      "bytes": 148,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController tableView:didSelectRowAtIndexPath:]",
+      "address": "0x273e4",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___54-[SHMenuController tableView:didSelectRowAtIndexPath:]_block_invoke",
+      "address": "0x27c08",
+      "bytes": 508,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___54-[SHMenuController tableView:didSelectRowAtIndexPath:]_block_invoke_2",
+      "address": "0x27e04",
+      "bytes": 160,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___54-[SHMenuController tableView:didSelectRowAtIndexPath:]_block_invoke_3",
+      "address": "0x27ea4",
+      "bytes": 344,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___54-[SHMenuController tableView:didSelectRowAtIndexPath:]_block_invoke.953",
+      "address": "0x28068",
+      "bytes": 88,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "___54-[SHMenuController tableView:didSelectRowAtIndexPath:]_block_invoke_2.1044",
+      "address": "0x280c0",
+      "bytes": 100,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[SHMenuController .cxx_destruct]",
+      "address": "0x28124",
+      "bytes": 104,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[PHTouchView initWithFrame:]",
+      "address": "0x2b85c",
+      "bytes": 76,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[PHTouchView touchesBegan:withEvent:]",
+      "address": "0x2b8a8",
+      "bytes": 252,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[PHTouchView touchesMoved:withEvent:]",
+      "address": "0x2b9a4",
+      "bytes": 508,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[PHTouchView touchesEnded:withEvent:]",
+      "address": "0x2bba0",
+      "bytes": 512,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "-[PHTouchView touchesCancelled:withEvent:]",
+      "address": "0x2bdcc",
+      "bytes": 16,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    },
+    {
+      "name": "_ph_launcher_start",
+      "address": "0x2ec34",
+      "bytes": 200,
+      "group": "macport_addon|ph_launcher_start|ph_present_frame|tune_on_frame|crash_guard_start|net_menu_active|menu_script|SHMenuController|PHTouchView|fx_apply|fx_set"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-08T12:52:11.057Z",
+  "analysisDir": "DSH-Go/GTAV-12.3-source-analysis",
+  "binaries": [
+    "GTA5",
+    "Frameworks__libgtacompat.dylib",
+    "Frameworks__ScriptHookV.dylib",
+    "Frameworks__Menyoo.shv.dylib",
+    "Frameworks__winemetal.dylib",
+    "Frameworks__d3d11.dylib",
+    "Frameworks__dxgi.dylib",
+    "Frameworks__libgtamsl.dylib"
+  ],
+  "symbols": 302852,
+  "groups": {
+    "trainer": 4840,
+    "launcher": 2967,
+    "online": 15546,
+    "render": 18770,
+    "runtime": 21242,
+    "other": 239487
+  },
+  "disassembly": [
+    {
+      "binary": "GTA5",
+      "functions": 220,
+      "file": "disasm/GTA5.S"
+    },
+    {
+      "binary": "Frameworks__libgtacompat.dylib",
+      "functions": 180,
+      "file": "disasm/Frameworks__libgtacompat.dylib.S"
+    },
+    {
+      "binary": "Frameworks__ScriptHookV.dylib",
+      "functions": 81,
+      "file": "disasm/Frameworks__ScriptHookV.dylib.S"
+    },
+    {
+      "binary": "Frameworks__Menyoo.shv.dylib",
+      "functions": 100,
+      "file": "disasm/Frameworks__Menyoo.shv.dylib.S"
+    },
+    {
+      "binary": "Frameworks__winemetal.dylib",
+      "functions": 100,
+      "file": "disasm/Frameworks__winemetal.dylib.S"
+    },
+    {
+      "binary": "Frameworks__d3d11.dylib",
+      "functions": 100,
+      "file": "disasm/Frameworks__d3d11.dylib.S"
+    },
+    {
+      "binary": "Frameworks__dxgi.dylib",
+      "functions": 100,
+      "file": "disasm/Frameworks__dxgi.dylib.S"
+    },
+    {
+      "binary": "Frameworks__libgtamsl.dylib",
+      "functions": 100,
+      "file": "disasm/Frameworks__libgtamsl.dylib.S"
+    }
+  ],
+  "maps": [
+    "maps/trainer.tsv",
+    "maps/launcher.tsv",
+    "maps/online.tsv",
+    "maps/render.tsv",
+    "maps/runtime.tsv",
+    "maps/other.tsv"
+  ]
+}

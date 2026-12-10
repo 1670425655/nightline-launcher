@@ -1,0 +1,2612 @@
+[
+  {
+    "name": "_CCRandomGenerateBytes",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryApplyFunction",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_CFDictionaryGetCount",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_NSLog",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_NSTemporaryDirectory",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSAutoreleasePool",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSFileManager",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSMutableString",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSProcessInfo",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSString",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSThread",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_OBJC_CLASS_$_NSTimeZone",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__NSGetExecutablePath",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___CFConstantStringClassReference",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___error",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___memcpy_chk",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_fail",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_guard",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "__exit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_abort",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_accept",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_access",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_arc4random_buf",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_bind",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_bsearch",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_bzero",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_calloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_chdir",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_chmod",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_clock_gettime_nsec_np",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_close",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_closedir",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_connect",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_disconnectx",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dlclose",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dlerror",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dlopen",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dlsym",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_dup2",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_execve",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_exit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fchflags",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fchmod",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fcntl",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fcopyfile",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_flock",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fork",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_free",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_freeaddrinfo",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_freeifaddrs",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fstat",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fstatfs",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_fsync",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_ftruncate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_futimens",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gai_strerror",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getaddrinfo",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getcwd",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getdomainname",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getegid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getenv",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_geteuid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getgrgid_r",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getgrouplist",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getgroups",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gethostname",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getifaddrs",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getmntinfo",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getnameinfo",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getpeereid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getpeername",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getpid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getpriority",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getpwnam_r",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getpwuid_r",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getrlimit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getrusage",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getsid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getsockname",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_getsockopt",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gettimeofday",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_if_indextoname",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_if_nametoindex",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_ioctl",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kevent",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kill",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_kqueue",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_lchflags",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_link",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_listen",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_lseek",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_lstat",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_malloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_malloc_size",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memcpy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_mkdir",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_mkdtemp",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_mkfifo",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_mknod",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_mkstemps",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_mmap",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_msync",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_munmap",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_objc_alloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_objc_msgSend",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_objc_release",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_open",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_opendir",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pathconf",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pipe",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_poll",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_posix_memalign",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pread",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_attr_destroy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_attr_init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_attr_setdetachstate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_attr_setstacksize",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_cond_destroy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_cond_init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_cond_signal",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_cond_timedwait_relative_np",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_cond_wait",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_create",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_mutex_destroy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_mutex_init",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_mutex_lock",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_mutex_unlock",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_setcancelstate",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_setname_np",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pthread_sigmask",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_pwrite",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_qsort",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_read",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_readdir_r",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_readlink",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_realloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_realpath$DARWIN_EXTSN",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_recv",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_recvmsg",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_rename",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_rmdir",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_send",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sendmsg",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_seteuid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_setgid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_setgroups",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_setpriority",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_setrlimit",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_setsockopt",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_setuid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_shutdown",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sigaction",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_snprintf",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_socket",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_stat",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_statfs",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strcasecmp",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strcmp",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strcpy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strdup",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strerror_r",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strlen",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_strncpy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_symlink",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sync",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sysconf",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sysctl",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_sysctlbyname",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_syslog",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_uname",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_unlink",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_utimensat",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_vsnprintf",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_waitid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_waitpid",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_write",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "dyld_stub_binder",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_SystemNative_ConvertErrorPlatformToPal",
+    "type": 15,
+    "sect": 1,
+    "value": 16384
+  },
+  {
+    "name": "_SystemNative_ConvertErrorPalToPlatform",
+    "type": 15,
+    "sect": 1,
+    "value": 16416
+  },
+  {
+    "name": "_SystemNative_StrErrorR",
+    "type": 15,
+    "sect": 1,
+    "value": 17164
+  },
+  {
+    "name": "_SystemNative_GetErrNo",
+    "type": 15,
+    "sect": 1,
+    "value": 17392
+  },
+  {
+    "name": "_SystemNative_SetErrNo",
+    "type": 15,
+    "sect": 1,
+    "value": 17416
+  },
+  {
+    "name": "_SystemNative_EnumerateInterfaceAddresses",
+    "type": 15,
+    "sect": 1,
+    "value": 17452
+  },
+  {
+    "name": "_SystemNative_GetNetworkInterfaces",
+    "type": 15,
+    "sect": 1,
+    "value": 18920
+  },
+  {
+    "name": "_SystemNative_EnumerateGatewayAddressesForInterface",
+    "type": 15,
+    "sect": 1,
+    "value": 20400
+  },
+  {
+    "name": "_SystemNative_Stat",
+    "type": 15,
+    "sect": 1,
+    "value": 20984
+  },
+  {
+    "name": "_SystemNative_FStat",
+    "type": 15,
+    "sect": 1,
+    "value": 21216
+  },
+  {
+    "name": "_SystemNative_LStat",
+    "type": 15,
+    "sect": 1,
+    "value": 21448
+  },
+  {
+    "name": "_SystemNative_Open",
+    "type": 15,
+    "sect": 1,
+    "value": 21632
+  },
+  {
+    "name": "_SystemNative_Close",
+    "type": 15,
+    "sect": 1,
+    "value": 21840
+  },
+  {
+    "name": "_SystemNative_Dup",
+    "type": 15,
+    "sect": 1,
+    "value": 21844
+  },
+  {
+    "name": "_SystemNative_Unlink",
+    "type": 15,
+    "sect": 1,
+    "value": 21924
+  },
+  {
+    "name": "_SystemNative_ShmOpen",
+    "type": 15,
+    "sect": 1,
+    "value": 21988
+  },
+  {
+    "name": "_SystemNative_ShmUnlink",
+    "type": 15,
+    "sect": 1,
+    "value": 22020
+  },
+  {
+    "name": "_SystemNative_GetReadDirRBufferSize",
+    "type": 15,
+    "sect": 1,
+    "value": 22052
+  },
+  {
+    "name": "_SystemNative_ReadDirR",
+    "type": 15,
+    "sect": 1,
+    "value": 22060
+  },
+  {
+    "name": "_SystemNative_OpenDir",
+    "type": 15,
+    "sect": 1,
+    "value": 22352
+  },
+  {
+    "name": "_SystemNative_CloseDir",
+    "type": 15,
+    "sect": 1,
+    "value": 22416
+  },
+  {
+    "name": "_SystemNative_Pipe",
+    "type": 15,
+    "sect": 1,
+    "value": 22480
+  },
+  {
+    "name": "_SystemNative_FcntlSetFD",
+    "type": 15,
+    "sect": 1,
+    "value": 22772
+  },
+  {
+    "name": "_SystemNative_FcntlGetFD",
+    "type": 15,
+    "sect": 1,
+    "value": 22988
+  },
+  {
+    "name": "_SystemNative_FcntlCanGetSetPipeSz",
+    "type": 15,
+    "sect": 1,
+    "value": 22996
+  },
+  {
+    "name": "_SystemNative_FcntlGetPipeSz",
+    "type": 15,
+    "sect": 1,
+    "value": 23004
+  },
+  {
+    "name": "_SystemNative_FcntlSetPipeSz",
+    "type": 15,
+    "sect": 1,
+    "value": 23036
+  },
+  {
+    "name": "_SystemNative_FcntlSetIsNonBlocking",
+    "type": 15,
+    "sect": 1,
+    "value": 23068
+  },
+  {
+    "name": "_SystemNative_FcntlGetIsNonBlocking",
+    "type": 15,
+    "sect": 1,
+    "value": 23152
+  },
+  {
+    "name": "_SystemNative_MkDir",
+    "type": 15,
+    "sect": 1,
+    "value": 23224
+  },
+  {
+    "name": "_SystemNative_ChMod",
+    "type": 15,
+    "sect": 1,
+    "value": 23304
+  },
+  {
+    "name": "_SystemNative_FChMod",
+    "type": 15,
+    "sect": 1,
+    "value": 23384
+  },
+  {
+    "name": "_SystemNative_FSync",
+    "type": 15,
+    "sect": 1,
+    "value": 23464
+  },
+  {
+    "name": "_SystemNative_FLock",
+    "type": 15,
+    "sect": 1,
+    "value": 23528
+  },
+  {
+    "name": "_SystemNative_ChDir",
+    "type": 15,
+    "sect": 1,
+    "value": 23608
+  },
+  {
+    "name": "_SystemNative_Access",
+    "type": 15,
+    "sect": 1,
+    "value": 23672
+  },
+  {
+    "name": "_SystemNative_LSeek",
+    "type": 15,
+    "sect": 1,
+    "value": 23676
+  },
+  {
+    "name": "_SystemNative_Link",
+    "type": 15,
+    "sect": 1,
+    "value": 23764
+  },
+  {
+    "name": "_SystemNative_SymLink",
+    "type": 15,
+    "sect": 1,
+    "value": 23844
+  },
+  {
+    "name": "_SystemNative_GetDeviceIdentifiers",
+    "type": 15,
+    "sect": 1,
+    "value": 23924
+  },
+  {
+    "name": "_SystemNative_MkNod",
+    "type": 15,
+    "sect": 1,
+    "value": 23944
+  },
+  {
+    "name": "_SystemNative_MkFifo",
+    "type": 15,
+    "sect": 1,
+    "value": 24032
+  },
+  {
+    "name": "_SystemNative_MkdTemp",
+    "type": 15,
+    "sect": 1,
+    "value": 24112
+  },
+  {
+    "name": "_SystemNative_MksTemps",
+    "type": 15,
+    "sect": 1,
+    "value": 24176
+  },
+  {
+    "name": "_SystemNative_MMap",
+    "type": 15,
+    "sect": 1,
+    "value": 24256
+  },
+  {
+    "name": "_SystemNative_MUnmap",
+    "type": 15,
+    "sect": 1,
+    "value": 24368
+  },
+  {
+    "name": "_SystemNative_MAdvise",
+    "type": 15,
+    "sect": 1,
+    "value": 24372
+  },
+  {
+    "name": "_SystemNative_MSync",
+    "type": 15,
+    "sect": 1,
+    "value": 24428
+  },
+  {
+    "name": "_SystemNative_SysConf",
+    "type": 15,
+    "sect": 1,
+    "value": 24500
+  },
+  {
+    "name": "_SystemNative_FTruncate",
+    "type": 15,
+    "sect": 1,
+    "value": 24564
+  },
+  {
+    "name": "_SystemNative_Poll",
+    "type": 15,
+    "sect": 1,
+    "value": 24644
+  },
+  {
+    "name": "_SystemNative_PosixFAdvise",
+    "type": 15,
+    "sect": 1,
+    "value": 25168
+  },
+  {
+    "name": "_SystemNative_FAllocate",
+    "type": 15,
+    "sect": 1,
+    "value": 25176
+  },
+  {
+    "name": "_SystemNative_Read",
+    "type": 15,
+    "sect": 1,
+    "value": 25336
+  },
+  {
+    "name": "_SystemNative_ReadLink",
+    "type": 15,
+    "sect": 1,
+    "value": 25464
+  },
+  {
+    "name": "_SystemNative_Rename",
+    "type": 15,
+    "sect": 1,
+    "value": 25520
+  },
+  {
+    "name": "_SystemNative_RmDir",
+    "type": 15,
+    "sect": 1,
+    "value": 25600
+  },
+  {
+    "name": "_SystemNative_Sync",
+    "type": 15,
+    "sect": 1,
+    "value": 25664
+  },
+  {
+    "name": "_SystemNative_Write",
+    "type": 15,
+    "sect": 1,
+    "value": 25668
+  },
+  {
+    "name": "_SystemNative_CopyFile",
+    "type": 15,
+    "sect": 1,
+    "value": 25796
+  },
+  {
+    "name": "_SystemNative_INotifyInit",
+    "type": 15,
+    "sect": 1,
+    "value": 25832
+  },
+  {
+    "name": "_SystemNative_INotifyAddWatch",
+    "type": 15,
+    "sect": 1,
+    "value": 25864
+  },
+  {
+    "name": "_SystemNative_INotifyRemoveWatch",
+    "type": 15,
+    "sect": 1,
+    "value": 25896
+  },
+  {
+    "name": "_SystemNative_GetPeerID",
+    "type": 15,
+    "sect": 1,
+    "value": 25928
+  },
+  {
+    "name": "_SystemNative_RealPath",
+    "type": 15,
+    "sect": 1,
+    "value": 26004
+  },
+  {
+    "name": "_SystemNative_GetFileSystemType",
+    "type": 15,
+    "sect": 1,
+    "value": 26012
+  },
+  {
+    "name": "_SystemNative_LockFileRegion",
+    "type": 15,
+    "sect": 1,
+    "value": 30856
+  },
+  {
+    "name": "_SystemNative_LChflags",
+    "type": 15,
+    "sect": 1,
+    "value": 31052
+  },
+  {
+    "name": "_SystemNative_FChflags",
+    "type": 15,
+    "sect": 1,
+    "value": 31132
+  },
+  {
+    "name": "_SystemNative_LChflagsCanSetHiddenFlag",
+    "type": 15,
+    "sect": 1,
+    "value": 31212
+  },
+  {
+    "name": "_SystemNative_CanGetHiddenFlag",
+    "type": 15,
+    "sect": 1,
+    "value": 31220
+  },
+  {
+    "name": "_SystemNative_ReadProcessStatusInfo",
+    "type": 15,
+    "sect": 1,
+    "value": 31228
+  },
+  {
+    "name": "_SystemNative_PRead",
+    "type": 15,
+    "sect": 1,
+    "value": 31260
+  },
+  {
+    "name": "_SystemNative_PWrite",
+    "type": 15,
+    "sect": 1,
+    "value": 31364
+  },
+  {
+    "name": "_SystemNative_PReadV",
+    "type": 15,
+    "sect": 1,
+    "value": 31468
+  },
+  {
+    "name": "_SystemNative_PWriteV",
+    "type": 15,
+    "sect": 1,
+    "value": 31660
+  },
+  {
+    "name": "_MapHardwareType",
+    "type": 30,
+    "sect": 1,
+    "value": 31852
+  },
+  {
+    "name": "_SystemNative_AlignedAlloc",
+    "type": 15,
+    "sect": 1,
+    "value": 31916
+  },
+  {
+    "name": "_SystemNative_AlignedFree",
+    "type": 15,
+    "sect": 1,
+    "value": 32008
+  },
+  {
+    "name": "_SystemNative_AlignedRealloc",
+    "type": 15,
+    "sect": 1,
+    "value": 32012
+  },
+  {
+    "name": "_SystemNative_Calloc",
+    "type": 15,
+    "sect": 1,
+    "value": 32164
+  },
+  {
+    "name": "_SystemNative_Free",
+    "type": 15,
+    "sect": 1,
+    "value": 32168
+  },
+  {
+    "name": "_SystemNative_Malloc",
+    "type": 15,
+    "sect": 1,
+    "value": 32172
+  },
+  {
+    "name": "_SystemNative_Realloc",
+    "type": 15,
+    "sect": 1,
+    "value": 32176
+  },
+  {
+    "name": "_SystemNative_GetTcpGlobalStatistics",
+    "type": 15,
+    "sect": 1,
+    "value": 32180
+  },
+  {
+    "name": "_SystemNative_GetIPv4GlobalStatistics",
+    "type": 15,
+    "sect": 1,
+    "value": 32416
+  },
+  {
+    "name": "_SystemNative_GetUdpGlobalStatistics",
+    "type": 15,
+    "sect": 1,
+    "value": 32736
+  },
+  {
+    "name": "_SystemNative_GetIcmpv4GlobalStatistics",
+    "type": 15,
+    "sect": 1,
+    "value": 32952
+  },
+  {
+    "name": "_SystemNative_GetIcmpv6GlobalStatistics",
+    "type": 15,
+    "sect": 1,
+    "value": 33240
+  },
+  {
+    "name": "_SystemNative_GetEstimatedTcpConnectionCount",
+    "type": 15,
+    "sect": 1,
+    "value": 33800
+  },
+  {
+    "name": "_SystemNative_GetActiveTcpConnectionInfos",
+    "type": 15,
+    "sect": 1,
+    "value": 33908
+  },
+  {
+    "name": "_SystemNative_GetEstimatedUdpListenerCount",
+    "type": 15,
+    "sect": 1,
+    "value": 34504
+  },
+  {
+    "name": "_SystemNative_GetActiveUdpListeners",
+    "type": 15,
+    "sect": 1,
+    "value": 34612
+  },
+  {
+    "name": "_SystemNative_GetNativeIPInterfaceStatistics",
+    "type": 15,
+    "sect": 1,
+    "value": 35156
+  },
+  {
+    "name": "_SystemNative_GetNumRoutes",
+    "type": 15,
+    "sect": 1,
+    "value": 35872
+  },
+  {
+    "name": "_SystemNative_GetNonCryptographicallySecureRandomBytes",
+    "type": 15,
+    "sect": 1,
+    "value": 36184
+  },
+  {
+    "name": "_SystemNative_GetCryptographicallySecureRandomBytes",
+    "type": 15,
+    "sect": 1,
+    "value": 36188
+  },
+  {
+    "name": "_SystemNative_GetUnixRelease",
+    "type": 15,
+    "sect": 1,
+    "value": 36192
+  },
+  {
+    "name": "_SystemNative_GetUnixVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 36324
+  },
+  {
+    "name": "_SystemNative_GetOSArchitecture",
+    "type": 15,
+    "sect": 1,
+    "value": 36524
+  },
+  {
+    "name": "_SystemNative_SNPrintF",
+    "type": 15,
+    "sect": 1,
+    "value": 37064
+  },
+  {
+    "name": "_SystemNative_MapTcpState",
+    "type": 15,
+    "sect": 1,
+    "value": 37184
+  },
+  {
+    "name": "_SystemNative_UTimensat",
+    "type": 15,
+    "sect": 1,
+    "value": 37216
+  },
+  {
+    "name": "_SystemNative_FUTimens",
+    "type": 15,
+    "sect": 1,
+    "value": 37352
+  },
+  {
+    "name": "_SystemNative_GetTimestamp",
+    "type": 15,
+    "sect": 1,
+    "value": 37480
+  },
+  {
+    "name": "_SystemNative_GetBootTimeTicks",
+    "type": 15,
+    "sect": 1,
+    "value": 37488
+  },
+  {
+    "name": "_SystemNative_GetCpuUtilization",
+    "type": 15,
+    "sect": 1,
+    "value": 37496
+  },
+  {
+    "name": "_SystemNative_GetSystemTimeAsTicks",
+    "type": 15,
+    "sect": 1,
+    "value": 37772
+  },
+  {
+    "name": "_SystemNative_GetTimeZoneData",
+    "type": 15,
+    "sect": 1,
+    "value": 37892
+  },
+  {
+    "name": "_SystemNative_Sysctl",
+    "type": 15,
+    "sect": 1,
+    "value": 37900
+  },
+  {
+    "name": "_minipal_get_non_cryptographically_secure_random_bytes",
+    "type": 30,
+    "sect": 1,
+    "value": 37912
+  },
+  {
+    "name": "_minipal_get_cryptographically_secure_random_bytes",
+    "type": 30,
+    "sect": 1,
+    "value": 37920
+  },
+  {
+    "name": "_SystemNative_LoadLibrary",
+    "type": 15,
+    "sect": 1,
+    "value": 37952
+  },
+  {
+    "name": "_SystemNative_GetLoadLibraryError",
+    "type": 15,
+    "sect": 1,
+    "value": 38012
+  },
+  {
+    "name": "_SystemNative_GetProcAddress",
+    "type": 15,
+    "sect": 1,
+    "value": 38016
+  },
+  {
+    "name": "_SystemNative_FreeLibrary",
+    "type": 15,
+    "sect": 1,
+    "value": 38020
+  },
+  {
+    "name": "_SystemNative_GetDefaultSearchOrderPseudoHandle",
+    "type": 15,
+    "sect": 1,
+    "value": 38024
+  },
+  {
+    "name": "_SystemNative_GetAllMountPoints",
+    "type": 15,
+    "sect": 1,
+    "value": 38084
+  },
+  {
+    "name": "_SystemNative_GetSpaceInfoForMountPoint",
+    "type": 15,
+    "sect": 1,
+    "value": 38240
+  },
+  {
+    "name": "_SystemNative_GetFormatInfoForMountPoint",
+    "type": 15,
+    "sect": 1,
+    "value": 38424
+  },
+  {
+    "name": "_SystemNative_GetHostEntryForName",
+    "type": 15,
+    "sect": 1,
+    "value": 38604
+  },
+  {
+    "name": "_SystemNative_FreeHostEntry",
+    "type": 15,
+    "sect": 1,
+    "value": 39556
+  },
+  {
+    "name": "_SystemNative_GetNameInfo",
+    "type": 15,
+    "sect": 1,
+    "value": 39620
+  },
+  {
+    "name": "_SystemNative_GetDomainName",
+    "type": 15,
+    "sect": 1,
+    "value": 39948
+  },
+  {
+    "name": "_SystemNative_GetHostName",
+    "type": 15,
+    "sect": 1,
+    "value": 39952
+  },
+  {
+    "name": "_SystemNative_GetSocketAddressSizes",
+    "type": 15,
+    "sect": 1,
+    "value": 39960
+  },
+  {
+    "name": "_SystemNative_GetAddressFamily",
+    "type": 15,
+    "sect": 1,
+    "value": 40028
+  },
+  {
+    "name": "_SystemNative_SetAddressFamily",
+    "type": 15,
+    "sect": 1,
+    "value": 40136
+  },
+  {
+    "name": "_SystemNative_GetPort",
+    "type": 15,
+    "sect": 1,
+    "value": 40272
+  },
+  {
+    "name": "_SystemNative_SetPort",
+    "type": 15,
+    "sect": 1,
+    "value": 40376
+  },
+  {
+    "name": "_SystemNative_GetIPv4Address",
+    "type": 15,
+    "sect": 1,
+    "value": 40472
+  },
+  {
+    "name": "_SystemNative_SetIPv4Address",
+    "type": 15,
+    "sect": 1,
+    "value": 40552
+  },
+  {
+    "name": "_SystemNative_GetIPv6Address",
+    "type": 15,
+    "sect": 1,
+    "value": 40624
+  },
+  {
+    "name": "_SystemNative_SetIPv6Address",
+    "type": 15,
+    "sect": 1,
+    "value": 40724
+  },
+  {
+    "name": "_SystemNative_GetControlMessageBufferSize",
+    "type": 15,
+    "sect": 1,
+    "value": 40892
+  },
+  {
+    "name": "_SystemNative_TryGetIPPacketInformation",
+    "type": 15,
+    "sect": 1,
+    "value": 40920
+  },
+  {
+    "name": "_SystemNative_GetIPv4MulticastOption",
+    "type": 15,
+    "sect": 1,
+    "value": 41368
+  },
+  {
+    "name": "_SystemNative_SetIPv4MulticastOption",
+    "type": 15,
+    "sect": 1,
+    "value": 41604
+  },
+  {
+    "name": "_SystemNative_GetIPv6MulticastOption",
+    "type": 15,
+    "sect": 1,
+    "value": 41772
+  },
+  {
+    "name": "_SystemNative_SetIPv6MulticastOption",
+    "type": 15,
+    "sect": 1,
+    "value": 42004
+  },
+  {
+    "name": "_SystemNative_GetLingerOption",
+    "type": 15,
+    "sect": 1,
+    "value": 42172
+  },
+  {
+    "name": "_SystemNative_SetLingerOption",
+    "type": 15,
+    "sect": 1,
+    "value": 42368
+  },
+  {
+    "name": "_SystemNative_SetReceiveTimeout",
+    "type": 15,
+    "sect": 1,
+    "value": 42724
+  },
+  {
+    "name": "_SystemNative_SetSendTimeout",
+    "type": 15,
+    "sect": 1,
+    "value": 42880
+  },
+  {
+    "name": "_SystemNative_Receive",
+    "type": 15,
+    "sect": 1,
+    "value": 43036
+  },
+  {
+    "name": "_SystemNative_ReceiveMessage",
+    "type": 15,
+    "sect": 1,
+    "value": 43264
+  },
+  {
+    "name": "_SystemNative_Send",
+    "type": 15,
+    "sect": 1,
+    "value": 43692
+  },
+  {
+    "name": "_SystemNative_SendMessage",
+    "type": 15,
+    "sect": 1,
+    "value": 43992
+  },
+  {
+    "name": "_SystemNative_Accept",
+    "type": 15,
+    "sect": 1,
+    "value": 44460
+  },
+  {
+    "name": "_SystemNative_Bind",
+    "type": 15,
+    "sect": 1,
+    "value": 44772
+  },
+  {
+    "name": "_SystemNative_Connect",
+    "type": 15,
+    "sect": 1,
+    "value": 44996
+  },
+  {
+    "name": "_SystemNative_GetPeerName",
+    "type": 15,
+    "sect": 1,
+    "value": 45124
+  },
+  {
+    "name": "_SystemNative_GetSockName",
+    "type": 15,
+    "sect": 1,
+    "value": 45296
+  },
+  {
+    "name": "_SystemNative_Listen",
+    "type": 15,
+    "sect": 1,
+    "value": 45468
+  },
+  {
+    "name": "_SystemNative_Shutdown",
+    "type": 15,
+    "sect": 1,
+    "value": 45508
+  },
+  {
+    "name": "_SystemNative_GetSocketErrorOption",
+    "type": 15,
+    "sect": 1,
+    "value": 45592
+  },
+  {
+    "name": "_SystemNative_GetSockOpt",
+    "type": 15,
+    "sect": 1,
+    "value": 45800
+  },
+  {
+    "name": "_TryGetPlatformSocketOption",
+    "type": 14,
+    "sect": 1,
+    "value": 46352
+  },
+  {
+    "name": "_SystemNative_GetRawSockOpt",
+    "type": 15,
+    "sect": 1,
+    "value": 47208
+  },
+  {
+    "name": "_SystemNative_SetSockOpt",
+    "type": 15,
+    "sect": 1,
+    "value": 47376
+  },
+  {
+    "name": "_SystemNative_SetRawSockOpt",
+    "type": 15,
+    "sect": 1,
+    "value": 47840
+  },
+  {
+    "name": "_SystemNative_Socket",
+    "type": 15,
+    "sect": 1,
+    "value": 47904
+  },
+  {
+    "name": "_SystemNative_GetSocketType",
+    "type": 15,
+    "sect": 1,
+    "value": 48308
+  },
+  {
+    "name": "_SystemNative_GetAtOutOfBandMark",
+    "type": 15,
+    "sect": 1,
+    "value": 48564
+  },
+  {
+    "name": "_SystemNative_GetBytesAvailable",
+    "type": 15,
+    "sect": 1,
+    "value": 48804
+  },
+  {
+    "name": "_SystemNative_CreateSocketEventPort",
+    "type": 15,
+    "sect": 1,
+    "value": 49044
+  },
+  {
+    "name": "_SystemNative_CloseSocketEventPort",
+    "type": 15,
+    "sect": 1,
+    "value": 49148
+  },
+  {
+    "name": "_SystemNative_CreateSocketEventBuffer",
+    "type": 15,
+    "sect": 1,
+    "value": 49212
+  },
+  {
+    "name": "_SystemNative_FreeSocketEventBuffer",
+    "type": 15,
+    "sect": 1,
+    "value": 49284
+  },
+  {
+    "name": "_SystemNative_TryChangeSocketEventRegistration",
+    "type": 15,
+    "sect": 1,
+    "value": 49308
+  },
+  {
+    "name": "_SystemNative_WaitForSocketEvents",
+    "type": 15,
+    "sect": 1,
+    "value": 49624
+  },
+  {
+    "name": "_SystemNative_PlatformSupportsDualModeIPv4PacketInfo",
+    "type": 15,
+    "sect": 1,
+    "value": 49940
+  },
+  {
+    "name": "_SystemNative_GetDomainSocketSizes",
+    "type": 15,
+    "sect": 1,
+    "value": 49948
+  },
+  {
+    "name": "_SystemNative_GetMaximumAddressSize",
+    "type": 15,
+    "sect": 1,
+    "value": 49976
+  },
+  {
+    "name": "_SystemNative_Disconnect",
+    "type": 15,
+    "sect": 1,
+    "value": 49984
+  },
+  {
+    "name": "_SystemNative_SendFile",
+    "type": 15,
+    "sect": 1,
+    "value": 50032
+  },
+  {
+    "name": "_SystemNative_InterfaceNameToIndex",
+    "type": 15,
+    "sect": 1,
+    "value": 50452
+  },
+  {
+    "name": "_SystemNative_ForkAndExecProcess",
+    "type": 15,
+    "sect": 1,
+    "value": 50472
+  },
+  {
+    "name": "_Dup2WithInterruptedRetry",
+    "type": 14,
+    "sect": 1,
+    "value": 51616
+  },
+  {
+    "name": "_ExitChild",
+    "type": 14,
+    "sect": 1,
+    "value": 51696
+  },
+  {
+    "name": "_SetGroups",
+    "type": 14,
+    "sect": 1,
+    "value": 51812
+  },
+  {
+    "name": "_SystemNative_GetRLimit",
+    "type": 15,
+    "sect": 1,
+    "value": 52124
+  },
+  {
+    "name": "_SystemNative_SetRLimit",
+    "type": 15,
+    "sect": 1,
+    "value": 52304
+  },
+  {
+    "name": "_SystemNative_Kill",
+    "type": 15,
+    "sect": 1,
+    "value": 52432
+  },
+  {
+    "name": "_SystemNative_GetPid",
+    "type": 15,
+    "sect": 1,
+    "value": 52492
+  },
+  {
+    "name": "_SystemNative_GetSid",
+    "type": 15,
+    "sect": 1,
+    "value": 52496
+  },
+  {
+    "name": "_SystemNative_SysLog",
+    "type": 15,
+    "sect": 1,
+    "value": 52500
+  },
+  {
+    "name": "_SystemNative_WaitIdAnyExitedNoHangNoWait",
+    "type": 15,
+    "sect": 1,
+    "value": 52536
+  },
+  {
+    "name": "_SystemNative_WaitPidExitedNoHang",
+    "type": 15,
+    "sect": 1,
+    "value": 52728
+  },
+  {
+    "name": "_SystemNative_PathConf",
+    "type": 15,
+    "sect": 1,
+    "value": 52908
+  },
+  {
+    "name": "_SystemNative_GetPriority",
+    "type": 15,
+    "sect": 1,
+    "value": 52956
+  },
+  {
+    "name": "_SystemNative_SetPriority",
+    "type": 15,
+    "sect": 1,
+    "value": 53004
+  },
+  {
+    "name": "_SystemNative_GetCwd",
+    "type": 15,
+    "sect": 1,
+    "value": 53008
+  },
+  {
+    "name": "_SystemNative_SchedSetAffinity",
+    "type": 15,
+    "sect": 1,
+    "value": 53052
+  },
+  {
+    "name": "_SystemNative_SchedGetAffinity",
+    "type": 15,
+    "sect": 1,
+    "value": 53084
+  },
+  {
+    "name": "_SystemNative_GetProcessPath",
+    "type": 15,
+    "sect": 1,
+    "value": 53116
+  },
+  {
+    "name": "_minipal_getexepath",
+    "type": 14,
+    "sect": 1,
+    "value": 53120
+  },
+  {
+    "name": "_compare_groups",
+    "type": 14,
+    "sect": 1,
+    "value": 53348
+  },
+  {
+    "name": "_SystemNative_GetPlatformSignalNumber",
+    "type": 15,
+    "sect": 1,
+    "value": 53364
+  },
+  {
+    "name": "_SystemNative_SetPosixSignalHandler",
+    "type": 15,
+    "sect": 1,
+    "value": 53408
+  },
+  {
+    "name": "_SystemNative_HandleNonCanceledPosixSignal",
+    "type": 15,
+    "sect": 1,
+    "value": 53420
+  },
+  {
+    "name": "_SystemNative_SetTerminalInvalidationHandler",
+    "type": 15,
+    "sect": 1,
+    "value": 53672
+  },
+  {
+    "name": "_SystemNative_RegisterForSigChld",
+    "type": 15,
+    "sect": 1,
+    "value": 54200
+  },
+  {
+    "name": "_SystemNative_SetDelayedSigChildConsoleConfigurationHandler",
+    "type": 15,
+    "sect": 1,
+    "value": 54448
+  },
+  {
+    "name": "_InitializeSignalHandlingCore",
+    "type": 30,
+    "sect": 1,
+    "value": 54460
+  },
+  {
+    "name": "_SystemNative_EnablePosixSignalHandling",
+    "type": 15,
+    "sect": 1,
+    "value": 54912
+  },
+  {
+    "name": "_SystemNative_DisablePosixSignalHandling",
+    "type": 15,
+    "sect": 1,
+    "value": 55224
+  },
+  {
+    "name": "_InstallTTOUHandlerForConsole",
+    "type": 30,
+    "sect": 1,
+    "value": 55424
+  },
+  {
+    "name": "_UninstallTTOUHandlerForConsole",
+    "type": 30,
+    "sect": 1,
+    "value": 55696
+  },
+  {
+    "name": "_SystemNative_InitializeTerminalAndSignalHandling",
+    "type": 15,
+    "sect": 1,
+    "value": 55980
+  },
+  {
+    "name": "_SignalHandler",
+    "type": 14,
+    "sect": 1,
+    "value": 56072
+  },
+  {
+    "name": "_SignalHandlerLoop",
+    "type": 14,
+    "sect": 1,
+    "value": 56336
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_Create",
+    "type": 15,
+    "sect": 1,
+    "value": 57352
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_Destroy",
+    "type": 15,
+    "sect": 1,
+    "value": 57448
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_Acquire",
+    "type": 15,
+    "sect": 1,
+    "value": 57496
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_Release",
+    "type": 15,
+    "sect": 1,
+    "value": 57500
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_Wait",
+    "type": 15,
+    "sect": 1,
+    "value": 57504
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_TimedWait",
+    "type": 15,
+    "sect": 1,
+    "value": 57516
+  },
+  {
+    "name": "_SystemNative_LowLevelMonitor_Signal_Release",
+    "type": 15,
+    "sect": 1,
+    "value": 57668
+  },
+  {
+    "name": "_SystemNative_CreateThread",
+    "type": 15,
+    "sect": 1,
+    "value": 57708
+  },
+  {
+    "name": "_SystemNative_SchedGetCpu",
+    "type": 15,
+    "sect": 1,
+    "value": 57932
+  },
+  {
+    "name": "_SystemNative_Exit",
+    "type": 15,
+    "sect": 1,
+    "value": 57940
+  },
+  {
+    "name": "_SystemNative_Abort",
+    "type": 15,
+    "sect": 1,
+    "value": 57952
+  },
+  {
+    "name": "_SystemNative_GetPwUidR",
+    "type": 15,
+    "sect": 1,
+    "value": 57964
+  },
+  {
+    "name": "_SystemNative_GetPwNamR",
+    "type": 15,
+    "sect": 1,
+    "value": 58260
+  },
+  {
+    "name": "_SystemNative_GetEUid",
+    "type": 15,
+    "sect": 1,
+    "value": 58556
+  },
+  {
+    "name": "_SystemNative_GetEGid",
+    "type": 15,
+    "sect": 1,
+    "value": 58560
+  },
+  {
+    "name": "_SystemNative_SetEUid",
+    "type": 15,
+    "sect": 1,
+    "value": 58564
+  },
+  {
+    "name": "_SystemNative_GetGroupList",
+    "type": 15,
+    "sect": 1,
+    "value": 58568
+  },
+  {
+    "name": "_SystemNative_GetGroups",
+    "type": 15,
+    "sect": 1,
+    "value": 58876
+  },
+  {
+    "name": "_SystemNative_GetGroupName",
+    "type": 15,
+    "sect": 1,
+    "value": 58880
+  },
+  {
+    "name": "_SystemNative_iOSSupportVersion",
+    "type": 15,
+    "sect": 1,
+    "value": 59128
+  },
+  {
+    "name": "_EnsureNSThreadIsMultiThreaded",
+    "type": 30,
+    "sect": 1,
+    "value": 59136
+  },
+  {
+    "name": "_SystemNative_CreateAutoreleasePool",
+    "type": 15,
+    "sect": 1,
+    "value": 59264
+  },
+  {
+    "name": "_SystemNative_DrainAutoreleasePool",
+    "type": 15,
+    "sect": 1,
+    "value": 59424
+  },
+  {
+    "name": "_SystemNative_GetEnv",
+    "type": 15,
+    "sect": 1,
+    "value": 59436
+  },
+  {
+    "name": "_SystemNative_GetEnviron",
+    "type": 15,
+    "sect": 1,
+    "value": 59440
+  },
+  {
+    "name": "_get_environ_helper",
+    "type": 14,
+    "sect": 1,
+    "value": 59616
+  },
+  {
+    "name": "_SystemNative_FreeEnviron",
+    "type": 15,
+    "sect": 1,
+    "value": 59804
+  },
+  {
+    "name": "_SystemNative_SearchPath",
+    "type": 15,
+    "sect": 1,
+    "value": 59900
+  },
+  {
+    "name": "_SystemNative_SearchPath_TempDirectory",
+    "type": 15,
+    "sect": 1,
+    "value": 60020
+  },
+  {
+    "name": "_SystemNative_GetDefaultTimeZone",
+    "type": 15,
+    "sect": 1,
+    "value": 60064
+  },
+  {
+    "name": "_SystemNative_Log",
+    "type": 15,
+    "sect": 1,
+    "value": 60136
+  },
+  {
+    "name": "_SystemNative_LogError",
+    "type": 15,
+    "sect": 1,
+    "value": 60384
+  },
+  {
+    "name": "_SystemNative_CreateNetworkChangeListenerSocket",
+    "type": 15,
+    "sect": 1,
+    "value": 60388
+  },
+  {
+    "name": "_SystemNative_ReadEvents",
+    "type": 15,
+    "sect": 1,
+    "value": 60480
+  },
+  {
+    "name": "__dyld_private",
+    "type": 14,
+    "sect": 14,
+    "value": 83552
+  },
+  {
+    "name": "_icmp6statSize",
+    "type": 14,
+    "sect": 14,
+    "value": 83560
+  },
+  {
+    "name": "_GetMaxLingerTime.MaxLingerTime",
+    "type": 14,
+    "sect": 14,
+    "value": 83564
+  },
+  {
+    "name": "_ProcessCreateLock",
+    "type": 14,
+    "sect": 14,
+    "value": 83568
+  },
+  {
+    "name": "_lock",
+    "type": 14,
+    "sect": 14,
+    "value": 83632
+  },
+  {
+    "name": "_g_signalPipe",
+    "type": 14,
+    "sect": 14,
+    "value": 83696
+  },
+  {
+    "name": "_s_groupLock",
+    "type": 14,
+    "sect": 14,
+    "value": 83704
+  },
+  {
+    "name": "_sccsid",
+    "type": 14,
+    "sect": 14,
+    "value": 83768
+  },
+  {
+    "name": "_SystemNative_EnumerateGatewayAddressesForInterface.anyaddr",
+    "type": 14,
+    "sect": 15,
+    "value": 83848
+  },
+  {
+    "name": "_g_defaultSearchOrderPseudoHandle",
+    "type": 14,
+    "sect": 15,
+    "value": 83864
+  },
+  {
+    "name": "_SystemNative_InitializeTerminalAndSignalHandling.initialized",
+    "type": 14,
+    "sect": 15,
+    "value": 83872
+  },
+  {
+    "name": "__MergedGlobals",
+    "type": 14,
+    "sect": 15,
+    "value": 83880
+  }
+]

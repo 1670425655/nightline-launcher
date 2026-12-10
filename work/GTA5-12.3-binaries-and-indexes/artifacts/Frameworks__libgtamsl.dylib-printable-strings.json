@@ -1,0 +1,4078 @@
+[
+  {
+    "offset": 744,
+    "text": "__eh_frame"
+  },
+  {
+    "offset": 1770466,
+    "text": "DxbcProgramInfo::shaderStage: Unsupported program type"
+  },
+  {
+    "offset": 1770890,
+    "text": "SPV_EXT_shader_stencil_export"
+  },
+  {
+    "offset": 1771629,
+    "text": "DXBC: HsDecls not the first phase in hull shader"
+  },
+  {
+    "offset": 1772392,
+    "text": "DxbcCompiler: Invalid operand type for strucured/raw load"
+  },
+  {
+    "offset": 1773245,
+    "text": "shader_in"
+  },
+  {
+    "offset": 1773405,
+    "text": "SPV_EXT_shader_viewport_index_layer"
+  },
+  {
+    "offset": 1781325,
+    "text": "DxbcSystemValue::RenderTargetId"
+  },
+  {
+    "offset": 1782178,
+    "text": "DxbcProgramType::PixelShader"
+  },
+  {
+    "offset": 1782207,
+    "text": "DxbcProgramType::VertexShader"
+  },
+  {
+    "offset": 1782237,
+    "text": "DxbcProgramType::GeometryShader"
+  },
+  {
+    "offset": 1782269,
+    "text": "DxbcProgramType::HullShader"
+  },
+  {
+    "offset": 1782297,
+    "text": "DxbcProgramType::DomainShader"
+  },
+  {
+    "offset": 1782327,
+    "text": "DxbcProgramType::ComputeShader"
+  },
+  {
+    "offset": 1783610,
+    "text": "Only Input, Output variables and Uniform constants are part of a shader linking interface."
+  },
+  {
+    "offset": 1784826,
+    "text": "SPV_AMD_shader_ballot"
+  },
+  {
+    "offset": 1784848,
+    "text": "SPV_AMD_shader_explicit_vertex_parameter"
+  },
+  {
+    "offset": 1784889,
+    "text": "SPV_AMD_shader_trinary_minmax"
+  },
+  {
+    "offset": 1784919,
+    "text": "SPV_AMD_gcn_shader"
+  },
+  {
+    "offset": 1784962,
+    "text": "NonSemantic.Shader.DebugInfo.100"
+  },
+  {
+    "offset": 1786329,
+    "text": "GL_ARB_compute_shader"
+  },
+  {
+    "offset": 1786351,
+    "text": "At least ESSL 3.10 required for compute shaders."
+  },
+  {
+    "offset": 1786400,
+    "text": "GL_EXT_geometry_shader"
+  },
+  {
+    "offset": 1786423,
+    "text": "GL_ARB_geometry_shader4"
+  },
+  {
+    "offset": 1786447,
+    "text": "GL_ARB_gpu_shader5"
+  },
+  {
+    "offset": 1786466,
+    "text": "GL_EXT_tessellation_shader"
+  },
+  {
+    "offset": 1786493,
+    "text": "GL_ARB_tessellation_shader"
+  },
+  {
+    "offset": 1786520,
+    "text": "Ray tracing shaders require non-es profile with version 460 or above."
+  },
+  {
+    "offset": 1786590,
+    "text": "Ray tracing requires Vulkan semantics."
+  },
+  {
+    "offset": 1786666,
+    "text": "Mesh shaders require GLSL 450 or above."
+  },
+  {
+    "offset": 1786706,
+    "text": "Mesh shaders require Vulkan semantics."
+  },
+  {
+    "offset": 1786745,
+    "text": "GL_EXT_mesh_shader"
+  },
+  {
+    "offset": 1786764,
+    "text": "Can only use GL_EXT_shader_pixel_local_storage in fragment shaders."
+  },
+  {
+    "offset": 1786832,
+    "text": "GL_EXT_shader_pixel_local_storage"
+  },
+  {
+    "offset": 1786866,
+    "text": "Can only use GL_EXT_shader_framebuffer_fetch in fragment shaders."
+  },
+  {
+    "offset": 1786932,
+    "text": "Cannot use EXT_shader_framebuffer_fetch in Vulkan GLSL."
+  },
+  {
+    "offset": 1786988,
+    "text": "GL_EXT_shader_framebuffer_fetch"
+  },
+  {
+    "offset": 1787020,
+    "text": "GL_EXT_shader_framebuffer_fetch_non_coherent"
+  },
+  {
+    "offset": 1787065,
+    "text": "GL_ARB_separate_shader_objects"
+  },
+  {
+    "offset": 1787096,
+    "text": "GL_EXT_buffer_reference is only supported in Vulkan GLSL."
+  },
+  {
+    "offset": 1787341,
+    "text": "GL_NV_gpu_shader5"
+  },
+  {
+    "offset": 1787387,
+    "text": "GL_EXT_nonuniform_qualifier is only supported in Vulkan GLSL."
+  },
+  {
+    "offset": 1787449,
+    "text": "GL_NV_geometry_shader_passthrough"
+  },
+  {
+    "offset": 1787644,
+    "text": "OVR_multiview2 can only be used with Vertex shaders."
+  },
+  {
+    "offset": 1787697,
+    "text": "RayQuery requires Vulkan GLSL 460."
+  },
+  {
+    "offset": 1787784,
+    "text": "OVR_multiview2 cannot be used with Vulkan semantics."
+  },
+  {
+    "offset": 1788136,
+    "text": "#version "
+  },
+  {
+    "offset": 1788249,
+    "text": "GL_ARB_shader_image_load_store"
+  },
+  {
+    "offset": 1788307,
+    "text": "At least ESSL 3.10 required for fragment shader interlock."
+  },
+  {
+    "offset": 1788366,
+    "text": "GL_NV_fragment_shader_interlock"
+  },
+  {
+    "offset": 1788398,
+    "text": "GL_ARB_fragment_shader_interlock"
+  },
+  {
+    "offset": 1788431,
+    "text": "GL_ARB_gpu_shader_int64"
+  },
+  {
+    "offset": 1788455,
+    "text": "#if defined(GL_ARB_gpu_shader_int64)"
+  },
+  {
+    "offset": 1788492,
+    "text": "#extension GL_ARB_gpu_shader_int64 : require"
+  },
+  {
+    "offset": 1788537,
+    "text": "#elif defined(GL_NV_gpu_shader5)"
+  },
+  {
+    "offset": 1788570,
+    "text": "#extension GL_NV_gpu_shader5 : require"
+  },
+  {
+    "offset": 1788615,
+    "text": "#error No extension available for 64-bit integers."
+  },
+  {
+    "offset": 1788666,
+    "text": "GL_EXT_shader_explicit_arithmetic_types_float16"
+  },
+  {
+    "offset": 1788714,
+    "text": "#if defined(GL_AMD_gpu_shader_half_float)"
+  },
+  {
+    "offset": 1788756,
+    "text": "#extension GL_AMD_gpu_shader_half_float : require"
+  },
+  {
+    "offset": 1788806,
+    "text": "#elif defined(GL_EXT_shader_explicit_arithmetic_types_float16)"
+  },
+  {
+    "offset": 1788869,
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_float16 : require"
+  },
+  {
+    "offset": 1788938,
+    "text": "#error No extension available for FP16."
+  },
+  {
+    "offset": 1788978,
+    "text": "GL_EXT_shader_explicit_arithmetic_types_int8"
+  },
+  {
+    "offset": 1789023,
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_int8 : require"
+  },
+  {
+    "offset": 1789089,
+    "text": "#if defined(GL_EXT_shader_explicit_arithmetic_types_int8)"
+  },
+  {
+    "offset": 1789147,
+    "text": "#error No extension available for Int8."
+  },
+  {
+    "offset": 1789187,
+    "text": "GL_EXT_shader_explicit_arithmetic_types_int16"
+  },
+  {
+    "offset": 1789233,
+    "text": "#extension GL_EXT_shader_explicit_arithmetic_types_int16 : require"
+  },
+  {
+    "offset": 1789300,
+    "text": "#if defined(GL_EXT_shader_explicit_arithmetic_types_int16)"
+  },
+  {
+    "offset": 1789359,
+    "text": "#elif defined(GL_AMD_gpu_shader_int16)"
+  },
+  {
+    "offset": 1789398,
+    "text": "#extension GL_AMD_gpu_shader_int16 : require"
+  },
+  {
+    "offset": 1789443,
+    "text": "#error No extension available for Int16."
+  },
+  {
+    "offset": 1789619,
+    "text": "GL_ARB_shader_draw_parameters"
+  },
+  {
+    "offset": 1790076,
+    "text": "#extension GL_NV_fragment_shader_interlock : require"
+  },
+  {
+    "offset": 1790277,
+    "text": "#ifdef GL_ARB_fragment_shader_interlock"
+  },
+  {
+    "offset": 1790317,
+    "text": "#extension GL_ARB_fragment_shader_interlock : enable"
+  },
+  {
+    "offset": 1790520,
+    "text": "#elif defined(GL_INTEL_fragment_shader_ordering)"
+  },
+  {
+    "offset": 1790569,
+    "text": "#extension GL_INTEL_fragment_shader_ordering : enable"
+  },
+  {
+    "offset": 1790623,
+    "text": "#define SPIRV_Cross_beginInvocationInterlock() beginFragmentShaderOrderingINTEL()"
+  },
+  {
+    "offset": 1790786,
+    "text": "#error No extensions available to emulate requested subgroup feature."
+  },
+  {
+    "offset": 1791172,
+    "text": "#if defined(GL_ARB_fragment_shader_interlock)"
+  },
+  {
+    "offset": 1791368,
+    "text": "#elif !defined(GL_INTEL_fragment_shader_ordering)"
+  },
+  {
+    "offset": 1791418,
+    "text": "#error Fragment Shader Interlock/Ordering extension missing!"
+  },
+  {
+    "offset": 1791691,
+    "text": "GL_NV_shader_noperspective_interpolation"
+  },
+  {
+    "offset": 1791800,
+    "text": "GL_AMD_shader_explicit_vertex_parameter"
+  },
+  {
+    "offset": 1791925,
+    "text": "GL_NV_fragment_shader_barycentric"
+  },
+  {
+    "offset": 1791972,
+    "text": "GL_EXT_fragment_shader_barycentric"
+  },
+  {
+    "offset": 1792835,
+    "text": "shaderRecordEXT"
+  },
+  {
+    "offset": 1792851,
+    "text": "shaderRecordNV"
+  },
+  {
+    "offset": 1793025,
+    "text": "Geometry streams can only be used in geometry shaders."
+  },
+  {
+    "offset": 1794064,
+    "text": "rayPayloadEXT "
+  },
+  {
+    "offset": 1794079,
+    "text": "rayPayloadNV "
+  },
+  {
+    "offset": 1794093,
+    "text": "rayPayloadInEXT "
+  },
+  {
+    "offset": 1794110,
+    "text": "rayPayloadInNV "
+  },
+  {
+    "offset": 1794525,
+    "text": "GL_EXT_shader_io_blocks"
+  },
+  {
+    "offset": 1794549,
+    "text": "At least ESSL 3.10 required for shader image load store."
+  },
+  {
+    "offset": 1795425,
+    "text": "imageLoad"
+  },
+  {
+    "offset": 1798748,
+    "text": "Pixel local storage only supported in fragment shaders."
+  },
+  {
+    "offset": 1801835,
+    "text": "#ifndef GL_KHR_shader_subgroup_vote"
+  },
+  {
+    "offset": 1802288,
+    "text": "#ifndef GL_KHR_shader_subgroup_basic"
+  },
+  {
+    "offset": 1802944,
+    "text": "#ifndef GL_KHR_shader_subgroup_ballot"
+  },
+  {
+    "offset": 1803204,
+    "text": "#ifdef GL_NV_shader_thread_group"
+  },
+  {
+    "offset": 1805090,
+    "text": "64-bit integers not supported in ES profile before version 310."
+  },
+  {
+    "offset": 1805204,
+    "text": "GL_ARB_gpu_shader_fp64"
+  },
+  {
+    "offset": 1805463,
+    "text": "Floating point atomics requires Vulkan semantics."
+  },
+  {
+    "offset": 1805559,
+    "text": "GL_EXT_shader_atomic_float"
+  },
+  {
+    "offset": 1805630,
+    "text": "GL_EXT_shader_texture_lod"
+  },
+  {
+    "offset": 1805656,
+    "text": "GL_ARB_shader_texture_lod"
+  },
+  {
+    "offset": 1805708,
+    "text": "GL_EXT_gpu_shader4"
+  },
+  {
+    "offset": 1807318,
+    "text": "GL_AMD_shader_ballot"
+  },
+  {
+    "offset": 1807417,
+    "text": "// unimplemented SPV AMD shader ballot op "
+  },
+  {
+    "offset": 1807483,
+    "text": "// unimplemented SPV AMD shader explicit vertex parameter op "
+  },
+  {
+    "offset": 1807545,
+    "text": "GL_AMD_shader_trinary_minmax"
+  },
+  {
+    "offset": 1807589,
+    "text": "// unimplemented SPV AMD shader trinary minmax op "
+  },
+  {
+    "offset": 1807640,
+    "text": "GL_AMD_gcn_shader"
+  },
+  {
+    "offset": 1807702,
+    "text": "// unimplemented SPV AMD gcn shader op "
+  },
+  {
+    "offset": 1807742,
+    "text": "This subgroup operation is only supported in Vulkan semantics."
+  },
+  {
+    "offset": 1807805,
+    "text": "GL_KHR_shader_subgroup_shuffle"
+  },
+  {
+    "offset": 1807836,
+    "text": "GL_KHR_shader_subgroup_shuffle_relative"
+  },
+  {
+    "offset": 1807876,
+    "text": "GL_KHR_shader_subgroup_clustered"
+  },
+  {
+    "offset": 1807909,
+    "text": "GL_KHR_shader_subgroup_arithmetic"
+  },
+  {
+    "offset": 1807968,
+    "text": "GL_KHR_shader_subgroup_quad"
+  },
+  {
+    "offset": 1809289,
+    "text": "GL_ARB_shader_bit_encoding"
+  },
+  {
+    "offset": 1809659,
+    "text": "Cannot implement gl_VertexID in Vulkan GLSL. This shader was created with GL semantics."
+  },
+  {
+    "offset": 1809759,
+    "text": "Cannot implement gl_InstanceID in Vulkan GLSL. This shader was created with GL semantics."
+  },
+  {
+    "offset": 1811693,
+    "text": "GL_ARB_shader_stencil_export"
+  },
+  {
+    "offset": 1811781,
+    "text": "Can only use PrimitiveShadingRateKHR in Vulkan GLSL."
+  },
+  {
+    "offset": 1811890,
+    "text": "Can only use ShadingRateKHR in Vulkan GLSL."
+  },
+  {
+    "offset": 1811952,
+    "text": "Need Vulkan semantics for device group support."
+  },
+  {
+    "offset": 1814438,
+    "text": "Multi-stream geometry shaders not supported in ES."
+  },
+  {
+    "offset": 1814489,
+    "text": "Multi-stream geometry shaders only supported in GLSL 400."
+  },
+  {
+    "offset": 1815128,
+    "text": "subpassLoad("
+  },
+  {
+    "offset": 1815209,
+    "text": " = sparseImageLoadARB("
+  },
+  {
+    "offset": 1815232,
+    "text": "imageLoad("
+  },
+  {
+    "offset": 1815334,
+    "text": "GL_ARB_shader_image_size"
+  },
+  {
+    "offset": 1815702,
+    "text": "Debug printf is only supported in Vulkan GLSL."
+  },
+  {
+    "offset": 1815858,
+    "text": "GL_ARB_shader_ballot"
+  },
+  {
+    "offset": 1815938,
+    "text": "GL_ARB_shader_group_vote"
+  },
+  {
+    "offset": 1816108,
+    "text": "GL_AMD_shader_fragment_mask"
+  },
+  {
+    "offset": 1816887,
+    "text": "rayQueryGetIntersectionInstanceShaderBindingTableRecordOffsetEXT("
+  },
+  {
+    "offset": 1817485,
+    "text": "GL_EXT_demote_to_helper_invocation is only supported in Vulkan GLSL."
+  },
+  {
+    "offset": 1817867,
+    "text": "taskPayloadSharedEXT "
+  },
+  {
+    "offset": 1817889,
+    "text": "GL_EXT_shader_image_load_formatted"
+  },
+  {
+    "offset": 1817924,
+    "text": "Cannot use GL_EXT_shader_image_load_formatted in ESSL."
+  },
+  {
+    "offset": 1818278,
+    "text": "Arrays of arrays not supported before ESSL version 310. Try using --flatten-multidimensional-arrays or set options.flatten_multidimensional_arrays to true."
+  },
+  {
+    "offset": 1818787,
+    "text": "Arrays of arrays not supported before ESSL version 310."
+  },
+  {
+    "offset": 1819037,
+    "text": "GL_OES_shader_image_atomic"
+  },
+  {
+    "offset": 1820849,
+    "text": "Cannot use GL_EXT_shader_framebuffer_fetch with arrays of color outputs."
+  },
+  {
+    "offset": 1820922,
+    "text": "GL_KHR_shader_subgroup_ballot"
+  },
+  {
+    "offset": 1820952,
+    "text": "GL_KHR_shader_subgroup_basic"
+  },
+  {
+    "offset": 1820981,
+    "text": "GL_KHR_shader_subgroup_vote"
+  },
+  {
+    "offset": 1821009,
+    "text": "GL_NV_gpu_shader_5"
+  },
+  {
+    "offset": 1821028,
+    "text": "GL_NV_shader_thread_group"
+  },
+  {
+    "offset": 1821054,
+    "text": "GL_NV_shader_thread_shuffle"
+  },
+  {
+    "offset": 1821082,
+    "text": "GL_ARB_shader_int64"
+  },
+  {
+    "offset": 1821102,
+    "text": "GL_AMD_gpu_shader_int64"
+  },
+  {
+    "offset": 1821126,
+    "text": "defined(GL_ARB_shader_int64)"
+  },
+  {
+    "offset": 1821155,
+    "text": "(defined(GL_AMD_gpu_shader_int64) || defined(GL_NV_gpu_shader5))"
+  },
+  {
+    "offset": 1821496,
+    "text": "GL_EXT_shader_16bit_storage"
+  },
+  {
+    "offset": 1821524,
+    "text": "GL_EXT_shader_8bit_storage"
+  },
+  {
+    "offset": 1821664,
+    "text": "OpenGL ES doesn't support array input variables in vertex shader."
+  },
+  {
+    "offset": 1821730,
+    "text": "#ifdef GL_ARB_shader_draw_parameters"
+  },
+  {
+    "offset": 1821941,
+    "text": "#ifndef GL_ARB_shader_draw_parameters"
+  },
+  {
+    "offset": 1821979,
+    "text": "#error GL_ARB_shader_draw_parameters is not supported."
+  },
+  {
+    "offset": 1823337,
+    "text": "#include <metal_atomic>"
+  },
+  {
+    "offset": 1823414,
+    "text": "#if __METAL_VERSION__ >= 230"
+  },
+  {
+    "offset": 1823443,
+    "text": "#include <metal_raytracing>"
+  },
+  {
+    "offset": 1823471,
+    "text": "using namespace metal::raytracing;"
+  },
+  {
+    "offset": 1824000,
+    "text": "Vertex attribute type mismatch between host and shader"
+  },
+  {
+    "offset": 1824993,
+    "text": "#include <metal_stdlib>"
+  },
+  {
+    "offset": 1825040,
+    "text": "using namespace metal;"
+  },
+  {
+    "offset": 1827751,
+    "text": "// Implementation of the GLSL mod() function, which is slightly different than Metal fmod()"
+  },
+  {
+    "offset": 1837487,
+    "text": "inline vec<T, 4> spvGatherSwizzle(const thread Tex<T>& t, sampler s, uint sw, component c, Ts... params) METAL_CONST_ARG(c)"
+  },
+  {
+    "offset": 1851600,
+    "text": "enum class spvYCbCrModelConversion"
+  },
+  {
+    "offset": 1851866,
+    "text": "// A class corresponding to metal::sampler which holds sampler"
+  },
+  {
+    "offset": 1851929,
+    "text": "// Y'CbCr conversion info."
+  },
+  {
+    "offset": 1852701,
+    "text": "spvYCbCrModelConversion get_ycbcr_model() const thread"
+  },
+  {
+    "offset": 1852756,
+    "text": "return spvYCbCrModelConversion((val & ycbcr_model_mask) >> ycbcr_model_base);"
+  },
+  {
+    "offset": 1855109,
+    "text": "static constexpr ushort build(spvYCbCrModelConversion model, Ts... t)"
+  },
+  {
+    "offset": 1855600,
+    "text": "// Y'CbCr conversion info, used to pass combined image-samplers"
+  },
+  {
+    "offset": 1858843,
+    "text": "if (ycbcr_samp.get_ycbcr_model() == spvYCbCrModelConversion::rgb_identity)"
+  },
+  {
+    "offset": 1859184,
+    "text": "case spvYCbCrModelConversion::rgb_identity:"
+  },
+  {
+    "offset": 1859228,
+    "text": "case spvYCbCrModelConversion::ycbcr_identity:"
+  },
+  {
+    "offset": 1859274,
+    "text": "case spvYCbCrModelConversion::ycbcr_bt_709:"
+  },
+  {
+    "offset": 1859354,
+    "text": "case spvYCbCrModelConversion::ycbcr_bt_601:"
+  },
+  {
+    "offset": 1859434,
+    "text": "case spvYCbCrModelConversion::ycbcr_bt_2020:"
+  },
+  {
+    "offset": 1860685,
+    "text": "Cannot load tessellation IO variables with more than 2 dimensions."
+  },
+  {
+    "offset": 1860752,
+    "text": "Loading an array-of-array must be loaded directly from an IO variable."
+  },
+  {
+    "offset": 1860868,
+    "text": "Cannot load array-of-array of composite type in tessellation IO."
+  },
+  {
+    "offset": 1860933,
+    "text": "Loading array of struct from IO variable must come directly from IO variable."
+  },
+  {
+    "offset": 1861011,
+    "text": "emit_tessellation_io_load"
+  },
+  {
+    "offset": 1861063,
+    "text": "Loading array of matrix from IO variable must come directly from IO variable."
+  },
+  {
+    "offset": 1861775,
+    "text": "atomic_load_explicit"
+  },
+  {
+    "offset": 1864673,
+    "text": "atomic_load_explicit("
+  },
+  {
+    "offset": 1866823,
+    "text": "Invalid Y'CbCr model conversion."
+  },
+  {
+    "offset": 1867135,
+    "text": "spvYCbCrModelConversion::ycbcr_identity"
+  },
+  {
+    "offset": 1867175,
+    "text": "spvYCbCrModelConversion::ycbcr_bt_709"
+  },
+  {
+    "offset": 1867213,
+    "text": "spvYCbCrModelConversion::ycbcr_bt_601"
+  },
+  {
+    "offset": 1867251,
+    "text": "spvYCbCrModelConversion::ycbcr_bt_2020"
+  },
+  {
+    "offset": 1867435,
+    "text": ".w) * 0.5;       // Adjust clip-space for Metal"
+  },
+  {
+    "offset": 1867496,
+    "text": "    // Invert Y-axis for Metal"
+  },
+  {
+    "offset": 1867815,
+    "text": "ViewportIndex requires Metal 2.0."
+  },
+  {
+    "offset": 1868162,
+    "text": "Tessellation requires Metal 1.2."
+  },
+  {
+    "offset": 1868209,
+    "text": "Metal does not support isoline tessellation."
+  },
+  {
+    "offset": 1868722,
+    "text": "Framebuffer fetch on Mac is not supported before MSL 2.3."
+  },
+  {
+    "offset": 1868797,
+    "text": "get_metal_resource_index"
+  },
+  {
+    "offset": 1869006,
+    "text": "METAL_ALIGN"
+  },
+  {
+    "offset": 1869018,
+    "text": "METAL_ASM"
+  },
+  {
+    "offset": 1869028,
+    "text": "METAL_CONST"
+  },
+  {
+    "offset": 1869040,
+    "text": "METAL_DEPRECATED"
+  },
+  {
+    "offset": 1869057,
+    "text": "METAL_ENABLE_IF"
+  },
+  {
+    "offset": 1869073,
+    "text": "METAL_FUNC"
+  },
+  {
+    "offset": 1869084,
+    "text": "METAL_INTERNAL"
+  },
+  {
+    "offset": 1869099,
+    "text": "METAL_NON_NULL_RETURN"
+  },
+  {
+    "offset": 1869121,
+    "text": "METAL_NORETURN"
+  },
+  {
+    "offset": 1869136,
+    "text": "METAL_NOTHROW"
+  },
+  {
+    "offset": 1869150,
+    "text": "METAL_PURE"
+  },
+  {
+    "offset": 1869161,
+    "text": "METAL_UNAVAILABLE"
+  },
+  {
+    "offset": 1869179,
+    "text": "METAL_IMPLICIT"
+  },
+  {
+    "offset": 1869194,
+    "text": "METAL_EXPLICIT"
+  },
+  {
+    "offset": 1869209,
+    "text": "METAL_CONST_ARG"
+  },
+  {
+    "offset": 1869225,
+    "text": "METAL_ARG_UNIFORM"
+  },
+  {
+    "offset": 1869243,
+    "text": "METAL_ZERO_ARG"
+  },
+  {
+    "offset": 1869258,
+    "text": "METAL_VALID_LOD_ARG"
+  },
+  {
+    "offset": 1869278,
+    "text": "METAL_VALID_LEVEL_ARG"
+  },
+  {
+    "offset": 1869300,
+    "text": "METAL_VALID_STORE_ORDER"
+  },
+  {
+    "offset": 1869324,
+    "text": "METAL_VALID_LOAD_ORDER"
+  },
+  {
+    "offset": 1869347,
+    "text": "METAL_VALID_COMPARE_EXCHANGE_FAILURE_ORDER"
+  },
+  {
+    "offset": 1869390,
+    "text": "METAL_COMPATIBLE_COMPARE_EXCHANGE_ORDERS"
+  },
+  {
+    "offset": 1869431,
+    "text": "METAL_VALID_RENDER_TARGET"
+  },
+  {
+    "offset": 1871242,
+    "text": "depth1d_unsupported_by_metal"
+  },
+  {
+    "offset": 1871373,
+    "text": "depth3d_unsupported_by_metal"
+  },
+  {
+    "offset": 1871873,
+    "text": "Subgroups are only supported in Metal 2.0 and up."
+  },
+  {
+    "offset": 1871923,
+    "text": "Subgroup ops beyond broadcast, ballot, and shuffle on iOS require Metal 2.3 and up."
+  },
+  {
+    "offset": 1872007,
+    "text": "BroadcastFirst on iOS requires Metal 2.2 and up."
+  },
+  {
+    "offset": 1872056,
+    "text": "Elect on iOS requires Metal 2.2 and up."
+  },
+  {
+    "offset": 1872096,
+    "text": "Ballot ops on iOS requires Metal 2.2 and up."
+  },
+  {
+    "offset": 1872141,
+    "text": "Subgroup ops beyond broadcast and shuffle on macOS require Metal 2.1 and up."
+  },
+  {
+    "offset": 1872691,
+    "text": "Metal only supports quad ClusteredReduce."
+  },
+  {
+    "offset": 1872837,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformFMin."
+  },
+  {
+    "offset": 1872900,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformFMin."
+  },
+  {
+    "offset": 1872981,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformFMax."
+  },
+  {
+    "offset": 1873044,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformFMax."
+  },
+  {
+    "offset": 1873116,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformSMin."
+  },
+  {
+    "offset": 1873179,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformSMin."
+  },
+  {
+    "offset": 1873242,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformSMax."
+  },
+  {
+    "offset": 1873305,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformSMax."
+  },
+  {
+    "offset": 1873368,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformUMin."
+  },
+  {
+    "offset": 1873431,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformUMin."
+  },
+  {
+    "offset": 1873494,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformUMax."
+  },
+  {
+    "offset": 1873557,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformUMax."
+  },
+  {
+    "offset": 1873629,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformBitwiseAnd."
+  },
+  {
+    "offset": 1873698,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformBitwiseAnd."
+  },
+  {
+    "offset": 1873784,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformBitwiseOr."
+  },
+  {
+    "offset": 1873852,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformBitwiseOr."
+  },
+  {
+    "offset": 1873937,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformBitwiseXor."
+  },
+  {
+    "offset": 1874006,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformBitwiseXor."
+  },
+  {
+    "offset": 1874084,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformLogicalAnd."
+  },
+  {
+    "offset": 1874153,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformLogicalAnd."
+  },
+  {
+    "offset": 1874222,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformLogicalOr."
+  },
+  {
+    "offset": 1874290,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformLogicalOr."
+  },
+  {
+    "offset": 1874358,
+    "text": "Metal doesn't support InclusiveScan for OpGroupNonUniformLogicalXor."
+  },
+  {
+    "offset": 1874427,
+    "text": "Metal doesn't support ExclusiveScan for OpGroupNonUniformLogicalXor."
+  },
+  {
+    "offset": 1874659,
+    "text": "BaseVertex requires Metal 1.1 and Mac or Apple A9+ hardware."
+  },
+  {
+    "offset": 1874720,
+    "text": "BaseInstance requires Metal 1.1 and Mac or Apple A9+ hardware."
+  },
+  {
+    "offset": 1874861,
+    "text": "simd_is_helper_thread() requires version 2.3 on iOS."
+  },
+  {
+    "offset": 1874914,
+    "text": "simd_is_helper_thread() requires version 2.1 on macOS."
+  },
+  {
+    "offset": 1875118,
+    "text": "render_target_array_index"
+  },
+  {
+    "offset": 1875738,
+    "text": "ViewIndex is handled specially outside fragment shaders."
+  },
+  {
+    "offset": 1875978,
+    "text": "threads_per_simdgroup requires Metal 2.2 in fragment shaders."
+  },
+  {
+    "offset": 1876135,
+    "text": "Subgroup builtins require Metal 2.0."
+  },
+  {
+    "offset": 1876399,
+    "text": "thread_index_in_simdgroup requires Metal 2.2 in fragment shaders."
+  },
+  {
+    "offset": 1876491,
+    "text": "Subgroup builtins in kernel functions require Metal 2.0."
+  },
+  {
+    "offset": 1878212,
+    "text": "Cannot declare both BaryCoordNV and BaryCoordNoPerspNV in same shader in MSL."
+  },
+  {
+    "offset": 1878290,
+    "text": "Component decoration is not supported in tessellation shaders."
+  },
+  {
+    "offset": 1878768,
+    "text": "msl_options.supports_msl_version(1, 2)"
+  },
+  {
+    "offset": 1878984,
+    "text": "Subgroup ballot functionality requires Metal 2.2 on iOS."
+  },
+  {
+    "offset": 1879041,
+    "text": "Subgroup ballot functionality requires Metal 2.1."
+  },
+  {
+    "offset": 1880346,
+    "text": "geometry/hull/domain shaders aren't converted"
+  },
+  {
+    "offset": 1880720,
+    "text": "N4dxvk9DxvkErrorE"
+  },
+  {
+    "offset": 1916788,
+    "text": "[[[\\([[[[[[[[[[[[[[[[[[[[[B[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[P*5@caN11spirv_cross13CompilerErrorE"
+  },
+  {
+    "offset": 1927843,
+    "text": "NSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEEE"
+  },
+  {
+    "offset": 1927942,
+    "text": "ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0"
+  },
+  {
+    "offset": 1928008,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 1928140,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS_12SPIRVariableEEUlvE_"
+  },
+  {
+    "offset": 1928238,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 1928371,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS_12SPIRVariableEEUlvE0_"
+  },
+  {
+    "offset": 1928470,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 1928602,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE_"
+  },
+  {
+    "offset": 1928700,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 1928833,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE0_"
+  },
+  {
+    "offset": 1928932,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEEE"
+  },
+  {
+    "offset": 1929065,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE1_"
+  },
+  {
+    "offset": 1929164,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEEE"
+  },
+  {
+    "offset": 1929297,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE2_"
+  },
+  {
+    "offset": 1929396,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEEE"
+  },
+  {
+    "offset": 1929529,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE3_"
+  },
+  {
+    "offset": 1929628,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEEE"
+  },
+  {
+    "offset": 1929761,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE4_"
+  },
+  {
+    "offset": 1929860,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEEE"
+  },
+  {
+    "offset": 1929993,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE5_"
+  },
+  {
+    "offset": 1930092,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEEE"
+  },
+  {
+    "offset": 1930225,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE6_"
+  },
+  {
+    "offset": 1930324,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEEE"
+  },
+  {
+    "offset": 1930457,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE7_"
+  },
+  {
+    "offset": 1930556,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEEE"
+  },
+  {
+    "offset": 1930689,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE8_"
+  },
+  {
+    "offset": 1930788,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEEE"
+  },
+  {
+    "offset": 1930921,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE9_"
+  },
+  {
+    "offset": 1931020,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEEE"
+  },
+  {
+    "offset": 1931154,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE10_"
+  },
+  {
+    "offset": 1931254,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEEE"
+  },
+  {
+    "offset": 1931388,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE11_"
+  },
+  {
+    "offset": 1931488,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEEE"
+  },
+  {
+    "offset": 1931622,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE12_"
+  },
+  {
+    "offset": 1931722,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEEE"
+  },
+  {
+    "offset": 1931856,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE13_"
+  },
+  {
+    "offset": 1931956,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEEE"
+  },
+  {
+    "offset": 1932090,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE14_"
+  },
+  {
+    "offset": 1932190,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEEE"
+  },
+  {
+    "offset": 1932324,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE15_"
+  },
+  {
+    "offset": 1932424,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEEE"
+  },
+  {
+    "offset": 1932558,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE16_"
+  },
+  {
+    "offset": 1932658,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEEE"
+  },
+  {
+    "offset": 1932792,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE17_"
+  },
+  {
+    "offset": 1932892,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEEE"
+  },
+  {
+    "offset": 1933026,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE18_"
+  },
+  {
+    "offset": 1933126,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEEE"
+  },
+  {
+    "offset": 1933260,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE19_"
+  },
+  {
+    "offset": 1933360,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEEE"
+  },
+  {
+    "offset": 1933494,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE20_"
+  },
+  {
+    "offset": 1933594,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEEE"
+  },
+  {
+    "offset": 1933728,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE21_"
+  },
+  {
+    "offset": 1933828,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEEE"
+  },
+  {
+    "offset": 1933962,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE22_"
+  },
+  {
+    "offset": 1934062,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEEE"
+  },
+  {
+    "offset": 1934196,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE23_"
+  },
+  {
+    "offset": 1934296,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEEE"
+  },
+  {
+    "offset": 1934430,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE24_"
+  },
+  {
+    "offset": 1934530,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEEE"
+  },
+  {
+    "offset": 1934664,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE25_"
+  },
+  {
+    "offset": 1934764,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEEE"
+  },
+  {
+    "offset": 1934898,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE26_"
+  },
+  {
+    "offset": 1934998,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEEE"
+  },
+  {
+    "offset": 1935132,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE27_"
+  },
+  {
+    "offset": 1935232,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEEE"
+  },
+  {
+    "offset": 1935366,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE28_"
+  },
+  {
+    "offset": 1935466,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEEE"
+  },
+  {
+    "offset": 1935600,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE29_"
+  },
+  {
+    "offset": 1935700,
+    "text": "NSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEEE"
+  },
+  {
+    "offset": 1935834,
+    "text": "ZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE30_"
+  },
+  {
+    "offset": 1936341,
+    "text": "// [macport] isnan by its bits (fast math may fold the built-in)"
+  },
+  {
+    "offset": 2015921,
+    "text": "@__ZNKSt13runtime_error4whatEv"
+  },
+  {
+    "offset": 2015987,
+    "text": "@__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 2017405,
+    "text": "@__ZTISt12length_error"
+  },
+  {
+    "offset": 2017456,
+    "text": "@__ZTISt13runtime_error"
+  },
+  {
+    "offset": 2017837,
+    "text": "@__ZTVSt12length_error"
+  },
+  {
+    "offset": 2018680,
+    "text": "@__ZTISt12length_error"
+  },
+  {
+    "offset": 2018951,
+    "text": "@__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 2018983,
+    "text": "@__ZNSt13runtime_errorC2ERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2019080,
+    "text": "@__ZNSt13runtime_errorD2Ev"
+  },
+  {
+    "offset": 2022540,
+    "text": "ApiVersion"
+  },
+  {
+    "offset": 2130924,
+    "text": "_GtaMslApiVersion"
+  },
+  {
+    "offset": 2131075,
+    "text": "__ZNKSt13runtime_error4whatEv"
+  },
+  {
+    "offset": 2131238,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 2131264,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 2131314,
+    "text": "__ZNSt13runtime_errorC2ERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2131405,
+    "text": "__ZNSt13runtime_errorD2Ev"
+  },
+  {
+    "offset": 2134807,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 2134851,
+    "text": "__ZTISt13runtime_error"
+  },
+  {
+    "offset": 2135074,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 2139647,
+    "text": "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2139747,
+    "text": "__ZNSt3__120__throw_length_errorB9nqe220106EPKc"
+  },
+  {
+    "offset": 2139795,
+    "text": "__ZNSt12length_errorC1B9nqe220106EPKc"
+  },
+  {
+    "offset": 2140877,
+    "text": "__ZNSt3__16vectorIjNS_9allocatorIjEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2148449,
+    "text": "__ZN4dxvk11SpirvModule6opLoadEjj"
+  },
+  {
+    "offset": 2150977,
+    "text": "__ZN4dxvk9DxvkErrorD1Ev"
+  },
+  {
+    "offset": 2151001,
+    "text": "__ZN4dxvk10DxvkShaderC2ERKNS_20DxvkShaderCreateInfoEONS_15SpirvCodeBufferE"
+  },
+  {
+    "offset": 2151149,
+    "text": "__ZN4dxvk10DxvkShaderC1ERKNS_20DxvkShaderCreateInfoEONS_15SpirvCodeBufferE"
+  },
+  {
+    "offset": 2151224,
+    "text": "__ZN4dxvk10DxvkShaderD1Ev"
+  },
+  {
+    "offset": 2151250,
+    "text": "__ZN4dxvk10DxvkShader14eliminateInputERNS_15SpirvCodeBufferEj"
+  },
+  {
+    "offset": 2151312,
+    "text": "__ZNK4dxvk10DxvkShader4dumpERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEE"
+  },
+  {
+    "offset": 2151389,
+    "text": "__ZNSt3__113unordered_mapIjZN4dxvk10DxvkShader14eliminateInputERNS1_15SpirvCodeBufferEjE13SpirvTypeInfoNS_4hashIjEENS_8equal_toIjEENS_9allocatorINS_4pairIKjS5_EEEEE6insertB9nqe220106EOSD_"
+  },
+  {
+    "offset": 2151680,
+    "text": "__ZNSt3__113unordered_mapIjZN4dxvk10DxvkShader14eliminateInputERNS1_15SpirvCodeBufferEjE13SpirvTypeInfoNS_4hashIjEENS_8equal_toIjEENS_9allocatorINS_4pairIKjS5_EEEEED1B9nqe220106Ev"
+  },
+  {
+    "offset": 2151860,
+    "text": "__ZNSt3__16vectorIN4dxvk16DxvkResourceSlotENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2152038,
+    "text": "__ZNSt3__16vectorImNS_9allocatorImEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2152819,
+    "text": "__ZZNSt3__16vectorINS_4pairIjZN4dxvk10DxvkShader14eliminateInputERNS2_15SpirvCodeBufferEjE13SpirvTypeInfoEENS_9allocatorIS7_EEE12emplace_backIJRKS7_EEERS7_DpOT_ENKUlvE0_clEv"
+  },
+  {
+    "offset": 2152993,
+    "text": "__ZNSt3__16vectorINS_4pairIjZN4dxvk10DxvkShader14eliminateInputERNS2_15SpirvCodeBufferEjE13SpirvTypeInfoEENS_9allocatorIS7_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2153155,
+    "text": "__ZNSt3__16vectorINS_4pairIjZN4dxvk10DxvkShader14eliminateInputERNS2_15SpirvCodeBufferEjE13SpirvTypeInfoEENS_9allocatorIS7_EEE20__throw_out_of_rangeB9nqe220106Ev"
+  },
+  {
+    "offset": 2153317,
+    "text": "__ZN4dxvk13DxvkShaderKeyC1Ev"
+  },
+  {
+    "offset": 2153813,
+    "text": "__ZN4dxvk12DxbcAnalyzer18processInstructionERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2154843,
+    "text": "__ZNSt3__16vectorIN4dxvk12DxbcSgnEntryENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2155841,
+    "text": "__ZNK4dxvk15DxbcProgramInfo11shaderStageEv"
+  },
+  {
+    "offset": 2156795,
+    "text": "__ZN4dxvk12DxbcCompiler18processInstructionERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2156869,
+    "text": "__ZN4dxvk12DxbcCompiler7emitDclERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2156931,
+    "text": "__ZN4dxvk12DxbcCompiler10emitAtomicERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2156997,
+    "text": "__ZN4dxvk12DxbcCompiler17emitAtomicCounterERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157070,
+    "text": "__ZN4dxvk12DxbcCompiler11emitBarrierERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157137,
+    "text": "__ZN4dxvk12DxbcCompiler14emitBitExtractERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157207,
+    "text": "__ZN4dxvk12DxbcCompiler13emitBitInsertERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157276,
+    "text": "__ZN4dxvk12DxbcCompiler11emitBitScanERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157343,
+    "text": "__ZN4dxvk12DxbcCompiler15emitBufferQueryERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157414,
+    "text": "__ZN4dxvk12DxbcCompiler14emitBufferLoadERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157484,
+    "text": "__ZN4dxvk12DxbcCompiler15emitBufferStoreERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157555,
+    "text": "__ZN4dxvk12DxbcCompiler18emitConvertFloat16ERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157629,
+    "text": "__ZN4dxvk12DxbcCompiler18emitConvertFloat64ERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157703,
+    "text": "__ZN4dxvk12DxbcCompiler15emitControlFlowERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157774,
+    "text": "__ZN4dxvk12DxbcCompiler16emitGeometryEmitERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157846,
+    "text": "__ZN4dxvk12DxbcCompiler19emitHullShaderPhaseERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157921,
+    "text": "__ZN4dxvk12DxbcCompiler15emitInterpolateERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2157992,
+    "text": "__ZN4dxvk12DxbcCompiler16emitTextureQueryERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158064,
+    "text": "__ZN4dxvk12DxbcCompiler19emitTextureQueryLodERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158139,
+    "text": "__ZN4dxvk12DxbcCompiler21emitTextureQueryMsPosERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158216,
+    "text": "__ZN4dxvk12DxbcCompiler16emitTextureFetchERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158288,
+    "text": "__ZN4dxvk12DxbcCompiler17emitTextureGatherERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158361,
+    "text": "__ZN4dxvk12DxbcCompiler17emitTextureSampleERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158434,
+    "text": "__ZN4dxvk12DxbcCompiler16emitTypedUavLoadERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158506,
+    "text": "__ZN4dxvk12DxbcCompiler17emitTypedUavStoreERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158579,
+    "text": "__ZN4dxvk12DxbcCompiler13emitVectorAluERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158648,
+    "text": "__ZN4dxvk12DxbcCompiler14emitVectorCmovERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158718,
+    "text": "__ZN4dxvk12DxbcCompiler13emitVectorCmpERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158787,
+    "text": "__ZN4dxvk12DxbcCompiler15emitVectorDerivERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158858,
+    "text": "__ZN4dxvk12DxbcCompiler13emitVectorDotERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158927,
+    "text": "__ZN4dxvk12DxbcCompiler14emitVectorIdivERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2158997,
+    "text": "__ZN4dxvk12DxbcCompiler14emitVectorImulERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2159067,
+    "text": "__ZN4dxvk12DxbcCompiler14emitVectorMsadERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2159137,
+    "text": "__ZN4dxvk12DxbcCompiler15emitVectorShiftERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2159208,
+    "text": "__ZN4dxvk12DxbcCompiler16emitVectorSinCosERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2159881,
+    "text": "__ZN4dxvk12DxbcCompiler20emitDclIndexableTempERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2159957,
+    "text": "__ZN4dxvk12DxbcCompiler19emitDclInterfaceRegERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160032,
+    "text": "__ZN4dxvk12DxbcCompiler21emitDclConstantBufferERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160109,
+    "text": "__ZN4dxvk12DxbcCompiler14emitDclSamplerERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160179,
+    "text": "__ZN4dxvk12DxbcCompiler20emitDclResourceTypedERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160255,
+    "text": "__ZN4dxvk12DxbcCompiler28emitDclResourceRawStructuredERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160339,
+    "text": "__ZN4dxvk12DxbcCompiler30emitDclThreadGroupSharedMemoryERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160425,
+    "text": "__ZN4dxvk12DxbcCompiler23emitDclGsInputPrimitiveERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160504,
+    "text": "__ZN4dxvk12DxbcCompiler23emitDclGsOutputTopologyERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160583,
+    "text": "__ZN4dxvk12DxbcCompiler17emitDclTessDomainERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160656,
+    "text": "__ZN4dxvk12DxbcCompiler23emitDclTessPartitioningERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2160735,
+    "text": "__ZN4dxvk12DxbcCompiler26emitDclTessOutputPrimitiveERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2162949,
+    "text": "__ZN4dxvk12DxbcCompiler30emitDclImmediateConstantBufferERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2163291,
+    "text": "__ZN4dxvk12DxbcCompiler16emitRegisterLoadERKNS_12DxbcRegisterENS_11DxbcRegMaskE"
+  },
+  {
+    "offset": 2164270,
+    "text": "__ZN4dxvk12DxbcCompiler17emitRawBufferLoadERKNS_12DxbcRegisterENS_17DxbcRegisterValueENS_11DxbcRegMaskE"
+  },
+  {
+    "offset": 2164465,
+    "text": "__ZN4dxvk12DxbcCompiler34emitNewHullShaderControlPointPhaseEv"
+  },
+  {
+    "offset": 2164527,
+    "text": "__ZN4dxvk12DxbcCompiler30emitNewHullShaderForkJoinPhaseEv"
+  },
+  {
+    "offset": 2165194,
+    "text": "__ZN4dxvk12DxbcCompiler17emitControlFlowIfERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165267,
+    "text": "__ZN4dxvk12DxbcCompiler19emitControlFlowElseERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165342,
+    "text": "__ZN4dxvk12DxbcCompiler20emitControlFlowEndIfERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165418,
+    "text": "__ZN4dxvk12DxbcCompiler21emitControlFlowSwitchERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165495,
+    "text": "__ZN4dxvk12DxbcCompiler19emitControlFlowCaseERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165570,
+    "text": "__ZN4dxvk12DxbcCompiler22emitControlFlowDefaultERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165648,
+    "text": "__ZN4dxvk12DxbcCompiler24emitControlFlowEndSwitchERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165832,
+    "text": "__ZN4dxvk12DxbcCompiler19emitControlFlowLoopERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165907,
+    "text": "__ZN4dxvk12DxbcCompiler22emitControlFlowEndLoopERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2165985,
+    "text": "__ZN4dxvk12DxbcCompiler20emitControlFlowBreakERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2166061,
+    "text": "__ZN4dxvk12DxbcCompiler21emitControlFlowBreakcERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2166138,
+    "text": "__ZN4dxvk12DxbcCompiler19emitControlFlowRetcERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2166213,
+    "text": "__ZN4dxvk12DxbcCompiler22emitControlFlowDiscardERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2166291,
+    "text": "__ZN4dxvk12DxbcCompiler20emitControlFlowLabelERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2166509,
+    "text": "__ZN4dxvk12DxbcCompiler20emitControlFlowCallcERKNS_21DxbcShaderInstructionE"
+  },
+  {
+    "offset": 2167011,
+    "text": "__ZN4dxvk12DxbcCompiler13emitIndexLoadENS_12DxbcRegIndexE"
+  },
+  {
+    "offset": 2167616,
+    "text": "__ZN4dxvk12DxbcCompiler19emitRegisterLoadRawERKNS_12DxbcRegisterE"
+  },
+  {
+    "offset": 2167682,
+    "text": "__ZN4dxvk12DxbcCompiler22emitConstantBufferLoadERKNS_12DxbcRegisterENS_11DxbcRegMaskE"
+  },
+  {
+    "offset": 2168545,
+    "text": "__ZN4dxvk12DxbcCompiler21emitVsSystemValueLoadENS_15DxbcSystemValueENS_11DxbcRegMaskE"
+  },
+  {
+    "offset": 2168753,
+    "text": "__ZN4dxvk12DxbcCompiler21emitGsSystemValueLoadENS_15DxbcSystemValueENS_11DxbcRegMaskEj"
+  },
+  {
+    "offset": 2168840,
+    "text": "__ZN4dxvk12DxbcCompiler21emitPsSystemValueLoadENS_15DxbcSystemValueENS_11DxbcRegMaskE"
+  },
+  {
+    "offset": 2169048,
+    "text": "__ZN4dxvk12DxbcCompiler16emitClipCullLoadENS_15DxbcSystemValueEj"
+  },
+  {
+    "offset": 2169532,
+    "text": "__ZN4dxvk12DxbcCompiler33emitNewHullShaderPassthroughPhaseEv"
+  },
+  {
+    "offset": 2170288,
+    "text": "__ZNSt3__16vectorIN4dxvk8DxbcXregENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2170574,
+    "text": "__ZNSt3__16vectorIN4dxvk13DxbcSvMappingENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2170781,
+    "text": "__ZNSt3__16vectorIN4dxvk8DxbcGregENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2170993,
+    "text": "__ZNSt3__16vectorIN4dxvk27DxbcCompilerHsForkJoinPhaseENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2171210,
+    "text": "__ZNSt3__16vectorIN4dxvk12DxbcCfgBlockENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2171305,
+    "text": "__ZNSt3__16vectorIN4dxvk20SpirvSwitchCaseLabelENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2171586,
+    "text": "__ZNSt3__16vectorIN4dxvk10DxbcXfbVarENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2175006,
+    "text": "_SHA1Update"
+  },
+  {
+    "offset": 2177292,
+    "text": "__ZN11spirv_cross13CompilerErrorD1Ev"
+  },
+  {
+    "offset": 2177948,
+    "text": "__ZNK11spirv_cross8Compiler20get_shader_resourcesEv"
+  },
+  {
+    "offset": 2178000,
+    "text": "__ZNK11spirv_cross8Compiler20get_shader_resourcesEPKNSt3__113unordered_setINS_7TypedIDILNS_5TypesE2EEENS1_4hashIS5_EENS1_8equal_toIS5_EENS1_9allocatorIS5_EEEE"
+  },
+  {
+    "offset": 2179071,
+    "text": "__ZN11spirv_cross8Compiler17update_name_cacheERNSt3__113unordered_setINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS1_4hashIS8_EENS1_8equal_toIS8_EENS6_IS8_EEEERKSE_RS8_"
+  },
+  {
+    "offset": 2179258,
+    "text": "__ZN11spirv_cross8Compiler17update_name_cacheERNSt3__113unordered_setINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS1_4hashIS8_EENS1_8equal_toIS8_EENS6_IS8_EEEERS8_"
+  },
+  {
+    "offset": 2184022,
+    "text": "__ZNK11spirv_cross8Compiler21is_vertex_like_shaderEv"
+  },
+  {
+    "offset": 2184075,
+    "text": "__ZNK11spirv_cross8Compiler22is_tessellation_shaderEv"
+  },
+  {
+    "offset": 2187145,
+    "text": "__ZN11spirv_cross8Compiler22update_active_builtinsEv"
+  },
+  {
+    "offset": 2192275,
+    "text": "__ZN11spirv_cross13CompilerErrorD0Ev"
+  },
+  {
+    "offset": 2192479,
+    "text": "__ZN11spirv_cross15ShaderResourcesD2Ev"
+  },
+  {
+    "offset": 2219753,
+    "text": "__ZNK11spirv_cross8ParsedIR17get_spirv_versionEv"
+  },
+  {
+    "offset": 2230102,
+    "text": "__ZN11spirv_cross12CompilerGLSL29fixup_image_load_store_accessEv"
+  },
+  {
+    "offset": 2231462,
+    "text": "__ZN11spirv_cross12CompilerGLSL24request_subgroup_featureENS0_27ShaderSubgroupSupportHelper7FeatureE"
+  },
+  {
+    "offset": 2233864,
+    "text": "__ZNK11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper7resolveEv"
+  },
+  {
+    "offset": 2237101,
+    "text": "__ZNK11spirv_cross12CompilerGLSL34subpass_input_is_framebuffer_fetchEj"
+  },
+  {
+    "offset": 2251570,
+    "text": "__ZN11spirv_cross12CompilerGLSL21load_flattened_structERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeE"
+  },
+  {
+    "offset": 2263094,
+    "text": "__ZN11spirv_cross12CompilerGLSL29emit_spv_amd_shader_ballot_opEjjjPKjj"
+  },
+  {
+    "offset": 2263227,
+    "text": "__ZN11spirv_cross12CompilerGLSL48emit_spv_amd_shader_explicit_vertex_parameter_opEjjjPKjj"
+  },
+  {
+    "offset": 2263379,
+    "text": "__ZN11spirv_cross12CompilerGLSL37emit_spv_amd_shader_trinary_minmax_opEjjjPKjj"
+  },
+  {
+    "offset": 2263520,
+    "text": "__ZN11spirv_cross12CompilerGLSL26emit_spv_amd_gcn_shader_opEjjjPKjj"
+  },
+  {
+    "offset": 2268634,
+    "text": "__ZN11spirv_cross12CompilerGLSL30unroll_array_from_complex_loadEjjRNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2268766,
+    "text": "__ZN11spirv_cross12CompilerGLSL34rewrite_load_for_wrapped_row_majorERNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS_7TypedIDILNS_5TypesE1EEENS9_ILSA_0EEE"
+  },
+  {
+    "offset": 2282391,
+    "text": "__ZN11spirv_cross12CompilerGLSL21add_function_overloadERKNS_12SPIRFunctionE"
+  },
+  {
+    "offset": 2288148,
+    "text": "__ZN11spirv_cross12CompilerGLSL23cast_from_variable_loadEjRNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeE"
+  },
+  {
+    "offset": 2290721,
+    "text": "__ZNSt3__16vectorINS_4pairIjjEENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2349781,
+    "text": "__ZZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE16__emplace_uniqueB9nqe220106IJRN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper9CandidateEEEENS_4pairINS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEEbEEDpOT_ENKUlSD_E_clESD_"
+  },
+  {
+    "offset": 2350155,
+    "text": "__ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper26get_candidates_for_featureENS4_7FeatureERKNS4_6ResultEE3$_0PNS4_9CandidateELb0EEEvT1_SD_T0_NS_15iterator_traitsISD_E15difference_typeEb"
+  },
+  {
+    "offset": 2350399,
+    "text": "__ZNSt3__17__sort4B9nqe220106INS_17_ClassicAlgPolicyERZN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper26get_candidates_for_featureENS4_7FeatureERKNS4_6ResultEE3$_0PNS4_9CandidateELi0EEEvT1_SD_SD_SD_T0_"
+  },
+  {
+    "offset": 2350611,
+    "text": "__ZNSt3__127__insertion_sort_incompleteB9nqe220106INS_17_ClassicAlgPolicyERZN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper26get_candidates_for_featureENS4_7FeatureERKNS4_6ResultEE3$_0PNS4_9CandidateEEEbT1_SD_T0_"
+  },
+  {
+    "offset": 2351190,
+    "text": "__ZN11spirv_cross11CompilerMSL20add_msl_shader_inputERKNS_26MSLShaderInterfaceVariableE"
+  },
+  {
+    "offset": 2355149,
+    "text": "__ZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEv"
+  },
+  {
+    "offset": 2355991,
+    "text": "__ZN11spirv_cross11CompilerMSL31mark_location_as_used_by_shaderEjRKNS_8SPIRTypeEN3spv12StorageClassEb"
+  },
+  {
+    "offset": 2371386,
+    "text": "__ZN11spirv_cross11CompilerMSL25emit_tessellation_io_loadEjjj"
+  },
+  {
+    "offset": 2379936,
+    "text": "__ZN11spirv_cross11CompilerMSL37emit_spv_amd_shader_trinary_minmax_opEjjjPKjj"
+  },
+  {
+    "offset": 2387246,
+    "text": "__ZN11spirv_cross11CompilerMSL24get_metal_resource_indexERNS_12SPIRVariableENS_8SPIRType8BaseTypeEj"
+  },
+  {
+    "offset": 2390701,
+    "text": "__ZN11spirv_cross11CompilerMSL23cast_from_variable_loadEjRNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS_8SPIRTypeE"
+  },
+  {
+    "offset": 2395003,
+    "text": "__ZNSt3__16__treeINS_12__value_typeIN11spirv_cross21LocationComponentPairENS2_26MSLShaderInterfaceVariableEEENS_19__map_value_compareIS3_NS_4pairIKS3_S4_EENS_4lessIS3_EEEENS_9allocatorIS9_EEE14__tree_deleterclB9nqe220106EPNS_11__tree_nodeIS5_PvEE"
+  },
+  {
+    "offset": 2395407,
+    "text": "__ZNSt3__125__try_key_extraction_implB9nqe220106IN11spirv_cross21LocationComponentPairENS_4pairINS_15__tree_iteratorINS_12__value_typeIS2_NS1_26MSLShaderInterfaceVariableEEEPNS_11__tree_nodeIS7_PvEElEEbEEZNS_6__treeIS7_NS_19__map_value_compareIS2_NS3_IKS2_S6_EENS_4lessIS2_EEEENS_9allocatorISH_EEE16__emplace_uniqueB9nqe220106IJRKNS_21piecewise_construct_tENS_5tupleIJOS2_EEENSS_IJEEEEEESD_DpOT_EUlRSG_SR_OSU_OSV_E_ZNSO_IJSR_SU_SV_EEESD_SY_EUlSR_S10_S11_E_SR_SU_SV_Li0EEET0_NS_14__priority_tagILm1EEET1_T2_OT3_OT4_OT5_"
+  },
+  {
+    "offset": 2396013,
+    "text": "__ZZNSt3__112__hash_tableINS_17__hash_value_typeIjN11spirv_cross26MSLShaderInterfaceVariableEEENS_22__unordered_map_hasherIjNS_4pairIKjS3_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS8_SC_SA_EENS_9allocatorIS8_EEE16__emplace_uniqueB9nqe220106IJRKNS_21piecewise_construct_tENS_5tupleIJOjEEENSN_IJEEEEEENS6_INS_15__hash_iteratorIPNS_11__hash_nodeIS4_PvEEEEbEEDpOT_ENKUlRS7_SM_OSP_OSQ_E_clES11_SM_S12_S13_"
+  },
+  {
+    "offset": 2396432,
+    "text": "__ZNSt3__112__hash_tableINS_17__hash_value_typeIjN11spirv_cross26MSLShaderInterfaceVariableEEENS_22__unordered_map_hasherIjNS_4pairIKjS3_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS8_SC_SA_EENS_9allocatorIS8_EEE11__do_rehashILb1EEEvm"
+  },
+  {
+    "offset": 2518572,
+    "text": "__ZNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEED1Ev"
+  },
+  {
+    "offset": 2518677,
+    "text": "__ZNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEED0Ev"
+  },
+  {
+    "offset": 2518782,
+    "text": "__ZNKSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2518894,
+    "text": "__ZNKSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEE7__cloneEPNS0_6__baseIS5_EE"
+  },
+  {
+    "offset": 2519023,
+    "text": "__ZNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEE7destroyEv"
+  },
+  {
+    "offset": 2519134,
+    "text": "__ZNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2519257,
+    "text": "__ZNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEEclEv"
+  },
+  {
+    "offset": 2519362,
+    "text": "__ZNKSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2519486,
+    "text": "__ZNKSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2519866,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEED1Ev"
+  },
+  {
+    "offset": 2520004,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEED0Ev"
+  },
+  {
+    "offset": 2520142,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2520287,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2520449,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2520593,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2520749,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEEclEv"
+  },
+  {
+    "offset": 2520887,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2521044,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2522440,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEED1Ev"
+  },
+  {
+    "offset": 2522579,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEED0Ev"
+  },
+  {
+    "offset": 2522718,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2522864,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2523027,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2523172,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2523329,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEEclEv"
+  },
+  {
+    "offset": 2523468,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2523626,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2524413,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEED1Ev"
+  },
+  {
+    "offset": 2524551,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEED0Ev"
+  },
+  {
+    "offset": 2524689,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2524834,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2524996,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2525140,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2525296,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEEclEv"
+  },
+  {
+    "offset": 2525434,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2525591,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2526345,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEED1Ev"
+  },
+  {
+    "offset": 2526484,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEED0Ev"
+  },
+  {
+    "offset": 2526623,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2526769,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2526932,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2527077,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2527234,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEEclEv"
+  },
+  {
+    "offset": 2527373,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2527531,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2527933,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEED1Ev"
+  },
+  {
+    "offset": 2528072,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEED0Ev"
+  },
+  {
+    "offset": 2528211,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2528357,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2528520,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2528665,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2528822,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEEclEv"
+  },
+  {
+    "offset": 2528961,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2529119,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2529807,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEED1Ev"
+  },
+  {
+    "offset": 2529946,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEED0Ev"
+  },
+  {
+    "offset": 2530085,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2530231,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2530394,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2530539,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2530696,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEEclEv"
+  },
+  {
+    "offset": 2530835,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2530993,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2531793,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEED1Ev"
+  },
+  {
+    "offset": 2531932,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEED0Ev"
+  },
+  {
+    "offset": 2532071,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2532217,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2532380,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2532525,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2532682,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEEclEv"
+  },
+  {
+    "offset": 2532821,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2532979,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2533734,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEED1Ev"
+  },
+  {
+    "offset": 2533873,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEED0Ev"
+  },
+  {
+    "offset": 2534012,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2534158,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2534321,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2534466,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2534623,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEEclEv"
+  },
+  {
+    "offset": 2534762,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2534920,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2535322,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEED1Ev"
+  },
+  {
+    "offset": 2535461,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEED0Ev"
+  },
+  {
+    "offset": 2535600,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2535746,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2535909,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2536054,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2536211,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEEclEv"
+  },
+  {
+    "offset": 2536350,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2536508,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2536659,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEED1Ev"
+  },
+  {
+    "offset": 2536798,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEED0Ev"
+  },
+  {
+    "offset": 2536937,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2537083,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2537246,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2537391,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2537548,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEEclEv"
+  },
+  {
+    "offset": 2537687,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2537845,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2538251,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEED1Ev"
+  },
+  {
+    "offset": 2538390,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEED0Ev"
+  },
+  {
+    "offset": 2538529,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2538675,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2538838,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2538983,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2539140,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEEclEv"
+  },
+  {
+    "offset": 2539279,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2539437,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2540172,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEED1Ev"
+  },
+  {
+    "offset": 2540311,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEED0Ev"
+  },
+  {
+    "offset": 2540450,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2540596,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2540759,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2540904,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2541061,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEEclEv"
+  },
+  {
+    "offset": 2541200,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2541358,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2541923,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEED1Ev"
+  },
+  {
+    "offset": 2542062,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEED0Ev"
+  },
+  {
+    "offset": 2542201,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2542347,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2542510,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2542655,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2542812,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEEclEv"
+  },
+  {
+    "offset": 2542951,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2543109,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2543509,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEED1Ev"
+  },
+  {
+    "offset": 2543649,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEED0Ev"
+  },
+  {
+    "offset": 2543789,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2543936,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2544100,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2544246,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2544404,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEEclEv"
+  },
+  {
+    "offset": 2544544,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2544703,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2544855,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEED1Ev"
+  },
+  {
+    "offset": 2544995,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEED0Ev"
+  },
+  {
+    "offset": 2545135,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2545282,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2545446,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2545592,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2545750,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEEclEv"
+  },
+  {
+    "offset": 2545890,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2546049,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2546539,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEED1Ev"
+  },
+  {
+    "offset": 2546679,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEED0Ev"
+  },
+  {
+    "offset": 2546819,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2546966,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2547130,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2547276,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2547434,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEEclEv"
+  },
+  {
+    "offset": 2547574,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2547733,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2549167,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEED1Ev"
+  },
+  {
+    "offset": 2549307,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEED0Ev"
+  },
+  {
+    "offset": 2549447,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2549594,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2549758,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2549904,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2550062,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEEclEv"
+  },
+  {
+    "offset": 2550202,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2550361,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2554768,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEED1Ev"
+  },
+  {
+    "offset": 2554908,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEED0Ev"
+  },
+  {
+    "offset": 2555048,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2555195,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2555359,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2555505,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2555663,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEEclEv"
+  },
+  {
+    "offset": 2555803,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2555962,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2560369,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEED1Ev"
+  },
+  {
+    "offset": 2560509,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEED0Ev"
+  },
+  {
+    "offset": 2560649,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2560796,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2560960,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2561106,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2561264,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEEclEv"
+  },
+  {
+    "offset": 2561404,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2561563,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2562955,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEED1Ev"
+  },
+  {
+    "offset": 2563095,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEED0Ev"
+  },
+  {
+    "offset": 2563235,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2563382,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2563546,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2563692,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2563850,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEEclEv"
+  },
+  {
+    "offset": 2563990,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2564149,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2565541,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEED1Ev"
+  },
+  {
+    "offset": 2565681,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEED0Ev"
+  },
+  {
+    "offset": 2565821,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2565968,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2566132,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2566278,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2566436,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEEclEv"
+  },
+  {
+    "offset": 2566576,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2566735,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2567150,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEED1Ev"
+  },
+  {
+    "offset": 2567290,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEED0Ev"
+  },
+  {
+    "offset": 2567430,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2567577,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2567741,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2567887,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2568045,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEEclEv"
+  },
+  {
+    "offset": 2568185,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2568344,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2568948,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEED1Ev"
+  },
+  {
+    "offset": 2569088,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEED0Ev"
+  },
+  {
+    "offset": 2569228,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2569375,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2569539,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2569685,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2569843,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEEclEv"
+  },
+  {
+    "offset": 2569983,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2570142,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2570908,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEED1Ev"
+  },
+  {
+    "offset": 2571048,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEED0Ev"
+  },
+  {
+    "offset": 2571188,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2571335,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2571499,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2571645,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2571803,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEEclEv"
+  },
+  {
+    "offset": 2571943,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2572102,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2572495,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEED1Ev"
+  },
+  {
+    "offset": 2572635,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEED0Ev"
+  },
+  {
+    "offset": 2572775,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2572922,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2573086,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2573232,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2573390,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEEclEv"
+  },
+  {
+    "offset": 2573530,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2573689,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2575481,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEED1Ev"
+  },
+  {
+    "offset": 2575621,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEED0Ev"
+  },
+  {
+    "offset": 2575761,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2575908,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2576072,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2576218,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2576376,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEEclEv"
+  },
+  {
+    "offset": 2576516,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2576675,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2577411,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEED1Ev"
+  },
+  {
+    "offset": 2577551,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEED0Ev"
+  },
+  {
+    "offset": 2577691,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2577838,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2578002,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2578148,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2578306,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEEclEv"
+  },
+  {
+    "offset": 2578446,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2578605,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2578757,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEED1Ev"
+  },
+  {
+    "offset": 2578897,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEED0Ev"
+  },
+  {
+    "offset": 2579037,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2579184,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2579348,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2579494,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2579652,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEEclEv"
+  },
+  {
+    "offset": 2579792,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2579951,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2580352,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEED1Ev"
+  },
+  {
+    "offset": 2580492,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEED0Ev"
+  },
+  {
+    "offset": 2580632,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2580779,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2580943,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2581089,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2581247,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEEclEv"
+  },
+  {
+    "offset": 2581387,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2581546,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2583047,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEED1Ev"
+  },
+  {
+    "offset": 2583187,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEED0Ev"
+  },
+  {
+    "offset": 2583327,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2583474,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2583638,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2583784,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2583942,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEEclEv"
+  },
+  {
+    "offset": 2584082,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2584241,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2585625,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEED1Ev"
+  },
+  {
+    "offset": 2585765,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEED0Ev"
+  },
+  {
+    "offset": 2585905,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2586052,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2586216,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2586362,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2586520,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEEclEv"
+  },
+  {
+    "offset": 2586660,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2586819,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2587555,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEED1Ev"
+  },
+  {
+    "offset": 2587695,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEED0Ev"
+  },
+  {
+    "offset": 2587835,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2587982,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2588146,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2588292,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2588450,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEEclEv"
+  },
+  {
+    "offset": 2588590,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2588749,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2588901,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEED1Ev"
+  },
+  {
+    "offset": 2589041,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEED0Ev"
+  },
+  {
+    "offset": 2589181,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2589328,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2589492,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2589638,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2589796,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEEclEv"
+  },
+  {
+    "offset": 2589936,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2590095,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2590247,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEED1Ev"
+  },
+  {
+    "offset": 2590387,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEED0Ev"
+  },
+  {
+    "offset": 2590527,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEE7__cloneEv"
+  },
+  {
+    "offset": 2590674,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEE7__cloneEPNS0_6__baseIS8_EE"
+  },
+  {
+    "offset": 2590838,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEE7destroyEv"
+  },
+  {
+    "offset": 2590984,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEE18destroy_deallocateEv"
+  },
+  {
+    "offset": 2591142,
+    "text": "__ZNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEEclEv"
+  },
+  {
+    "offset": 2591282,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEE6targetERKSt9type_info"
+  },
+  {
+    "offset": 2591441,
+    "text": "__ZNKSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEE11target_typeEv"
+  },
+  {
+    "offset": 2594310,
+    "text": "__ZN4dxvk2RcINS_10DxvkShaderEED1Ev"
+  },
+  {
+    "offset": 2594899,
+    "text": "__ZNSt3__16vectorIZN12_GLOBAL__N_114AddSamplerBiasERNS0_IjNS_9allocatorIjEEEEjE3InsNS2_IS6_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2595612,
+    "text": "__ZNSt3__16vectorIN12_GLOBAL__N_17PendingENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2601818,
+    "text": "__ZN11spirv_cross11CompilerMSL24get_metal_resource_indexERNS_12SPIRVariableENS_8SPIRType8BaseTypeEj.cold.1"
+  },
+  {
+    "offset": 2633649,
+    "text": "__ZTSN4dxvk9DxvkErrorE"
+  },
+  {
+    "offset": 2635576,
+    "text": "__ZZN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper45can_feature_be_implemented_without_extensionsENS1_7FeatureEE6retval"
+  },
+  {
+    "offset": 2635707,
+    "text": "__ZZN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper29get_KHR_extension_for_featureENS1_7FeatureEE10extensions"
+  },
+  {
+    "offset": 2637124,
+    "text": "__ZTSN11spirv_cross13CompilerErrorE"
+  },
+  {
+    "offset": 2648453,
+    "text": "__ZTSNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEEE"
+  },
+  {
+    "offset": 2648557,
+    "text": "__ZTSZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0"
+  },
+  {
+    "offset": 2648628,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 2648765,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS_12SPIRVariableEEUlvE_"
+  },
+  {
+    "offset": 2648868,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 2649006,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS_12SPIRVariableEEUlvE0_"
+  },
+  {
+    "offset": 2649110,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 2649247,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE_"
+  },
+  {
+    "offset": 2649350,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 2649488,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE0_"
+  },
+  {
+    "offset": 2649592,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEEE"
+  },
+  {
+    "offset": 2649730,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE1_"
+  },
+  {
+    "offset": 2649834,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEEE"
+  },
+  {
+    "offset": 2649972,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE2_"
+  },
+  {
+    "offset": 2650076,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEEE"
+  },
+  {
+    "offset": 2650214,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE3_"
+  },
+  {
+    "offset": 2650318,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEEE"
+  },
+  {
+    "offset": 2650456,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE4_"
+  },
+  {
+    "offset": 2650560,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEEE"
+  },
+  {
+    "offset": 2650698,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE5_"
+  },
+  {
+    "offset": 2650802,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEEE"
+  },
+  {
+    "offset": 2650940,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE6_"
+  },
+  {
+    "offset": 2651044,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEEE"
+  },
+  {
+    "offset": 2651182,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE7_"
+  },
+  {
+    "offset": 2651286,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEEE"
+  },
+  {
+    "offset": 2651424,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE8_"
+  },
+  {
+    "offset": 2651528,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEEE"
+  },
+  {
+    "offset": 2651666,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE9_"
+  },
+  {
+    "offset": 2651770,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEEE"
+  },
+  {
+    "offset": 2651909,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE10_"
+  },
+  {
+    "offset": 2652014,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEEE"
+  },
+  {
+    "offset": 2652153,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE11_"
+  },
+  {
+    "offset": 2652258,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEEE"
+  },
+  {
+    "offset": 2652397,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE12_"
+  },
+  {
+    "offset": 2652502,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEEE"
+  },
+  {
+    "offset": 2652641,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE13_"
+  },
+  {
+    "offset": 2652746,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEEE"
+  },
+  {
+    "offset": 2652885,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE14_"
+  },
+  {
+    "offset": 2652990,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEEE"
+  },
+  {
+    "offset": 2653129,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE15_"
+  },
+  {
+    "offset": 2653234,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEEE"
+  },
+  {
+    "offset": 2653373,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE16_"
+  },
+  {
+    "offset": 2653478,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEEE"
+  },
+  {
+    "offset": 2653617,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE17_"
+  },
+  {
+    "offset": 2653722,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEEE"
+  },
+  {
+    "offset": 2653861,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE18_"
+  },
+  {
+    "offset": 2653966,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEEE"
+  },
+  {
+    "offset": 2654105,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE19_"
+  },
+  {
+    "offset": 2654210,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEEE"
+  },
+  {
+    "offset": 2654349,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE20_"
+  },
+  {
+    "offset": 2654454,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEEE"
+  },
+  {
+    "offset": 2654593,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE21_"
+  },
+  {
+    "offset": 2654698,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEEE"
+  },
+  {
+    "offset": 2654837,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE22_"
+  },
+  {
+    "offset": 2654942,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEEE"
+  },
+  {
+    "offset": 2655081,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE23_"
+  },
+  {
+    "offset": 2655186,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEEE"
+  },
+  {
+    "offset": 2655325,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE24_"
+  },
+  {
+    "offset": 2655430,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEEE"
+  },
+  {
+    "offset": 2655569,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE25_"
+  },
+  {
+    "offset": 2655674,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEEE"
+  },
+  {
+    "offset": 2655813,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE26_"
+  },
+  {
+    "offset": 2655918,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEEE"
+  },
+  {
+    "offset": 2656057,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE27_"
+  },
+  {
+    "offset": 2656162,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEEE"
+  },
+  {
+    "offset": 2656301,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE28_"
+  },
+  {
+    "offset": 2656406,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEEE"
+  },
+  {
+    "offset": 2656545,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE29_"
+  },
+  {
+    "offset": 2656650,
+    "text": "__ZTSNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEEE"
+  },
+  {
+    "offset": 2656789,
+    "text": "__ZTSZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE30_"
+  },
+  {
+    "offset": 2658316,
+    "text": "__ZTIN4dxvk9DxvkErrorE"
+  },
+  {
+    "offset": 2658369,
+    "text": "__ZTIN11spirv_cross13CompilerErrorE"
+  },
+  {
+    "offset": 2659702,
+    "text": "__ZTVN11spirv_cross13CompilerErrorE"
+  },
+  {
+    "offset": 2662143,
+    "text": "__ZZN11spirv_cross12CompilerGLSL27ShaderSubgroupSupportHelper18get_extension_nameENS1_9CandidateEE6retval"
+  },
+  {
+    "offset": 2681825,
+    "text": "__ZTVNSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEEE"
+  },
+  {
+    "offset": 2681929,
+    "text": "__ZTINSt3__110__function6__funcIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0FvvEEE"
+  },
+  {
+    "offset": 2682033,
+    "text": "__ZTIZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvE3$_0"
+  },
+  {
+    "offset": 2682104,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 2682241,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 2682378,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS_12SPIRVariableEEUlvE_"
+  },
+  {
+    "offset": 2682481,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 2682619,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 2682757,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_1clEjRNS_12SPIRVariableEEUlvE0_"
+  },
+  {
+    "offset": 2682861,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 2682998,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE_FvvEEE"
+  },
+  {
+    "offset": 2683135,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE_"
+  },
+  {
+    "offset": 2683238,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 2683376,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE0_FvvEEE"
+  },
+  {
+    "offset": 2683514,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE0_"
+  },
+  {
+    "offset": 2683618,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEEE"
+  },
+  {
+    "offset": 2683756,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE1_FvvEEE"
+  },
+  {
+    "offset": 2683894,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE1_"
+  },
+  {
+    "offset": 2683998,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEEE"
+  },
+  {
+    "offset": 2684136,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE2_FvvEEE"
+  },
+  {
+    "offset": 2684274,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE2_"
+  },
+  {
+    "offset": 2684378,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEEE"
+  },
+  {
+    "offset": 2684516,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE3_FvvEEE"
+  },
+  {
+    "offset": 2684654,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE3_"
+  },
+  {
+    "offset": 2684758,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEEE"
+  },
+  {
+    "offset": 2684896,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE4_FvvEEE"
+  },
+  {
+    "offset": 2685034,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE4_"
+  },
+  {
+    "offset": 2685138,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEEE"
+  },
+  {
+    "offset": 2685276,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE5_FvvEEE"
+  },
+  {
+    "offset": 2685414,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE5_"
+  },
+  {
+    "offset": 2685518,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEEE"
+  },
+  {
+    "offset": 2685656,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE6_FvvEEE"
+  },
+  {
+    "offset": 2685794,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE6_"
+  },
+  {
+    "offset": 2685898,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEEE"
+  },
+  {
+    "offset": 2686036,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE7_FvvEEE"
+  },
+  {
+    "offset": 2686174,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE7_"
+  },
+  {
+    "offset": 2686278,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEEE"
+  },
+  {
+    "offset": 2686416,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE8_FvvEEE"
+  },
+  {
+    "offset": 2686554,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE8_"
+  },
+  {
+    "offset": 2686658,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEEE"
+  },
+  {
+    "offset": 2686796,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE9_FvvEEE"
+  },
+  {
+    "offset": 2686934,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE9_"
+  },
+  {
+    "offset": 2687038,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEEE"
+  },
+  {
+    "offset": 2687177,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE10_FvvEEE"
+  },
+  {
+    "offset": 2687316,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE10_"
+  },
+  {
+    "offset": 2687421,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEEE"
+  },
+  {
+    "offset": 2687560,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE11_FvvEEE"
+  },
+  {
+    "offset": 2687699,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE11_"
+  },
+  {
+    "offset": 2687804,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEEE"
+  },
+  {
+    "offset": 2687943,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE12_FvvEEE"
+  },
+  {
+    "offset": 2688082,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE12_"
+  },
+  {
+    "offset": 2688187,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEEE"
+  },
+  {
+    "offset": 2688326,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE13_FvvEEE"
+  },
+  {
+    "offset": 2688465,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE13_"
+  },
+  {
+    "offset": 2688570,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEEE"
+  },
+  {
+    "offset": 2688709,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE14_FvvEEE"
+  },
+  {
+    "offset": 2688848,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE14_"
+  },
+  {
+    "offset": 2688953,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEEE"
+  },
+  {
+    "offset": 2689092,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE15_FvvEEE"
+  },
+  {
+    "offset": 2689231,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE15_"
+  },
+  {
+    "offset": 2689336,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEEE"
+  },
+  {
+    "offset": 2689475,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE16_FvvEEE"
+  },
+  {
+    "offset": 2689614,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE16_"
+  },
+  {
+    "offset": 2689719,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEEE"
+  },
+  {
+    "offset": 2689858,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE17_FvvEEE"
+  },
+  {
+    "offset": 2689997,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE17_"
+  },
+  {
+    "offset": 2690102,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEEE"
+  },
+  {
+    "offset": 2690241,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE18_FvvEEE"
+  },
+  {
+    "offset": 2690380,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE18_"
+  },
+  {
+    "offset": 2690485,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEEE"
+  },
+  {
+    "offset": 2690624,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE19_FvvEEE"
+  },
+  {
+    "offset": 2690763,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE19_"
+  },
+  {
+    "offset": 2690868,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEEE"
+  },
+  {
+    "offset": 2691007,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE20_FvvEEE"
+  },
+  {
+    "offset": 2691146,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE20_"
+  },
+  {
+    "offset": 2691251,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEEE"
+  },
+  {
+    "offset": 2691390,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE21_FvvEEE"
+  },
+  {
+    "offset": 2691529,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE21_"
+  },
+  {
+    "offset": 2691634,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEEE"
+  },
+  {
+    "offset": 2691773,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE22_FvvEEE"
+  },
+  {
+    "offset": 2691912,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE22_"
+  },
+  {
+    "offset": 2692017,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEEE"
+  },
+  {
+    "offset": 2692156,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE23_FvvEEE"
+  },
+  {
+    "offset": 2692295,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE23_"
+  },
+  {
+    "offset": 2692400,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEEE"
+  },
+  {
+    "offset": 2692539,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE24_FvvEEE"
+  },
+  {
+    "offset": 2692678,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE24_"
+  },
+  {
+    "offset": 2692783,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEEE"
+  },
+  {
+    "offset": 2692922,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE25_FvvEEE"
+  },
+  {
+    "offset": 2693061,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE25_"
+  },
+  {
+    "offset": 2693166,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEEE"
+  },
+  {
+    "offset": 2693305,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE26_FvvEEE"
+  },
+  {
+    "offset": 2693444,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE26_"
+  },
+  {
+    "offset": 2693549,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEEE"
+  },
+  {
+    "offset": 2693688,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE27_FvvEEE"
+  },
+  {
+    "offset": 2693827,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE27_"
+  },
+  {
+    "offset": 2693932,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEEE"
+  },
+  {
+    "offset": 2694071,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE28_FvvEEE"
+  },
+  {
+    "offset": 2694210,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE28_"
+  },
+  {
+    "offset": 2694315,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEEE"
+  },
+  {
+    "offset": 2694454,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE29_FvvEEE"
+  },
+  {
+    "offset": 2694593,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE29_"
+  },
+  {
+    "offset": 2694698,
+    "text": "__ZTVNSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEEE"
+  },
+  {
+    "offset": 2694837,
+    "text": "__ZTINSt3__110__function6__funcIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS2_12SPIRVariableEEUlvE30_FvvEEE"
+  },
+  {
+    "offset": 2694976,
+    "text": "__ZTIZZN11spirv_cross11CompilerMSL28fix_up_shader_inputs_outputsEvENK3$_2clEjRNS_12SPIRVariableEEUlvE30_"
+  }
+]

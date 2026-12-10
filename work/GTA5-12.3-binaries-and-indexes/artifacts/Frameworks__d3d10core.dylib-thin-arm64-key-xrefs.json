@@ -1,0 +1,20 @@
+[
+  {
+    "stringVA": "0x4e20",
+    "text": "d3d10core.log",
+    "refVA": "0x4af8",
+    "function": {
+      "name": "__GLOBAL__sub_I_d3d10core.cpp",
+      "va": "0x4ae4"
+    }
+  },
+  {
+    "stringVA": "0x4e2e",
+    "text": "D3D10CoreRegisterLayers: stub",
+    "refVA": "0x41dc",
+    "function": {
+      "name": "_D3D10CoreRegisterLayers",
+      "va": "0x41cc"
+    }
+  }
+]

@@ -1,0 +1,726 @@
+{
+  "binary": "Frameworks__libgtacompat.dylib",
+  "count": 120,
+  "targets": [
+    {
+      "name": "_compat_SetSessionWeaponCatalog",
+      "address": "0x728c",
+      "bytes": 76,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TakeCheat",
+      "address": "0x7328",
+      "bytes": 56,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TakeTrainerCommand",
+      "address": "0x7474",
+      "bytes": 240,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TrainerQueueCommand",
+      "address": "0x7564",
+      "bytes": 392,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TrainerToggles",
+      "address": "0x7844",
+      "bytes": 84,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerVehicles",
+      "address": "0x7898",
+      "bytes": 92,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerInteriors",
+      "address": "0x78f4",
+      "bytes": 76,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerVehicleMods",
+      "address": "0x7940",
+      "bytes": 512,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerClothes",
+      "address": "0x7b48",
+      "bytes": 120,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerWeapon",
+      "address": "0x7bc0",
+      "bytes": 120,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerGuards",
+      "address": "0x7c38",
+      "bytes": 76,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_SetTrainerPeds",
+      "address": "0x7c84",
+      "bytes": 76,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TrainerSavePlace",
+      "address": "0x7ef4",
+      "bytes": 260,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "___compat_TrainerSavePlace_block_invoke",
+      "address": "0x7ff8",
+      "bytes": 512,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_OnlineAskJoinPassword",
+      "address": "0x2b72c",
+      "bytes": 512,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "___compat_OnlineAskJoinPassword_block_invoke",
+      "address": "0x2bb2c",
+      "bytes": 16,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "___compat_OnlineAskJoinPassword_block_invoke_2",
+      "address": "0x2bb38",
+      "bytes": 512,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "___compat_OnlineAskJoinPassword_block_invoke_3",
+      "address": "0x2c064",
+      "bytes": 108,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "___compat_OnlineAskJoinPassword_block_invoke_4",
+      "address": "0x2c0d0",
+      "bytes": 468,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TakeCheat.cold.1",
+      "address": "0x1cb07c",
+      "bytes": 92,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TakeTrainerCommand.cold.1",
+      "address": "0x1cb0d8",
+      "bytes": 92,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TakeTrainerCommand.cold.2",
+      "address": "0x1cb134",
+      "bytes": 20,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "_compat_TrainerToggles.cold.1",
+      "address": "0x1cb148",
+      "bytes": 20,
+      "group": "compat_(TakeCheat|TakeTrainerCommand|TrainerQueueCommand|TrainerToggles|SetTrainer|TrainerSavePlace|OnlineAskJoinPassword|SetSessionWeaponCatalog)"
+    },
+    {
+      "name": "-[MPBootLogoView initWithFrame:]",
+      "address": "0x4000",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView layoutSubviews]",
+      "address": "0x46e4",
+      "bytes": 72,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView hitTest:withEvent:]",
+      "address": "0x472c",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView restSize]",
+      "address": "0x4734",
+      "bytes": 164,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView placeLogo]",
+      "address": "0x47d8",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView crawlFor:]",
+      "address": "0x4afc",
+      "bytes": 112,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView glideTo:]",
+      "address": "0x4b6c",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView logo]",
+      "address": "0x50ec",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setLogo:]",
+      "address": "0x50fc",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView spinner]",
+      "address": "0x5110",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setSpinner:]",
+      "address": "0x5120",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView track]",
+      "address": "0x5134",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setTrack:]",
+      "address": "0x5144",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView fill]",
+      "address": "0x5158",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setFill:]",
+      "address": "0x5168",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView line]",
+      "address": "0x517c",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setLine:]",
+      "address": "0x518c",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView pictureSize]",
+      "address": "0x51a0",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setPictureSize:]",
+      "address": "0x51b4",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView target]",
+      "address": "0x51c8",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView setTarget:]",
+      "address": "0x51d8",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[MPBootLogoView .cxx_destruct]",
+      "address": "0x51e8",
+      "bytes": 124,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController navigationItem]",
+      "address": "0x9cf8",
+      "bytes": 176,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController refilter]",
+      "address": "0x9da8",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___28-[CMListController refilter]_block_invoke",
+      "address": "0xa408",
+      "bytes": 216,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___28-[CMListController refilter]_block_invoke.308",
+      "address": "0xa4e0",
+      "bytes": 92,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController chipNames]",
+      "address": "0xa53c",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController setChip:]",
+      "address": "0xa91c",
+      "bytes": 324,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController page]",
+      "address": "0xaa60",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController scrollKey]",
+      "address": "0xaa70",
+      "bytes": 340,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController saveScroll]",
+      "address": "0xabc4",
+      "bytes": 500,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController restoreScroll]",
+      "address": "0xadb8",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController viewWillDisappear:]",
+      "address": "0xb020",
+      "bytes": 100,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController initWithPage:]",
+      "address": "0xb084",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "__ZL12PageSectionsi",
+      "address": "0xb6a0",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController viewDidLoad]",
+      "address": "0xfad0",
+      "bytes": 472,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController rowAt:]",
+      "address": "0xfca8",
+      "bytes": 304,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController viewWillAppear:]",
+      "address": "0xfdd8",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___35-[CMListController viewWillAppear:]_block_invoke",
+      "address": "0x10428",
+      "bytes": 76,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___35-[CMListController viewWillAppear:]_block_invoke.333",
+      "address": "0x10488",
+      "bytes": 380,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___35-[CMListController viewWillAppear:]_block_invoke.335",
+      "address": "0x10604",
+      "bytes": 204,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___35-[CMListController viewWillAppear:]_block_invoke.338",
+      "address": "0x10760",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___35-[CMListController viewWillAppear:]_block_invoke.340",
+      "address": "0x10a64",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController showDisplaySettings:]",
+      "address": "0x10d6c",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController done]",
+      "address": "0x10f60",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController updateSearchResultsForSearchController:]",
+      "address": "0x10f64",
+      "bytes": 100,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController viewDidAppear:]",
+      "address": "0x10fc8",
+      "bytes": 180,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController padStyle:at:]",
+      "address": "0x1107c",
+      "bytes": 460,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController padMoveTo:]",
+      "address": "0x113d8",
+      "bytes": 432,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController padStep:]",
+      "address": "0x11588",
+      "bytes": 296,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController padPressed:]",
+      "address": "0x116b0",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController toggleFavouriteAt:]",
+      "address": "0x11b24",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:trailingSwipeActionsConfigurationForRowAtIndexPath:]",
+      "address": "0x1208c",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___81-[CMListController tableView:trailingSwipeActionsConfigurationForRowAtIndexPath:]_block_invoke",
+      "address": "0x125a4",
+      "bytes": 404,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___81-[CMListController tableView:trailingSwipeActionsConfigurationForRowAtIndexPath:]_block_invoke.361",
+      "address": "0x12970",
+      "bytes": 132,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController numberOfSectionsInTableView:]",
+      "address": "0x12a24",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:numberOfRowsInSection:]",
+      "address": "0x12a34",
+      "bytes": 144,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:titleForHeaderInSection:]",
+      "address": "0x12ac4",
+      "bytes": 104,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:titleForFooterInSection:]",
+      "address": "0x12b2c",
+      "bytes": 104,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:willDisplayHeaderView:forSection:]",
+      "address": "0x12b94",
+      "bytes": 312,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:willDisplayFooterView:forSection:]",
+      "address": "0x12ccc",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:cellForRowAtIndexPath:]",
+      "address": "0x12cd0",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController toggled:]",
+      "address": "0x131e8",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController tableView:didSelectRowAtIndexPath:]",
+      "address": "0x13670",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke",
+      "address": "0x15c4c",
+      "bytes": 120,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2",
+      "address": "0x15cc4",
+      "bytes": 108,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_3",
+      "address": "0x15d30",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.397",
+      "address": "0x161bc",
+      "bytes": 84,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.403",
+      "address": "0x16210",
+      "bytes": 296,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_3.412",
+      "address": "0x16338",
+      "bytes": 284,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_4",
+      "address": "0x16454",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.421",
+      "address": "0x16680",
+      "bytes": 20,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.424",
+      "address": "0x166a4",
+      "bytes": 228,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.431",
+      "address": "0x16788",
+      "bytes": 284,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.435",
+      "address": "0x168a4",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_3.448",
+      "address": "0x16b44",
+      "bytes": 96,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_4.454",
+      "address": "0x16ba4",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_5",
+      "address": "0x1715c",
+      "bytes": 256,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_6",
+      "address": "0x1725c",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.463",
+      "address": "0x17694",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.466",
+      "address": "0x178c8",
+      "bytes": 160,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.467",
+      "address": "0x17968",
+      "bytes": 340,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.470",
+      "address": "0x17d08",
+      "bytes": 188,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.477",
+      "address": "0x18cfc",
+      "bytes": 256,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.478",
+      "address": "0x18dfc",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_3.479",
+      "address": "0x19094",
+      "bytes": 112,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_4.480",
+      "address": "0x19104",
+      "bytes": 336,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.486",
+      "address": "0x192fc",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.497",
+      "address": "0x19950",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.504",
+      "address": "0x19bcc",
+      "bytes": 340,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.509",
+      "address": "0x19d20",
+      "bytes": 232,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.512",
+      "address": "0x19e08",
+      "bytes": 192,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke.513",
+      "address": "0x19f4c",
+      "bytes": 192,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "__ZL11JobUiActionP8NSString",
+      "address": "0x1a00c",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "__ZL14OnlineUiActionP8NSStringPU15__autoreleasingS0_",
+      "address": "0x1a40c",
+      "bytes": 512,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "___54-[CMListController tableView:didSelectRowAtIndexPath:]_block_invoke_2.523",
+      "address": "0x1bdec",
+      "bytes": 128,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    },
+    {
+      "name": "-[CMListController chip]",
+      "address": "0x1be6c",
+      "bytes": 16,
+      "group": "TrainerCategories|PageSections|OnlineHidesItem|OnlineSection|OnlineRow|JobUiAction|OnlineUiAction|Gta6SetLaunch|Gta6Playing|Gta6Pack|MPLauncherViewController|MPBootLogoView|CMTrainerController|CMListController|CMPageController|CRPanel|TCOverlay"
+    }
+  ]
+}

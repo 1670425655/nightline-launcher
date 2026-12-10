@@ -1,0 +1,726 @@
+{
+  "binary": "Frameworks__d3d11.dylib",
+  "count": 120,
+  "targets": [
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkageC2EPNS_14MTLD3D11DeviceE",
+      "address": "0x4000",
+      "bytes": 28,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkageC1EPNS_14MTLD3D11DeviceE",
+      "address": "0x401c",
+      "bytes": 28,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkageD2Ev",
+      "address": "0x4038",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkageD1Ev",
+      "address": "0x40a0",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkageD0Ev",
+      "address": "0x4108",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkage14QueryInterfaceERK4GUIDPPv",
+      "address": "0x4170",
+      "bytes": 476,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkage19CreateClassInstanceEPKcjjjjPP19ID3D11ClassInstance",
+      "address": "0x44ec",
+      "bytes": 140,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkage16GetClassInstanceEPKcjPP19ID3D11ClassInstance",
+      "address": "0x4724",
+      "bytes": 132,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11DeviceObjectIJNS_9ComObjectIJ18ID3D11ClassLinkageEEEEE9GetDeviceEPP12ID3D11Device",
+      "address": "0x4828",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11DeviceObjectIJNS_9ComObjectIJ18ID3D11ClassLinkageEEEEE14GetPrivateDataERK4GUIDPjPv",
+      "address": "0x4860",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11DeviceObjectIJNS_9ComObjectIJ18ID3D11ClassLinkageEEEEE14SetPrivateDataERK4GUIDjPKv",
+      "address": "0x4868",
+      "bytes": 372,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11DeviceObjectIJNS_9ComObjectIJ18ID3D11ClassLinkageEEEEE23SetPrivateDataInterfaceERK4GUIDPK8IUnknown",
+      "address": "0x49dc",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt20MTLD3D11DeviceObjectIJNS_9ComObjectIJ18ID3D11ClassLinkageEEEEE20OnSetDebugObjectNameEPKc",
+      "address": "0x49e4",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt17CreateD3D11DeviceEONSt3__110unique_ptrINS_6DeviceENS0_14default_deleteIS2_EEEEP15IMTLDXGIAdapter17D3D_FEATURE_LEVELj",
+      "address": "0x5104",
+      "bytes": 116,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDeviceC2EONSt3__110unique_ptrINS_6DeviceENS1_14default_deleteIS3_EEEEP15IMTLDXGIAdapter17D3D_FEATURE_LEVELj",
+      "address": "0x5178",
+      "bytes": 476,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI14IMTLDXGIDeviceED2Ev",
+      "address": "0x5500",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice14QueryInterfaceERK4GUIDPPv",
+      "address": "0x5568",
+      "bytes": 512,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ14IMTLDXGIDeviceEE6AddRefEv",
+      "address": "0x5a7c",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt23ComObjectWithInitialRefIJ14IMTLDXGIDeviceEE7ReleaseEv",
+      "address": "0x5ab4",
+      "bytes": 72,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI14IMTLDXGIDeviceE14SetPrivateDataERK4GUIDjPKv",
+      "address": "0x5afc",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI14IMTLDXGIDeviceE23SetPrivateDataInterfaceERK4GUIDPK8IUnknown",
+      "address": "0x5b04",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt13MTLDXGIObjectI14IMTLDXGIDeviceE14GetPrivateDataERK4GUIDPjPv",
+      "address": "0x5b0c",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice9GetParentERK4GUIDPPv",
+      "address": "0x5b14",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice10GetAdapterEPP12IDXGIAdapter",
+      "address": "0x5b24",
+      "bytes": 76,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice13CreateSurfaceEPK17DXGI_SURFACE_DESCjjPK20DXGI_SHARED_RESOURCEPP12IDXGISurface",
+      "address": "0x5b70",
+      "bytes": 124,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice22QueryResourceResidencyEPKP8IUnknownP14DXGI_RESIDENCYj",
+      "address": "0x5bec",
+      "bytes": 72,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice20SetGPUThreadPriorityEi",
+      "address": "0x5c34",
+      "bytes": 160,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice20GetGPUThreadPriorityEPi",
+      "address": "0x5cd4",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice22SetMaximumFrameLatencyEj",
+      "address": "0x5ce0",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice22GetMaximumFrameLatencyEPj",
+      "address": "0x5cf0",
+      "bytes": 24,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice14OfferResourcesEjPKP13IDXGIResource29_DXGI_OFFER_RESOURCE_PRIORITY",
+      "address": "0x5d08",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice16ReclaimResourcesEjPKP13IDXGIResourcePi",
+      "address": "0x5d10",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice15EnqueueSetEventEPv",
+      "address": "0x5d18",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice4TrimEv",
+      "address": "0x5d24",
+      "bytes": 116,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice12GetMTLDeviceEv",
+      "address": "0x5d98",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice14GetLocalD3DKMTEv",
+      "address": "0x5da8",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice15CreateSwapChainEP13IDXGIFactory1P6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCPP15IDXGISwapChain1",
+      "address": "0x5db0",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDeviceD1Ev",
+      "address": "0x5dc0",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDeviceD0Ev",
+      "address": "0x5dc4",
+      "bytes": 20,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImplC2EPNS_13MTLDXGIObjectI14IMTLDXGIDeviceEEP15IMTLDXGIAdapter17D3D_FEATURE_LEVELjRNS_6DeviceE",
+      "address": "0x5dd8",
+      "bytes": 512,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl12GetMTLDeviceEv",
+      "address": "0x610c",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt16StateObjectCacheI24D3D11_DEPTH_STENCIL_DESC26IMTLD3D11DepthStencilStateED1Ev",
+      "address": "0x611c",
+      "bytes": 120,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt16StateObjectCacheI22D3D11_RASTERIZER_DESC224IMTLD3D11RasterizerStateED1Ev",
+      "address": "0x6194",
+      "bytes": 120,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl14QueryInterfaceERK4GUIDPPv",
+      "address": "0x62c4",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl6AddRefEv",
+      "address": "0x62d4",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl7ReleaseEv",
+      "address": "0x62e4",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl12CreateBufferEPK17D3D11_BUFFER_DESCPK22D3D11_SUBRESOURCE_DATAPP12ID3D11Buffer",
+      "address": "0x62f4",
+      "bytes": 220,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl15CreateTexture1DEPK20D3D11_TEXTURE1D_DESCPK22D3D11_SUBRESOURCE_DATAPP15ID3D11Texture1D",
+      "address": "0x63d0",
+      "bytes": 332,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl15CreateTexture2DEPK20D3D11_TEXTURE2D_DESCPK22D3D11_SUBRESOURCE_DATAPP15ID3D11Texture2D",
+      "address": "0x651c",
+      "bytes": 88,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl15CreateTexture3DEPK20D3D11_TEXTURE3D_DESCPK22D3D11_SUBRESOURCE_DATAPP15ID3D11Texture3D",
+      "address": "0x6574",
+      "bytes": 88,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl24CreateShaderResourceViewEP14ID3D11ResourcePK31D3D11_SHADER_RESOURCE_VIEW_DESCPP24ID3D11ShaderResourceView",
+      "address": "0x65cc",
+      "bytes": 200,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl25CreateUnorderedAccessViewEP14ID3D11ResourcePK32D3D11_UNORDERED_ACCESS_VIEW_DESCPP25ID3D11UnorderedAccessView",
+      "address": "0x6694",
+      "bytes": 200,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateRenderTargetViewEP14ID3D11ResourcePK29D3D11_RENDER_TARGET_VIEW_DESCPP22ID3D11RenderTargetView",
+      "address": "0x675c",
+      "bytes": 200,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateDepthStencilViewEP14ID3D11ResourcePK29D3D11_DEPTH_STENCIL_VIEW_DESCPP22ID3D11DepthStencilView",
+      "address": "0x6824",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl17CreateInputLayoutEPK24D3D11_INPUT_ELEMENT_DESCjPKvmPP17ID3D11InputLayout",
+      "address": "0x685c",
+      "bytes": 80,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18CreateVertexShaderEPKvmP18ID3D11ClassLinkagePP18ID3D11VertexShader",
+      "address": "0x68ac",
+      "bytes": 164,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl20CreateGeometryShaderEPKvmP18ID3D11ClassLinkagePP20ID3D11GeometryShader",
+      "address": "0x6950",
+      "bytes": 196,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl36CreateGeometryShaderWithStreamOutputEPKvmPK26D3D11_SO_DECLARATION_ENTRYjPKjjjP18ID3D11ClassLinkagePP20ID3D11GeometryShader",
+      "address": "0x6a14",
+      "bytes": 512,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl17CreatePixelShaderEPKvmP18ID3D11ClassLinkagePP17ID3D11PixelShader",
+      "address": "0x6c70",
+      "bytes": 164,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16CreateHullShaderEPKvmP18ID3D11ClassLinkagePP16ID3D11HullShader",
+      "address": "0x6d14",
+      "bytes": 196,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18CreateDomainShaderEPKvmP18ID3D11ClassLinkagePP18ID3D11DomainShader",
+      "address": "0x6dd8",
+      "bytes": 196,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl19CreateComputeShaderEPKvmP18ID3D11ClassLinkagePP19ID3D11ComputeShader",
+      "address": "0x6e9c",
+      "bytes": 164,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18CreateClassLinkageEPP18ID3D11ClassLinkage",
+      "address": "0x6f40",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16CreateBlendStateEPK16D3D11_BLEND_DESCPP16ID3D11BlendState",
+      "address": "0x6fa8",
+      "bytes": 380,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl23CreateDepthStencilStateEPK24D3D11_DEPTH_STENCIL_DESCPP23ID3D11DepthStencilState",
+      "address": "0x7124",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl21CreateRasterizerStateEPK21D3D11_RASTERIZER_DESCPP21ID3D11RasterizerState",
+      "address": "0x712c",
+      "bytes": 88,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18CreateSamplerStateEPK18D3D11_SAMPLER_DESCPP18ID3D11SamplerState",
+      "address": "0x7184",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl11CreateQueryEPK16D3D11_QUERY_DESCPP11ID3D11Query",
+      "address": "0x718c",
+      "bytes": 44,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl15CreatePredicateEPK16D3D11_QUERY_DESCPP15ID3D11Predicate",
+      "address": "0x71b8",
+      "bytes": 44,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl13CreateCounterEPK18D3D11_COUNTER_DESCPP13ID3D11Counter",
+      "address": "0x71e4",
+      "bytes": 140,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl21CreateDeferredContextEjPP19ID3D11DeviceContext",
+      "address": "0x7270",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18OpenSharedResourceEPvRK4GUIDPS1_",
+      "address": "0x72a8",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18CheckFormatSupportE11DXGI_FORMATPj",
+      "address": "0x72ac",
+      "bytes": 512,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl29CheckMultisampleQualityLevelsE11DXGI_FORMATjPj",
+      "address": "0x74b8",
+      "bytes": 152,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16CheckCounterInfoEP18D3D11_COUNTER_INFO",
+      "address": "0x7550",
+      "bytes": 24,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl12CheckCounterEPK18D3D11_COUNTER_DESCP18D3D11_COUNTER_TYPEPjPcS6_S7_S6_S7_S6_",
+      "address": "0x7568",
+      "bytes": 132,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl19CheckFeatureSupportE13D3D11_FEATUREPvj",
+      "address": "0x75ec",
+      "bytes": 512,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl14GetPrivateDataERK4GUIDPjPv",
+      "address": "0x77f8",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl14SetPrivateDataERK4GUIDjPKv",
+      "address": "0x7804",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl23SetPrivateDataInterfaceERK4GUIDPK8IUnknown",
+      "address": "0x7810",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl15GetFeatureLevelEv",
+      "address": "0x781c",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16GetCreationFlagsEv",
+      "address": "0x7824",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22GetDeviceRemovedReasonEv",
+      "address": "0x7830",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl19GetImmediateContextEPP19ID3D11DeviceContext",
+      "address": "0x7838",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16SetExceptionModeEj",
+      "address": "0x78a0",
+      "bytes": 132,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16GetExceptionModeEv",
+      "address": "0x7924",
+      "bytes": 124,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl20GetImmediateContext1EPP20ID3D11DeviceContext1",
+      "address": "0x79a0",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateDeferredContext1EjPP20ID3D11DeviceContext1",
+      "address": "0x7a08",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl17CreateBlendState1EPK17D3D11_BLEND_DESC1PP17ID3D11BlendState1",
+      "address": "0x7a40",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateRasterizerState1EPK22D3D11_RASTERIZER_DESC1PP22ID3D11RasterizerState1",
+      "address": "0x7a50",
+      "bytes": 92,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl24CreateDeviceContextStateEjPK17D3D_FEATURE_LEVELjjRK4GUIDPS1_PP22ID3DDeviceContextState",
+      "address": "0x7aac",
+      "bytes": 144,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl19OpenSharedResource1EPvRK4GUIDPS1_",
+      "address": "0x7b3c",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl24OpenSharedResourceByNameEPKwjRK4GUIDPPv",
+      "address": "0x7b40",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl20GetImmediateContext2EPP20ID3D11DeviceContext2",
+      "address": "0x7b44",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateDeferredContext2EjPP20ID3D11DeviceContext2",
+      "address": "0x7bac",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl17GetResourceTilingEP14ID3D11ResourcePjP21D3D11_PACKED_MIP_DESCP16D3D11_TILE_SHAPES3_jP24D3D11_SUBRESOURCE_TILING",
+      "address": "0x7be4",
+      "bytes": 124,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl30CheckMultisampleQualityLevels1E11DXGI_FORMATjjPj",
+      "address": "0x7c60",
+      "bytes": 252,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16CreateTexture2D1EPK21D3D11_TEXTURE2D_DESC1PK22D3D11_SUBRESOURCE_DATAPP16ID3D11Texture2D1",
+      "address": "0x7d5c",
+      "bytes": 332,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl16CreateTexture3D1EPK21D3D11_TEXTURE3D_DESC1PK22D3D11_SUBRESOURCE_DATAPP16ID3D11Texture3D1",
+      "address": "0x7ea8",
+      "bytes": 276,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateRasterizerState2EPK22D3D11_RASTERIZER_DESC2PP22ID3D11RasterizerState2",
+      "address": "0x7fbc",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl25CreateShaderResourceView1EP14ID3D11ResourcePK32D3D11_SHADER_RESOURCE_VIEW_DESC1PP25ID3D11ShaderResourceView1",
+      "address": "0x7fc4",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl26CreateUnorderedAccessView1EP14ID3D11ResourcePK33D3D11_UNORDERED_ACCESS_VIEW_DESC1PP26ID3D11UnorderedAccessView1",
+      "address": "0x7ffc",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl23CreateRenderTargetView1EP14ID3D11ResourcePK30D3D11_RENDER_TARGET_VIEW_DESC1PP23ID3D11RenderTargetView1",
+      "address": "0x8034",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl12CreateQuery1EPK17D3D11_QUERY_DESC1PP12ID3D11Query1",
+      "address": "0x806c",
+      "bytes": 512,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl20GetImmediateContext3EPP20ID3D11DeviceContext3",
+      "address": "0x842c",
+      "bytes": 104,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateDeferredContext3EjPP20ID3D11DeviceContext3",
+      "address": "0x8494",
+      "bytes": 56,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18WriteToSubresourceEP14ID3D11ResourcejPK9D3D11_BOXPKvjj",
+      "address": "0x84cc",
+      "bytes": 124,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl19ReadFromSubresourceEPvjjP14ID3D11ResourcejPK9D3D11_BOX",
+      "address": "0x8548",
+      "bytes": 124,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl26RegisterDeviceRemovedEventEPvPj",
+      "address": "0x85c4",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl23UnregisterDeviceRemovedEj",
+      "address": "0x85cc",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl15OpenSharedFenceEPvRK4GUIDPS1_",
+      "address": "0x85d0",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl11CreateFenceEy16D3D11_FENCE_FLAGRK4GUIDPPv",
+      "address": "0x85d4",
+      "bytes": 24,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl14GetLocalD3DKMTEv",
+      "address": "0x85ec",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateGraphicsPipelineEP26MTL_GRAPHICS_PIPELINE_DESCPPNS_27MTLCompiledGraphicsPipelineE",
+      "address": "0x85fc",
+      "bytes": 36,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl21CreateComputePipelineEP25MTL_COMPUTE_PIPELINE_DESCPPNS_26MTLCompiledComputePipelineE",
+      "address": "0x8620",
+      "bytes": 36,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl22CreateGeometryPipelineEP26MTL_GRAPHICS_PIPELINE_DESCPPNS_27MTLCompiledGeometryPipelineE",
+      "address": "0x8644",
+      "bytes": 36,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl30CreateTessellationMeshPipelineEP26MTL_GRAPHICS_PIPELINE_DESCPPNS_35MTLCompiledTessellationMeshPipelineE",
+      "address": "0x8668",
+      "bytes": 36,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl8IsTracedEv",
+      "address": "0x868c",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl13GetDXMTDeviceEv",
+      "address": "0x8694",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    },
+    {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl17CreateCommandListEPP17ID3D11CommandList",
+      "address": "0x869c",
+      "bytes": 16,
+      "group": "CreateDXGI|CreateMetal|MTL|Shader|Render|Pipeline|Argument|Present|Fence|Texture"
+    }
+  ]
+}

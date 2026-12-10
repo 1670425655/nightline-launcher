@@ -1,0 +1,110 @@
+[
+  {
+    "offset": 1064,
+    "text": "@rpath/d3d10core.dylib"
+  },
+  {
+    "offset": 1400,
+    "text": "@rpath/d3d11.dylib"
+  },
+  {
+    "offset": 1448,
+    "text": "@rpath/dxgi.dylib"
+  },
+  {
+    "offset": 1588,
+    "text": "@loader_path"
+  },
+  {
+    "offset": 1620,
+    "text": "@loader_path/../d3d11"
+  },
+  {
+    "offset": 1660,
+    "text": "@loader_path/../dxgi"
+  },
+  {
+    "offset": 1700,
+    "text": "@loader_path/../nativemetal"
+  },
+  {
+    "offset": 20000,
+    "text": "d3d10core.log"
+  },
+  {
+    "offset": 20014,
+    "text": "D3D10CoreRegisterLayers: stub"
+  },
+  {
+    "offset": 49397,
+    "text": "_D3D11CoreCreateDevice"
+  },
+  {
+    "offset": 49684,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 49710,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 50506,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 50739,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 50837,
+    "text": "D3D10Core"
+  },
+  {
+    "offset": 52204,
+    "text": "_D3D10CoreCreateDevice"
+  },
+  {
+    "offset": 52227,
+    "text": "_D3D10CoreRegisterLayers"
+  },
+  {
+    "offset": 52282,
+    "text": "_D3D11CoreCreateDevice"
+  },
+  {
+    "offset": 52585,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 52611,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 53134,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 53429,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 53762,
+    "text": "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 53862,
+    "text": "__ZNSt3__120__throw_length_errorB9nqe220106EPKc"
+  },
+  {
+    "offset": 53910,
+    "text": "__ZNSt12length_errorC1B9nqe220106EPKc"
+  },
+  {
+    "offset": 54466,
+    "text": "__GLOBAL__sub_I_d3d10core.cpp"
+  },
+  {
+    "offset": 54780,
+    "text": "d3d10core-55554944b87caac957303e1881680df4f250e4aa"
+  }
+]

@@ -1,0 +1,3872 @@
+[
+  {
+    "stringVA": "0x165c0c",
+    "text": "D3D11ClassLinkage::QueryInterface: Unknown interface query",
+    "refVA": "0x422c",
+    "function": {
+      "name": "__ZN4dxmt20MTLD3D11ClassLinkage14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4170"
+    }
+  },
+  {
+    "stringVA": "0x165c68",
+    "text": "Failed to create D3DKMT device",
+    "refVA": "0x5284",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDeviceC2EONSt3__110unique_ptrINS_6DeviceENS1_14default_deleteIS3_EEEEP15IMTLDXGIAdapter17D3D_FEATURE_LEVELj",
+      "va": "0x5178"
+    }
+  },
+  {
+    "stringVA": "0x165c87",
+    "text": "dxgitrace.dll",
+    "refVA": "0x6000",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImplC2EPNS_13MTLDXGIObjectI14IMTLDXGIDeviceEEP15IMTLDXGIAdapter17D3D_FEATURE_LEVELjRNS_6DeviceE",
+      "va": "0x5dd8"
+    }
+  },
+  {
+    "stringVA": "0x165cc7",
+    "text": "CreateGeometryShaderWithStreamOutput: not supported, expect problem",
+    "refVA": "0x6b64",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl36CreateGeometryShaderWithStreamOutputEPKvmPK26D3D11_SO_DECLARATION_ENTRYjPKjjjP18ID3D11ClassLinkagePP20ID3D11GeometryShader",
+      "va": "0x6a14"
+    }
+  },
+  {
+    "stringVA": "0x165d54",
+    "text": "D3DDeviceContextState: Unknown interface query ",
+    "refVA": "0x9368",
+    "function": {
+      "name": "__ZN4dxmt26MTLD3D11DeviceContextState14QueryInterfaceERK4GUIDPPv",
+      "va": "0x92b8"
+    }
+  },
+  {
+    "stringVA": "0x165d84",
+    "text": "src/d3d11/d3d11_device.cpp",
+    "refVA": "0x5b80",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice13CreateSurfaceEPK17DXGI_SURFACE_DESCjjPK20DXGI_SHARED_RESOURCEPP12IDXGISurface",
+      "va": "0x5b70"
+    }
+  },
+  {
+    "stringVA": "0x165d84",
+    "text": "src/d3d11/d3d11_device.cpp",
+    "refVA": "0x7bf4",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl17GetResourceTilingEP14ID3D11ResourcePjP21D3D11_PACKED_MIP_DESCP16D3D11_TILE_SHAPES3_jP24D3D11_SUBRESOURCE_TILING",
+      "va": "0x7be4"
+    }
+  },
+  {
+    "stringVA": "0x165d84",
+    "text": "src/d3d11/d3d11_device.cpp",
+    "refVA": "0x84dc",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl18WriteToSubresourceEP14ID3D11ResourcejPK9D3D11_BOXPKvjj",
+      "va": "0x84cc"
+    }
+  },
+  {
+    "stringVA": "0x165d84",
+    "text": "src/d3d11/d3d11_device.cpp",
+    "refVA": "0x8558",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DeviceImpl19ReadFromSubresourceEPvjjP14ID3D11ResourcejPK9D3D11_BOX",
+      "va": "0x8548"
+    }
+  },
+  {
+    "stringVA": "0x165e3c",
+    "text": "D3D11Query::QueryInterface: Unknown interface query",
+    "refVA": "0xa060",
+    "function": {
+      "name": "__ZN4dxmt15MTLD3DQueryBaseINS_18MTLD3D11EventQueryEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x9f70"
+    }
+  },
+  {
+    "stringVA": "0x165e3c",
+    "text": "D3D11Query::QueryInterface: Unknown interface query",
+    "refVA": "0xa9ac",
+    "function": {
+      "name": "__ZN4dxmt15MTLD3DQueryBaseI12ID3D11Query1E14QueryInterfaceERK4GUIDPPv",
+      "va": "0xa8bc"
+    }
+  },
+  {
+    "stringVA": "0x165e3c",
+    "text": "D3D11Query::QueryInterface: Unknown interface query",
+    "refVA": "0xfab0",
+    "function": {
+      "name": "__ZN4dxmt15MTLD3DQueryBaseINS_22MTLD3D11OcclusionQueryEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0xf9c0"
+    }
+  },
+  {
+    "stringVA": "0x165e3c",
+    "text": "D3D11Query::QueryInterface: Unknown interface query",
+    "refVA": "0x103e0",
+    "function": {
+      "name": "__ZN4dxmt15MTLD3DQueryBaseINS_22MTLD3D11TimestampQueryEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x102f0"
+    }
+  },
+  {
+    "stringVA": "0x165ef0",
+    "text": "D3DKMTCreateDevice not implemented",
+    "refVA": "0x5254",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDeviceC2EONSt3__110unique_ptrINS_6DeviceENS1_14default_deleteIS3_EEEEP15IMTLDXGIAdapter17D3D_FEATURE_LEVELj",
+      "va": "0x5178"
+    }
+  },
+  {
+    "stringVA": "0x165f13",
+    "text": "D3D11Device: Unknown interface query ",
+    "refVA": "0x58f0",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5568"
+    }
+  },
+  {
+    "stringVA": "0x165f76",
+    "text": "DXGIDevice3::Trim: no-op",
+    "refVA": "0x5d34",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDevice4TrimEv",
+      "va": "0x5d24"
+    }
+  },
+  {
+    "stringVA": "0x165f8f",
+    "text": "D3DKMTDestroyDevice not implemented.",
+    "refVA": "0xbc38",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11DXGIDeviceD2Ev",
+      "va": "0xbbfc"
+    }
+  },
+  {
+    "stringVA": "0x166019",
+    "text": "CreateInputLayout: Vertex shader expects ",
+    "refVA": "0xbfb8",
+    "function": {
+      "name": "__ZN4dxmt29ExtractMTLInputLayoutElementsEPNS_14MTLD3D11DeviceEPKvPK24D3D11_INPUT_ELEMENT_DESCjP36MTL_SHADER_INPUT_LAYOUT_ELEMENT_DESCPj",
+      "va": "0xbd24"
+    }
+  },
+  {
+    "stringVA": "0x166077",
+    "text": "CreateEmulatedVertexStreamOutputShader: stream must be 0",
+    "refVA": "0xc930",
+    "function": {
+      "name": "__ZN4dxmt30ExtractMTLStreamOutputElementsEPNS_14MTLD3D11DeviceEPKvjPK26D3D11_SO_DECLARATION_ENTRYP37MTL_SHADER_STREAM_OUTPUT_ELEMENT_DESCPj",
+      "va": "0xc6c4"
+    }
+  },
+  {
+    "stringVA": "0x1660b0",
+    "text": "CreateEmulatedVertexStreamOutputShader: invalid output slot ",
+    "refVA": "0xc94c",
+    "function": {
+      "name": "__ZN4dxmt30ExtractMTLStreamOutputElementsEPNS_14MTLD3D11DeviceEPKvjPK26D3D11_SO_DECLARATION_ENTRYP37MTL_SHADER_STREAM_OUTPUT_ELEMENT_DESCPj",
+      "va": "0xc6c4"
+    }
+  },
+  {
+    "stringVA": "0x1660ed",
+    "text": "CreateEmulatedVertexStreamOutputShader: only slot 0 supported",
+    "refVA": "0xc970",
+    "function": {
+      "name": "__ZN4dxmt30ExtractMTLStreamOutputElementsEPNS_14MTLD3D11DeviceEPKvjPK26D3D11_SO_DECLARATION_ENTRYP37MTL_SHADER_STREAM_OUTPUT_ELEMENT_DESCPj",
+      "va": "0xc6c4"
+    }
+  },
+  {
+    "stringVA": "0x16612b",
+    "text": "CreateEmulatedVertexStreamOutputShader: invalid components",
+    "refVA": "0xc98c",
+    "function": {
+      "name": "__ZN4dxmt30ExtractMTLStreamOutputElementsEPNS_14MTLD3D11DeviceEPKvjPK26D3D11_SO_DECLARATION_ENTRYP37MTL_SHADER_STREAM_OUTPUT_ELEMENT_DESCPj",
+      "va": "0xc6c4"
+    }
+  },
+  {
+    "stringVA": "0x166166",
+    "text": "CreateEmulatedVertexStreamOutputShader: output parameter not found",
+    "refVA": "0xc914",
+    "function": {
+      "name": "__ZN4dxmt30ExtractMTLStreamOutputElementsEPNS_14MTLD3D11DeviceEPKvjPK26D3D11_SO_DECLARATION_ENTRYP37MTL_SHADER_STREAM_OUTPUT_ELEMENT_DESCPj",
+      "va": "0xc6c4"
+    }
+  },
+  {
+    "stringVA": "0x1661d1",
+    "text": "IMTLD3D11StreamOutputLayout: Unknown interface query ",
+    "refVA": "0xe320",
+    "function": {
+      "name": "__ZN4dxmt26MTLD3D11StreamOutputLayout14QueryInterfaceERK4GUIDPPv",
+      "va": "0xe228"
+    }
+  },
+  {
+    "stringVA": "0x166245",
+    "text": "d3d11.sampleNaNToZero",
+    "refVA": "0x14708",
+    "function": {
+      "name": "__ZNSt3__117__call_once_proxyB9nqe220106INS_5tupleIJOZN4dxmt19getGlobalShaderFlagEvE3$_0EEEEEvPv",
+      "va": "0x146ec"
+    }
+  },
+  {
+    "stringVA": "0x16625b",
+    "text": "d3d11.defuseFma",
+    "refVA": "0x14748",
+    "function": {
+      "name": "__ZNSt3__117__call_once_proxyB9nqe220106INS_5tupleIJOZN4dxmt19getGlobalShaderFlagEvE3$_0EEEEEvPv",
+      "va": "0x146ec"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x14c24",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_19ShaderVariantVertexEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x14974"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x15e24",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_18ShaderVariantPixelEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x15ba0"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x16528",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_20ShaderVariantDefaultEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x162d4"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x16d10",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_35ShaderVariantTessellationVertexHullEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x16a2c"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x17454",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_31ShaderVariantTessellationDomainEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x171c0"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x17bcc",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_31ShaderVariantVertexStreamOutputEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x17904"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x18364",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_27ShaderVariantGeometryVertexEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x1807c"
+    }
+  },
+  {
+    "stringVA": "0x1662fb",
+    "text": "Failed to compile shader: ",
+    "refVA": "0x18a98",
+    "function": {
+      "name": "__ZN4dxmt24GeneralShaderCompileTaskIZNS_19CreateVariantShaderINS_21ShaderVariantGeometryEEENSt3__110unique_ptrINS_14CompiledShaderENS3_14default_deleteIS5_EEEEPNS_14MTLD3D11DeviceEPNS_6ShaderET_E3$_0E17RunThreadpoolWorkEv",
+      "va": "0x18814"
+    }
+  },
+  {
+    "stringVA": "0x1663a2",
+    "text": "D3D11DepthStencilState: Unknown interface query ",
+    "refVA": "0x1abac",
+    "function": {
+      "name": "__ZN4dxmt25MTLD3D11DepthStencilState14QueryInterfaceERK4GUIDPPv",
+      "va": "0x1aa94"
+    }
+  },
+  {
+    "stringVA": "0x1663fc",
+    "text": "D3D11RasterizerState: Unknown interface query ",
+    "refVA": "0x1c01c",
+    "function": {
+      "name": "__ZN4dxmt23MTLD3D11RasterizerState14QueryInterfaceERK4GUIDPPv",
+      "va": "0x1bec4"
+    }
+  },
+  {
+    "stringVA": "0x166443",
+    "text": "macport: rasterizer state with depth clip off (cull ",
+    "refVA": "0x1c4a0",
+    "function": {
+      "name": "__ZN4dxmt23MTLD3D11RasterizerState20SetupRasterizerStateER32wmtcmd_render_setrasterizerstate",
+      "va": "0x1c3fc"
+    }
+  },
+  {
+    "stringVA": "0x1664a4",
+    "text": "D3D11SamplerState: Unknown interface query ",
+    "refVA": "0x1d7ec",
+    "function": {
+      "name": "__ZN4dxmt20MTLD3D11SamplerState14QueryInterfaceERK4GUIDPPv",
+      "va": "0x1d6f4"
+    }
+  },
+  {
+    "stringVA": "0x1664d0",
+    "text": "D3D11BlendState: Unknown interface query ",
+    "refVA": "0x1eaa0",
+    "function": {
+      "name": "__ZN4dxmt18MTLD3D11BlendState14QueryInterfaceERK4GUIDPPv",
+      "va": "0x1e948"
+    }
+  },
+  {
+    "stringVA": "0x16658f",
+    "text": "CreateSwapChain: failed to get IMTLDXGIDevice",
+    "refVA": "0x1fdc4",
+    "function": {
+      "name": "__ZN4dxmt15CreateSwapChainEP13IDXGIFactory1PNS_14MTLD3D11DeviceEP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCPP15IDXGISwapChain1",
+      "va": "0x1fcac"
+    }
+  },
+  {
+    "stringVA": "0x1665fe",
+    "text": "DXMT_METALFX_SPATIAL_SWAPCHAIN",
+    "refVA": "0x1fd60",
+    "function": {
+      "name": "__ZN4dxmt15CreateSwapChainEP13IDXGIFactory1PNS_14MTLD3D11DeviceEP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCPP15IDXGISwapChain1",
+      "va": "0x1fcac"
+    }
+  },
+  {
+    "stringVA": "0x16661d",
+    "text": "MetalFX spatial scaler is not supported on this device",
+    "refVA": "0x1fea4",
+    "function": {
+      "name": "__ZN4dxmt15CreateSwapChainEP13IDXGIFactory1PNS_14MTLD3D11DeviceEP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCPP15IDXGISwapChain1",
+      "va": "0x1fcac"
+    }
+  },
+  {
+    "stringVA": "0x166654",
+    "text": "Failed to create metal view, it seems like your Wine has no exported symbols needed by DXMT.",
+    "refVA": "0x209a8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x20540"
+    }
+  },
+  {
+    "stringVA": "0x166654",
+    "text": "Failed to create metal view, it seems like your Wine has no exported symbols needed by DXMT.",
+    "refVA": "0x31e6c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x31a5c"
+    }
+  },
+  {
+    "stringVA": "0x1666b1",
+    "text": "d3d11.metalSpatialUpscaleFactor",
+    "refVA": "0x206a0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x20540"
+    }
+  },
+  {
+    "stringVA": "0x1666d1",
+    "text": "d3d11.preferredMaxFrameRate",
+    "refVA": "0x20800",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x20540"
+    }
+  },
+  {
+    "stringVA": "0x1666d1",
+    "text": "d3d11.preferredMaxFrameRate",
+    "refVA": "0x31cc8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x31a5c"
+    }
+  },
+  {
+    "stringVA": "0x1666ed",
+    "text": "dxgi.handleAltTab",
+    "refVA": "0x20874",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x20540"
+    }
+  },
+  {
+    "stringVA": "0x1666ed",
+    "text": "dxgi.handleAltTab",
+    "refVA": "0x31d3c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EEC2EP13IDXGIFactory1PNS_14MTLD3D11DeviceEP14IMTLDXGIDeviceP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESC",
+      "va": "0x31a5c"
+    }
+  },
+  {
+    "stringVA": "0x1666ff",
+    "text": "[macport] MetalFX: %ux%u -> %ux%u (the screen's pixels; %.2fx would be %ux%u)\n",
+    "refVA": "0x22b34",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19MacportUpscaledSizeERjS2_",
+      "va": "0x229b4"
+    }
+  },
+  {
+    "stringVA": "0x1666ff",
+    "text": "[macport] MetalFX: %ux%u -> %ux%u (the screen's pixels; %.2fx would be %ux%u)\n",
+    "refVA": "0x33b14",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19MacportUpscaledSizeERjS2_",
+      "va": "0x33994"
+    }
+  },
+  {
+    "stringVA": "0x16674e",
+    "text": "MACPORT_SCREEN_PIXELS",
+    "refVA": "0x22bb0",
+    "function": {
+      "name": "__ZZN4dxmt17MTLD3D11SwapChainILb1EE19MacportUpscaledSizeERjS2_ENKUlvE_clEv",
+      "va": "0x22ba0"
+    }
+  },
+  {
+    "stringVA": "0x16674e",
+    "text": "MACPORT_SCREEN_PIXELS",
+    "refVA": "0x33b90",
+    "function": {
+      "name": "__ZZN4dxmt17MTLD3D11SwapChainILb0EE19MacportUpscaledSizeERjS2_ENKUlvE_clEv",
+      "va": "0x33b80"
+    }
+  },
+  {
+    "stringVA": "0x16676a",
+    "text": "DXGI: EnterFullscreenMode: Cannot query containing output",
+    "refVA": "0x210b8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19EnterFullscreenModeEP12IDXGIOutput1",
+      "va": "0x20f0c"
+    }
+  },
+  {
+    "stringVA": "0x16676a",
+    "text": "DXGI: EnterFullscreenMode: Cannot query containing output",
+    "refVA": "0x322bc",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19EnterFullscreenModeEP12IDXGIOutput1",
+      "va": "0x32110"
+    }
+  },
+  {
+    "stringVA": "0x1667a4",
+    "text": "DXGI: EnterFullscreenMode: Failed to change display mode",
+    "refVA": "0x21058",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19EnterFullscreenModeEP12IDXGIOutput1",
+      "va": "0x20f0c"
+    }
+  },
+  {
+    "stringVA": "0x1667a4",
+    "text": "DXGI: EnterFullscreenMode: Failed to change display mode",
+    "refVA": "0x3225c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19EnterFullscreenModeEP12IDXGIOutput1",
+      "va": "0x32110"
+    }
+  },
+  {
+    "stringVA": "0x1667dd",
+    "text": "DXGI: EnterFullscreenMode: Failed to enter fullscreen mode",
+    "refVA": "0x2108c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19EnterFullscreenModeEP12IDXGIOutput1",
+      "va": "0x20f0c"
+    }
+  },
+  {
+    "stringVA": "0x1667dd",
+    "text": "DXGI: EnterFullscreenMode: Failed to enter fullscreen mode",
+    "refVA": "0x32290",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19EnterFullscreenModeEP12IDXGIOutput1",
+      "va": "0x32110"
+    }
+  },
+  {
+    "stringVA": "0x166818",
+    "text": "DXGI: Failed to query closest mode:\n  Format: ",
+    "refVA": "0x230bc",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE17ChangeDisplayModeEP12IDXGIOutput1P15DXGI_MODE_DESC1",
+      "va": "0x22f5c"
+    }
+  },
+  {
+    "stringVA": "0x166818",
+    "text": "DXGI: Failed to query closest mode:\n  Format: ",
+    "refVA": "0x33ef0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE17ChangeDisplayModeEP12IDXGIOutput1P15DXGI_MODE_DESC1",
+      "va": "0x33d90"
+    }
+  },
+  {
+    "stringVA": "0x166857",
+    "text": "DXGISwapChain: Unknown interface query ",
+    "refVA": "0x21428",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x212d8"
+    }
+  },
+  {
+    "stringVA": "0x166857",
+    "text": "DXGISwapChain: Unknown interface query ",
+    "refVA": "0x32510",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x323c0"
+    }
+  },
+  {
+    "stringVA": "0x1668a6",
+    "text": "DXGI: LeaveFullscreenMode: Failed to restore display mode",
+    "refVA": "0x23824",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19LeaveFullscreenModeEv",
+      "va": "0x237a0"
+    }
+  },
+  {
+    "stringVA": "0x1668a6",
+    "text": "DXGI: LeaveFullscreenMode: Failed to restore display mode",
+    "refVA": "0x34010",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19LeaveFullscreenModeEv",
+      "va": "0x33f8c"
+    }
+  },
+  {
+    "stringVA": "0x1668e0",
+    "text": "DXGI: LeaveFullscreenMode: Failed to exit fullscreen mode",
+    "refVA": "0x238c0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19LeaveFullscreenModeEv",
+      "va": "0x237a0"
+    }
+  },
+  {
+    "stringVA": "0x1668e0",
+    "text": "DXGI: LeaveFullscreenMode: Failed to exit fullscreen mode",
+    "refVA": "0x340ac",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19LeaveFullscreenModeEv",
+      "va": "0x33f8c"
+    }
+  },
+  {
+    "stringVA": "0x16691a",
+    "text": "DXGISwapChain::GetFrameStatistics: stub",
+    "refVA": "0x21b28",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE18GetFrameStatisticsEP21DXGI_FRAME_STATISTICS",
+      "va": "0x21b0c"
+    }
+  },
+  {
+    "stringVA": "0x16691a",
+    "text": "DXGISwapChain::GetFrameStatistics: stub",
+    "refVA": "0x32b68",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE18GetFrameStatisticsEP21DXGI_FRAME_STATISTICS",
+      "va": "0x32b4c"
+    }
+  },
+  {
+    "stringVA": "0x1669b1",
+    "text": "Render:{:3}+{:<3} Clear:{:3}+{:<2}",
+    "refVA": "0x24754",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE16UpdateStatisticsERKNS_24FrameStatisticsContainerEy",
+      "va": "0x24170"
+    }
+  },
+  {
+    "stringVA": "0x1669b1",
+    "text": "Render:{:3}+{:<3} Clear:{:3}+{:<2}",
+    "refVA": "0x34e68",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE16UpdateStatisticsERKNS_24FrameStatisticsContainerEy",
+      "va": "0x34884"
+    }
+  },
+  {
+    "stringVA": "0x1669d4",
+    "text": "MetalFX: Temporal {} {}",
+    "refVA": "0x24884",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE16UpdateStatisticsERKNS_24FrameStatisticsContainerEy",
+      "va": "0x24170"
+    }
+  },
+  {
+    "stringVA": "0x1669d4",
+    "text": "MetalFX: Temporal {} {}",
+    "refVA": "0x34f98",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE16UpdateStatisticsERKNS_24FrameStatisticsContainerEy",
+      "va": "0x34884"
+    }
+  },
+  {
+    "stringVA": "0x167053",
+    "text": "[macport] display: frame %llu not on the screen after %.0f ms, not waiting for it for 4 s\n",
+    "refVA": "0x23df8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE18MacportPacePresentEd",
+      "va": "0x23d00"
+    }
+  },
+  {
+    "stringVA": "0x167053",
+    "text": "[macport] display: frame %llu not on the screen after %.0f ms, not waiting for it for 4 s\n",
+    "refVA": "0x343bc",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE18MacportPacePresentEd",
+      "va": "0x342c4"
+    }
+  },
+  {
+    "stringVA": "0x1670ae",
+    "text": "[macport] display: %u frames shown in %.1f s (1/fps %.1f ms%s): %u on time, %u late (max %.1f ms), %u early, %u dropped; present to screen %.1f ms average, %.1f max; a present waited %.1f ms for DXMT's queue, %.1f ms for the screen\n",
+    "refVA": "0x23fc8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE18MacportPacePresentEd",
+      "va": "0x23d00"
+    }
+  },
+  {
+    "stringVA": "0x1670ae",
+    "text": "[macport] display: %u frames shown in %.1f s (1/fps %.1f ms%s): %u on time, %u late (max %.1f ms), %u early, %u dropped; present to screen %.1f ms average, %.1f max; a present waited %.1f ms for DXMT's queue, %.1f ms for the screen\n",
+    "refVA": "0x3458c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE18MacportPacePresentEd",
+      "va": "0x342c4"
+    }
+  },
+  {
+    "stringVA": "0x1671c6",
+    "text": "MACPORT_PRESENT_WAIT",
+    "refVA": "0x355d4",
+    "function": {
+      "name": "_OUTLINED_FUNCTION_1",
+      "va": "0x355d4"
+    }
+  },
+  {
+    "stringVA": "0x1671db",
+    "text": "DXGISwapChain1::GetRestrictToOutput: not implemented",
+    "refVA": "0x22200",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE19GetRestrictToOutputEPP11IDXGIOutput",
+      "va": "0x221e8"
+    }
+  },
+  {
+    "stringVA": "0x1671db",
+    "text": "DXGISwapChain1::GetRestrictToOutput: not implemented",
+    "refVA": "0x331e0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE19GetRestrictToOutputEPP11IDXGIOutput",
+      "va": "0x331c8"
+    }
+  },
+  {
+    "stringVA": "0x167210",
+    "text": "DXGISwapChain1::SetBackgroundColor: not implemented",
+    "refVA": "0x22284",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE18SetBackgroundColorEPK14_D3DCOLORVALUE",
+      "va": "0x22274"
+    }
+  },
+  {
+    "stringVA": "0x167210",
+    "text": "DXGISwapChain1::SetBackgroundColor: not implemented",
+    "refVA": "0x33264",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE18SetBackgroundColorEPK14_D3DCOLORVALUE",
+      "va": "0x33254"
+    }
+  },
+  {
+    "stringVA": "0x167244",
+    "text": "DXGISwapChain1::SetRotation: not implemented",
+    "refVA": "0x22324",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE11SetRotationE18DXGI_MODE_ROTATION",
+      "va": "0x22314"
+    }
+  },
+  {
+    "stringVA": "0x167244",
+    "text": "DXGISwapChain1::SetRotation: not implemented",
+    "refVA": "0x33304",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE11SetRotationE18DXGI_MODE_ROTATION",
+      "va": "0x332f4"
+    }
+  },
+  {
+    "stringVA": "0x167271",
+    "text": "DXGISwapChain2::SetSourceSize: not implemented",
+    "refVA": "0x223c8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE13SetSourceSizeEjj",
+      "va": "0x223b8"
+    }
+  },
+  {
+    "stringVA": "0x167271",
+    "text": "DXGISwapChain2::SetSourceSize: not implemented",
+    "refVA": "0x333a8",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE13SetSourceSizeEjj",
+      "va": "0x33398"
+    }
+  },
+  {
+    "stringVA": "0x1672a0",
+    "text": "DXGISwapChain2::SetMatrixTransform: not implemented",
+    "refVA": "0x2254c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE18SetMatrixTransformEPK17DXGI_MATRIX_3X2_F",
+      "va": "0x2253c"
+    }
+  },
+  {
+    "stringVA": "0x1672a0",
+    "text": "DXGISwapChain2::SetMatrixTransform: not implemented",
+    "refVA": "0x3352c",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE18SetMatrixTransformEPK17DXGI_MATRIX_3X2_F",
+      "va": "0x3351c"
+    }
+  },
+  {
+    "stringVA": "0x1672d4",
+    "text": "DXGISwapChain2::GetMatrixTransform: not implemented",
+    "refVA": "0x225d0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE18GetMatrixTransformEP17DXGI_MATRIX_3X2_F",
+      "va": "0x225c0"
+    }
+  },
+  {
+    "stringVA": "0x1672d4",
+    "text": "DXGISwapChain2::GetMatrixTransform: not implemented",
+    "refVA": "0x335b0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE18GetMatrixTransformEP17DXGI_MATRIX_3X2_F",
+      "va": "0x335a0"
+    }
+  },
+  {
+    "stringVA": "0x167308",
+    "text": "DXGISwapChain3::ResizeBuffers1: ignoring d3d12 related parameters",
+    "refVA": "0x227e0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb1EE14ResizeBuffers1Ejjj11DXGI_FORMATjPKjPKP8IUnknown",
+      "va": "0x227b0"
+    }
+  },
+  {
+    "stringVA": "0x167308",
+    "text": "DXGISwapChain3::ResizeBuffers1: ignoring d3d12 related parameters",
+    "refVA": "0x337c0",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11SwapChainILb0EE14ResizeBuffers1Ejjj11DXGI_FORMATjPKjPKP8IUnknown",
+      "va": "0x33790"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x36f00",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_10tag_bufferEJEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x36ed8"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x42a40",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_14tag_texture_1dEJ19IMTLMinLODClampableEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x42a18"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x45f90",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_14tag_texture_2dEJ19IMTLMinLODClampableEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x45f68"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x48bf4",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_14tag_texture_3dEJ19IMTLMinLODClampableEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x48bcc"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x4cd84",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_14tag_texture_2dEJEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x4cd5c"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x4d814",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_14tag_texture_1dEJEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x4d7ec"
+    }
+  },
+  {
+    "stringVA": "0x16738c",
+    "text": "DXGIResource::CreateSubresourceSurface: stub",
+    "refVA": "0x5305c",
+    "function": {
+      "name": "__ZN4dxmt15MTLDXGIResourceINS_13TResourceBaseINS_14tag_texture_3dEJEEEE24CreateSubresourceSurfaceEjPP13IDXGISurface2",
+      "va": "0x53034"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x36ce8",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_10tag_bufferEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x36af8"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x41bc8",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_14tag_texture_1dEJ19IMTLMinLODClampableEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x419b8"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x45470",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_14tag_texture_2dEJ19IMTLMinLODClampableEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x45258"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x480d4",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_14tag_texture_3dEJ19IMTLMinLODClampableEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x47ebc"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x4c9a0",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_14tag_texture_2dEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4c7a8"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x4d434",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_14tag_texture_1dEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4d244"
+    }
+  },
+  {
+    "stringVA": "0x1673b9",
+    "text": "D3D11Resource(",
+    "refVA": "0x52be8",
+    "function": {
+      "name": "__ZN4dxmt13TResourceBaseINS_14tag_texture_3dEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x529f0"
+    }
+  },
+  {
+    "stringVA": "0x1673eb",
+    "text": "D3D11Buffer::CreateShaderResourceView: not an ordinary or packed format: ",
+    "refVA": "0x36598",
+    "function": {
+      "name": "__ZN4dxmt11D3D11Buffer24CreateShaderResourceViewEPK32D3D11_SHADER_RESOURCE_VIEW_DESC1PP25ID3D11ShaderResourceView1",
+      "va": "0x36344"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x37608",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_11D3D11BufferENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x37490"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x38200",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_25tag_unordered_access_viewINS_11D3D11BufferENS_24D3D11UnorderedAccessViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x38110"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x43120",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_13DeviceTextureINS_14tag_texture_1dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x42fa8"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x4375c",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_25tag_unordered_access_viewINS_13DeviceTextureINS_14tag_texture_1dEEENS_24D3D11UnorderedAccessViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4366c"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x43c90",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_22tag_render_target_viewINS_13DeviceTextureINS_14tag_texture_1dEEENS_21D3D11RenderTargetViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x43b20"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x44768",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_22tag_depth_stencil_viewINS_13DeviceTextureINS_14tag_texture_1dEEENS_21D3D11DepthStencilViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x44600"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x46414",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_13DeviceTextureINS_14tag_texture_2dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4629c"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x46a50",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_25tag_unordered_access_viewINS_13DeviceTextureINS_14tag_texture_2dEEENS_24D3D11UnorderedAccessViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x46960"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x46f84",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_22tag_render_target_viewINS_13DeviceTextureINS_14tag_texture_2dEEENS_21D3D11RenderTargetViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x46e14"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x47714",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_22tag_depth_stencil_viewINS_13DeviceTextureINS_14tag_texture_2dEEENS_21D3D11DepthStencilViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x475ac"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x49078",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_13DeviceTextureINS_14tag_texture_3dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x48f00"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x496b4",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_25tag_unordered_access_viewINS_13DeviceTextureINS_14tag_texture_3dEEENS_24D3D11UnorderedAccessViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x495c4"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x49be8",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_22tag_render_target_viewINS_13DeviceTextureINS_14tag_texture_3dEEENS_21D3D11RenderTargetViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x49a78"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x4a378",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_22tag_depth_stencil_viewINS_13DeviceTextureINS_14tag_texture_3dEEENS_21D3D11DepthStencilViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4a210"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x4b874",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_21TDynamicLinearTextureINS_14tag_texture_2dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4b6fc"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x4bfd4",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_21TDynamicLinearTextureINS_14tag_texture_1dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4be5c"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x4f738",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_14DynamicTextureINS_14tag_texture_1dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x4f5c0"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x50350",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_14DynamicTextureINS_14tag_texture_2dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x501d8"
+    }
+  },
+  {
+    "stringVA": "0x167435",
+    "text": "D3D11View: Unknown interface query ",
+    "refVA": "0x50f68",
+    "function": {
+      "name": "__ZN4dxmt17TResourceViewBaseINS_24tag_shader_resource_viewINS_14DynamicTextureINS_14tag_texture_3dEEENS_23D3D11ShaderResourceViewEEEJEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x50df0"
+    }
+  },
+  {
+    "stringVA": "0x167459",
+    "text": "D3D11Buffer::CreateUnorderedAccessView: not an ordinary or packed format: ",
+    "refVA": "0x368a0",
+    "function": {
+      "name": "__ZN4dxmt11D3D11Buffer25CreateUnorderedAccessViewEPK33D3D11_UNORDERED_ACCESS_VIEW_DESC1PP26ID3D11UnorderedAccessView1",
+      "va": "0x36618"
+    }
+  },
+  {
+    "stringVA": "0x1674a4",
+    "text": "d3d11.log",
+    "refVA": "0x3abd4",
+    "function": {
+      "name": "__GLOBAL__sub_I_d3d11.cpp",
+      "va": "0x3abb4"
+    }
+  },
+  {
+    "stringVA": "0x1674c1",
+    "text": "d3d11.maxFeatureLevel",
+    "refVA": "0x387e4",
+    "function": {
+      "name": "_D3D11CoreCreateDevice",
+      "va": "0x38718"
+    }
+  },
+  {
+    "stringVA": "0x167567",
+    "text": "D3D11CoreCreateDevice: Failed to create D3D11 device",
+    "refVA": "0x38ecc",
+    "function": {
+      "name": "_D3D11CoreCreateDevice",
+      "va": "0x38718"
+    }
+  },
+  {
+    "stringVA": "0x16759c",
+    "text": "D3D11CreateDevice: Unsupported driver type ",
+    "refVA": "0x39a80",
+    "function": {
+      "name": "_D3D11CreateDeviceAndSwapChain",
+      "va": "0x3998c"
+    }
+  },
+  {
+    "stringVA": "0x1675c8",
+    "text": "D3D11CreateDevice: Failed to create a DXGI factory",
+    "refVA": "0x39c14",
+    "function": {
+      "name": "_D3D11CreateDeviceAndSwapChain",
+      "va": "0x3998c"
+    }
+  },
+  {
+    "stringVA": "0x1675fb",
+    "text": "D3D11CreateDevice: No default adapter available",
+    "refVA": "0x39c54",
+    "function": {
+      "name": "_D3D11CreateDeviceAndSwapChain",
+      "va": "0x3998c"
+    }
+  },
+  {
+    "stringVA": "0x16762b",
+    "text": "D3D11CreateDevice: Failed to query DXGI factory from DXGI adapter",
+    "refVA": "0x39bd0",
+    "function": {
+      "name": "_D3D11CreateDeviceAndSwapChain",
+      "va": "0x3998c"
+    }
+  },
+  {
+    "stringVA": "0x16766d",
+    "text": "D3D11CreateDevice: Failed to create swap chain",
+    "refVA": "0x39d18",
+    "function": {
+      "name": "_D3D11CreateDeviceAndSwapChain",
+      "va": "0x3998c"
+    }
+  },
+  {
+    "stringVA": "0x167b38",
+    "text": "D3DKMTQueryResourceInfo not implemented.",
+    "refVA": "0x404f8",
+    "function": {
+      "name": "__ZN4dxmt19ImportSharedTextureEPNS_14MTLD3D11DeviceEPvRK4GUIDPS2_",
+      "va": "0x404b0"
+    }
+  },
+  {
+    "stringVA": "0x167b61",
+    "text": "D3DKMTDestroyAllocation not implemented.",
+    "refVA": "0x44f08",
+    "function": {
+      "name": "__ZN4dxmt13DeviceTextureINS_14tag_texture_1dEED2Ev",
+      "va": "0x44eac"
+    }
+  },
+  {
+    "stringVA": "0x167b61",
+    "text": "D3DKMTDestroyAllocation not implemented.",
+    "refVA": "0x47b6c",
+    "function": {
+      "name": "__ZN4dxmt13DeviceTextureINS_14tag_texture_2dEED2Ev",
+      "va": "0x47b10"
+    }
+  },
+  {
+    "stringVA": "0x167b61",
+    "text": "D3DKMTDestroyAllocation not implemented.",
+    "refVA": "0x4a7d0",
+    "function": {
+      "name": "__ZN4dxmt13DeviceTextureINS_14tag_texture_3dEED2Ev",
+      "va": "0x4a774"
+    }
+  },
+  {
+    "stringVA": "0x167b8a",
+    "text": "D3DKMTQueryResourceInfoFromNtHandle not implemented.",
+    "refVA": "0x409a0",
+    "function": {
+      "name": "__ZN4dxmt31ImportSharedTextureFromNtHandleEPNS_14MTLD3D11DeviceEPvRK4GUIDPS2_",
+      "va": "0x4094c"
+    }
+  },
+  {
+    "stringVA": "0x167b8a",
+    "text": "D3DKMTQueryResourceInfoFromNtHandle not implemented.",
+    "refVA": "0xd77b0",
+    "function": {
+      "name": "__ZN4dxmt15OpenSharedFenceEPNS_14MTLD3D11DeviceEPvRK4GUIDPS2_",
+      "va": "0xd775c"
+    }
+  },
+  {
+    "stringVA": "0x167bbf",
+    "text": "D3DKMTOpenNtHandleFromName not implemented.",
+    "refVA": "0x40edc",
+    "function": {
+      "name": "__ZN4dxmt25ImportSharedTextureByNameEPNS_14MTLD3D11DeviceEPKwjRK4GUIDPPv",
+      "va": "0x40e50"
+    }
+  },
+  {
+    "stringVA": "0x167c89",
+    "text": "DeviceTexture: Failed to create D3DKMT for shared texture",
+    "refVA": "0x3f100",
+    "function": {
+      "name": "__ZN4dxmt27CreateDeviceTextureInternalINS_14tag_texture_1dEEEiPNS_14MTLD3D11DeviceEPKNT_5DESC1EPK22D3D11_SUBRESOURCE_DATAPPNS4_8COM_IMPLE",
+      "va": "0x3eb78"
+    }
+  },
+  {
+    "stringVA": "0x167c89",
+    "text": "DeviceTexture: Failed to create D3DKMT for shared texture",
+    "refVA": "0x3f974",
+    "function": {
+      "name": "__ZN4dxmt27CreateDeviceTextureInternalINS_14tag_texture_2dEEEiPNS_14MTLD3D11DeviceEPKNT_5DESC1EPK22D3D11_SUBRESOURCE_DATAPPNS4_8COM_IMPLE",
+      "va": "0x3f3d4"
+    }
+  },
+  {
+    "stringVA": "0x167c89",
+    "text": "DeviceTexture: Failed to create D3DKMT for shared texture",
+    "refVA": "0x401e0",
+    "function": {
+      "name": "__ZN4dxmt27CreateDeviceTextureInternalINS_14tag_texture_3dEEEiPNS_14MTLD3D11DeviceEPKNT_5DESC1EPK22D3D11_SUBRESOURCE_DATAPPNS4_8COM_IMPLE",
+      "va": "0x3fc48"
+    }
+  },
+  {
+    "stringVA": "0x167cf4",
+    "text": "D3DKMTCreateAllocation2 not implemented.",
+    "refVA": "0x3f0cc",
+    "function": {
+      "name": "__ZN4dxmt27CreateDeviceTextureInternalINS_14tag_texture_1dEEEiPNS_14MTLD3D11DeviceEPKNT_5DESC1EPK22D3D11_SUBRESOURCE_DATAPPNS4_8COM_IMPLE",
+      "va": "0x3eb78"
+    }
+  },
+  {
+    "stringVA": "0x167cf4",
+    "text": "D3DKMTCreateAllocation2 not implemented.",
+    "refVA": "0x3f940",
+    "function": {
+      "name": "__ZN4dxmt27CreateDeviceTextureInternalINS_14tag_texture_2dEEEiPNS_14MTLD3D11DeviceEPKNT_5DESC1EPK22D3D11_SUBRESOURCE_DATAPPNS4_8COM_IMPLE",
+      "va": "0x3f3d4"
+    }
+  },
+  {
+    "stringVA": "0x167cf4",
+    "text": "D3DKMTCreateAllocation2 not implemented.",
+    "refVA": "0x401ac",
+    "function": {
+      "name": "__ZN4dxmt27CreateDeviceTextureInternalINS_14tag_texture_3dEEEiPNS_14MTLD3D11DeviceEPKNT_5DESC1EPK22D3D11_SUBRESOURCE_DATAPPNS4_8COM_IMPLE",
+      "va": "0x3fc48"
+    }
+  },
+  {
+    "stringVA": "0x167dd8",
+    "text": "D3DKMTShareObjects not implemented.",
+    "refVA": "0x42678",
+    "function": {
+      "name": "__ZN4dxmt13DeviceTextureINS_14tag_texture_1dEE18CreateSharedHandleEPK19SECURITY_ATTRIBUTESjPKwPPv",
+      "va": "0x425d4"
+    }
+  },
+  {
+    "stringVA": "0x167dd8",
+    "text": "D3DKMTShareObjects not implemented.",
+    "refVA": "0x45c6c",
+    "function": {
+      "name": "__ZN4dxmt13DeviceTextureINS_14tag_texture_2dEE18CreateSharedHandleEPK19SECURITY_ATTRIBUTESjPKwPPv",
+      "va": "0x45bc8"
+    }
+  },
+  {
+    "stringVA": "0x167dd8",
+    "text": "D3DKMTShareObjects not implemented.",
+    "refVA": "0x488d0",
+    "function": {
+      "name": "__ZN4dxmt13DeviceTextureINS_14tag_texture_3dEE18CreateSharedHandleEPK19SECURITY_ATTRIBUTESjPKwPPv",
+      "va": "0x4882c"
+    }
+  },
+  {
+    "stringVA": "0x167dd8",
+    "text": "D3DKMTShareObjects not implemented.",
+    "refVA": "0xd7d94",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11FenceImpl18CreateSharedHandleEPK19SECURITY_ATTRIBUTESjPKwPPv",
+      "va": "0xd7cf0"
+    }
+  },
+  {
+    "stringVA": "0x167fde",
+    "text": "forced by MACPORT_FAIL_PSO",
+    "refVA": "0x53c88",
+    "function": {
+      "name": "__ZN4dxmt31MTLCompiledGraphicsPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x53914"
+    }
+  },
+  {
+    "stringVA": "0x168008",
+    "text": "MACPORT_FAIL_PSO",
+    "refVA": "0x53ea4",
+    "function": {
+      "name": "__ZZN4dxmt31MTLCompiledGraphicsPipelineImpl17RunThreadpoolWorkEvENKUlvE_clEv",
+      "va": "0x53e94"
+    }
+  },
+  {
+    "stringVA": "0x168038",
+    "text": "Failed to create mesh PSO: Invalid vertex shader.",
+    "refVA": "0x54d50",
+    "function": {
+      "name": "__ZN4dxmt31MTLCompiledGeometryPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x54bfc"
+    }
+  },
+  {
+    "stringVA": "0x16806a",
+    "text": "Failed to create mesh PSO: Invalid geometry shader.",
+    "refVA": "0x54d74",
+    "function": {
+      "name": "__ZN4dxmt31MTLCompiledGeometryPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x54bfc"
+    }
+  },
+  {
+    "stringVA": "0x16809e",
+    "text": "Failed to create mesh PSO: Invalid pixel shader.",
+    "refVA": "0x54f50",
+    "function": {
+      "name": "__ZN4dxmt31MTLCompiledGeometryPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x54bfc"
+    }
+  },
+  {
+    "stringVA": "0x16809e",
+    "text": "Failed to create mesh PSO: Invalid pixel shader.",
+    "refVA": "0x55e20",
+    "function": {
+      "name": "__ZN4dxmt35MTLCompiledTessellationPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x55a8c"
+    }
+  },
+  {
+    "stringVA": "0x1680eb",
+    "text": "d3d11.maxTessFactor",
+    "refVA": "0x555f4",
+    "function": {
+      "name": "__ZN4dxmt35MTLCompiledTessellationPipelineImplC2EPNS_14MTLD3D11DeviceEPK26MTL_GRAPHICS_PIPELINE_DESC",
+      "va": "0x5548c"
+    }
+  },
+  {
+    "stringVA": "0x16813f",
+    "text": "Failed to create tess-mesh PSO: Invalid vertex-hull shader.",
+    "refVA": "0x55bfc",
+    "function": {
+      "name": "__ZN4dxmt35MTLCompiledTessellationPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x55a8c"
+    }
+  },
+  {
+    "stringVA": "0x16817b",
+    "text": "Failed to create tess-mesh PSO: Invalid domain shader.",
+    "refVA": "0x55c20",
+    "function": {
+      "name": "__ZN4dxmt35MTLCompiledTessellationPipelineImpl17RunThreadpoolWorkEv",
+      "va": "0x55a8c"
+    }
+  },
+  {
+    "stringVA": "0x1681f7",
+    "text": "Failed to initialize shader: ",
+    "refVA": "0x5a030",
+    "function": {
+      "name": "__ZN4dxmt13PipelineCache12CreateShaderEPKvj",
+      "va": "0x59e28"
+    }
+  },
+  {
+    "stringVA": "0x168215",
+    "text": "DXMT_SHADER_IR_KEEP",
+    "refVA": "0x1267a0",
+    "function": {
+      "name": "__ZN4dxmt13PipelineCache16CachedSM50ShaderC2EPS0_PvRKNS_10Sha1DigestER21MTL_SHADER_REFLECTIONPKvj.cold.1",
+      "va": "0x126788"
+    }
+  },
+  {
+    "stringVA": "0x168243",
+    "text": "[macport] shaders: %llu decoded only while compiling, %.1f MB of DXBC kept (%.1f MB uncompressed)\n",
+    "refVA": "0x5ab68",
+    "function": {
+      "name": "__ZN4dxmt13PipelineCache16CachedSM50ShaderC2EPS0_PvRKNS_10Sha1DigestER21MTL_SHADER_REFLECTIONPKvj",
+      "va": "0x5a3c8"
+    }
+  },
+  {
+    "stringVA": "0x1682a6",
+    "text": "[macport] tier1 test: no encoder for a table of %zu fields (alignment %llu)\n",
+    "refVA": "0x5b664",
+    "function": {
+      "name": "__ZN4dxmtL23MacportArgumentTableForEN3WMT6DeviceERKNSt3__16vectorI25MacportArgumentDescriptorNS2_9allocatorIS4_EEEE",
+      "va": "0x5b510"
+    }
+  },
+  {
+    "stringVA": "0x1682f3",
+    "text": "[macport] tier1 test: %zu table layouts; this one %zu fields, %llu bytes, alignment %llu\n",
+    "refVA": "0x5b6c8",
+    "function": {
+      "name": "__ZN4dxmtL23MacportArgumentTableForEN3WMT6DeviceERKNSt3__16vectorI25MacportArgumentDescriptorNS2_9allocatorIS4_EEEE",
+      "va": "0x5b510"
+    }
+  },
+  {
+    "stringVA": "0x168385",
+    "text": "Failed to decompress shader bytecode",
+    "refVA": "0x5af94",
+    "function": {
+      "name": "__ZN4dxmt13PipelineCache16CachedSM50Shader6handleEv",
+      "va": "0x5adbc"
+    }
+  },
+  {
+    "stringVA": "0x1683aa",
+    "text": "Failed to decode shader again: ",
+    "refVA": "0x5afec",
+    "function": {
+      "name": "__ZN4dxmt13PipelineCache16CachedSM50Shader6handleEv",
+      "va": "0x5adbc"
+    }
+  },
+  {
+    "stringVA": "0x1683ca",
+    "text": "D3D11Shader: Unknown interface query ",
+    "refVA": "0x5d7c0",
+    "function": {
+      "name": "__ZN4dxmt11TShaderBaseI18ID3D11VertexShaderNS_20MTLD3D10VertexShaderEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5d688"
+    }
+  },
+  {
+    "stringVA": "0x1683ca",
+    "text": "D3D11Shader: Unknown interface query ",
+    "refVA": "0x5de40",
+    "function": {
+      "name": "__ZN4dxmt11TShaderBaseI17ID3D11PixelShaderNS_19MTLD3D10PixelShaderEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5dd08"
+    }
+  },
+  {
+    "stringVA": "0x1683ca",
+    "text": "D3D11Shader: Unknown interface query ",
+    "refVA": "0x5e478",
+    "function": {
+      "name": "__ZN4dxmt11TShaderBaseI16ID3D11HullShaderNS_15NullD3D10ShaderEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5e388"
+    }
+  },
+  {
+    "stringVA": "0x1683ca",
+    "text": "D3D11Shader: Unknown interface query ",
+    "refVA": "0x5ea78",
+    "function": {
+      "name": "__ZN4dxmt11TShaderBaseI18ID3D11DomainShaderNS_15NullD3D10ShaderEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5e988"
+    }
+  },
+  {
+    "stringVA": "0x1683ca",
+    "text": "D3D11Shader: Unknown interface query ",
+    "refVA": "0x5f0c0",
+    "function": {
+      "name": "__ZN4dxmt11TShaderBaseI20ID3D11GeometryShaderNS_22MTLD3D10GeometryShaderEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5ef88"
+    }
+  },
+  {
+    "stringVA": "0x1683ca",
+    "text": "D3D11Shader: Unknown interface query ",
+    "refVA": "0x5f6f8",
+    "function": {
+      "name": "__ZN4dxmt11TShaderBaseI19ID3D11ComputeShaderNS_15NullD3D10ShaderEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x5f608"
+    }
+  },
+  {
+    "stringVA": "0x1683f0",
+    "text": "D3D311InputLayout: Unknown interface query ",
+    "refVA": "0x60bf0",
+    "function": {
+      "name": "__ZN4dxmt19MTLD3D11InputLayout14QueryInterfaceERK4GUIDPPv",
+      "va": "0x60adc"
+    }
+  },
+  {
+    "stringVA": "0x168442",
+    "text": "d3d11.ignoreMapFlagNoWait",
+    "refVA": "0x63e64",
+    "function": {
+      "name": "__ZN4dxmt24MTLD3D11ImmediateContextC2EPNS_14MTLD3D11DeviceERNS_12CommandQueueE",
+      "va": "0x63de4"
+    }
+  },
+  {
+    "stringVA": "0x16848b",
+    "text": "D3D11DeviceContext: Unknown interface query ",
+    "refVA": "0x6e068",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x6de8c"
+    }
+  },
+  {
+    "stringVA": "0x16848b",
+    "text": "D3D11DeviceContext: Unknown interface query ",
+    "refVA": "0x9db70",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE14QueryInterfaceERK4GUIDPPv",
+      "va": "0x9d994"
+    }
+  },
+  {
+    "stringVA": "0x1684d6",
+    "text": "DXMT_FRAMETRACE",
+    "refVA": "0x73efc",
+    "function": {
+      "name": "__ZZN4dxmt10frametrace5stateEvENKUlvE_clEv",
+      "va": "0x73ed0"
+    }
+  },
+  {
+    "stringVA": "0x1684e6",
+    "text": "No rendering attachment or uav is bounded",
+    "refVA": "0x74710",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE21SwitchToRenderEncoderEv",
+      "va": "0x743b8"
+    }
+  },
+  {
+    "stringVA": "0x1684e6",
+    "text": "No rendering attachment or uav is bounded",
+    "refVA": "0xae99c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE21SwitchToRenderEncoderEv",
+      "va": "0xae538"
+    }
+  },
+  {
+    "stringVA": "0x168510",
+    "text": "uav only rendering is enabled but viewport is empty",
+    "refVA": "0x746f4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE21SwitchToRenderEncoderEv",
+      "va": "0x743b8"
+    }
+  },
+  {
+    "stringVA": "0x168510",
+    "text": "uav only rendering is enabled but viewport is empty",
+    "refVA": "0xae980",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE21SwitchToRenderEncoderEv",
+      "va": "0xae538"
+    }
+  },
+  {
+    "stringVA": "0x1685d4",
+    "text": "DXMT_FRAMETRACE_PS",
+    "refVA": "0x78e8c",
+    "function": {
+      "name": "__ZZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE4DrawEjjENKUlRNS_23ArgumentEncodingContextEE_clES4_",
+      "va": "0x78a7c"
+    }
+  },
+  {
+    "stringVA": "0x1685d4",
+    "text": "DXMT_FRAMETRACE_PS",
+    "refVA": "0xb2e94",
+    "function": {
+      "name": "__ZZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE4DrawEjjENKUlRNS_23ArgumentEncodingContextEE_clES4_",
+      "va": "0xb2a84"
+    }
+  },
+  {
+    "stringVA": "0x1685d4",
+    "text": "DXMT_FRAMETRACE_PS",
+    "refVA": "0x112590",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x1685ef",
+    "text": "[frametrace]   ps %016llx s%u: min %d mag %d mip %d addr %d %d %d border %d cmp %d aniso %u lod %g..%g bias %g norm %d point twin %d\n",
+    "refVA": "0x79350",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext27frametraceDumpPixelSamplersEy",
+      "va": "0x79324"
+    }
+  },
+  {
+    "stringVA": "0x1686ef",
+    "text": "OMSetRenderTargets: invalid render targets",
+    "refVA": "0x66894",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE41OMSetRenderTargetsAndUnorderedAccessViewsEjPKP22ID3D11RenderTargetViewP22ID3D11DepthStencilViewjjPKP25ID3D11UnorderedAccessViewPKj",
+      "va": "0x66770"
+    }
+  },
+  {
+    "stringVA": "0x1686ef",
+    "text": "OMSetRenderTargets: invalid render targets",
+    "refVA": "0x9f518",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE41OMSetRenderTargetsAndUnorderedAccessViewsEjPKP22ID3D11RenderTargetViewP22ID3D11DepthStencilViewjjPKP25ID3D11UnorderedAccessViewPKj",
+      "va": "0x9f41c"
+    }
+  },
+  {
+    "stringVA": "0x16871a",
+    "text": "Shader not found?",
+    "refVA": "0x8324c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE30FinalizeCurrentComputePipelineEv",
+      "va": "0x8309c"
+    }
+  },
+  {
+    "stringVA": "0x16871a",
+    "text": "Shader not found?",
+    "refVA": "0xc0070",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE30FinalizeCurrentComputePipelineEv",
+      "va": "0xbff3c"
+    }
+  },
+  {
+    "stringVA": "0x16872c",
+    "text": "RSSetState: invalid ID3D11RasterizerState object.",
+    "refVA": "0x6804c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE10RSSetStateEP21ID3D11RasterizerState",
+      "va": "0x67f30"
+    }
+  },
+  {
+    "stringVA": "0x16872c",
+    "text": "RSSetState: invalid ID3D11RasterizerState object.",
+    "refVA": "0xa0cd4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE10RSSetStateEP21ID3D11RasterizerState",
+      "va": "0xa0bcc"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6c41c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18UpdateSubresource1EP14ID3D11ResourcejPK9D3D11_BOXPKvjjj",
+      "va": "0x6c058"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6c67c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE22SwapDeviceContextStateEP22ID3DDeviceContextStatePS4_",
+      "va": "0x6c66c"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6d1dc",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18UpdateTileMappingsEP14ID3D11ResourcejPK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11BufferjPKjSE_SE_j",
+      "va": "0x6d1cc"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6d258",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE16CopyTileMappingsEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATES4_S7_PK22D3D11_TILE_REGION_SIZEj",
+      "va": "0x6d248"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6d2d4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE9CopyTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11Bufferyj",
+      "va": "0x6d2c4"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6d350",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE11UpdateTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEPKvj",
+      "va": "0x6d340"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6d3cc",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE14ResizeTilePoolEP12ID3D11Buffery",
+      "va": "0x6d3bc"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x6d448",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE20TiledResourceBarrierEP17ID3D11DeviceChildS4_",
+      "va": "0x6d438"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x84c48",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84a3c"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x84c8c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84a3c"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x84cc0",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84a3c"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x84d0c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84a3c"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x8504c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84e40"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x85090",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84e40"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x850c4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84e40"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x85110",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0x84e40"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x85ad8",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18CopyTextureBitcastEONS_18TextureCopyCommandE",
+      "va": "0x85244"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x85b0c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18CopyTextureBitcastEONS_18TextureCopyCommandE",
+      "va": "0x85244"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x85b40",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18CopyTextureBitcastEONS_18TextureCopyCommandE",
+      "va": "0x85244"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x947d4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0x94298"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0x94810",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0x94298"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa49ec",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18UpdateSubresource1EP14ID3D11ResourcejPK9D3D11_BOXPKvjjj",
+      "va": "0xa4574"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa4c34",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE22SwapDeviceContextStateEP22ID3DDeviceContextStatePS4_",
+      "va": "0xa4c24"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa5c24",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18UpdateTileMappingsEP14ID3D11ResourcejPK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11BufferjPKjSE_SE_j",
+      "va": "0xa5c14"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa5ca0",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE16CopyTileMappingsEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATES4_S7_PK22D3D11_TILE_REGION_SIZEj",
+      "va": "0xa5c90"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa5d1c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE9CopyTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11Bufferyj",
+      "va": "0xa5d0c"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa5d98",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE11UpdateTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEPKvj",
+      "va": "0xa5d88"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa5e14",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE14ResizeTilePoolEP12ID3D11Buffery",
+      "va": "0xa5e04"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xa5e90",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE20TiledResourceBarrierEP17ID3D11DeviceChildS4_",
+      "va": "0xa5e80"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc23c0",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc20d0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc2404",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc20d0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc2438",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc20d0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc2484",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE25CopyTextureFromCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc20d0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc28a8",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc25b8"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc28ec",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc25b8"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc2920",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc25b8"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc296c",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE23CopyTextureToCompressedEONS_18TextureCopyCommandE",
+      "va": "0xc25b8"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc38c0",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18CopyTextureBitcastEONS_18TextureCopyCommandE",
+      "va": "0xc2aa0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc38f4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18CopyTextureBitcastEONS_18TextureCopyCommandE",
+      "va": "0xc2aa0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xc3928",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18CopyTextureBitcastEONS_18TextureCopyCommandE",
+      "va": "0xc2aa0"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xd06e4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0xd0114"
+    }
+  },
+  {
+    "stringVA": "0x16875e",
+    "text": "src/d3d11/d3d11_context_impl.cpp",
+    "refVA": "0xd0720",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0xd0114"
+    }
+  },
+  {
+    "stringVA": "0x168914",
+    "text": "UpdateSubresource1",
+    "refVA": "0x6c430",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18UpdateSubresource1EP14ID3D11ResourcejPK9D3D11_BOXPKvjjj",
+      "va": "0x6c058"
+    }
+  },
+  {
+    "stringVA": "0x168914",
+    "text": "UpdateSubresource1",
+    "refVA": "0xa4a00",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18UpdateSubresource1EP14ID3D11ResourcejPK9D3D11_BOXPKvjjj",
+      "va": "0xa4574"
+    }
+  },
+  {
+    "stringVA": "0x168927",
+    "text": "\"update buffer: staging\"",
+    "refVA": "0x6c440",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18UpdateSubresource1EP14ID3D11ResourcejPK9D3D11_BOXPKvjjj",
+      "va": "0x6c058"
+    }
+  },
+  {
+    "stringVA": "0x168927",
+    "text": "\"update buffer: staging\"",
+    "refVA": "0xa4a10",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18UpdateSubresource1EP14ID3D11ResourcejPK9D3D11_BOXPKvjjj",
+      "va": "0xa4574"
+    }
+  },
+  {
+    "stringVA": "0x168940",
+    "text": "UpdateTexture",
+    "refVA": "0x947e4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0x94298"
+    }
+  },
+  {
+    "stringVA": "0x168940",
+    "text": "UpdateTexture",
+    "refVA": "0x94824",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0x94298"
+    }
+  },
+  {
+    "stringVA": "0x168940",
+    "text": "UpdateTexture",
+    "refVA": "0xd06f4",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0xd0114"
+    }
+  },
+  {
+    "stringVA": "0x168940",
+    "text": "UpdateTexture",
+    "refVA": "0xd0734",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0xd0114"
+    }
+  },
+  {
+    "stringVA": "0x16894e",
+    "text": "\"update texture: staging\"",
+    "refVA": "0x94834",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0x94298"
+    }
+  },
+  {
+    "stringVA": "0x16894e",
+    "text": "\"update texture: staging\"",
+    "refVA": "0xd0744",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE13UpdateTextureEONS_20TextureUpdateCommandEPKvjjj",
+      "va": "0xd0114"
+    }
+  },
+  {
+    "stringVA": "0x168998",
+    "text": "UpdateTileMappings",
+    "refVA": "0x6d1f0",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18UpdateTileMappingsEP14ID3D11ResourcejPK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11BufferjPKjSE_SE_j",
+      "va": "0x6d1cc"
+    }
+  },
+  {
+    "stringVA": "0x168998",
+    "text": "UpdateTileMappings",
+    "refVA": "0xa5c38",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18UpdateTileMappingsEP14ID3D11ResourcejPK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11BufferjPKjSE_SE_j",
+      "va": "0xa5c14"
+    }
+  },
+  {
+    "stringVA": "0x1689ab",
+    "text": "\"tiled resource: update mapping\"",
+    "refVA": "0x6d200",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE18UpdateTileMappingsEP14ID3D11ResourcejPK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11BufferjPKjSE_SE_j",
+      "va": "0x6d1cc"
+    }
+  },
+  {
+    "stringVA": "0x1689ab",
+    "text": "\"tiled resource: update mapping\"",
+    "refVA": "0xa5c48",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE18UpdateTileMappingsEP14ID3D11ResourcejPK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEP12ID3D11BufferjPKjSE_SE_j",
+      "va": "0xa5c14"
+    }
+  },
+  {
+    "stringVA": "0x168a23",
+    "text": "UpdateTiles",
+    "refVA": "0x6d364",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE11UpdateTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEPKvj",
+      "va": "0x6d340"
+    }
+  },
+  {
+    "stringVA": "0x168a23",
+    "text": "UpdateTiles",
+    "refVA": "0xa5dac",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE11UpdateTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEPKvj",
+      "va": "0xa5d88"
+    }
+  },
+  {
+    "stringVA": "0x168a2f",
+    "text": "\"tiled resource: update tiles\"",
+    "refVA": "0x6d374",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_20ContextInternalStateEE11UpdateTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEPKvj",
+      "va": "0x6d340"
+    }
+  },
+  {
+    "stringVA": "0x168a2f",
+    "text": "\"tiled resource: update tiles\"",
+    "refVA": "0xa5dbc",
+    "function": {
+      "name": "__ZN4dxmt29MTLD3D11DeviceContextImplBaseINS_28DeferredContextInternalStateEE11UpdateTilesEP14ID3D11ResourcePK31D3D11_TILED_RESOURCE_COORDINATEPK22D3D11_TILE_REGION_SIZEPKvj",
+      "va": "0xa5d88"
+    }
+  },
+  {
+    "stringVA": "0x168bc5",
+    "text": "src/d3d11/d3d11_context_def.cpp",
+    "refVA": "0xa213c",
+    "function": {
+      "name": "__ZN4dxmt23MTLD3D11DeferredContext18ExecuteCommandListEP17ID3D11CommandListi",
+      "va": "0xa212c"
+    }
+  },
+  {
+    "stringVA": "0x168c21",
+    "text": "D3D11CommandList: Unknown interface query ",
+    "refVA": "0xd61c4",
+    "function": {
+      "name": "__ZN4dxmt19MTLD3D11CommandList14QueryInterfaceERK4GUIDPPv",
+      "va": "0xd6114"
+    }
+  },
+  {
+    "stringVA": "0x168c4c",
+    "text": "D3D11Fence: Invalid device handle",
+    "refVA": "0xd71c4",
+    "function": {
+      "name": "__ZN4dxmt11CreateFenceEPNS_14MTLD3D11DeviceEy16D3D11_FENCE_FLAGRK4GUIDPPv",
+      "va": "0xd7164"
+    }
+  },
+  {
+    "stringVA": "0x168c6e",
+    "text": "D3D11Fence: Failed to create D3DKMT handle",
+    "refVA": "0xd72c4",
+    "function": {
+      "name": "__ZN4dxmt11CreateFenceEPNS_14MTLD3D11DeviceEy16D3D11_FENCE_FLAGRK4GUIDPPv",
+      "va": "0xd7164"
+    }
+  },
+  {
+    "stringVA": "0x168cf1",
+    "text": "D3DKMTCreateSynchronizationObject2 not implemented.",
+    "refVA": "0xd7290",
+    "function": {
+      "name": "__ZN4dxmt11CreateFenceEPNS_14MTLD3D11DeviceEy16D3D11_FENCE_FLAGRK4GUIDPPv",
+      "va": "0xd7164"
+    }
+  },
+  {
+    "stringVA": "0x168d25",
+    "text": "D3D11Fence: Failed to create shared handle",
+    "refVA": "0xd7dc4",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11FenceImpl18CreateSharedHandleEPK19SECURITY_ATTRIBUTESjPKwPPv",
+      "va": "0xd7cf0"
+    }
+  },
+  {
+    "stringVA": "0x168d50",
+    "text": "D3DKMTDestroySynchronizationObject not implemented.",
+    "refVA": "0xd7f44",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11FenceImplD2Ev",
+      "va": "0xd7ef4"
+    }
+  },
+  {
+    "stringVA": "0x168d84",
+    "text": "D3D11Fence: Unknown interface query ",
+    "refVA": "0xd7650",
+    "function": {
+      "name": "__ZN4dxmt17MTLD3D11FenceImpl14QueryInterfaceERK4GUIDPPv",
+      "va": "0xd7598"
+    }
+  },
+  {
+    "stringVA": "0x168da9",
+    "text": "D3D_FEATURE_LEVEL_9_1",
+    "refVA": "0xdff28",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168dbf",
+    "text": "D3D_FEATURE_LEVEL_9_2",
+    "refVA": "0xdfed0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168dd5",
+    "text": "D3D_FEATURE_LEVEL_9_3",
+    "refVA": "0xdff38",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168deb",
+    "text": "D3D_FEATURE_LEVEL_10_0",
+    "refVA": "0xdfef4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168e02",
+    "text": "D3D_FEATURE_LEVEL_10_1",
+    "refVA": "0xdff58",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168e19",
+    "text": "D3D_FEATURE_LEVEL_11_0",
+    "refVA": "0xdff18",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168e30",
+    "text": "D3D_FEATURE_LEVEL_11_1",
+    "refVA": "0xdff48",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168e47",
+    "text": "D3D_FEATURE_LEVEL_12_0",
+    "refVA": "0xdff68",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168e5e",
+    "text": "D3D_FEATURE_LEVEL_12_1",
+    "refVA": "0xdfe9c",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE17D3D_FEATURE_LEVEL",
+      "va": "0xdfe64"
+    }
+  },
+  {
+    "stringVA": "0x168e87",
+    "text": "D3D11_RESOURCE_DIMENSION_UNKNOWN",
+    "refVA": "0xe0028",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE24D3D11_RESOURCE_DIMENSION",
+      "va": "0xdffbc"
+    }
+  },
+  {
+    "stringVA": "0x168ea8",
+    "text": "D3D11_RESOURCE_DIMENSION_BUFFER",
+    "refVA": "0xdfff8",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE24D3D11_RESOURCE_DIMENSION",
+      "va": "0xdffbc"
+    }
+  },
+  {
+    "stringVA": "0x168ec8",
+    "text": "D3D11_RESOURCE_DIMENSION_TEXTURE1D",
+    "refVA": "0xe0008",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE24D3D11_RESOURCE_DIMENSION",
+      "va": "0xdffbc"
+    }
+  },
+  {
+    "stringVA": "0x168eeb",
+    "text": "D3D11_RESOURCE_DIMENSION_TEXTURE2D",
+    "refVA": "0xe0018",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE24D3D11_RESOURCE_DIMENSION",
+      "va": "0xdffbc"
+    }
+  },
+  {
+    "stringVA": "0x168f0e",
+    "text": "D3D11_RESOURCE_DIMENSION_TEXTURE3D",
+    "refVA": "0xdffdc",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE24D3D11_RESOURCE_DIMENSION",
+      "va": "0xdffbc"
+    }
+  },
+  {
+    "stringVA": "0x168f31",
+    "text": "DXGI_FORMAT_UNKNOWN",
+    "refVA": "0xe00a0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168f45",
+    "text": "DXGI_FORMAT_R32G32B32A32_TYPELESS",
+    "refVA": "0xe0440",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168f67",
+    "text": "DXGI_FORMAT_R32G32B32A32_FLOAT",
+    "refVA": "0xe03f0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168f86",
+    "text": "DXGI_FORMAT_R32G32B32A32_UINT",
+    "refVA": "0xe0420",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168fa4",
+    "text": "DXGI_FORMAT_R32G32B32A32_SINT",
+    "refVA": "0xe0370",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168fc2",
+    "text": "DXGI_FORMAT_R32G32B32_TYPELESS",
+    "refVA": "0xe04e0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168fe1",
+    "text": "DXGI_FORMAT_R32G32B32_FLOAT",
+    "refVA": "0xe0530",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x168ffd",
+    "text": "DXGI_FORMAT_R32G32B32_UINT",
+    "refVA": "0xe0430",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169018",
+    "text": "DXGI_FORMAT_R32G32B32_SINT",
+    "refVA": "0xe0560",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169033",
+    "text": "DXGI_FORMAT_R16G16B16A16_TYPELESS",
+    "refVA": "0xe03c0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169055",
+    "text": "DXGI_FORMAT_R16G16B16A16_FLOAT",
+    "refVA": "0xe0550",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169074",
+    "text": "DXGI_FORMAT_R16G16B16A16_UNORM",
+    "refVA": "0xe0340",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169093",
+    "text": "DXGI_FORMAT_R16G16B16A16_UINT",
+    "refVA": "0xe03b0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1690b1",
+    "text": "DXGI_FORMAT_R16G16B16A16_SNORM",
+    "refVA": "0xe0520",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1690d0",
+    "text": "DXGI_FORMAT_R16G16B16A16_SINT",
+    "refVA": "0xe02f0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1690ee",
+    "text": "DXGI_FORMAT_R32G32_TYPELESS",
+    "refVA": "0xe0400",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16910a",
+    "text": "DXGI_FORMAT_R32G32_FLOAT",
+    "refVA": "0xe02c0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169123",
+    "text": "DXGI_FORMAT_R32G32_UINT",
+    "refVA": "0xe0480",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16913b",
+    "text": "DXGI_FORMAT_R32G32_SINT",
+    "refVA": "0xe0540",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169153",
+    "text": "DXGI_FORMAT_R32G8X24_TYPELESS",
+    "refVA": "0xe0600",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169171",
+    "text": "DXGI_FORMAT_D32_FLOAT_S8X24_UINT",
+    "refVA": "0xe04c0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169192",
+    "text": "DXGI_FORMAT_R32_FLOAT_X8X24_TYPELESS",
+    "refVA": "0xe0510",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1691b7",
+    "text": "DXGI_FORMAT_X32_TYPELESS_G8X24_UINT",
+    "refVA": "0xe05b0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1691db",
+    "text": "DXGI_FORMAT_R10G10B10A2_TYPELESS",
+    "refVA": "0xe0640",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1691fc",
+    "text": "DXGI_FORMAT_R10G10B10A2_UNORM",
+    "refVA": "0xe03e0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16921a",
+    "text": "DXGI_FORMAT_R10G10B10A2_UINT",
+    "refVA": "0xe03d0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169237",
+    "text": "DXGI_FORMAT_R11G11B10_FLOAT",
+    "refVA": "0xe06c4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169253",
+    "text": "DXGI_FORMAT_R8G8B8A8_TYPELESS",
+    "refVA": "0xe02a0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169271",
+    "text": "DXGI_FORMAT_R8G8B8A8_UNORM",
+    "refVA": "0xe0650",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16928c",
+    "text": "DXGI_FORMAT_R8G8B8A8_UNORM_SRGB",
+    "refVA": "0xe0660",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1692ac",
+    "text": "DXGI_FORMAT_R8G8B8A8_UINT",
+    "refVA": "0xe0570",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1692c6",
+    "text": "DXGI_FORMAT_R8G8B8A8_SNORM",
+    "refVA": "0xe0470",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1692e1",
+    "text": "DXGI_FORMAT_R8G8B8A8_SINT",
+    "refVA": "0xe0580",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1692fb",
+    "text": "DXGI_FORMAT_R16G16_TYPELESS",
+    "refVA": "0xe0300",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169317",
+    "text": "DXGI_FORMAT_R16G16_FLOAT",
+    "refVA": "0xe02b0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169330",
+    "text": "DXGI_FORMAT_R16G16_UNORM",
+    "refVA": "0xe0270",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169349",
+    "text": "DXGI_FORMAT_R16G16_UINT",
+    "refVA": "0xe0280",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169361",
+    "text": "DXGI_FORMAT_R16G16_SNORM",
+    "refVA": "0xe0210",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16937a",
+    "text": "DXGI_FORMAT_R16G16_SINT",
+    "refVA": "0xe06b4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169392",
+    "text": "DXGI_FORMAT_R32_TYPELESS",
+    "refVA": "0xe05f0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1693ab",
+    "text": "DXGI_FORMAT_D32_FLOAT",
+    "refVA": "0xe0380",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1693c1",
+    "text": "DXGI_FORMAT_R32_FLOAT",
+    "refVA": "0xe04a0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1693d7",
+    "text": "DXGI_FORMAT_R32_UINT",
+    "refVA": "0xe0620",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1693ec",
+    "text": "DXGI_FORMAT_R32_SINT",
+    "refVA": "0xe0190",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169401",
+    "text": "DXGI_FORMAT_R24G8_TYPELESS",
+    "refVA": "0xe02e0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16941c",
+    "text": "DXGI_FORMAT_D24_UNORM_S8_UINT",
+    "refVA": "0xe0590",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16943a",
+    "text": "DXGI_FORMAT_R24_UNORM_X8_TYPELESS",
+    "refVA": "0xe0724",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16945c",
+    "text": "DXGI_FORMAT_X24_TYPELESS_G8_UINT",
+    "refVA": "0xe0240",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16947d",
+    "text": "DXGI_FORMAT_R8G8_TYPELESS",
+    "refVA": "0xe0310",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169497",
+    "text": "DXGI_FORMAT_R8G8_UNORM",
+    "refVA": "0xe0360",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1694ae",
+    "text": "DXGI_FORMAT_R8G8_UINT",
+    "refVA": "0xe0170",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1694c4",
+    "text": "DXGI_FORMAT_R8G8_SNORM",
+    "refVA": "0xe0774",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1694db",
+    "text": "DXGI_FORMAT_R8G8_SINT",
+    "refVA": "0xe0714",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1694f1",
+    "text": "DXGI_FORMAT_R16_TYPELESS",
+    "refVA": "0xe0220",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16950a",
+    "text": "DXGI_FORMAT_R16_FLOAT",
+    "refVA": "0xe06d4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169520",
+    "text": "DXGI_FORMAT_D16_UNORM",
+    "refVA": "0xe0704",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169536",
+    "text": "DXGI_FORMAT_R16_UNORM",
+    "refVA": "0xe0250",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16954c",
+    "text": "DXGI_FORMAT_R16_UINT",
+    "refVA": "0xe0610",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169561",
+    "text": "DXGI_FORMAT_R16_SNORM",
+    "refVA": "0xe0320",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169577",
+    "text": "DXGI_FORMAT_R16_SINT",
+    "refVA": "0xe0630",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16958c",
+    "text": "DXGI_FORMAT_R8_TYPELESS",
+    "refVA": "0xe0390",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1695a4",
+    "text": "DXGI_FORMAT_R8_UNORM",
+    "refVA": "0xe04d0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1695b9",
+    "text": "DXGI_FORMAT_R8_UINT",
+    "refVA": "0xe0500",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1695cd",
+    "text": "DXGI_FORMAT_R8_SNORM",
+    "refVA": "0xe0410",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1695e2",
+    "text": "DXGI_FORMAT_R8_SINT",
+    "refVA": "0xe03a0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1695f6",
+    "text": "DXGI_FORMAT_A8_UNORM",
+    "refVA": "0xe04f0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16960b",
+    "text": "DXGI_FORMAT_R1_UNORM",
+    "refVA": "0xe01e0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169620",
+    "text": "DXGI_FORMAT_R9G9B9E5_SHAREDEXP",
+    "refVA": "0xe02d0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16963f",
+    "text": "DXGI_FORMAT_R8G8_B8G8_UNORM",
+    "refVA": "0xe07b4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16965b",
+    "text": "DXGI_FORMAT_G8R8_G8B8_UNORM",
+    "refVA": "0xe0290",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169677",
+    "text": "DXGI_FORMAT_BC1_TYPELESS",
+    "refVA": "0xe0140",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169690",
+    "text": "DXGI_FORMAT_BC1_UNORM",
+    "refVA": "0xe0200",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1696a6",
+    "text": "DXGI_FORMAT_BC1_UNORM_SRGB",
+    "refVA": "0xe06f4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1696c1",
+    "text": "DXGI_FORMAT_BC2_TYPELESS",
+    "refVA": "0xe0734",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1696da",
+    "text": "DXGI_FORMAT_BC2_UNORM",
+    "refVA": "0xe0754",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1696f0",
+    "text": "DXGI_FORMAT_BC2_UNORM_SRGB",
+    "refVA": "0xe0260",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16970b",
+    "text": "DXGI_FORMAT_BC3_TYPELESS",
+    "refVA": "0xe04b0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169724",
+    "text": "DXGI_FORMAT_BC3_UNORM",
+    "refVA": "0xe0150",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16973a",
+    "text": "DXGI_FORMAT_BC3_UNORM_SRGB",
+    "refVA": "0xe0794",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169755",
+    "text": "DXGI_FORMAT_BC4_TYPELESS",
+    "refVA": "0xe0110",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16976e",
+    "text": "DXGI_FORMAT_BC4_UNORM",
+    "refVA": "0xe01f0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169784",
+    "text": "DXGI_FORMAT_BC4_SNORM",
+    "refVA": "0xe0350",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16979a",
+    "text": "DXGI_FORMAT_BC5_TYPELESS",
+    "refVA": "0xe0330",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1697b3",
+    "text": "DXGI_FORMAT_BC5_UNORM",
+    "refVA": "0xe00e0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1697c9",
+    "text": "DXGI_FORMAT_BC5_SNORM",
+    "refVA": "0xe00c0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1697df",
+    "text": "DXGI_FORMAT_B5G6R5_UNORM",
+    "refVA": "0xe05a0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1697f8",
+    "text": "DXGI_FORMAT_B5G5R5A1_UNORM",
+    "refVA": "0xe05c0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169813",
+    "text": "DXGI_FORMAT_B8G8R8A8_UNORM",
+    "refVA": "0xe0744",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16982e",
+    "text": "DXGI_FORMAT_B8G8R8X8_UNORM",
+    "refVA": "0xe0180",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169849",
+    "text": "DXGI_FORMAT_R10G10B10_XR_BIAS_A2_UNORM",
+    "refVA": "0xe07f4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169870",
+    "text": "DXGI_FORMAT_B8G8R8A8_TYPELESS",
+    "refVA": "0xe07e4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16988e",
+    "text": "DXGI_FORMAT_B8G8R8A8_UNORM_SRGB",
+    "refVA": "0xe00f0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1698ae",
+    "text": "DXGI_FORMAT_B8G8R8X8_TYPELESS",
+    "refVA": "0xe0450",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1698cc",
+    "text": "DXGI_FORMAT_B8G8R8X8_UNORM_SRGB",
+    "refVA": "0xe0160",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1698ec",
+    "text": "DXGI_FORMAT_BC6H_TYPELESS",
+    "refVA": "0xe0490",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169906",
+    "text": "DXGI_FORMAT_BC6H_UF16",
+    "refVA": "0xe07c4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16991c",
+    "text": "DXGI_FORMAT_BC6H_SF16",
+    "refVA": "0xe0120",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169932",
+    "text": "DXGI_FORMAT_BC7_TYPELESS",
+    "refVA": "0xe0804",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16994b",
+    "text": "DXGI_FORMAT_BC7_UNORM",
+    "refVA": "0xe0460",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169961",
+    "text": "DXGI_FORMAT_BC7_UNORM_SRGB",
+    "refVA": "0xe0814",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16997c",
+    "text": "DXGI_FORMAT_AYUV",
+    "refVA": "0xe07d4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16998d",
+    "text": "DXGI_FORMAT_Y410",
+    "refVA": "0xe07a4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16999e",
+    "text": "DXGI_FORMAT_Y416",
+    "refVA": "0xe01a0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1699af",
+    "text": "DXGI_FORMAT_NV12",
+    "refVA": "0xe0784",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1699c0",
+    "text": "DXGI_FORMAT_P010",
+    "refVA": "0xe0764",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1699d1",
+    "text": "DXGI_FORMAT_P016",
+    "refVA": "0xe0130",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1699e2",
+    "text": "DXGI_FORMAT_420_OPAQUE",
+    "refVA": "0xe0100",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x1699f9",
+    "text": "DXGI_FORMAT_YUY2",
+    "refVA": "0xe0230",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a0a",
+    "text": "DXGI_FORMAT_Y210",
+    "refVA": "0xe01c0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a1b",
+    "text": "DXGI_FORMAT_Y216",
+    "refVA": "0xe00d0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a2c",
+    "text": "DXGI_FORMAT_NV11",
+    "refVA": "0xe00b0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a3d",
+    "text": "DXGI_FORMAT_AI44",
+    "refVA": "0xe06e4",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a4e",
+    "text": "DXGI_FORMAT_IA44",
+    "refVA": "0xe05e0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a5f",
+    "text": "DXGI_FORMAT_P8",
+    "refVA": "0xe01d0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a6e",
+    "text": "DXGI_FORMAT_A8P8",
+    "refVA": "0xe01b0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x169a7f",
+    "text": "DXGI_FORMAT_B4G4R4A4_UNORM",
+    "refVA": "0xe05d0",
+    "function": {
+      "name": "__ZlsRNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE11DXGI_FORMAT",
+      "va": "0xe007c"
+    }
+  },
+  {
+    "stringVA": "0x16a900",
+    "text": "DXMT_CAPTURE_FRAME",
+    "refVA": "0xe1ac0",
+    "function": {
+      "name": "__ZN4dxmt12CommandQueueC2EN3WMT6DeviceE",
+      "va": "0xe1250"
+    }
+  },
+  {
+    "stringVA": "0x16a966",
+    "text": "A new capture will be saved to ",
+    "refVA": "0xe2e34",
+    "function": {
+      "name": "__ZN4dxmt12CommandQueue19CommitChunkInternalERNS_12CommandChunkEy",
+      "va": "0xe2864"
+    }
+  },
+  {
+    "stringVA": "0x16aa06",
+    "text": "Device error at frame ",
+    "refVA": "0xe37e0",
+    "function": {
+      "name": "__ZN4dxmt12CommandQueue19WaitForFinishThreadEv",
+      "va": "0xe3668"
+    }
+  },
+  {
+    "stringVA": "0x16aa1d",
+    "text": "Frame ",
+    "refVA": "0xe3c00",
+    "function": {
+      "name": "__ZN4dxmt12CommandQueue19WaitForFinishThreadEv",
+      "va": "0xe3668"
+    }
+  },
+  {
+    "stringVA": "0x16aa4b",
+    "text": "[macport] gpu: %.1f ms a frame over %u frames (%.0f%% busy), %.1f command buffers a frame\n",
+    "refVA": "0xe3928",
+    "function": {
+      "name": "__ZN4dxmt12CommandQueue19WaitForFinishThreadEv",
+      "va": "0xe3668"
+    }
+  },
+  {
+    "stringVA": "0x16adae",
+    "text": "DXMT D3D",
+    "refVA": "0xed998",
+    "function": {
+      "name": "__ZN4dxmt25GetVersionDescriptionTextEjj",
+      "va": "0xed7b8"
+    }
+  },
+  {
+    "stringVA": "0x16add1",
+    "text": "MACPORT_ARGBUF_TIER1",
+    "refVA": "0xedd4c",
+    "function": {
+      "name": "__ZN4dxmt10DeviceImplC2ERKNS_11DEVICE_DESCE",
+      "va": "0xedd08"
+    }
+  },
+  {
+    "stringVA": "0x16add1",
+    "text": "MACPORT_ARGBUF_TIER1",
+    "refVA": "0xedd70",
+    "function": {
+      "name": "__ZN4dxmt10DeviceImplC2ERKNS_11DEVICE_DESCE",
+      "va": "0xedd08"
+    }
+  },
+  {
+    "stringVA": "0x16ade6",
+    "text": "[macport] argument buffers tier 1 path (%s)\n",
+    "refVA": "0xeddb0",
+    "function": {
+      "name": "__ZN4dxmt10DeviceImplC2ERKNS_11DEVICE_DESCE",
+      "va": "0xedd08"
+    }
+  },
+  {
+    "stringVA": "0x16ae22",
+    "text": "dxmt.shaderMetalVersion",
+    "refVA": "0xeddc4",
+    "function": {
+      "name": "__ZN4dxmt10DeviceImplC2ERKNS_11DEVICE_DESCE",
+      "va": "0xedd08"
+    }
+  },
+  {
+    "stringVA": "0x16af3a",
+    "text": "[frametrace] capturing\n",
+    "refVA": "0x103c00",
+    "function": {
+      "name": "__ZN4dxmt10frametrace20begin_command_bufferEv",
+      "va": "0x103b54"
+    }
+  },
+  {
+    "stringVA": "0x16af6c",
+    "text": "[frametrace] cb %llu pass %u fmt %u %ux%u l%u s%u %s: raw %08x %08x %08x %08x\n",
+    "refVA": "0x111ca0",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16afbb",
+    "text": "[frametrace] cb %llu pass %u fmt %u %ux%u l%u s%u %s: mean %.4g %.4g %.4g %.4g | min %.4g %.4g %.4g %.4g | max %.4g %.4g %.4g %.4g | nan %u inf %u\n",
+    "refVA": "0x111fb8",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b04f",
+    "text": "[frametrace]   bad pixel %u,%u: %.4g %.4g %.4g\n",
+    "refVA": "0x1120f4",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b07f",
+    "text": "[frametrace]   ... %u bad pixels in all\n",
+    "refVA": "0x11211c",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b0a8",
+    "text": "[frametrace]   vertex %u:",
+    "refVA": "0x112184",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b159",
+    "text": "[frametrace]   ps t%u: format %u, %ux%u%s\n",
+    "refVA": "0x112290",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b184",
+    "text": "[frametrace]   ps cb0 c%u: %.4g %.4g %.4g %.4g\n",
+    "refVA": "0x1125f8",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b1b4",
+    "text": "[frametrace] %zu passes\n",
+    "refVA": "0x1126a4",
+    "function": {
+      "name": "__ZN4dxmt10frametrace6reportERNS0_5StateE",
+      "va": "0x111bcc"
+    }
+  },
+  {
+    "stringVA": "0x16b1cd",
+    "text": "[frametrace] cb %llu pass %u fmt %u %ux%u: not copied\n",
+    "refVA": "0x104668",
+    "function": {
+      "name": "__ZN4dxmt10frametrace9after_endEN3WMT6DeviceENS1_13CommandBufferEyNS1_7TextureEjjyyjNS1_6BufferEyjjS5_yj",
+      "va": "0x1044e0"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf215c",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE0ELNS_12PipelineKindE0EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf16ac"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf37dc",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE1ELNS_12PipelineKindE0EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf2c7c"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf4bb8",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE0ELNS_12PipelineKindE1EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf4064"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf5ec0",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE1ELNS_12PipelineKindE1EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf5360"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf7288",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE3ELNS_12PipelineKindE1EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf6728"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf8870",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE4ELNS_12PipelineKindE1EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf7d10"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xf9e98",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE5ELNS_12PipelineKindE0EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xf92c0"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xfb260",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE0ELNS_12PipelineKindE2EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xfa720"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xfc628",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE2ELNS_12PipelineKindE2EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xfbac8"
+    }
+  },
+  {
+    "stringVA": "0x16b204",
+    "text": "[macport] tier1 test: %u draws or dispatches wrote a texture through their table (an iOS A12 can't)\n",
+    "refVA": "0xfdb50",
+    "function": {
+      "name": "__ZN4dxmt23ArgumentEncodingContext33macportEncodeShaderResourcesTier1ILNS_13PipelineStageE1ELNS_12PipelineKindE2EEEvPK21MTL_SHADER_REFLECTIONPK24MTL_SM50_SHADER_ARGUMENTyy",
+      "va": "0xfcff0"
+    }
+  },
+  {
+    "stringVA": "0x16b3b2",
+    "text": "MACPORT_VIS_POOL",
+    "refVA": "0x12b418",
+    "function": {
+      "name": "__ZN4dxmt24VisibilityResultReadbackC2EN3WMT6DeviceEyyRNSt3__16vectorINS_2RcINS_21VisibilityResultQueryEEENS3_9allocatorIS7_EEEE.cold.1",
+      "va": "0x12b400"
+    }
+  },
+  {
+    "stringVA": "0x16b3c3",
+    "text": "com.github.3shain.dxmt-version",
+    "refVA": "0x117ba4",
+    "function": {
+      "name": "__ZN4dxmt8HUDState10initializeERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x117b7c"
+    }
+  },
+  {
+    "stringVA": "0x16b432",
+    "text": "[macport] etc: converted (ETC2/EAC) texture data on a GPU that samples BC: it will look wrong; converted archives are for the phone (DXMT_FORCE_BC_DECODE=1 takes the phone's path)\n",
+    "refVA": "0x11a5d8",
+    "function": {
+      "name": "__ZN4dxmt19ResourceInitializer12initWithDataEPKNS_7TextureEPNS_17TextureAllocationEjjPKvmmj",
+      "va": "0x11a490"
+    }
+  },
+  {
+    "stringVA": "0x16b4e7",
+    "text": "[macport] BC texture %ux%u level %u format %u has no decoder: zero-filled\n",
+    "refVA": "0x11aa40",
+    "function": {
+      "name": "__ZN4dxmt19ResourceInitializer12initWithDataEPKNS_7TextureEPNS_17TextureAllocationEjjPKvmmj",
+      "va": "0x11a490"
+    }
+  },
+  {
+    "stringVA": "0x16b532",
+    "text": "[macport] etc: %llu images, %llu k blocks, %.0f ms transcoding in the last %.0f s (longest %.1f ms); %llu images, %llu k blocks arrived converted\n",
+    "refVA": "0x11f9e8",
+    "function": {
+      "name": "__ZN4dxmt24etc_account_preconvertedEjj",
+      "va": "0x11f86c"
+    }
+  },
+  {
+    "stringVA": "0x16b532",
+    "text": "[macport] etc: %llu images, %llu k blocks, %.0f ms transcoding in the last %.0f s (longest %.1f ms); %llu images, %llu k blocks arrived converted\n",
+    "refVA": "0x11fc88",
+    "function": {
+      "name": "__ZN4dxmt19etc_transcode_imageEPKhmPhmjji",
+      "va": "0x11fa2c"
+    }
+  },
+  {
+    "stringVA": "0x16b5c5",
+    "text": "DXMT_SHADER_CACHE",
+    "refVA": "0x120da4",
+    "function": {
+      "name": "__ZN4dxmt11ShaderCacheC2E15WMTMetalVersion",
+      "va": "0x120d44"
+    }
+  },
+  {
+    "stringVA": "0x16b5d7",
+    "text": "DXMT_SHADER_CACHE_PATH",
+    "refVA": "0x120e00",
+    "function": {
+      "name": "__ZN4dxmt11ShaderCacheC2E15WMTMetalVersion",
+      "va": "0x120d44"
+    }
+  },
+  {
+    "stringVA": "0x16b5f6",
+    "text": "shaders_",
+    "refVA": "0x121014",
+    "function": {
+      "name": "__ZN4dxmt11ShaderCacheC2E15WMTMetalVersion",
+      "va": "0x120d44"
+    }
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "offset": 584,
+    "text": "__eh_frame"
+  },
+  {
+    "offset": 1632,
+    "text": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+  },
+  {
+    "offset": 1728,
+    "text": "/System/Library/Frameworks/Security.framework/Security"
+  },
+  {
+    "offset": 37334,
+    "text": "/System/Library/CoreServices/SystemVersion.plist"
+  },
+  {
+    "offset": 37385,
+    "text": "ProductVersion"
+  },
+  {
+    "offset": 51688,
+    "text": "@(#)Version 8.0.3326.52219 @Commit: da7a9beabf4cccc624399d583f52f080a4c858c2"
+  },
+  {
+    "offset": 67051,
+    "text": "A__availability_version_check"
+  },
+  {
+    "offset": 67188,
+    "text": "@_CCCryptorUpdate"
+  },
+  {
+    "offset": 67266,
+    "text": "@_CCHmacUpdate"
+  },
+  {
+    "offset": 67402,
+    "text": "@_CC_MD5_Update"
+  },
+  {
+    "offset": 67483,
+    "text": "@_CC_SHA1_Update"
+  },
+  {
+    "offset": 67571,
+    "text": "@_CC_SHA256_Update"
+  },
+  {
+    "offset": 67661,
+    "text": "@_CC_SHA384_Update"
+  },
+  {
+    "offset": 67751,
+    "text": "@_CC_SHA512_Update"
+  },
+  {
+    "offset": 67909,
+    "text": "@_CFBundleGetVersionNumber"
+  },
+  {
+    "offset": 68206,
+    "text": "@_CFErrorGetCode"
+  },
+  {
+    "offset": 68629,
+    "text": "@_SSLGetNegotiatedProtocolVersion"
+  },
+  {
+    "offset": 68964,
+    "text": "@_SSLSetProtocolVersionMax"
+  },
+  {
+    "offset": 68997,
+    "text": "@_SSLSetProtocolVersionMin"
+  },
+  {
+    "offset": 69282,
+    "text": "A_SecCopyErrorMessageString"
+  },
+  {
+    "offset": 70246,
+    "text": "A__availability_version_check"
+  },
+  {
+    "offset": 70553,
+    "text": "'Update"
+  },
+  {
+    "offset": 70660,
+    "text": "Update"
+  },
+  {
+    "offset": 70895,
+    "text": "Update"
+  },
+  {
+    "offset": 71340,
+    "text": "CopyErrorMessageString"
+  },
+  {
+    "offset": 71497,
+    "text": "ProtocolVersion"
+  },
+  {
+    "offset": 71611,
+    "text": "ServerAuth"
+  },
+  {
+    "offset": 71709,
+    "text": "axProtocolVersion"
+  },
+  {
+    "offset": 71729,
+    "text": "inProtocolVersion"
+  },
+  {
+    "offset": 78452,
+    "text": "_AppleCryptoNative_CryptorUpdate"
+  },
+  {
+    "offset": 78675,
+    "text": "_AppleCryptoNative_DigestUpdate"
+  },
+  {
+    "offset": 79068,
+    "text": "_AppleCryptoNative_HmacUpdate"
+  },
+  {
+    "offset": 79410,
+    "text": "_AppleCryptoNative_RsaVerificationPrimitive"
+  },
+  {
+    "offset": 79531,
+    "text": "_AppleCryptoNative_SecCopyErrorMessageString"
+  },
+  {
+    "offset": 80127,
+    "text": "_AppleCryptoNative_SslGetProtocolVersion"
+  },
+  {
+    "offset": 80440,
+    "text": "_AppleCryptoNative_SslSetBreakOnServerAuth"
+  },
+  {
+    "offset": 80686,
+    "text": "_AppleCryptoNative_SslSetMaxProtocolVersion"
+  },
+  {
+    "offset": 80730,
+    "text": "_AppleCryptoNative_SslSetMinProtocolVersion"
+  },
+  {
+    "offset": 81791,
+    "text": "_CCCryptorUpdate"
+  },
+  {
+    "offset": 81841,
+    "text": "_CCHmacUpdate"
+  },
+  {
+    "offset": 81935,
+    "text": "_CC_MD5_Update"
+  },
+  {
+    "offset": 81988,
+    "text": "_CC_SHA1_Update"
+  },
+  {
+    "offset": 82048,
+    "text": "_CC_SHA256_Update"
+  },
+  {
+    "offset": 82110,
+    "text": "_CC_SHA384_Update"
+  },
+  {
+    "offset": 82172,
+    "text": "_CC_SHA512_Update"
+  },
+  {
+    "offset": 82288,
+    "text": "_CFBundleGetVersionNumber"
+  },
+  {
+    "offset": 82515,
+    "text": "_CFErrorGetCode"
+  },
+  {
+    "offset": 82826,
+    "text": "_SSLGetNegotiatedProtocolVersion"
+  },
+  {
+    "offset": 83077,
+    "text": "_SSLSetProtocolVersionMax"
+  },
+  {
+    "offset": 83103,
+    "text": "_SSLSetProtocolVersionMin"
+  },
+  {
+    "offset": 83325,
+    "text": "_SecCopyErrorMessageString"
+  },
+  {
+    "offset": 84125,
+    "text": "__availability_version_check"
+  },
+  {
+    "offset": 85621,
+    "text": "___isOSVersionAtLeast"
+  },
+  {
+    "offset": 85685,
+    "text": "___isPlatformVersionAtLeast"
+  },
+  {
+    "offset": 85793,
+    "text": "___clang_at_available_requires_core_foundation_framework"
+  },
+  {
+    "offset": 85850,
+    "text": "___isPlatformVersionAtLeast.cold.2"
+  },
+  {
+    "offset": 85885,
+    "text": "___isOSVersionAtLeast.cold.1"
+  },
+  {
+    "offset": 85914,
+    "text": "___isPlatformVersionAtLeast.cold.1"
+  }
+]

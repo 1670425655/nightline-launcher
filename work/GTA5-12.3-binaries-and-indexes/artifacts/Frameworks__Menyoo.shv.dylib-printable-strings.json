@@ -1,0 +1,2654 @@
+[
+  {
+    "offset": 1704,
+    "text": "@rpath/Menyoo.shv.dylib"
+  },
+  {
+    "offset": 1984,
+    "text": "@rpath/ScriptHookV.dylib"
+  },
+  {
+    "offset": 2040,
+    "text": "/System/Library/Frameworks/UIKit.framework/UIKit"
+  },
+  {
+    "offset": 2120,
+    "text": "/System/Library/Frameworks/Foundation.framework/Foundation"
+  },
+  {
+    "offset": 2356,
+    "text": "@loader_path"
+  },
+  {
+    "offset": 2335006,
+    "text": "N8nlohmann16json_abi_v3_11_26detail10type_errorE"
+  },
+  {
+    "offset": 2335056,
+    "text": "N8nlohmann16json_abi_v3_11_26detail11parse_errorE"
+  },
+  {
+    "offset": 2338726,
+    "text": "N3sub7Spooner8STSTasks8UsePhoneE"
+  },
+  {
+    "offset": 2344048,
+    "text": "iOS port: memory module ready (entity lists via ScriptHook, PC byte patterns disabled)"
+  },
+  {
+    "offset": 2344390,
+    "text": "Loaded language file "
+  },
+  {
+    "offset": 2344412,
+    "text": "Unable to load language file "
+  },
+  {
+    "offset": 2348744,
+    "text": "type_error"
+  },
+  {
+    "offset": 2348852,
+    "text": "parse_error"
+  },
+  {
+    "offset": 2348864,
+    "text": "parse error"
+  },
+  {
+    "offset": 2348899,
+    "text": "syntax error "
+  },
+  {
+    "offset": 2349080,
+    "text": "<parse error>"
+  },
+  {
+    "offset": 2349235,
+    "text": "MenyooExtras"
+  },
+  {
+    "offset": 2350480,
+    "text": "menyooConfig.ini"
+  },
+  {
+    "offset": 2350497,
+    "text": "Failed to load menyooConfig from "
+  },
+  {
+    "offset": 2350531,
+    "text": "menyooConfig.ini."
+  },
+  {
+    "offset": 2351728,
+    "text": "AddToDbAsMissionEntities"
+  },
+  {
+    "offset": 2351753,
+    "text": "TeleportToReferenceWhenLoadingFile"
+  },
+  {
+    "offset": 2353906,
+    "text": "vehicle_menyoo_customs_lsc"
+  },
+  {
+    "offset": 2354122,
+    "text": "Menyoo PC v"
+  },
+  {
+    "offset": 2354173,
+    "text": "scr_fbi4_trucks_crash"
+  },
+  {
+    "offset": 2354195,
+    "text": "MENYOO"
+  },
+  {
+    "offset": 2355072,
+    "text": "~b~Note:~s~ Enable again if water level is incorrect/changes."
+  },
+  {
+    "offset": 2355573,
+    "text": "If you are having issues at this point, load a saved game."
+  },
+  {
+    "offset": 2355758,
+    "text": "scr_oddjobtraffickingair"
+  },
+  {
+    "offset": 2355783,
+    "text": "scr_ojdg4_water_exp"
+  },
+  {
+    "offset": 2356740,
+    "text": "Menyoo Help:~n~"
+  },
+  {
+    "offset": 2356808,
+    "text": "[DX-HOOK] Loading texture: "
+  },
+  {
+    "offset": 2357453,
+    "text": "TheJewelStoreJob"
+  },
+  {
+    "offset": 2357624,
+    "text": "TheSharmootaJob"
+  },
+  {
+    "offset": 2358003,
+    "text": "GrenadeLauncher"
+  },
+  {
+    "offset": 2358533,
+    "text": "OnMission"
+  },
+  {
+    "offset": 2358631,
+    "text": "OnMissionPolice"
+  },
+  {
+    "offset": 2358647,
+    "text": "OnMissionLost"
+  },
+  {
+    "offset": 2358661,
+    "text": "OnMissionVagos"
+  },
+  {
+    "offset": 2358765,
+    "text": "GTAOMission"
+  },
+  {
+    "offset": 2359946,
+    "text": "Loading"
+  },
+  {
+    "offset": 2361422,
+    "text": "Terrorbyte"
+  },
+  {
+    "offset": 2362181,
+    "text": "InactiveMission"
+  },
+  {
+    "offset": 2362520,
+    "text": "ShotgunSmallMonolithic"
+  },
+  {
+    "offset": 2362556,
+    "text": "ShotgunLargeMonolithic"
+  },
+  {
+    "offset": 2362937,
+    "text": "Car_Crash_Light"
+  },
+  {
+    "offset": 2362953,
+    "text": "Car_Crash_Heavy"
+  },
+  {
+    "offset": 2365368,
+    "text": "Phone_SoundSet_Default"
+  },
+  {
+    "offset": 2365408,
+    "text": "~r~Error:~s~ Invalid Input."
+  },
+  {
+    "offset": 2365436,
+    "text": "~r~Error:~s~ Invalid Model."
+  },
+  {
+    "offset": 2366176,
+    "text": "Metal Detector"
+  },
+  {
+    "offset": 2367114,
+    "text": "Grenade Launcher"
+  },
+  {
+    "offset": 2367131,
+    "text": "Firework Launcher"
+  },
+  {
+    "offset": 2367149,
+    "text": "Homing Launcher"
+  },
+  {
+    "offset": 2367165,
+    "text": "Compact Grenade Launcher"
+  },
+  {
+    "offset": 2367202,
+    "text": "EMP Launcher"
+  },
+  {
+    "offset": 2367724,
+    "text": "Metallic Gold"
+  },
+  {
+    "offset": 2367738,
+    "text": "Metallic Platinum"
+  },
+  {
+    "offset": 2367756,
+    "text": "Metallic Gray & Lilca"
+  },
+  {
+    "offset": 2367778,
+    "text": "Metallic Purple & Lime"
+  },
+  {
+    "offset": 2367801,
+    "text": "Metallic Red"
+  },
+  {
+    "offset": 2367814,
+    "text": "Metallic Green"
+  },
+  {
+    "offset": 2367829,
+    "text": "Metallic Blue"
+  },
+  {
+    "offset": 2367843,
+    "text": "Metallic White & Aqua"
+  },
+  {
+    "offset": 2367865,
+    "text": "Metallic Red & Yellow"
+  },
+  {
+    "offset": 2369703,
+    "text": "Season's Greetings Frame"
+  },
+  {
+    "offset": 2369823,
+    "text": "Gilded Gun Metal Finish"
+  },
+  {
+    "offset": 2372371,
+    "text": "Etched Gun Metal Finish"
+  },
+  {
+    "offset": 2378538,
+    "text": "COMPONENT_EMPLAUNCHER_CLIP_01"
+  },
+  {
+    "offset": 2379048,
+    "text": "PHONE"
+  },
+  {
+    "offset": 2379302,
+    "text": "RELOAD"
+  },
+  {
+    "offset": 2381531,
+    "text": "SAVE_REPLAY_CLIP"
+  },
+  {
+    "offset": 2381567,
+    "text": "CELLPHONE_UP"
+  },
+  {
+    "offset": 2381580,
+    "text": "CELLPHONE_DOWN"
+  },
+  {
+    "offset": 2381595,
+    "text": "CELLPHONE_LEFT"
+  },
+  {
+    "offset": 2381610,
+    "text": "CELLPHONE_RIGHT"
+  },
+  {
+    "offset": 2381626,
+    "text": "CELLPHONE_SELECT"
+  },
+  {
+    "offset": 2381643,
+    "text": "CELLPHONE_CANCEL"
+  },
+  {
+    "offset": 2381660,
+    "text": "CELLPHONE_OPTION"
+  },
+  {
+    "offset": 2381677,
+    "text": "CELLPHONE_EXTRA_OPTION"
+  },
+  {
+    "offset": 2381700,
+    "text": "CELLPHONE_SCROLL_FORWARD"
+  },
+  {
+    "offset": 2381725,
+    "text": "CELLPHONE_SCROLL_BACKWARD"
+  },
+  {
+    "offset": 2381751,
+    "text": "CELLPHONE_CAMERA_FOCUS_LOCK"
+  },
+  {
+    "offset": 2381779,
+    "text": "CELLPHONE_CAMERA_GRID"
+  },
+  {
+    "offset": 2381801,
+    "text": "CELLPHONE_CAMERA_SELFIE"
+  },
+  {
+    "offset": 2381825,
+    "text": "CELLPHONE_CAMERA_DOF"
+  },
+  {
+    "offset": 2381846,
+    "text": "CELLPHONE_CAMERA_EXPRESSION"
+  },
+  {
+    "offset": 2382717,
+    "text": "ENTER_CHEAT_CODE"
+  },
+  {
+    "offset": 2383896,
+    "text": "REPLAY_SAVE"
+  },
+  {
+    "offset": 2384080,
+    "text": "REPLAY_TIMELINE_SAVE"
+  },
+  {
+    "offset": 2385747,
+    "text": "INACTIVE_MISSION"
+  },
+  {
+    "offset": 2389059,
+    "text": "frame_1"
+  },
+  {
+    "offset": 2389067,
+    "text": "frame_2"
+  },
+  {
+    "offset": 2389075,
+    "text": "frame_3"
+  },
+  {
+    "offset": 2389083,
+    "text": "frame_pickup_1"
+  },
+  {
+    "offset": 2389098,
+    "text": "frame_pickup_2"
+  },
+  {
+    "offset": 2389113,
+    "text": "frame_pickup_3"
+  },
+  {
+    "offset": 2389128,
+    "text": "frame_pickup_4"
+  },
+  {
+    "offset": 2390870,
+    "text": "transmission_f"
+  },
+  {
+    "offset": 2390885,
+    "text": "transmission_m"
+  },
+  {
+    "offset": 2390900,
+    "text": "transmission_r"
+  },
+  {
+    "offset": 2391315,
+    "text": "StayInLastFrame"
+  },
+  {
+    "offset": 2391356,
+    "text": "UpperBody StayInLastFrame"
+  },
+  {
+    "offset": 2391409,
+    "text": "SecondTask StayInLastFrame"
+  },
+  {
+    "offset": 2391483,
+    "text": "UpperBody SecondTask StayInLastFrame"
+  },
+  {
+    "offset": 2391565,
+    "text": "262152 StayInLastFrame"
+  },
+  {
+    "offset": 2391629,
+    "text": "DisableRootMotion StayInLastFrame"
+  },
+  {
+    "offset": 2391768,
+    "text": "Upperbody SecondTask UnkUnk StayInLastFrame"
+  },
+  {
+    "offset": 2392344,
+    "text": "Reload Data From File"
+  },
+  {
+    "offset": 2392601,
+    "text": "Loaded cutscene names from "
+  },
+  {
+    "offset": 2393968,
+    "text": " ~p~unloaded~s~."
+  },
+  {
+    "offset": 2393985,
+    "text": " ~b~loaded~s~."
+  },
+  {
+    "offset": 2394531,
+    "text": "In-Game Mobile Phone"
+  },
+  {
+    "offset": 2394552,
+    "text": "cellphone_controller"
+  },
+  {
+    "offset": 2394573,
+    "text": "Unload"
+  },
+  {
+    "offset": 2394784,
+    "text": "appmpjoblistnew"
+  },
+  {
+    "offset": 2394915,
+    "text": "cellphone_flashhand"
+  },
+  {
+    "offset": 2394935,
+    "text": "cheat_controller"
+  },
+  {
+    "offset": 2395139,
+    "text": "emergencycalllauncher"
+  },
+  {
+    "offset": 2395209,
+    "text": "fmmc_launcher"
+  },
+  {
+    "offset": 2395322,
+    "text": "fm_mission_controller"
+  },
+  {
+    "offset": 2395344,
+    "text": "fm_mission_creator"
+  },
+  {
+    "offset": 2395446,
+    "text": "mission_stat_alerter"
+  },
+  {
+    "offset": 2395467,
+    "text": "mission_stat_watcher"
+  },
+  {
+    "offset": 2395512,
+    "text": "net_cloud_mission_loader"
+  },
+  {
+    "offset": 2395537,
+    "text": "net_rank_tunable_loader"
+  },
+  {
+    "offset": 2395732,
+    "text": "taxilauncher"
+  },
+  {
+    "offset": 2396196,
+    "text": "Water Hack"
+  },
+  {
+    "offset": 2397492,
+    "text": "Surrender"
+  },
+  {
+    "offset": 2398135,
+    "text": "special_ped@mountain_dancer@monologue_1@monologue_1a"
+  },
+  {
+    "offset": 2398358,
+    "text": "oddjobs@assassinate@multi@yachttarget@lapdance"
+  },
+  {
+    "offset": 2398969,
+    "text": "oddjobs@bailbond_hobotwitchy"
+  },
+  {
+    "offset": 2399054,
+    "text": "oddjobs@bailbond_hobodepressed"
+  },
+  {
+    "offset": 2399344,
+    "text": "oddjobs@basejump@"
+  },
+  {
+    "offset": 2399932,
+    "text": "oddjobs@bailbond_mountain"
+  },
+  {
+    "offset": 2400719,
+    "text": "version"
+  },
+  {
+    "offset": 2401218,
+    "text": "special_ped@mime@monologue_8@monologue_8a"
+  },
+  {
+    "offset": 2401285,
+    "text": "special_ped@mime@monologue_7@monologue_7a"
+  },
+  {
+    "offset": 2401782,
+    "text": "savecouch@"
+  },
+  {
+    "offset": 2401820,
+    "text": "savem_default@"
+  },
+  {
+    "offset": 2402492,
+    "text": "~r~Error~s~: No favourites found. Go to ~b~Custom Input~s~ and add an animation to the favourites."
+  },
+  {
+    "offset": 2413578,
+    "text": "world_human_partying_female_partying_cellphone"
+  },
+  {
+    "offset": 2418603,
+    "text": "Standing With Phone"
+  },
+  {
+    "offset": 2418648,
+    "text": "Standing With Phone 2"
+  },
+  {
+    "offset": 2422802,
+    "text": "Weapon Animations (Doesn't Save)"
+  },
+  {
+    "offset": 2423742,
+    "text": "~r~Error:~s~ No decal overlays available for this ped model."
+  },
+  {
+    "offset": 2426339,
+    "text": "~r~Error:~s~ Either the ped died or it isn't an MP freemode model."
+  },
+  {
+    "offset": 2426844,
+    "text": "StartTaskSequencesOnLoad"
+  },
+  {
+    "offset": 2427296,
+    "text": "Save Outfit To File"
+  },
+  {
+    "offset": 2427572,
+    "text": "~r~Error:~s~ Unable to overwrite file."
+  },
+  {
+    "offset": 2427631,
+    "text": "~r~Error:~s~ Unable to rename file."
+  },
+  {
+    "offset": 2427687,
+    "text": "~r~Error:~s~ Unable to delete file."
+  },
+  {
+    "offset": 2428002,
+    "text": "~r~Error:~s~ Unable to add ped model."
+  },
+  {
+    "offset": 2428935,
+    "text": "SCREAM_TERROR"
+  },
+  {
+    "offset": 2429522,
+    "text": "Crash"
+  },
+  {
+    "offset": 2429528,
+    "text": "CRASH_GENERIC"
+  },
+  {
+    "offset": 2429726,
+    "text": "WAVELOAD_PAIN_MALE"
+  },
+  {
+    "offset": 2429757,
+    "text": "WAVELOAD_PAIN_FEMALE"
+  },
+  {
+    "offset": 2432155,
+    "text": "Scream Terror (Male)"
+  },
+  {
+    "offset": 2432176,
+    "text": "Scream Terror (Female)"
+  },
+  {
+    "offset": 2434281,
+    "text": "Force Preload Only"
+  },
+  {
+    "offset": 2434300,
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY"
+  },
+  {
+    "offset": 2434333,
+    "text": "Force Preload Only Shouted"
+  },
+  {
+    "offset": 2434360,
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY_SHOUTED"
+  },
+  {
+    "offset": 2434401,
+    "text": "Force Preload Only Shouted Clear"
+  },
+  {
+    "offset": 2434434,
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY_SHOUTED_CLEAR"
+  },
+  {
+    "offset": 2434481,
+    "text": "Force Preload Only Shouted Critical"
+  },
+  {
+    "offset": 2434517,
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY_SHOUTED_CRITICAL"
+  },
+  {
+    "offset": 2434567,
+    "text": "Megaphone"
+  },
+  {
+    "offset": 2434577,
+    "text": "SPEECH_PARAMS_MEGAPHONE"
+  },
+  {
+    "offset": 2434601,
+    "text": "Force Megaphone"
+  },
+  {
+    "offset": 2434617,
+    "text": "SPEECH_PARAMS_FORCE_MEGAPHONE"
+  },
+  {
+    "offset": 2435824,
+    "text": "Walk underwater"
+  },
+  {
+    "offset": 2436294,
+    "text": "Is (Nearby) Car (MAY CRASH)"
+  },
+  {
+    "offset": 2436348,
+    "text": "Has Overflowing Diaper (MAY CRASH)"
+  },
+  {
+    "offset": 2436455,
+    "text": "~r~Error:~s~ No longer in memory."
+  },
+  {
+    "offset": 2437258,
+    "text": "Water Splash"
+  },
+  {
+    "offset": 2437281,
+    "text": "scr_fbi5_ped_water_splash"
+  },
+  {
+    "offset": 2438312,
+    "text": "Water Explosion"
+  },
+  {
+    "offset": 2439389,
+    "text": "Sync Menyoo With Config File"
+  },
+  {
+    "offset": 2439706,
+    "text": "Reload Language Files"
+  },
+  {
+    "offset": 2439879,
+    "text": "~r~Error:~s~ Max spawn count reached."
+  },
+  {
+    "offset": 2440687,
+    "text": "~r~Error:~s~ Invalid model."
+  },
+  {
+    "offset": 2442375,
+    "text": "IPLsToLoad"
+  },
+  {
+    "offset": 2442386,
+    "text": "IPLsToUnload"
+  },
+  {
+    "offset": 2442457,
+    "text": "ImgLoadingCoords"
+  },
+  {
+    "offset": 2442497,
+    "text": "load_mp_maps"
+  },
+  {
+    "offset": 2442510,
+    "text": "load_sp_maps"
+  },
+  {
+    "offset": 2442585,
+    "text": "Press ~INPUT_LOOK_BEHIND~ to save "
+  },
+  {
+    "offset": 2444337,
+    "text": "~b~Note:~s~ Spooner Mode instructions only appear when Menyoo is closed."
+  },
+  {
+    "offset": 2444410,
+    "text": "~r~Error:~s~ Menu not opened yet."
+  },
+  {
+    "offset": 2444542,
+    "text": "Manage Saved Files"
+  },
+  {
+    "offset": 2444906,
+    "text": "Teleport To Reference When Loading File"
+  },
+  {
+    "offset": 2445089,
+    "text": "Reload Model List Files"
+  },
+  {
+    "offset": 2445113,
+    "text": "Save Database To File ("
+  },
+  {
+    "offset": 2445156,
+    "text": "File ~b~saved~s~."
+  },
+  {
+    "offset": 2445174,
+    "text": "~r~Error:~s~ Unable to save file."
+  },
+  {
+    "offset": 2445208,
+    "text": "Save World To File ("
+  },
+  {
+    "offset": 2445229,
+    "text": "Save Range To File ("
+  },
+  {
+    "offset": 2445279,
+    "text": "Load Placements"
+  },
+  {
+    "offset": 2445295,
+    "text": "File ~b~loaded~s~."
+  },
+  {
+    "offset": 2445314,
+    "text": "~r~Error:~s~ Unable to load file."
+  },
+  {
+    "offset": 2445496,
+    "text": "Enter filename with extension (file should be in menyooStuff/Audio):"
+  },
+  {
+    "offset": 2445674,
+    "text": "CD-Image Loading Coordinates"
+  },
+  {
+    "offset": 2446743,
+    "text": "Menyoo Customs"
+  },
+  {
+    "offset": 2446929,
+    "text": "~r~Error:~s~ There is an entity held in Spooner Mode."
+  },
+  {
+    "offset": 2446983,
+    "text": "~r~Error:~s~ No valid entities found in the database."
+  },
+  {
+    "offset": 2447280,
+    "text": "Speech Player  (Doesn't Save)"
+  },
+  {
+    "offset": 2447310,
+    "text": "Voice Changer  (Doesn't Save)"
+  },
+  {
+    "offset": 2447340,
+    "text": "Explosions  (Doesn't Save)"
+  },
+  {
+    "offset": 2447367,
+    "text": "Attach Objects (Doesn't Save)"
+  },
+  {
+    "offset": 2447397,
+    "text": "Companion (7 Max) (Doesn't Save)"
+  },
+  {
+    "offset": 2447430,
+    "text": "Piggyback Ride  (Doesn't Save)"
+  },
+  {
+    "offset": 2447461,
+    "text": "Shoulder Ride  (Doesn't Save)"
+  },
+  {
+    "offset": 2447598,
+    "text": "~r~Error:~s~ Can't do that to yourself."
+  },
+  {
+    "offset": 2447638,
+    "text": "~r~Error:~s~ No Waypoint Set."
+  },
+  {
+    "offset": 2448101,
+    "text": "~r~Error:~s~ Unable to add model."
+  },
+  {
+    "offset": 2448421,
+    "text": "Water Hydrant"
+  },
+  {
+    "offset": 2449743,
+    "text": "~r~Error:~s~ Entity is not in the Spooner Database"
+  },
+  {
+    "offset": 2449833,
+    "text": "~r~Error:~s~ Task list is empty."
+  },
+  {
+    "offset": 2452746,
+    "text": "xs_x18intmod_back_frames"
+  },
+  {
+    "offset": 2458941,
+    "text": "xs_x18intvip_lift_frames"
+  },
+  {
+    "offset": 2460112,
+    "text": "xs_x18intvip_windows_frames"
+  },
+  {
+    "offset": 2460140,
+    "text": "xs_x18intvip_windows_frames_em"
+  },
+  {
+    "offset": 2460171,
+    "text": "xs_x18intvip_windows_frames_em001"
+  },
+  {
+    "offset": 2460205,
+    "text": "xs_x18intvip_windows_frames_em002"
+  },
+  {
+    "offset": 2460239,
+    "text": "xs_x18intvip_windows_frames_em003"
+  },
+  {
+    "offset": 2460273,
+    "text": "xs_x18intvip_windows_frames_em004"
+  },
+  {
+    "offset": 2460307,
+    "text": "xs_x18intvip_windows_frames_em005"
+  },
+  {
+    "offset": 2469144,
+    "text": "Mission Carpark"
+  },
+  {
+    "offset": 2469351,
+    "text": "csr_inMission"
+  },
+  {
+    "offset": 2469432,
+    "text": "CS1_02_cf_onmission1"
+  },
+  {
+    "offset": 2469453,
+    "text": "CS1_02_cf_onmission2"
+  },
+  {
+    "offset": 2469474,
+    "text": "CS1_02_cf_onmission3"
+  },
+  {
+    "offset": 2469495,
+    "text": "CS1_02_cf_onmission4"
+  },
+  {
+    "offset": 2469516,
+    "text": "CS1_02_cf_offmission"
+  },
+  {
+    "offset": 2470055,
+    "text": "post_hiest_unload"
+  },
+  {
+    "offset": 2470232,
+    "text": "refit_unload"
+  },
+  {
+    "offset": 2471853,
+    "text": "Monochrome 1"
+  },
+  {
+    "offset": 2471866,
+    "text": "Monochrome 2"
+  },
+  {
+    "offset": 2471879,
+    "text": "Monochrome 3"
+  },
+  {
+    "offset": 2472499,
+    "text": "Bridge (Train Crash Location)"
+  },
+  {
+    "offset": 2472529,
+    "text": "canyonriver01_traincrash"
+  },
+  {
+    "offset": 2472754,
+    "text": "Trench (Plane Crash Location)"
+  },
+  {
+    "offset": 2472784,
+    "text": "Plane_crash_trench"
+  },
+  {
+    "offset": 2472975,
+    "text": "Underwater"
+  },
+  {
+    "offset": 2472986,
+    "text": "Online Related"
+  },
+  {
+    "offset": 2477606,
+    "text": "ba_office_door_frames"
+  },
+  {
+    "offset": 2480084,
+    "text": "ba_dlc_int_03_ba_dronelauncher001"
+  },
+  {
+    "offset": 2480194,
+    "text": "ba_dlc_int_03_ba_servers2"
+  },
+  {
+    "offset": 2480220,
+    "text": "ba_dlc_int_03_ba_serversscreens"
+  },
+  {
+    "offset": 2480252,
+    "text": "ba_dlc_int_03_ba_serversscreens2"
+  },
+  {
+    "offset": 2482164,
+    "text": "Mission Objective"
+  },
+  {
+    "offset": 2482219,
+    "text": "Update to current"
+  },
+  {
+    "offset": 2482249,
+    "text": "SavedMapLocations.xml"
+  },
+  {
+    "offset": 2482271,
+    "text": "SavedMapLocations"
+  },
+  {
+    "offset": 2482289,
+    "text": "Save Current Location"
+  },
+  {
+    "offset": 2482315,
+    "text": "Location ~b~saved~s~."
+  },
+  {
+    "offset": 2483104,
+    "text": "~r~Error:~s~ Too many entities in world."
+  },
+  {
+    "offset": 2483169,
+    "text": "~r~Error:~s~ Unable to build yacht. Try again."
+  },
+  {
+    "offset": 2483653,
+    "text": "Menyoo Yacht"
+  },
+  {
+    "offset": 2485383,
+    "text": "Gun Metal"
+  },
+  {
+    "offset": 2485914,
+    "text": "Metal"
+  },
+  {
+    "offset": 2486004,
+    "text": "Standard Metallic"
+  },
+  {
+    "offset": 2486022,
+    "text": "Dark Metallic"
+  },
+  {
+    "offset": 2486036,
+    "text": "Bright Metallic"
+  },
+  {
+    "offset": 2486052,
+    "text": "Brushed Metal"
+  },
+  {
+    "offset": 2486740,
+    "text": "~r~Error:~s~ Vehicle has no extras."
+  },
+  {
+    "offset": 2488163,
+    "text": "Drive On Water"
+  },
+  {
+    "offset": 2488269,
+    "text": "~r~Error:~s~ You are not in a vehicle."
+  },
+  {
+    "offset": 2488308,
+    "text": "~r~Error:~s~ You are not in a helicopter."
+  },
+  {
+    "offset": 2488509,
+    "text": "You can drive and walk on water now!"
+  },
+  {
+    "offset": 2489093,
+    "text": "Water Hydrants"
+  },
+  {
+    "offset": 2489715,
+    "text": "Saved Vehicles"
+  },
+  {
+    "offset": 2489993,
+    "text": "Reload Previews"
+  },
+  {
+    "offset": 2490158,
+    "text": "~r~Error:~s~ Unable to remove model."
+  },
+  {
+    "offset": 2490214,
+    "text": "~r~Error:~s~ Invalid vehicle."
+  },
+  {
+    "offset": 2490244,
+    "text": "menyoo_ver"
+  },
+  {
+    "offset": 2490271,
+    "text": "Vehicle saved - "
+  },
+  {
+    "offset": 2490293,
+    "text": "Unable to save vehicle."
+  },
+  {
+    "offset": 2490317,
+    "text": "Unable to load vehicle file "
+  },
+  {
+    "offset": 2490346,
+    "text": "Loaded vehicle file "
+  },
+  {
+    "offset": 2490491,
+    "text": "Saved Vehicle Carvariations"
+  },
+  {
+    "offset": 2490552,
+    "text": "Save Current Vehicle"
+  },
+  {
+    "offset": 2490579,
+    "text": "~r~Error~s~ renaming file."
+  },
+  {
+    "offset": 2490606,
+    "text": "~r~Error~s~ deleting file."
+  },
+  {
+    "offset": 2491127,
+    "text": "~b~Note:~s~ You cannot use other Menyoo weapon mods with this on."
+  },
+  {
+    "offset": 2492478,
+    "text": "~r~Error:~s~ Unable to add weapon."
+  },
+  {
+    "offset": 2492557,
+    "text": "~r~Error:~s~ Unable to remove weapon."
+  },
+  {
+    "offset": 2492831,
+    "text": "Loadout"
+  },
+  {
+    "offset": 2492872,
+    "text": "Save Current Loadout"
+  },
+  {
+    "offset": 2492893,
+    "text": "Enter loadout name:"
+  },
+  {
+    "offset": 2492913,
+    "text": "Loadout ~b~saved~s~."
+  },
+  {
+    "offset": 2492934,
+    "text": "~r~Error:~s~ Unable to save loadout."
+  },
+  {
+    "offset": 2492971,
+    "text": "Loadout ~b~applied~s~."
+  },
+  {
+    "offset": 2492994,
+    "text": "~r~Error~s~ applying loadout."
+  },
+  {
+    "offset": 2493250,
+    "text": "Water Hack (For Waves At Beaches)"
+  },
+  {
+    "offset": 2493443,
+    "text": "/menyooStuff"
+  },
+  {
+    "offset": 2493456,
+    "text": "/menyooStuff/Vehicle"
+  },
+  {
+    "offset": 2493477,
+    "text": "/menyooStuff/Outfit"
+  },
+  {
+    "offset": 2493497,
+    "text": "/menyooStuff/Spooner"
+  },
+  {
+    "offset": 2493518,
+    "text": "/menyooStuff/Audio"
+  },
+  {
+    "offset": 2493537,
+    "text": "/menyooStuff/Graphics"
+  },
+  {
+    "offset": 2493559,
+    "text": "/menyooStuff/Graphics/Speedo"
+  },
+  {
+    "offset": 2493588,
+    "text": "/menyooStuff/WeaponsLoadout"
+  },
+  {
+    "offset": 2493616,
+    "text": "/menyooStuff/Language"
+  },
+  {
+    "offset": 2493659,
+    "text": "menyooLog.txt"
+  },
+  {
+    "offset": 2493673,
+    "text": "Menyoo "
+  },
+  {
+    "offset": 2493699,
+    "text": "ERROR: "
+  },
+  {
+    "offset": 2493953,
+    "text": "/menyooConfig.ini"
+  },
+  {
+    "offset": 2493971,
+    "text": "/scripts/menyooStuff"
+  },
+  {
+    "offset": 2494254,
+    "text": "No error"
+  },
+  {
+    "offset": 2494282,
+    "text": "Error reading from file/stream"
+  },
+  {
+    "offset": 2494339,
+    "text": "Internal error occurred"
+  },
+  {
+    "offset": 2494392,
+    "text": "Error parsing document declaration/processing instruction"
+  },
+  {
+    "offset": 2494450,
+    "text": "Error parsing comment"
+  },
+  {
+    "offset": 2494472,
+    "text": "Error parsing CDATA section"
+  },
+  {
+    "offset": 2494500,
+    "text": "Error parsing document type declaration"
+  },
+  {
+    "offset": 2494540,
+    "text": "Error parsing PCDATA section"
+  },
+  {
+    "offset": 2494569,
+    "text": "Error parsing start element tag"
+  },
+  {
+    "offset": 2494601,
+    "text": "Error parsing element attribute"
+  },
+  {
+    "offset": 2494633,
+    "text": "Error parsing end element tag"
+  },
+  {
+    "offset": 2494772,
+    "text": "Unknown error"
+  },
+  {
+    "offset": 2495133,
+    "text": "<?xml version=\"1.0\""
+  },
+  {
+    "offset": 2495229,
+    "text": "_result.error"
+  },
+  {
+    "offset": 2495292,
+    "text": "Internal error"
+  },
+  {
+    "offset": 2496850,
+    "text": "error_oom"
+  },
+  {
+    "offset": 2496860,
+    "text": "_alloc->_error"
+  },
+  {
+    "offset": 2499287,
+    "text": "load_stream_data_noseek"
+  },
+  {
+    "offset": 2499373,
+    "text": "load_stream_data_seek"
+  },
+  {
+    "offset": 2499427,
+    "text": "[Menyoo] %s: %s"
+  },
+  {
+    "offset": 2591537,
+    "text": "_getGameVersion"
+  },
+  {
+    "offset": 2591995,
+    "text": "__ZNKSt13runtime_error4whatEv"
+  },
+  {
+    "offset": 2592133,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 2592159,
+    "text": "__ZNSt11logic_errorC2ERKS_"
+  },
+  {
+    "offset": 2592186,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 2592236,
+    "text": "__ZNSt13runtime_errorC1EPKc"
+  },
+  {
+    "offset": 2592264,
+    "text": "__ZNSt13runtime_errorC1ERKS_"
+  },
+  {
+    "offset": 2592293,
+    "text": "__ZNSt13runtime_errorD1Ev"
+  },
+  {
+    "offset": 2595991,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 2596416,
+    "text": "___error"
+  },
+  {
+    "offset": 2596683,
+    "text": "_ferror"
+  },
+  {
+    "offset": 2597089,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 2722715,
+    "text": "__ZNKSt13runtime_error4whatEv"
+  },
+  {
+    "offset": 2722878,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 2722904,
+    "text": "__ZNSt11logic_errorC2ERKS_"
+  },
+  {
+    "offset": 2722931,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 2722981,
+    "text": "__ZNSt13runtime_errorC1EPKc"
+  },
+  {
+    "offset": 2723009,
+    "text": "__ZNSt13runtime_errorC1ERKS_"
+  },
+  {
+    "offset": 2723038,
+    "text": "__ZNSt13runtime_errorD1Ev"
+  },
+  {
+    "offset": 2727638,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 2727983,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 2728861,
+    "text": "___error"
+  },
+  {
+    "offset": 2729178,
+    "text": "_ferror"
+  },
+  {
+    "offset": 2729274,
+    "text": "_getGameVersion"
+  },
+  {
+    "offset": 2731503,
+    "text": "__ZN9GTAmemory20LoadGlobalGXTEntriesEv"
+  },
+  {
+    "offset": 2734547,
+    "text": "__ZNSt3__16vectorIiNS_9allocatorIiEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2734620,
+    "text": "__ZNSt3__120__throw_length_errorB9nqe220106EPKc"
+  },
+  {
+    "offset": 2734668,
+    "text": "__ZNSt12length_errorC1B9nqe220106EPKc"
+  },
+  {
+    "offset": 2734851,
+    "text": "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2735267,
+    "text": "__ZNSt3__16vectorIjNS_9allocatorIjEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2736376,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN9DxHookIMG9DxTextureEEENS5_ISA_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2741185,
+    "text": "__ZNSt3__16vectorIN8nlohmann16json_abi_v3_11_210basic_jsonINS_3mapES0_NS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEbxydS8_NS2_14adl_serializerENS0_IhNS8_IhEEEEEENS8_ISE_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2744292,
+    "text": "__ZNSt3__16vectorIN8Language4LangENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2747608,
+    "text": "__ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2748210,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail28json_sax_dom_callback_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_11parse_errorEEEbmRKSC_RKT_"
+  },
+  {
+    "offset": 2748717,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_error6createIDnLi0EEES2_iRKNS1_10position_tERKNSt3__112basic_stringIcNS7_11char_traitsIcEENS7_9allocatorIcEEEET_"
+  },
+  {
+    "offset": 2749158,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_errorD1Ev"
+  },
+  {
+    "offset": 2749899,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail19json_sax_dom_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_11parse_errorEEEbmRKSC_RKT_"
+  },
+  {
+    "offset": 2750476,
+    "text": "__ZNSt3__16vectorIbNS_9allocatorIbEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2751710,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail28json_sax_dom_callback_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_12out_of_rangeEEEbmRKSC_RKT_"
+  },
+  {
+    "offset": 2753290,
+    "text": "__ZNSt3__16vectorIPN8nlohmann16json_abi_v3_11_210basic_jsonINS_3mapES0_NS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEbxydS8_NS2_14adl_serializerENS0_IhNS8_IhEEEEEENS8_ISF_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2755698,
+    "text": "__ZNSt3__16vectorIhNS_9allocatorIhEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2756342,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail10type_error6createIPNS0_10basic_jsonINSt3__13mapENS5_6vectorENS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEbxydSB_NS0_14adl_serializerENS7_IhNSB_IhEEEEEELi0EEES2_iRKSD_T_"
+  },
+  {
+    "offset": 2756889,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail10type_errorD1Ev"
+  },
+  {
+    "offset": 2757017,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail10type_errorD0Ev"
+  },
+  {
+    "offset": 2759380,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_errorC1ERKS2_"
+  },
+  {
+    "offset": 2759440,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_errorD0Ev"
+  },
+  {
+    "offset": 2759647,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_error15position_stringERKNS1_10position_tE"
+  },
+  {
+    "offset": 2760013,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail19json_sax_dom_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_12out_of_rangeEEEbmRKSC_RKT_"
+  },
+  {
+    "offset": 2764309,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail10type_error6createIPKNS0_10basic_jsonINSt3__13mapENS5_6vectorENS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEbxydSB_NS0_14adl_serializerENS7_IhNSB_IhEEEEEELi0EEES2_iRKSD_T_"
+  },
+  {
+    "offset": 2766336,
+    "text": "__ZN14MenuPressTimer6UpdateEv"
+  },
+  {
+    "offset": 2766601,
+    "text": "__ZN9MenuInput23UpdateDeltaCursorNormalEv"
+  },
+  {
+    "offset": 2766909,
+    "text": "__ZN8GRAPHICSL11DRAW_SPRITEEPKcS1_fffffiiiiij"
+  },
+  {
+    "offset": 2766955,
+    "text": "__ZN8GRAPHICSL9DRAW_RECTEffffiiiii"
+  },
+  {
+    "offset": 2769777,
+    "text": "__ZNSt3__16vectorI13Scaleform_IbTNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2769978,
+    "text": "__ZNSt3__16vectorIN12MouseSupport10ItemNumberENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2770491,
+    "text": "__ZN10MenuConfig10ConfigSaveEv"
+  },
+  {
+    "offset": 2771910,
+    "text": "__ZN15CSimpleIniTemplIc16SI_GenericNoCaseIcE11SI_ConvertAIcEE8LoadFileEP7__sFILE"
+  },
+  {
+    "offset": 2771991,
+    "text": "__ZN15CSimpleIniTemplIc16SI_GenericNoCaseIcE11SI_ConvertAIcEE8LoadDataEPKcm"
+  },
+  {
+    "offset": 2772327,
+    "text": "__ZNK15CSimpleIniTemplIc16SI_GenericNoCaseIcE11SI_ConvertAIcEE17LoadMultiLineTextERPcRPKcS8_b"
+  },
+  {
+    "offset": 2774576,
+    "text": "__ZNK15CSimpleIniTemplIc16SI_GenericNoCaseIcE11SI_ConvertAIcEE4SaveERNS4_12OutputWriterEb"
+  },
+  {
+    "offset": 2775161,
+    "text": "__ZNSt3__14listIN15CSimpleIniTemplIc16SI_GenericNoCaseIcE11SI_ConvertAIcEE5EntryENS_9allocatorIS7_EEE6__sortINS7_9LoadOrderEEENS_15__list_iteratorIS7_PvEESF_SF_mRT_"
+  },
+  {
+    "offset": 2775544,
+    "text": "__Z16ThreadMenyooMainv"
+  },
+  {
+    "offset": 2775567,
+    "text": "__Z10MenyooMainv"
+  },
+  {
+    "offset": 2775584,
+    "text": "__Z16TickMenyooConfigv"
+  },
+  {
+    "offset": 2775718,
+    "text": "__Z27display_full_hud_this_frameb"
+  },
+  {
+    "offset": 2775807,
+    "text": "__Z31update_nearby_stuff_arrays_tickv"
+  },
+  {
+    "offset": 2777663,
+    "text": "__Z31set_vehicle_nos_ptfx_this_frame10GTAvehicle"
+  },
+  {
+    "offset": 2777712,
+    "text": "__ZN8GRAPHICSL48START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_ENTITYEPKcifffffffiii"
+  },
+  {
+    "offset": 2778055,
+    "text": "__Z14drive_on_water6GTApedRi"
+  },
+  {
+    "offset": 2779355,
+    "text": "__Z18Set_Walkunderwateri"
+  },
+  {
+    "offset": 2780791,
+    "text": "__ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2781174,
+    "text": "__ZNSt3__16vectorI10GTAvehicleNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2782681,
+    "text": "__ZNSt3__16vectorIN14_FlameThrower_23FlameThrowerPlayerAndFxENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2785194,
+    "text": "__ZN8GRAPHICSL9ADD_DECALEiffffffffffffffffiii"
+  },
+  {
+    "offset": 2785416,
+    "text": "__ZNSt3__16vectorIN8GTAmodel5ModelENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2785601,
+    "text": "__ZNSt3__16vectorI7GTApropNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2786624,
+    "text": "__ZNSt3__16vectorIN9_RopeGun_15EntitiesAndRopeENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2791424,
+    "text": "__ZN6Camera16RenderScriptCamsEb"
+  },
+  {
+    "offset": 2792999,
+    "text": "__ZN4Game14CustomHelpText13ShowThisFrameERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2793107,
+    "text": "__ZN4Game14CustomHelpText13ShowThisFrameERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEE"
+  },
+  {
+    "offset": 2793197,
+    "text": "__ZN4Game14CustomHelpText13ShowThisFrameERNSt3__113basic_ostreamIwNS1_11char_traitsIwEEEE"
+  },
+  {
+    "offset": 2793287,
+    "text": "__ZN4Game14CustomHelpText13ShowThisFrameEv"
+  },
+  {
+    "offset": 2793836,
+    "text": "__ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2794247,
+    "text": "__ZN9DxHookIMG9DxTexture4LoadERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2794669,
+    "text": "__ZN9DxHookIMG25LoadAllMenyooTexturesInitEv"
+  },
+  {
+    "offset": 2797301,
+    "text": "__ZNK9GTAentity9IsInWaterEv"
+  },
+  {
+    "offset": 2797585,
+    "text": "__ZNK9GTAentity17MissionEntity_getEv"
+  },
+  {
+    "offset": 2797622,
+    "text": "__ZN9GTAentity17MissionEntity_setEb"
+  },
+  {
+    "offset": 2803574,
+    "text": "__ZN6GTAped24DiesInstantlyInWater_setEb"
+  },
+  {
+    "offset": 2803614,
+    "text": "__ZN6GTAped17DrownsInWater_setEb"
+  },
+  {
+    "offset": 2804992,
+    "text": "__ZNK6GTAped11IsReloadingEv"
+  },
+  {
+    "offset": 2805072,
+    "text": "__ZNK6GTAped20IsSwimmingUnderWaterEv"
+  },
+  {
+    "offset": 2806930,
+    "text": "__ZNSt3__16vectorI9GTAentityNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2807014,
+    "text": "__ZNSt3__16vectorINS_4pairIjiEENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2807463,
+    "text": "__ZNSt3__16vectorI24s_Weapon_Components_TintNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2816915,
+    "text": "__ZNSt3__16vectorI11VehicleDoorNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2818083,
+    "text": "__ZN4Game5Sound9GameSound8LoadBankERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2818185,
+    "text": "__ZN4Game5Sound9GameSound10UnloadBankERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2820067,
+    "text": "__ZN4Game5Print23PrintError_InvalidInputEv"
+  },
+  {
+    "offset": 2820110,
+    "text": "__ZN4Game5Print23PrintError_InvalidModelEv"
+  },
+  {
+    "offset": 2820935,
+    "text": "__ZN14GameplayCamera11IsRenderingEv"
+  },
+  {
+    "offset": 2823521,
+    "text": "__ZNK8GTAmodel5Model4LoadEv"
+  },
+  {
+    "offset": 2823549,
+    "text": "__ZNK8GTAmodel5Model4LoadEj"
+  },
+  {
+    "offset": 2823577,
+    "text": "__ZNK8GTAmodel5Model11LoadAndWaitEv"
+  },
+  {
+    "offset": 2823613,
+    "text": "__ZNK8GTAmodel5Model8IsLoadedEv"
+  },
+  {
+    "offset": 2823645,
+    "text": "__ZNK8GTAmodel5Model6UnloadEv"
+  },
+  {
+    "offset": 2823675,
+    "text": "__ZNK8GTAmodel5Model13LoadCollisionEv"
+  },
+  {
+    "offset": 2823713,
+    "text": "__ZNK8GTAmodel5Model13LoadCollisionEj"
+  },
+  {
+    "offset": 2823751,
+    "text": "__ZNK8GTAmodel5Model17IsCollisionLoadedEv"
+  },
+  {
+    "offset": 2823793,
+    "text": "__ZNK8GTAmodel5Model20LoadCollisionAndWaitEv"
+  },
+  {
+    "offset": 2825235,
+    "text": "__ZNSt3__16vectorI9NamedRgbSNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2825820,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPNS0_INS1_IS7_S7_EENS5_IS8_EEEEEENS5_ISC_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2826197,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS5_IS8_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2827609,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPNS0_IN8GTAmodel5ModelENS5_IS9_EEEEEENS5_ISD_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2832636,
+    "text": "__ZNK4PTFX10LoopedPTFX13IsAssetLoadedEv"
+  },
+  {
+    "offset": 2832676,
+    "text": "__ZN4PTFX10LoopedPTFX9LoadAssetEv"
+  },
+  {
+    "offset": 2832710,
+    "text": "__ZN4PTFX10LoopedPTFX11UnloadAssetEv"
+  },
+  {
+    "offset": 2833818,
+    "text": "__ZNK4PTFX13NonLoopedPTFX13IsAssetLoadedEv"
+  },
+  {
+    "offset": 2833861,
+    "text": "__ZN4PTFX13NonLoopedPTFX9LoadAssetEv"
+  },
+  {
+    "offset": 2833898,
+    "text": "__ZN4PTFX13NonLoopedPTFX9LoadAssetEj"
+  },
+  {
+    "offset": 2833935,
+    "text": "__ZN4PTFX13NonLoopedPTFX11UnloadAssetEv"
+  },
+  {
+    "offset": 2834116,
+    "text": "__ZN8GRAPHICSL48START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_ENTITYEPKcifffffffiii"
+  },
+  {
+    "offset": 2834196,
+    "text": "__ZN8GRAPHICSL50START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_PED_BONEEPKciffffffifiii"
+  },
+  {
+    "offset": 2834481,
+    "text": "__ZN8GRAPHICSL47START_NETWORKED_PARTICLE_FX_NON_LOOPED_AT_COORDEPKcfffffffiiii"
+  },
+  {
+    "offset": 2836114,
+    "text": "__ZN4Rope17AreTexturesLoadedEv"
+  },
+  {
+    "offset": 2836145,
+    "text": "__ZN4Rope12LoadTexturesEv"
+  },
+  {
+    "offset": 2836171,
+    "text": "__ZN4Rope14UnloadTexturesEv"
+  },
+  {
+    "offset": 2836415,
+    "text": "__ZNK9Scaleform9HasLoadedEv"
+  },
+  {
+    "offset": 2836443,
+    "text": "__ZN9Scaleform4LoadERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2836530,
+    "text": "__ZN9Scaleform6UnloadEv"
+  },
+  {
+    "offset": 2837198,
+    "text": "__ZN9Scaleform8Render2DE4RGBA"
+  },
+  {
+    "offset": 2837228,
+    "text": "__ZN9Scaleform19Render2DScreenSpaceERK7Vector2S2_4RGBA"
+  },
+  {
+    "offset": 2837283,
+    "text": "__ZN9Scaleform8Render3DERK7Vector3S2_S2_S2_"
+  },
+  {
+    "offset": 2837327,
+    "text": "__ZN9Scaleform16Render3DAdditiveERK7Vector3S2_S2_S2_"
+  },
+  {
+    "offset": 2839224,
+    "text": "__ZN5Tasks18PutAwayMobilePhoneEv"
+  },
+  {
+    "offset": 2839324,
+    "text": "__ZN5Tasks12ReloadWeaponEv"
+  },
+  {
+    "offset": 2840060,
+    "text": "__ZN5Tasks14UseMobilePhoneEv"
+  },
+  {
+    "offset": 2840089,
+    "text": "__ZN5Tasks14UseMobilePhoneEi"
+  },
+  {
+    "offset": 2843499,
+    "text": "__ZNSt3__16vectorI20NamedWeaponComponentNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2843968,
+    "text": "__ZNSt3__16vectorI19WeaponAndComponentsNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2844610,
+    "text": "__ZN5World19RenderingCamera_getEv"
+  },
+  {
+    "offset": 2844644,
+    "text": "__ZN5World19RenderingCamera_setE6Camerab"
+  },
+  {
+    "offset": 2849251,
+    "text": "__ZNSt3__16vectorI10CheckpointNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2849426,
+    "text": "__ZNSt3__16vectorI6GTApedNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2849697,
+    "text": "__ZNSt3__16vectorI7GTAblipNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2850233,
+    "text": "__ZNSt3__16vectorIN12DrivingStyle17NamedDrivingStyleENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2850728,
+    "text": "__ZNSt3__16vectorIN4Bone12NamedPedBoneENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2851803,
+    "text": "__ZNSt3__16vectorIN3sub19AnimalRiding_catind13AnimalAndSeatENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2852928,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEN3sub19BreatheStuff_catind15BreathePtfxTypeEEENS5_ISB_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2857490,
+    "text": "__ZN3sub14MapMods_catind12mm_unloadAllEv"
+  },
+  {
+    "offset": 2857531,
+    "text": "__ZN3sub14MapMods_catind9GTAmapmod6UnloadEb"
+  },
+  {
+    "offset": 2857708,
+    "text": "__ZN3sub14MapMods_catind9GTAmapmod4LoadEb"
+  },
+  {
+    "offset": 2860544,
+    "text": "__ZN8GRAPHICSL27SET_ARTIFICIAL_LIGHTS_STATEEi"
+  },
+  {
+    "offset": 2860590,
+    "text": "__ZN8GRAPHICSL35SET_ARTIFICIAL_VEHICLE_LIGHTS_STATEEi"
+  },
+  {
+    "offset": 2860762,
+    "text": "__ZN8GRAPHICSL22SET_TIMECYCLE_MODIFIEREPKc"
+  },
+  {
+    "offset": 2860805,
+    "text": "__ZN8GRAPHICSL31SET_TIMECYCLE_MODIFIER_STRENGTHEf"
+  },
+  {
+    "offset": 2860988,
+    "text": "__ZN3sub16WaterHack_catind4TickEv"
+  },
+  {
+    "offset": 2861022,
+    "text": "__ZN3sub16WaterHack_catind13Sub_WaterHackEv"
+  },
+  {
+    "offset": 2861384,
+    "text": "__ZN3sub16WaterHack_catind9WaterHack11DoWaterHackEv"
+  },
+  {
+    "offset": 2866123,
+    "text": "__ZNSt3__16vectorINS_4pairIiNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS5_IS8_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2869543,
+    "text": "__ZNSt3__16vectorIN3sub19AnimationSub_catind14NamedAnimationENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2872226,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjEENS5_IS8_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2875549,
+    "text": "__ZN3sub22PedHeadFeatures_catind22UpdatePedHeadBlendDataER6GTApedRK16PedHeadBlendDatab"
+  },
+  {
+    "offset": 2876715,
+    "text": "__ZNSt3__16vectorIN3sub16PedDecals_catind13PedDecalValueENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2879387,
+    "text": "__ZNSt3__16vectorIN3sub16PedDecals_catind13NamedPedDecalENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2881578,
+    "text": "__ZNSt3__16vectorIN3sub7Spooner27SpoonerEntityWithInitHandleENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2882419,
+    "text": "__ZNSt3__16vectorIN3sub7Spooner13SpoonerEntityENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2886906,
+    "text": "__ZNSt3__16vectorIN3sub13Speech_catind14AmbientVoice_tENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2890549,
+    "text": "__ZNSt3__16vectorIN3sub27PedConfigFlagManager_catind13NamedPedFlagSENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2891503,
+    "text": "__ZNSt3__16vectorIN3sub11Ptfx_catind5PtfxSENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2892299,
+    "text": "__ZNSt3__16vectorIN3sub11Ptfx_catind8PtfxlopSENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2892862,
+    "text": "__ZNSt3__16vectorIN3sub21SettingsThemes_catind16MenyooThemeNamedENS_9allocatorIS3_EEED1B9nqe220106Ev"
+  },
+  {
+    "offset": 2893006,
+    "text": "__ZN3sub21SettingsThemes_catind11MenyooThemeeqERKS1_"
+  },
+  {
+    "offset": 2893059,
+    "text": "__ZN3sub21SettingsThemes_catind11MenyooTheme9SetActiveEv"
+  },
+  {
+    "offset": 2893116,
+    "text": "__ZN3sub21SettingsThemes_catind16MenyooThemeNamedC2ERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERKNS0_11MenyooThemeE"
+  },
+  {
+    "offset": 2893255,
+    "text": "__ZNSt3__16vectorIN3sub21SettingsThemes_catind16MenyooThemeNamedENS_9allocatorIS3_EEE16__init_with_sizeB9nqe220106IPKS3_S9_EEvT_T0_m"
+  },
+  {
+    "offset": 2893388,
+    "text": "__ZNSt3__128__exception_guard_exceptionsINS_6vectorIN3sub21SettingsThemes_catind16MenyooThemeNamedENS_9allocatorIS4_EEE16__destroy_vectorEED1B9nqe220106Ev"
+  },
+  {
+    "offset": 2893543,
+    "text": "__ZNSt3__16vectorIN3sub21SettingsThemes_catind16MenyooThemeNamedENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2893664,
+    "text": "__ZNSt3__128__exception_guard_exceptionsINS_29_AllocatorDestroyRangeReverseINS_9allocatorIN3sub21SettingsThemes_catind16MenyooThemeNamedEEEPS5_EEED1B9nqe220106Ev"
+  },
+  {
+    "offset": 2894501,
+    "text": "__ZNSt3__16vectorINS_4pairI7GTAblipNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENS6_IS9_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2903412,
+    "text": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb"
+  },
+  {
+    "offset": 2903527,
+    "text": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE"
+  },
+  {
+    "offset": 2903706,
+    "text": "__ZN3sub7Spooner14FileManagement22LoadPlacementsFromFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2903927,
+    "text": "__ZN3sub7Spooner14FileManagement27LoadPlacementsFromSP00NFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2904881,
+    "text": "__ZNSt3__16vectorIN3sub7Spooner27SpoonerMarkerWithInitHandleENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2905664,
+    "text": "__ZNSt3__16vectorIN3sub7Spooner13SpoonerMarkerENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2906882,
+    "text": "__ZNSt3__16vectorI7Vector3NS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2908103,
+    "text": "__ZNSt3__16vectorINS_4pairI9GTAentityjEENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2908764,
+    "text": "__ZN3sub7Spooner7STSTask21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2909413,
+    "text": "__ZNSt3__16vectorINS_4pairIN3sub7Spooner11STSTaskTypeENS1_INS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE10EntityTypeEEEENS8_ISD_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2911040,
+    "text": "__ZN3sub7Spooner8STSTasks8UsePhoneC2Ev"
+  },
+  {
+    "offset": 2911079,
+    "text": "__ZN3sub7Spooner8STSTasks8UsePhoneC1Ev"
+  },
+  {
+    "offset": 2911118,
+    "text": "__ZN3sub7Spooner8STSTasks8UsePhone4RunPER6GTAped"
+  },
+  {
+    "offset": 2912467,
+    "text": "__ZN3sub7Spooner8STSTasks10FaceEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2913410,
+    "text": "__ZN3sub7Spooner8STSTasks12LookAtEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2915822,
+    "text": "__ZN3sub7Spooner8STSTasks12FollowEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2918077,
+    "text": "__ZN3sub7Spooner8STSTasks13PlayAnimation21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2919311,
+    "text": "__ZN3sub7Spooner8STSTasks11AimAtEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2920160,
+    "text": "__ZN3sub7Spooner8STSTasks13ShootAtEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2921005,
+    "text": "__ZN3sub7Spooner8STSTasks8FightPed21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2921443,
+    "text": "__ZN3sub7Spooner8STSTasks10SpeakToPed21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2922345,
+    "text": "__ZN3sub7Spooner8STSTasks15WarpIntoVehicle21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2922803,
+    "text": "__ZN3sub7Spooner8STSTasks12EnterVehicle21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2924443,
+    "text": "__ZN3sub7Spooner8STSTasks17DriveFollowEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2927631,
+    "text": "__ZN3sub7Spooner8STSTasks17OscillateToEntity21LoadTargetingDressingEii"
+  },
+  {
+    "offset": 2932736,
+    "text": "__ZNSt3__16vectorIPN3sub7Spooner7STSTaskENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2933104,
+    "text": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv"
+  },
+  {
+    "offset": 2933147,
+    "text": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv"
+  },
+  {
+    "offset": 2933544,
+    "text": "__ZN3sub7Spooner8Submenus30Sub_SaveFiles_Load_LegacySP00NEv"
+  },
+  {
+    "offset": 2938847,
+    "text": "__ZN3sub7Spooner8Submenus16Sub_TaskSequence8UsePhoneEv"
+  },
+  {
+    "offset": 2942694,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEP7Vector3EENS5_ISA_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2943437,
+    "text": "__ZNSt3__16vectorINS_4pairIN3sub7Spooner8STSTasks13FreezeInPlace11eFreezeTypeENS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEEENSA_ISD_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2946278,
+    "text": "__ZNSt3__16vectorINS_17basic_string_viewIcNS_11char_traitsIcEEEENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2950023,
+    "text": "__ZNSt3__16vectorIN3sub24TeleportLocations_catind14BikerInteriors10Businesses16BusinessLocationENS_9allocatorIS5_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2951472,
+    "text": "__ZN3sub24TeleportLocations_catind10Facilities18UpdateFacilityPropERNS1_21FacilityInfoStructureERKNS1_27FacilityInteriorOptionArrayE"
+  },
+  {
+    "offset": 2958077,
+    "text": "__ZN3sub24TeleportLocations_catind7Hangars16UpdateHangarPropERNS1_19HangarInfoStructureERKNS1_25HangarInteriorOptionArrayE"
+  },
+  {
+    "offset": 2958797,
+    "text": "__ZNSt3__16vectorIN3sub24TeleportLocations_catind7Hangars14HangarLocationENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2962899,
+    "text": "__ZNSt3__16vectorIN3sub24TeleportLocations_catind21NamedTeleLocationListENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2964608,
+    "text": "__ZNSt3__16vectorIN3sub24TeleportLocations_catind13OfficeGarages20OfficeGarageLocationENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2965427,
+    "text": "__ZNSt3__16vectorINS_4pairIKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPKNS0_IN3sub24TeleportLocations_catind13OfficeGarages20OfficeGarageLocationENS5_ISC_EEEEEENS5_ISH_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2966713,
+    "text": "__Z23teleport_to_missionBlip6GTAped"
+  },
+  {
+    "offset": 2966882,
+    "text": "__ZN3sub24TeleportLocations_catind11TeleMethods16ToMissionBlip241Ev"
+  },
+  {
+    "offset": 2967436,
+    "text": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv"
+  },
+  {
+    "offset": 2969276,
+    "text": "__ZNSt3__16vectorINS_4pairI7Vector3fEENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2969370,
+    "text": "__ZNSt3__16vectorINS_5tupleIJN8GTAmodel5ModelE7Vector3S4_EEENS_9allocatorIS5_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2969740,
+    "text": "__ZNSt3__16vectorINS_4pairI7Vector3S2_EENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2975937,
+    "text": "__ZN3sub12Clock_catind15LoadClockImagesEv"
+  },
+  {
+    "offset": 2976303,
+    "text": "__ZNSt3__16vectorIN3sub12Clock_catind11sClockImageENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2977465,
+    "text": "__ZN3sub15MSPaints_catind12Sub_MetallicEv"
+  },
+  {
+    "offset": 2977507,
+    "text": "__ZN3sub15MSPaints_catind9Sub_MetalEv"
+  },
+  {
+    "offset": 2980163,
+    "text": "__ZNSt3__16vectorIN3sub17NamedVehiclePaintENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2984276,
+    "text": "__ZN4TASKL17TASK_HELI_MISSIONEiiiifffifffiifi"
+  },
+  {
+    "offset": 2985796,
+    "text": "__ZN3sub13Speedo_catind16LoadSpeedoImagesEv"
+  },
+  {
+    "offset": 2986703,
+    "text": "__ZNSt3__16vectorI13VehicleWindowNS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2987072,
+    "text": "__ZNSt3__16vectorIN3sub18VehicleSlam_catind15NamedSlamValueSENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2988939,
+    "text": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle"
+  },
+  {
+    "offset": 2989067,
+    "text": "__ZN3sub19VehicleSaver_catind21VehSaver_ReadFromFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE9GTAentity"
+  },
+  {
+    "offset": 2989195,
+    "text": "__ZN3sub19VehicleSaver_catind11saveCarVarsE10GTAvehicle"
+  },
+  {
+    "offset": 2989305,
+    "text": "__ZN3sub19VehicleSaver_catind12Sub_VehSaverEv"
+  },
+  {
+    "offset": 2989351,
+    "text": "__ZN3sub19VehicleSaver_catind19Sub_VehSaver_InItemEv"
+  },
+  {
+    "offset": 2989731,
+    "text": "__ZNSt3__16vectorIN3sub19SpawnVehicle_catind12VehBmpSpriteENS_9allocatorIS3_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2992600,
+    "text": "__ZN3sub22WeaponsLoadouts_catind6CreateE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2992714,
+    "text": "__ZN3sub22WeaponsLoadouts_catind5ApplyE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE"
+  },
+  {
+    "offset": 2992827,
+    "text": "__ZN3sub22WeaponsLoadouts_catind12Sub_LoadoutsEv"
+  },
+  {
+    "offset": 2992876,
+    "text": "__ZN3sub22WeaponsLoadouts_catind19Sub_Loadouts_InItemEv"
+  },
+  {
+    "offset": 2999185,
+    "text": "__ZNSt3__16vectorI7Vector2NS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 2999975,
+    "text": "__ZL24ios_prepare_menyoo_stuffv"
+  },
+  {
+    "offset": 3005838,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc"
+  },
+  {
+    "offset": 3009971,
+    "text": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIcNS1_11char_traitsIcEEEEjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010068,
+    "text": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIwNS1_11char_traitsIwEEEEj"
+  },
+  {
+    "offset": 3010147,
+    "text": "__ZN4pugi12xml_document11load_stringEPKcj"
+  },
+  {
+    "offset": 3010189,
+    "text": "__ZN4pugi12xml_document11load_bufferEPKvmjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010250,
+    "text": "__ZN4pugi12xml_document4loadEPKcj"
+  },
+  {
+    "offset": 3010284,
+    "text": "__ZN4pugi12xml_document9load_fileEPKcjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010341,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_114load_file_implEPNS1_19xml_document_structEP7__sFILEjNS_12xml_encodingEPPc"
+  },
+  {
+    "offset": 3010445,
+    "text": "__ZN4pugi12xml_document9load_fileEPKwjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010554,
+    "text": "__ZN4pugi12xml_document19load_buffer_inplaceEPvmjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010622,
+    "text": "__ZN4pugi12xml_document23load_buffer_inplace_ownEPvmjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010694,
+    "text": "__ZNK4pugi12xml_document4saveERNS_10xml_writerEPKcjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010832,
+    "text": "__ZNK4pugi12xml_document4saveERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEEPKcjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3010933,
+    "text": "__ZNK4pugi12xml_document4saveERNSt3__113basic_ostreamIwNS1_11char_traitsIwEEEEPKcj"
+  },
+  {
+    "offset": 3011016,
+    "text": "__ZNK4pugi12xml_document9save_fileEPKcS2_jNS_12xml_encodingE"
+  },
+  {
+    "offset": 3011077,
+    "text": "__ZNK4pugi12xml_document9save_fileEPKwPKcjNS_12xml_encodingE"
+  },
+  {
+    "offset": 3025136,
+    "text": "_menyoo_ios_clipboard_text"
+  },
+  {
+    "offset": 3025222,
+    "text": "___menyoo_ios_clipboard_text_block_invoke"
+  },
+  {
+    "offset": 3028435,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail28json_sax_dom_callback_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_11parse_errorEEEbmRKSC_RKT_.cold.1"
+  },
+  {
+    "offset": 3028706,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail19json_sax_dom_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_11parse_errorEEEbmRKSC_RKT_.cold.1"
+  },
+  {
+    "offset": 3030164,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail28json_sax_dom_callback_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_12out_of_rangeEEEbmRKSC_RKT_.cold.1"
+  },
+  {
+    "offset": 3033169,
+    "text": "__ZN8nlohmann16json_abi_v3_11_26detail19json_sax_dom_parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEEE11parse_errorINS1_12out_of_rangeEEEbmRKSC_RKT_.cold.1"
+  },
+  {
+    "offset": 3043481,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.1"
+  },
+  {
+    "offset": 3043612,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.2"
+  },
+  {
+    "offset": 3043743,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.3"
+  },
+  {
+    "offset": 3043874,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.4"
+  },
+  {
+    "offset": 3044005,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.5"
+  },
+  {
+    "offset": 3044136,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.6"
+  },
+  {
+    "offset": 3044267,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.7"
+  },
+  {
+    "offset": 3044398,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.8"
+  },
+  {
+    "offset": 3044529,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.9"
+  },
+  {
+    "offset": 3044660,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.10"
+  },
+  {
+    "offset": 3044792,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.11"
+  },
+  {
+    "offset": 3044924,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.12"
+  },
+  {
+    "offset": 3045056,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.13"
+  },
+  {
+    "offset": 3045188,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.14"
+  },
+  {
+    "offset": 3045320,
+    "text": "__ZN4pugi4impl12_GLOBAL__N_116load_buffer_implEPNS1_19xml_document_structEPNS_15xml_node_structEPvmjNS_12xml_encodingEbbPPc.cold.15"
+  },
+  {
+    "offset": 3047466,
+    "text": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIcNS1_11char_traitsIcEEEEjNS_12xml_encodingE.cold.1"
+  },
+  {
+    "offset": 3047570,
+    "text": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIwNS1_11char_traitsIwEEEEj.cold.1"
+  },
+  {
+    "offset": 3047656,
+    "text": "__ZN4pugi12xml_document11load_stringEPKcj.cold.1"
+  },
+  {
+    "offset": 3047705,
+    "text": "__ZN4pugi12xml_document11load_stringEPKcj.cold.2"
+  },
+  {
+    "offset": 3047754,
+    "text": "__ZN4pugi12xml_document11load_bufferEPKvmjNS_12xml_encodingE.cold.1"
+  },
+  {
+    "offset": 3047822,
+    "text": "__ZN4pugi12xml_document9load_fileEPKcjNS_12xml_encodingE.cold.1"
+  },
+  {
+    "offset": 3047886,
+    "text": "__ZN4pugi12xml_document9load_fileEPKwjNS_12xml_encodingE.cold.1"
+  },
+  {
+    "offset": 3048009,
+    "text": "__ZN4pugi12xml_document19load_buffer_inplaceEPvmjNS_12xml_encodingE.cold.1"
+  },
+  {
+    "offset": 3048084,
+    "text": "__ZN4pugi12xml_document23load_buffer_inplace_ownEPvmjNS_12xml_encodingE.cold.1"
+  },
+  {
+    "offset": 3083537,
+    "text": "__ZTSN8nlohmann16json_abi_v3_11_26detail10type_errorE"
+  },
+  {
+    "offset": 3083591,
+    "text": "__ZTSN8nlohmann16json_abi_v3_11_26detail11parse_errorE"
+  },
+  {
+    "offset": 3083646,
+    "text": "__ZZN15CSimpleIniTemplIc16SI_GenericNoCaseIcE11SI_ConvertAIcEE8LoadDataEPKcmE5empty"
+  },
+  {
+    "offset": 3085023,
+    "text": "__ZTSN3sub7Spooner8STSTasks8UsePhoneE"
+  },
+  {
+    "offset": 3088772,
+    "text": "__ZTIN8nlohmann16json_abi_v3_11_26detail10type_errorE"
+  },
+  {
+    "offset": 3088826,
+    "text": "__ZTVN8nlohmann16json_abi_v3_11_26detail10type_errorE"
+  },
+  {
+    "offset": 3088880,
+    "text": "__ZTIN8nlohmann16json_abi_v3_11_26detail11parse_errorE"
+  },
+  {
+    "offset": 3088935,
+    "text": "__ZTVN8nlohmann16json_abi_v3_11_26detail11parse_errorE"
+  },
+  {
+    "offset": 3091330,
+    "text": "__ZTVN3sub7Spooner8STSTasks8UsePhoneE"
+  },
+  {
+    "offset": 3093637,
+    "text": "__ZTIN3sub7Spooner8STSTasks8UsePhoneE"
+  },
+  {
+    "offset": 3097492,
+    "text": "__ZN3sub22WeaponsLoadouts_catind10_searchStrE"
+  },
+  {
+    "offset": 3097538,
+    "text": "__ZN3sub22WeaponsLoadouts_catind5_nameE"
+  },
+  {
+    "offset": 3097578,
+    "text": "__ZN3sub22WeaponsLoadouts_catind4_dirE"
+  },
+  {
+    "offset": 3097617,
+    "text": "__ZN3sub22WeaponsLoadouts_catind4_pedE"
+  },
+  {
+    "offset": 3098111,
+    "text": "__ZZN9GTAmemory14GetGameVersionEvE22__getGameVersion_value"
+  },
+  {
+    "offset": 3098170,
+    "text": "__ZGVZN9GTAmemory14GetGameVersionEvE22__getGameVersion_value"
+  },
+  {
+    "offset": 3098566,
+    "text": "__ZN10MenuConfig16bSaveAtIntervalsE"
+  },
+  {
+    "offset": 3100540,
+    "text": "__ZN3sub7Spooner8Settings25bAddToDbAsMissionEntitiesE"
+  },
+  {
+    "offset": 3100594,
+    "text": "__ZN3sub7Spooner8Settings35bTeleportToReferenceWhenLoadingFileE"
+  },
+  {
+    "offset": 3100712,
+    "text": "__ZN3sub7Spooner8Submenus17_fSaveRangeRadiusE"
+  },
+  {
+    "offset": 3103648,
+    "text": "_g_MenyooConfigTick"
+  },
+  {
+    "offset": 3104414,
+    "text": "_g_drive_water_obj"
+  },
+  {
+    "offset": 3104833,
+    "text": "_loop_player_Walkunderwater"
+  },
+  {
+    "offset": 3105381,
+    "text": "_loop_drive_on_water"
+  },
+  {
+    "offset": 3105690,
+    "text": "_loop_vehicle_waterhyd"
+  },
+  {
+    "offset": 3110277,
+    "text": "__ZN3sub16WaterHack_catind11g_waterHackE"
+  },
+  {
+    "offset": 3112188,
+    "text": "__ZN3sub21SettingsThemes_catind20vValues_MenyooThemesE"
+  },
+  {
+    "offset": 3116581,
+    "text": "__ZN3sub15PAINTS_METALLICE"
+  },
+  {
+    "offset": 3116632,
+    "text": "__ZN3sub12PAINTS_METALE"
+  },
+  {
+    "offset": 3117591,
+    "text": "__ZN3sub19VehicleSaver_catind33_persistentAttachmentsTexterIndexE"
+  },
+  {
+    "offset": 3117657,
+    "text": "__ZN3sub19VehicleSaver_catind28_driverVisibilityTexterIndexE"
+  },
+  {
+    "offset": 3117950,
+    "text": "__ZN3ige15menyooLogObjectE"
+  },
+  {
+    "offset": 3119779,
+    "text": "__ZN3sub24TeleportLocations_catind10FacilitiesL16vGraphicsOptionsE"
+  },
+  {
+    "offset": 3122558,
+    "text": "__ZN3sub24TeleportLocations_catind9LocationsL11vUnderwaterE"
+  },
+  {
+    "offset": 3122618,
+    "text": "__ZN3sub24TeleportLocations_catind9LocationsL14vOnlineRelatedE"
+  },
+  {
+    "offset": 3123867,
+    "text": "__ZN3sub24TeleportLocations_catind10NightclubsL18vNcPropsTerrorbyteE"
+  },
+  {
+    "offset": 3125910,
+    "text": "__ZZ25menyoo_ios_clipboard_textE3buf"
+  },
+  {
+    "offset": 3126076,
+    "text": "Menyoo.shv"
+  }
+]

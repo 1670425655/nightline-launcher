@@ -1,0 +1,34 @@
+{
+  "slice": "thin-arm64",
+  "sections": [
+    {
+      "seg": "__TEXT",
+      "name": "__text",
+      "addr": "0x4000",
+      "offset": 16384,
+      "size": 167720
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__const",
+      "addr": "0x2cf28",
+      "offset": 184104,
+      "size": 149843
+    },
+    {
+      "seg": "__DATA",
+      "name": "__data",
+      "addr": "0x54000",
+      "offset": 344064,
+      "size": 10960
+    },
+    {
+      "seg": "__DATA",
+      "name": "__bss",
+      "addr": "0x56ad0",
+      "offset": 0,
+      "size": 3928
+    }
+  ],
+  "strings": {}
+}

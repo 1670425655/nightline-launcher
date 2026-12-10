@@ -1,0 +1,20 @@
+[
+  {
+    "stringVA": "0x91d6",
+    "text": "/System/Library/CoreServices/SystemVersion.plist",
+    "refVA": "0x8028",
+    "function": {
+      "name": "__initializeAvailabilityCheck",
+      "va": "0x7ed8"
+    }
+  },
+  {
+    "stringVA": "0x9209",
+    "text": "ProductVersion",
+    "refVA": "0x80f0",
+    "function": {
+      "name": "__initializeAvailabilityCheck",
+      "va": "0x7ed8"
+    }
+  }
+]

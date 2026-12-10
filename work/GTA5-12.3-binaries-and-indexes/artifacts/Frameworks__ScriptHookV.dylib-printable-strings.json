@@ -1,0 +1,4726 @@
+[
+  {
+    "offset": 1144,
+    "text": "__eh_frame"
+  },
+  {
+    "offset": 3144,
+    "text": "@rpath/ScriptHookV.dylib"
+  },
+  {
+    "offset": 3480,
+    "text": "/System/Library/Frameworks/UIKit.framework/UIKit"
+  },
+  {
+    "offset": 3560,
+    "text": "/System/Library/Frameworks/Foundation.framework/Foundation"
+  },
+  {
+    "offset": 3648,
+    "text": "/System/Library/Frameworks/QuartzCore.framework/QuartzCore"
+  },
+  {
+    "offset": 3736,
+    "text": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+  },
+  {
+    "offset": 3824,
+    "text": "/System/Library/Frameworks/CoreText.framework/CoreText"
+  },
+  {
+    "offset": 3904,
+    "text": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+  },
+  {
+    "offset": 3984,
+    "text": "/System/Library/Frameworks/UniformTypeIdentifiers.framework/UniformTypeIdentifiers"
+  },
+  {
+    "offset": 4096,
+    "text": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+  },
+  {
+    "offset": 4192,
+    "text": "/System/Library/Frameworks/AVFoundation.framework/AVFoundation"
+  },
+  {
+    "offset": 4280,
+    "text": "/System/Library/Frameworks/AudioToolbox.framework/AudioToolbox"
+  },
+  {
+    "offset": 4528,
+    "text": "/System/Library/Frameworks/AVFAudio.framework/AVFAudio"
+  },
+  {
+    "offset": 537942,
+    "text": "[addon] ScriptHook add-on (posthook 3.4 by hihellohejo, port build %s): pack %s"
+  },
+  {
+    "offset": 538034,
+    "text": "[addon] Grand Theft Auto VI: its own ScriptHook pack, %s"
+  },
+  {
+    "offset": 538128,
+    "text": "posthook/scripthook-off"
+  },
+  {
+    "offset": 538566,
+    "text": "[shv] global %d isn't loaded (its script isn't running): a scratch slot instead"
+  },
+  {
+    "offset": 539520,
+    "text": "ACTIVITY_FEED_LARGE_IMAGE_URL"
+  },
+  {
+    "offset": 539550,
+    "text": "ACTIVITY_FEED_ONLINE_PLAYED_WITH_POST"
+  },
+  {
+    "offset": 539791,
+    "text": "ADD_CAM_SPLINE_NODE_USING_CAMERA_FRAME"
+  },
+  {
+    "offset": 539830,
+    "text": "ADD_CAM_SPLINE_NODE_USING_GAMEPLAY_FRAME"
+  },
+  {
+    "offset": 541240,
+    "text": "ADD_TEXT_COMPONENT_SUBSTRING_PHONE_NUMBER"
+  },
+  {
+    "offset": 541608,
+    "text": "ADD_VEHICLE_PHONE_EXPLOSIVE_DEVICE"
+  },
+  {
+    "offset": 541770,
+    "text": "ADJUST_AMBIENT_PED_SPAWN_DENSITIES_THIS_FRAME"
+  },
+  {
+    "offset": 542127,
+    "text": "ALLOW_EVASION_HUD_IF_DISABLING_HIDDEN_EVASION_THIS_FRAME"
+  },
+  {
+    "offset": 542184,
+    "text": "ALLOW_MISSION_CREATOR_WARP"
+  },
+  {
+    "offset": 542235,
+    "text": "ALLOW_PAUSE_WHEN_NOT_IN_STATE_OF_PLAY_THIS_FRAME"
+  },
+  {
+    "offset": 543173,
+    "text": "APP_HAS_LINKED_SOCIAL_CLUB_ACCOUNT"
+  },
+  {
+    "offset": 543228,
+    "text": "APP_SAVE_DATA"
+  },
+  {
+    "offset": 543309,
+    "text": "ARE_ALL_NAVMESH_REGIONS_LOADED"
+  },
+  {
+    "offset": 543533,
+    "text": "ARE_NODES_LOADED_FOR_AREA"
+  },
+  {
+    "offset": 543559,
+    "text": "ARE_ONLINE_POLICIES_UP_TO_DATE"
+  },
+  {
+    "offset": 543884,
+    "text": "ASSISTED_MOVEMENT_IS_ROUTE_LOADED"
+  },
+  {
+    "offset": 543918,
+    "text": "ASSISTED_MOVEMENT_OVERRIDE_LOAD_DISTANCE_THIS_FRAME"
+  },
+  {
+    "offset": 544154,
+    "text": "ATTACH_CONTAINER_TO_HANDLER_FRAME_WHEN_LINED_UP"
+  },
+  {
+    "offset": 544795,
+    "text": "BEGIN_CREATE_MISSION_CREATOR_PHOTO_PREVIEW"
+  },
+  {
+    "offset": 545055,
+    "text": "BEGIN_TAKE_MISSION_CREATOR_PHOTO"
+  },
+  {
+    "offset": 545959,
+    "text": "BLOCK_FIRST_PERSON_ORIENTATION_RESET_THIS_UPDATE"
+  },
+  {
+    "offset": 546250,
+    "text": "BYPASS_CAMERA_COLLISION_BUOYANCY_TEST_THIS_UPDATE"
+  },
+  {
+    "offset": 546300,
+    "text": "BYPASS_CUTSCENE_CAM_RENDERING_THIS_UPDATE"
+  },
+  {
+    "offset": 546542,
+    "text": "CAMERA_PREVENT_COLLISION_SETTINGS_FOR_TRIPLEHEAD_IN_INTERIORS_THIS_UPDATE"
+  },
+  {
+    "offset": 547125,
+    "text": "CAN_PHONE_BE_SEEN_ON_SCREEN"
+  },
+  {
+    "offset": 547153,
+    "text": "CAN_PLAYER_START_MISSION"
+  },
+  {
+    "offset": 547178,
+    "text": "CAN_REGISTER_MISSION_DOORS"
+  },
+  {
+    "offset": 547205,
+    "text": "CAN_REGISTER_MISSION_ENTITIES"
+  },
+  {
+    "offset": 547235,
+    "text": "CAN_REGISTER_MISSION_OBJECTS"
+  },
+  {
+    "offset": 547264,
+    "text": "CAN_REGISTER_MISSION_PEDS"
+  },
+  {
+    "offset": 547290,
+    "text": "CAN_REGISTER_MISSION_PICKUPS"
+  },
+  {
+    "offset": 547319,
+    "text": "CAN_REGISTER_MISSION_VEHICLES"
+  },
+  {
+    "offset": 547518,
+    "text": "CAN_USE_MOBILE_PHONE_DURING_CUTSCENE"
+  },
+  {
+    "offset": 549255,
+    "text": "CLEAR_CODE_REQUESTED_AUTOSAVE"
+  },
+  {
+    "offset": 549526,
+    "text": "CLEAR_DYNAMIC_PAUSE_MENU_ERROR_MESSAGE"
+  },
+  {
+    "offset": 551675,
+    "text": "CLEAR_VEHICLE_CRASH_TASK"
+  },
+  {
+    "offset": 551853,
+    "text": "CLEAR_VEHICLE_PHONE_EXPLOSIVE_DEVICE"
+  },
+  {
+    "offset": 552411,
+    "text": "COMMIT_TO_LOADINGSCREEN_SELCTION"
+  },
+  {
+    "offset": 552989,
+    "text": "CREATE_MISSION_TRAIN"
+  },
+  {
+    "offset": 553010,
+    "text": "CREATE_MOBILE_PHONE"
+  },
+  {
+    "offset": 554536,
+    "text": "DATAFILE_FLUSH_MISSION_HEADER"
+  },
+  {
+    "offset": 554637,
+    "text": "DATAFILE_HAS_LOADED_FILE_DATA"
+  },
+  {
+    "offset": 554696,
+    "text": "DATAFILE_IS_SAVE_PENDING"
+  },
+  {
+    "offset": 554750,
+    "text": "DATAFILE_LOAD_OFFLINE_UGC"
+  },
+  {
+    "offset": 554776,
+    "text": "DATAFILE_LOAD_OFFLINE_UGC_FOR_ADDITIONAL_DATA_FILE"
+  },
+  {
+    "offset": 554968,
+    "text": "DATAFILE_START_SAVE_TO_CLOUD"
+  },
+  {
+    "offset": 554997,
+    "text": "DATAFILE_STORE_MISSION_HEADER"
+  },
+  {
+    "offset": 555027,
+    "text": "DATAFILE_UPDATE_SAVE_TO_CLOUD"
+  },
+  {
+    "offset": 555443,
+    "text": "DELETE_MISSION_TRAIN"
+  },
+  {
+    "offset": 555676,
+    "text": "DESTROY_MOBILE_PHONE"
+  },
+  {
+    "offset": 555730,
+    "text": "DETACH_CONTAINER_FROM_HANDLER_FRAME"
+  },
+  {
+    "offset": 556044,
+    "text": "DETONATE_VEHICLE_PHONE_EXPLOSIVE_DEVICE"
+  },
+  {
+    "offset": 556084,
+    "text": "DISABLE_AIM_CAM_THIS_UPDATE"
+  },
+  {
+    "offset": 556204,
+    "text": "DISABLE_CINEMATIC_BONNET_CAMERA_THIS_UPDATE"
+  },
+  {
+    "offset": 556248,
+    "text": "DISABLE_CINEMATIC_SLOW_MO_THIS_UPDATE"
+  },
+  {
+    "offset": 556286,
+    "text": "DISABLE_CINEMATIC_VEHICLE_IDLE_MODE_THIS_UPDATE"
+  },
+  {
+    "offset": 556389,
+    "text": "DISABLE_FIRST_PERSON_CAMERA_WATER_CLIPPING_TEST_THIS_UPDATE"
+  },
+  {
+    "offset": 556449,
+    "text": "DISABLE_FIRST_PERSON_FLASH_EFFECT_THIS_UPDATE"
+  },
+  {
+    "offset": 556495,
+    "text": "DISABLE_FRONTEND_THIS_FRAME"
+  },
+  {
+    "offset": 556523,
+    "text": "DISABLE_GAMEPLAY_CAM_ALTITUDE_FOV_SCALING_THIS_UPDATE"
+  },
+  {
+    "offset": 556577,
+    "text": "DISABLE_HDTEX_THIS_FRAME"
+  },
+  {
+    "offset": 556712,
+    "text": "DISABLE_IN_WATER_PTFX"
+  },
+  {
+    "offset": 556807,
+    "text": "DISABLE_NEAR_CLIP_SCAN_THIS_UPDATE"
+  },
+  {
+    "offset": 556842,
+    "text": "DISABLE_OCCLUSION_THIS_FRAME"
+  },
+  {
+    "offset": 556871,
+    "text": "DISABLE_ON_FOOT_FIRST_PERSON_VIEW_THIS_UPDATE"
+  },
+  {
+    "offset": 557279,
+    "text": "DISABLE_SCREEN_DIMMING_THIS_FRAME"
+  },
+  {
+    "offset": 557546,
+    "text": "DISABLE_VEHICLE_TURRET_MOVEMENT_THIS_FRAME"
+  },
+  {
+    "offset": 557612,
+    "text": "DISPLAY_AMMO_THIS_FRAME"
+  },
+  {
+    "offset": 557667,
+    "text": "DISPLAY_HELP_TEXT_THIS_FRAME"
+  },
+  {
+    "offset": 557708,
+    "text": "DISPLAY_HUD_WHEN_NOT_IN_STATE_OF_PLAY_THIS_FRAME"
+  },
+  {
+    "offset": 557757,
+    "text": "DISPLAY_HUD_WHEN_PAUSED_THIS_FRAME"
+  },
+  {
+    "offset": 557919,
+    "text": "DISPLAY_SNIPER_SCOPE_THIS_FRAME"
+  },
+  {
+    "offset": 559651,
+    "text": "DONT_RENDER_IN_GAME_UI"
+  },
+  {
+    "offset": 559674,
+    "text": "DONT_TILT_MINIMAP_THIS_FRAME"
+  },
+  {
+    "offset": 559703,
+    "text": "DONT_ZOOM_MINIMAP_WHEN_RUNNING_THIS_FRAME"
+  },
+  {
+    "offset": 559745,
+    "text": "DONT_ZOOM_MINIMAP_WHEN_SNIPING_THIS_FRAME"
+  },
+  {
+    "offset": 559915,
+    "text": "DOOR_SYSTEM_GET_IS_PHYSICS_LOADED"
+  },
+  {
+    "offset": 560223,
+    "text": "DO_AUTO_SAVE"
+  },
+  {
+    "offset": 560432,
+    "text": "DRAW_FRONTEND_BACKGROUND_THIS_FRAME"
+  },
+  {
+    "offset": 560468,
+    "text": "DRAW_HUD_OVER_FADE_THIS_FRAME"
+  },
+  {
+    "offset": 560554,
+    "text": "DRAW_LOW_QUALITY_PHOTO_TO_PHONE"
+  },
+  {
+    "offset": 560891,
+    "text": "DRAW_SPRITE_NAMED_RENDERTARGET"
+  },
+  {
+    "offset": 561141,
+    "text": "ENABLE_EXTERIOR_CULL_MODEL_THIS_FRAME"
+  },
+  {
+    "offset": 561179,
+    "text": "ENABLE_LASER_SIGHT_RENDERING"
+  },
+  {
+    "offset": 561235,
+    "text": "ENABLE_MOVIE_KEYFRAME_WAIT"
+  },
+  {
+    "offset": 561373,
+    "text": "ENABLE_SHADOW_CULL_MODEL_THIS_FRAME"
+  },
+  {
+    "offset": 561432,
+    "text": "ENABLE_STADIUM_PROBES_THIS_FRAME"
+  },
+  {
+    "offset": 564199,
+    "text": "FORCE_ALLOW_TIME_BASED_FADING_THIS_FRAME"
+  },
+  {
+    "offset": 564409,
+    "text": "FORCE_CINEMATIC_RENDERING_THIS_UPDATE"
+  },
+  {
+    "offset": 564598,
+    "text": "FORCE_CLOUD_MP_STATS_DOWNLOAD_AND_OVERWRITE_LOCAL_SAVE"
+  },
+  {
+    "offset": 564653,
+    "text": "FORCE_ENTITY_AI_AND_ANIMATION_UPDATE"
+  },
+  {
+    "offset": 564920,
+    "text": "FORCE_PED_AI_AND_ANIMATION_UPDATE"
+  },
+  {
+    "offset": 565079,
+    "text": "FORCE_PLAYBACK_RECORDED_VEHICLE_UPDATE"
+  },
+  {
+    "offset": 565211,
+    "text": "FORCE_RENDER_IN_GAME_UI"
+  },
+  {
+    "offset": 565326,
+    "text": "FORCE_SONAR_BLIPS_THIS_FRAME"
+  },
+  {
+    "offset": 565472,
+    "text": "FORCE_TIGHTSPACE_CUSTOM_FRAMING_THIS_UPDATE"
+  },
+  {
+    "offset": 565544,
+    "text": "FORCE_VEHICLE_CAM_STUNT_SETTINGS_THIS_UPDATE"
+  },
+  {
+    "offset": 565642,
+    "text": "FREEZE_MICROPHONE"
+  },
+  {
+    "offset": 565750,
+    "text": "FREE_MEMORY_FOR_MISSION_CREATOR_PHOTO"
+  },
+  {
+    "offset": 565788,
+    "text": "FREE_MEMORY_FOR_MISSION_CREATOR_PHOTO_PREVIEW"
+  },
+  {
+    "offset": 565950,
+    "text": "GET_ACTIVE_VEHICLE_MISSION_TYPE"
+  },
+  {
+    "offset": 568527,
+    "text": "GET_CONTENT_TO_LOAD"
+  },
+  {
+    "offset": 568547,
+    "text": "GET_CONTENT_TO_LOAD_TYPE"
+  },
+  {
+    "offset": 568955,
+    "text": "GET_CURRENT_FRONTEND_MENU_VERSION"
+  },
+  {
+    "offset": 569752,
+    "text": "GET_DEFAULT_SCRIPT_RENDERTARGET_RENDER_ID"
+  },
+  {
+    "offset": 571666,
+    "text": "GET_FINAL_RENDERED_CAM_COORD"
+  },
+  {
+    "offset": 571695,
+    "text": "GET_FINAL_RENDERED_CAM_FAR_CLIP"
+  },
+  {
+    "offset": 571727,
+    "text": "GET_FINAL_RENDERED_CAM_FAR_DOF"
+  },
+  {
+    "offset": 571758,
+    "text": "GET_FINAL_RENDERED_CAM_FOV"
+  },
+  {
+    "offset": 571785,
+    "text": "GET_FINAL_RENDERED_CAM_MOTION_BLUR_STRENGTH"
+  },
+  {
+    "offset": 571829,
+    "text": "GET_FINAL_RENDERED_CAM_NEAR_CLIP"
+  },
+  {
+    "offset": 571862,
+    "text": "GET_FINAL_RENDERED_CAM_NEAR_DOF"
+  },
+  {
+    "offset": 571894,
+    "text": "GET_FINAL_RENDERED_CAM_ROT"
+  },
+  {
+    "offset": 571921,
+    "text": "GET_FINAL_RENDERED_REMOTE_PLAYER_CAM_FOV"
+  },
+  {
+    "offset": 571962,
+    "text": "GET_FINAL_RENDERED_REMOTE_PLAYER_CAM_ROT"
+  },
+  {
+    "offset": 572406,
+    "text": "GET_FRAME_COUNT"
+  },
+  {
+    "offset": 572422,
+    "text": "GET_FRAME_TIME"
+  },
+  {
+    "offset": 572612,
+    "text": "GET_GLOBAL_WATER_FILE"
+  },
+  {
+    "offset": 573784,
+    "text": "GET_IS_AUTO_SAVE_OFF"
+  },
+  {
+    "offset": 573878,
+    "text": "GET_IS_INITIAL_LOADING_SCREEN_ACTIVE"
+  },
+  {
+    "offset": 574019,
+    "text": "GET_IS_LOADING_SCREEN_ACTIVE"
+  },
+  {
+    "offset": 574242,
+    "text": "GET_IS_PRELOADED_CONVERSATION_READY"
+  },
+  {
+    "offset": 574657,
+    "text": "GET_IS_WAYPOINT_RECORDING_LOADED"
+  },
+  {
+    "offset": 575115,
+    "text": "GET_LOAD_HIGH_QUALITY_PHOTO_STATUS"
+  },
+  {
+    "offset": 575921,
+    "text": "GET_MISSION_FLAG"
+  },
+  {
+    "offset": 575938,
+    "text": "GET_MOBILE_PHONE_POSITION"
+  },
+  {
+    "offset": 575964,
+    "text": "GET_MOBILE_PHONE_RENDER_ID"
+  },
+  {
+    "offset": 575991,
+    "text": "GET_MOBILE_PHONE_ROTATION"
+  },
+  {
+    "offset": 576225,
+    "text": "GET_NAMED_RENDERTARGET_RENDER_ID"
+  },
+  {
+    "offset": 576541,
+    "text": "GET_NEW_SELECTED_MISSION_CREATOR_BLIP"
+  },
+  {
+    "offset": 576709,
+    "text": "GET_NO_LOADING_SCREEN"
+  },
+  {
+    "offset": 577506,
+    "text": "GET_NUM_CREATED_MISSION_OBJECTS"
+  },
+  {
+    "offset": 577538,
+    "text": "GET_NUM_CREATED_MISSION_PEDS"
+  },
+  {
+    "offset": 577567,
+    "text": "GET_NUM_CREATED_MISSION_VEHICLES"
+  },
+  {
+    "offset": 577846,
+    "text": "GET_NUM_RESERVED_MISSION_OBJECTS"
+  },
+  {
+    "offset": 577879,
+    "text": "GET_NUM_RESERVED_MISSION_PEDS"
+  },
+  {
+    "offset": 577909,
+    "text": "GET_NUM_RESERVED_MISSION_VEHICLES"
+  },
+  {
+    "offset": 578349,
+    "text": "GET_ONLINE_VERSION"
+  },
+  {
+    "offset": 579166,
+    "text": "GET_PED_DIES_IN_WATER"
+  },
+  {
+    "offset": 580436,
+    "text": "GET_PHONE_GESTURE_ANIM_CURRENT_TIME"
+  },
+  {
+    "offset": 580472,
+    "text": "GET_PHONE_GESTURE_ANIM_TOTAL_TIME"
+  },
+  {
+    "offset": 581711,
+    "text": "GET_PLAYER_UNDERWATER_TIME_REMAINING"
+  },
+  {
+    "offset": 582674,
+    "text": "GET_RENDERED_CHARACTER_HEIGHT"
+  },
+  {
+    "offset": 582704,
+    "text": "GET_RENDERED_TEXT_PADDING_SIZE"
+  },
+  {
+    "offset": 582735,
+    "text": "GET_RENDERING_CAM"
+  },
+  {
+    "offset": 582800,
+    "text": "GET_REPLAY_STAT_MISSION_ID"
+  },
+  {
+    "offset": 582827,
+    "text": "GET_REPLAY_STAT_MISSION_TYPE"
+  },
+  {
+    "offset": 582882,
+    "text": "GET_RESERVED_MISSION_ENTITIES_IN_AREA"
+  },
+  {
+    "offset": 583231,
+    "text": "GET_SAVE_HOUSE_DETAILS_AFTER_SUCCESSFUL_LOAD"
+  },
+  {
+    "offset": 584262,
+    "text": "GET_SIZE_OF_SAVE_DATA"
+  },
+  {
+    "offset": 584514,
+    "text": "GET_STATUS_OF_CREATE_MISSION_CREATOR_PHOTO_PREVIEW"
+  },
+  {
+    "offset": 584565,
+    "text": "GET_STATUS_OF_LOAD_MISSION_CREATOR_PHOTO"
+  },
+  {
+    "offset": 584606,
+    "text": "GET_STATUS_OF_MANUAL_SAVE"
+  },
+  {
+    "offset": 584632,
+    "text": "GET_STATUS_OF_MISSION_REPEAT_SAVE"
+  },
+  {
+    "offset": 584666,
+    "text": "GET_STATUS_OF_SAVE_HIGH_QUALITY_PHOTO"
+  },
+  {
+    "offset": 584778,
+    "text": "GET_STATUS_OF_TAKE_MISSION_CREATOR_PHOTO"
+  },
+  {
+    "offset": 584819,
+    "text": "GET_STATUS_OF_TEXTURE_DOWNLOAD"
+  },
+  {
+    "offset": 585864,
+    "text": "GET_TOGGLE_PAUSED_RENDERPHASES_STATUS"
+  },
+  {
+    "offset": 589436,
+    "text": "GET_WATER_HEIGHT"
+  },
+  {
+    "offset": 589453,
+    "text": "GET_WATER_HEIGHT_NO_WAVES"
+  },
+  {
+    "offset": 590248,
+    "text": "GIVE_LOADOUT_TO_PED"
+  },
+  {
+    "offset": 590716,
+    "text": "GOLF_TRAIL_SET_SHADER_PARAMS"
+  },
+  {
+    "offset": 590992,
+    "text": "HAS_ACTION_MODE_ASSET_LOADED"
+  },
+  {
+    "offset": 591021,
+    "text": "HAS_ADDITIONAL_TEXT_LOADED"
+  },
+  {
+    "offset": 591048,
+    "text": "HAS_ANIM_DICT_LOADED"
+  },
+  {
+    "offset": 591090,
+    "text": "HAS_ANIM_SET_LOADED"
+  },
+  {
+    "offset": 591192,
+    "text": "HAS_CHEAT_WITH_HASH_BEEN_ACTIVATED"
+  },
+  {
+    "offset": 591227,
+    "text": "HAS_CLIP_SET_LOADED"
+  },
+  {
+    "offset": 591367,
+    "text": "HAS_CODE_REQUESTED_AUTOSAVE"
+  },
+  {
+    "offset": 591395,
+    "text": "HAS_COLLISION_FOR_MODEL_LOADED"
+  },
+  {
+    "offset": 591426,
+    "text": "HAS_COLLISION_LOADED_AROUND_ENTITY"
+  },
+  {
+    "offset": 591461,
+    "text": "HAS_CUTSCENE_CUT_THIS_FRAME"
+  },
+  {
+    "offset": 591511,
+    "text": "HAS_CUTSCENE_LOADED"
+  },
+  {
+    "offset": 591531,
+    "text": "HAS_CUT_FILE_LOADED"
+  },
+  {
+    "offset": 592053,
+    "text": "HAS_LOADED_MP_DATA_SET"
+  },
+  {
+    "offset": 592076,
+    "text": "HAS_LOADED_SP_DATA_SET"
+  },
+  {
+    "offset": 592170,
+    "text": "HAS_MODEL_LOADED"
+  },
+  {
+    "offset": 592187,
+    "text": "HAS_NAMED_PTFX_ASSET_LOADED"
+  },
+  {
+    "offset": 592263,
+    "text": "HAS_PC_CHEAT_WITH_HASH_BEEN_ACTIVATED"
+  },
+  {
+    "offset": 592301,
+    "text": "HAS_PEDHEADSHOT_IMG_UPLOAD_FAILED"
+  },
+  {
+    "offset": 592335,
+    "text": "HAS_PEDHEADSHOT_IMG_UPLOAD_SUCCEEDED"
+  },
+  {
+    "offset": 592506,
+    "text": "HAS_PED_PRELOAD_PROP_DATA_FINISHED"
+  },
+  {
+    "offset": 592541,
+    "text": "HAS_PED_PRELOAD_VARIATION_DATA_FINISHED"
+  },
+  {
+    "offset": 592781,
+    "text": "HAS_PRELOAD_MODS_FINISHED"
+  },
+  {
+    "offset": 592807,
+    "text": "HAS_PTFX_ASSET_LOADED"
+  },
+  {
+    "offset": 592854,
+    "text": "HAS_SCALEFORM_CONTAINER_MOVIE_LOADED_INTO_PARENT"
+  },
+  {
+    "offset": 592903,
+    "text": "HAS_SCALEFORM_MOVIE_FILENAME_LOADED"
+  },
+  {
+    "offset": 592939,
+    "text": "HAS_SCALEFORM_MOVIE_LOADED"
+  },
+  {
+    "offset": 592966,
+    "text": "HAS_SCALEFORM_SCRIPT_HUD_MOVIE_LOADED"
+  },
+  {
+    "offset": 593004,
+    "text": "HAS_SCRIPT_HIDDEN_HELP_THIS_FRAME"
+  },
+  {
+    "offset": 593038,
+    "text": "HAS_SCRIPT_LOADED"
+  },
+  {
+    "offset": 593056,
+    "text": "HAS_SCRIPT_WITH_NAME_HASH_LOADED"
+  },
+  {
+    "offset": 593108,
+    "text": "HAS_STEALTH_MODE_ASSET_LOADED"
+  },
+  {
+    "offset": 593138,
+    "text": "HAS_STREAMED_TEXTURE_DICT_LOADED"
+  },
+  {
+    "offset": 593171,
+    "text": "HAS_THIS_ADDITIONAL_TEXT_LOADED"
+  },
+  {
+    "offset": 593203,
+    "text": "HAS_THIS_CUTSCENE_LOADED"
+  },
+  {
+    "offset": 593256,
+    "text": "HAS_VEHICLE_ASSET_LOADED"
+  },
+  {
+    "offset": 593362,
+    "text": "HAS_VEHICLE_PHONE_EXPLOSIVE_DEVICE"
+  },
+  {
+    "offset": 593397,
+    "text": "HAS_VEHICLE_RECORDING_BEEN_LOADED"
+  },
+  {
+    "offset": 593431,
+    "text": "HAS_WEAPON_ASSET_LOADED"
+  },
+  {
+    "offset": 593686,
+    "text": "HIDE_HELP_TEXT_THIS_FRAME"
+  },
+  {
+    "offset": 593712,
+    "text": "HIDE_HUDMARKERS_THIS_FRAME"
+  },
+  {
+    "offset": 593739,
+    "text": "HIDE_HUD_AND_RADAR_THIS_FRAME"
+  },
+  {
+    "offset": 593769,
+    "text": "HIDE_HUD_COMPONENT_THIS_FRAME"
+  },
+  {
+    "offset": 593799,
+    "text": "HIDE_LOADING_ON_FADE_THIS_FRAME"
+  },
+  {
+    "offset": 593831,
+    "text": "HIDE_MINIMAP_EXTERIOR_MAP_THIS_FRAME"
+  },
+  {
+    "offset": 593868,
+    "text": "HIDE_MINIMAP_INTERIOR_MAP_THIS_FRAME"
+  },
+  {
+    "offset": 594028,
+    "text": "HIDE_SCRIPTED_HUD_COMPONENT_THIS_FRAME"
+  },
+  {
+    "offset": 594067,
+    "text": "HIDE_STREET_AND_CAR_NAMES_THIS_FRAME"
+  },
+  {
+    "offset": 594143,
+    "text": "HINT_MISSION_AUDIO_BANK"
+  },
+  {
+    "offset": 594405,
+    "text": "HUD_SUPPRESS_WEAPON_WHEEL_RESULTS_THIS_FRAME"
+  },
+  {
+    "offset": 594450,
+    "text": "IGNORE_MENU_PREFERENCE_FOR_BONNET_CAMERA_THIS_UPDATE"
+  },
+  {
+    "offset": 594562,
+    "text": "INFORM_CODE_OF_CONTENT_ID_OF_CURRENT_UGC_MISSION"
+  },
+  {
+    "offset": 595387,
+    "text": "IS_ANY_ENTITY_ATTACHED_TO_HANDLER_FRAME"
+  },
+  {
+    "offset": 595756,
+    "text": "IS_AUSSIE_VERSION"
+  },
+  {
+    "offset": 595774,
+    "text": "IS_AUTO_SAVE_IN_PROGRESS"
+  },
+  {
+    "offset": 595887,
+    "text": "IS_BONNET_CINEMATIC_CAM_RENDERING"
+  },
+  {
+    "offset": 596036,
+    "text": "IS_CAM_RENDERING"
+  },
+  {
+    "offset": 596119,
+    "text": "IS_CINEMATIC_CAM_RENDERING"
+  },
+  {
+    "offset": 596171,
+    "text": "IS_CINEMATIC_FIRST_PERSON_VEHICLE_INTERIOR_CAM_RENDERING"
+  },
+  {
+    "offset": 596228,
+    "text": "IS_CINEMATIC_IDLE_CAM_RENDERING"
+  },
+  {
+    "offset": 597159,
+    "text": "IS_DURANGO_VERSION"
+  },
+  {
+    "offset": 597343,
+    "text": "IS_ENTITY_ATTACHED_TO_HANDLER_FRAME"
+  },
+  {
+    "offset": 597436,
+    "text": "IS_ENTITY_A_MISSION_ENTITY"
+  },
+  {
+    "offset": 597619,
+    "text": "IS_ENTITY_IN_WATER"
+  },
+  {
+    "offset": 598292,
+    "text": "IS_GAMEPLAY_CAM_RENDERING"
+  },
+  {
+    "offset": 598410,
+    "text": "IS_HANDLER_FRAME_LINED_UP_WITH_CONTAINER"
+  },
+  {
+    "offset": 598600,
+    "text": "IS_HOVERING_OVER_MISSION_CREATOR_BLIP"
+  },
+  {
+    "offset": 598662,
+    "text": "IS_HUD_COMPONENT_HIDDEN_THIS_FRAME"
+  },
+  {
+    "offset": 598964,
+    "text": "IS_IN_VEHICLE_MOBILE_PHONE_CAMERA_RENDERING"
+  },
+  {
+    "offset": 599039,
+    "text": "IS_JAPANESE_VERSION"
+  },
+  {
+    "offset": 599149,
+    "text": "IS_MINIMAP_RENDERING"
+  },
+  {
+    "offset": 599170,
+    "text": "IS_MISSION_COMPLETE_PLAYING"
+  },
+  {
+    "offset": 599198,
+    "text": "IS_MISSION_COMPLETE_READY_FOR_UI"
+  },
+  {
+    "offset": 599231,
+    "text": "IS_MISSION_CREATOR_BLIP"
+  },
+  {
+    "offset": 599255,
+    "text": "IS_MISSION_NEWS_STORY_UNLOCKED"
+  },
+  {
+    "offset": 599286,
+    "text": "IS_MISSION_TRAIN"
+  },
+  {
+    "offset": 599333,
+    "text": "IS_MOBILE_PHONE_CALL_ONGOING"
+  },
+  {
+    "offset": 599362,
+    "text": "IS_MOBILE_PHONE_RADIO_ACTIVE"
+  },
+  {
+    "offset": 599391,
+    "text": "IS_MOBILE_PHONE_TO_PED_EAR"
+  },
+  {
+    "offset": 599854,
+    "text": "IS_NAMED_RENDERTARGET_LINKED"
+  },
+  {
+    "offset": 599883,
+    "text": "IS_NAMED_RENDERTARGET_REGISTERED"
+  },
+  {
+    "offset": 599943,
+    "text": "IS_NAVMESH_LOADED_IN_AREA"
+  },
+  {
+    "offset": 600038,
+    "text": "IS_NETWORK_LOADING_SCENE"
+  },
+  {
+    "offset": 600103,
+    "text": "IS_NEW_LOAD_SCENE_ACTIVE"
+  },
+  {
+    "offset": 600128,
+    "text": "IS_NEW_LOAD_SCENE_LOADED"
+  },
+  {
+    "offset": 600402,
+    "text": "IS_ONLINE_POLICIES_MENU_ACTIVE"
+  },
+  {
+    "offset": 600433,
+    "text": "IS_ORBIS_VERSION"
+  },
+  {
+    "offset": 600525,
+    "text": "IS_PC_VERSION"
+  },
+  {
+    "offset": 600539,
+    "text": "IS_PEDHEADSHOT_IMG_UPLOAD_AVAILABLE"
+  },
+  {
+    "offset": 602462,
+    "text": "IS_PED_RELOADING"
+  },
+  {
+    "offset": 602598,
+    "text": "IS_PED_RUNNING_MOBILE_PHONE_TASK"
+  },
+  {
+    "offset": 602659,
+    "text": "IS_PED_SHADER_READY"
+  },
+  {
+    "offset": 602869,
+    "text": "IS_PED_SWIMMING_UNDER_WATER"
+  },
+  {
+    "offset": 603616,
+    "text": "IS_PLAYER_ONLINE"
+  },
+  {
+    "offset": 604007,
+    "text": "IS_PLAYING_PHONE_GESTURE_ANIM"
+  },
+  {
+    "offset": 604084,
+    "text": "IS_POINT_OBSCURED_BY_A_MISSION_ENTITY"
+  },
+  {
+    "offset": 604356,
+    "text": "IS_PROSPERO_VERSION"
+  },
+  {
+    "offset": 604376,
+    "text": "IS_PS3_VERSION"
+  },
+  {
+    "offset": 604818,
+    "text": "IS_SCARLETT_VERSION"
+  },
+  {
+    "offset": 605033,
+    "text": "IS_SCRIPTED_CONVERSATION_LOADED"
+  },
+  {
+    "offset": 605131,
+    "text": "IS_SCRIPTED_HUD_COMPONENT_HIDDEN_THIS_FRAME"
+  },
+  {
+    "offset": 605581,
+    "text": "IS_SRL_LOADED"
+  },
+  {
+    "offset": 605595,
+    "text": "IS_STEAM_VERSION"
+  },
+  {
+    "offset": 605971,
+    "text": "IS_SYNCHRONIZED_SCENE_HOLD_LAST_FRAME"
+  },
+  {
+    "offset": 608137,
+    "text": "IS_XBOX360_VERSION"
+  },
+  {
+    "offset": 609268,
+    "text": "LINK_NAMED_RENDERTARGET"
+  },
+  {
+    "offset": 609322,
+    "text": "LOAD_ALL_OBJECTS_NOW"
+  },
+  {
+    "offset": 609343,
+    "text": "LOAD_ALL_PATH_NODES"
+  },
+  {
+    "offset": 609363,
+    "text": "LOAD_CLOUD_HAT"
+  },
+  {
+    "offset": 609378,
+    "text": "LOAD_GLOBAL_WATER_FILE"
+  },
+  {
+    "offset": 609401,
+    "text": "LOAD_HIGH_QUALITY_PHOTO"
+  },
+  {
+    "offset": 609425,
+    "text": "LOAD_MISSION_CREATOR_PHOTO"
+  },
+  {
+    "offset": 609452,
+    "text": "LOAD_MOVIE_MESH_SET"
+  },
+  {
+    "offset": 609472,
+    "text": "LOAD_ROPE_DATA"
+  },
+  {
+    "offset": 609487,
+    "text": "LOAD_SCENE"
+  },
+  {
+    "offset": 609498,
+    "text": "LOAD_STREAM"
+  },
+  {
+    "offset": 609510,
+    "text": "LOAD_STREAM_WITH_START_OFFSET"
+  },
+  {
+    "offset": 609629,
+    "text": "LOBBY_AUTO_MULTIPLAYER_RANDOM_JOB"
+  },
+  {
+    "offset": 609663,
+    "text": "LOBBY_SET_AUTO_MP_RANDOM_JOB"
+  },
+  {
+    "offset": 609992,
+    "text": "MAKE_PED_RELOAD"
+  },
+  {
+    "offset": 610082,
+    "text": "MODIFY_WATER"
+  },
+  {
+    "offset": 610136,
+    "text": "MP_TEXT_CHAT_IS_TEAM_JOB"
+  },
+  {
+    "offset": 612015,
+    "text": "NETWORK_BUY_CONTRABAND_MISSION"
+  },
+  {
+    "offset": 612689,
+    "text": "NETWORK_CAN_SHARE_JOB_CASH"
+  },
+  {
+    "offset": 613234,
+    "text": "NETWORK_CHECK_ONLINE_PRIVILEGES"
+  },
+  {
+    "offset": 613413,
+    "text": "NETWORK_CLAN_ANY_DOWNLOAD_MEMBERSHIP_PENDING"
+  },
+  {
+    "offset": 613537,
+    "text": "NETWORK_CLAN_DOWNLOAD_MEMBERSHIP"
+  },
+  {
+    "offset": 613570,
+    "text": "NETWORK_CLAN_DOWNLOAD_MEMBERSHIP_PENDING"
+  },
+  {
+    "offset": 614404,
+    "text": "NETWORK_CLEAR_OFFLINE_INVITE_PENDING"
+  },
+  {
+    "offset": 614719,
+    "text": "NETWORK_DEFER_CASH_TRANSACTIONS_UNTIL_SHOP_SAVE"
+  },
+  {
+    "offset": 615553,
+    "text": "NETWORK_EARN_AGENCY_PHONE"
+  },
+  {
+    "offset": 615932,
+    "text": "NETWORK_EARN_AWARD_FIXER_MISSION"
+  },
+  {
+    "offset": 615965,
+    "text": "NETWORK_EARN_AWARD_PHONE"
+  },
+  {
+    "offset": 616349,
+    "text": "NETWORK_EARN_CASINO_MISSION_PARTICIPATION"
+  },
+  {
+    "offset": 616391,
+    "text": "NETWORK_EARN_CASINO_MISSION_REWARD"
+  },
+  {
+    "offset": 616426,
+    "text": "NETWORK_EARN_CASINO_STORY_MISSION_REWARD"
+  },
+  {
+    "offset": 617065,
+    "text": "NETWORK_EARN_FROM_AMBIENT_JOB"
+  },
+  {
+    "offset": 617095,
+    "text": "NETWORK_EARN_FROM_BEND_JOB"
+  },
+  {
+    "offset": 617592,
+    "text": "NETWORK_EARN_FROM_FMBB_PHONECALL_MISSION"
+  },
+  {
+    "offset": 617758,
+    "text": "NETWORK_EARN_FROM_ISLAND_HEIST_DJ_MISSION"
+  },
+  {
+    "offset": 617800,
+    "text": "NETWORK_EARN_FROM_JOB"
+  },
+  {
+    "offset": 617822,
+    "text": "NETWORK_EARN_FROM_JOBX2"
+  },
+  {
+    "offset": 617846,
+    "text": "NETWORK_EARN_FROM_JOB_BONUS"
+  },
+  {
+    "offset": 617965,
+    "text": "NETWORK_EARN_FROM_PREMIUM_JOB"
+  },
+  {
+    "offset": 619056,
+    "text": "NETWORK_EARN_YATCH_MISSION"
+  },
+  {
+    "offset": 621990,
+    "text": "NETWORK_GET_PLAYER_ACCOUNT_ID"
+  },
+  {
+    "offset": 623637,
+    "text": "NETWORK_GIVE_PLAYER_JOBSHARE_CASH"
+  },
+  {
+    "offset": 624616,
+    "text": "NETWORK_HAS_SOCIAL_CLUB_ACCOUNT"
+  },
+  {
+    "offset": 624847,
+    "text": "NETWORK_HAVE_ONLINE_PRIVILEGES"
+  },
+  {
+    "offset": 625848,
+    "text": "NETWORK_IS_FRIEND_HANDLE_ONLINE"
+  },
+  {
+    "offset": 625880,
+    "text": "NETWORK_IS_FRIEND_INDEX_ONLINE"
+  },
+  {
+    "offset": 625976,
+    "text": "NETWORK_IS_FRIEND_ONLINE"
+  },
+  {
+    "offset": 626655,
+    "text": "NETWORK_IS_OFFLINE_INVITE_PENDING"
+  },
+  {
+    "offset": 627482,
+    "text": "NETWORK_IS_SIGNED_ONLINE"
+  },
+  {
+    "offset": 627542,
+    "text": "NETWORK_IS_TITLE_UPDATE_REQUIRED"
+  },
+  {
+    "offset": 628094,
+    "text": "NETWORK_IS_USING_ONLINE_PROMOTION"
+  },
+  {
+    "offset": 629205,
+    "text": "NETWORK_PERMISSIONS_HAS_GAMER_RECORD"
+  },
+  {
+    "offset": 629242,
+    "text": "NETWORK_PLAYER_GET_CHEATER_REASON"
+  },
+  {
+    "offset": 629378,
+    "text": "NETWORK_PLAYER_INDEX_IS_CHEATER"
+  },
+  {
+    "offset": 629437,
+    "text": "NETWORK_PLAYER_IS_CHEATER"
+  },
+  {
+    "offset": 629620,
+    "text": "NETWORK_RECEIVE_PLAYER_JOBSHARE_CASH"
+  },
+  {
+    "offset": 633918,
+    "text": "NETWORK_SET_MINIMUM_RANK_FOR_MISSION"
+  },
+  {
+    "offset": 633955,
+    "text": "NETWORK_SET_MISSION_FINISHED"
+  },
+  {
+    "offset": 635182,
+    "text": "NETWORK_SHOW_ACCOUNT_UPGRADE_UI"
+  },
+  {
+    "offset": 635666,
+    "text": "NETWORK_SPEND_BOUNTY_HUNTER_MISSION"
+  },
+  {
+    "offset": 636062,
+    "text": "NETWORK_SPEND_CASINO_HEIST_SKIP_MISSION"
+  },
+  {
+    "offset": 636263,
+    "text": "NETWORK_SPEND_GANGOPS_SKIP_MISSION"
+  },
+  {
+    "offset": 637958,
+    "text": "NETWORK_SPENT_JOB_SKIP"
+  },
+  {
+    "offset": 639013,
+    "text": "NETWORK_SPENT_REQUEST_JOB"
+  },
+  {
+    "offset": 639876,
+    "text": "NETWORK_START_USER_CONTENT_PERMISSIONS_CHECK"
+  },
+  {
+    "offset": 640540,
+    "text": "NETWORK_UPDATE_LOAD_SCENE"
+  },
+  {
+    "offset": 640644,
+    "text": "NETWORK_USE_LOGARITHMIC_BLENDING_THIS_FRAME"
+  },
+  {
+    "offset": 640785,
+    "text": "NET_GAMESERVER_BASKET_ADD_ITEM"
+  },
+  {
+    "offset": 640816,
+    "text": "NET_GAMESERVER_BASKET_APPLY_SERVER_DATA"
+  },
+  {
+    "offset": 640856,
+    "text": "NET_GAMESERVER_BASKET_END"
+  },
+  {
+    "offset": 640882,
+    "text": "NET_GAMESERVER_BASKET_IS_ACTIVE"
+  },
+  {
+    "offset": 640914,
+    "text": "NET_GAMESERVER_BASKET_IS_FULL"
+  },
+  {
+    "offset": 640944,
+    "text": "NET_GAMESERVER_BASKET_START"
+  },
+  {
+    "offset": 640972,
+    "text": "NET_GAMESERVER_BEGIN_SERVICE"
+  },
+  {
+    "offset": 641001,
+    "text": "NET_GAMESERVER_CATALOG_IS_VALID"
+  },
+  {
+    "offset": 641033,
+    "text": "NET_GAMESERVER_CATALOG_ITEM_IS_VALID"
+  },
+  {
+    "offset": 641070,
+    "text": "NET_GAMESERVER_CATALOG_ITEM_KEY_IS_VALID"
+  },
+  {
+    "offset": 641111,
+    "text": "NET_GAMESERVER_CHECKOUT_PENDING"
+  },
+  {
+    "offset": 641143,
+    "text": "NET_GAMESERVER_CHECKOUT_START"
+  },
+  {
+    "offset": 641173,
+    "text": "NET_GAMESERVER_CLEAR_SESSION"
+  },
+  {
+    "offset": 641202,
+    "text": "NET_GAMESERVER_DELETE_CHARACTER"
+  },
+  {
+    "offset": 641234,
+    "text": "NET_GAMESERVER_DELETE_CHARACTER_GET_STATUS"
+  },
+  {
+    "offset": 641277,
+    "text": "NET_GAMESERVER_DELETE_SET_TELEMETRY_NONCE_SEED"
+  },
+  {
+    "offset": 641324,
+    "text": "NET_GAMESERVER_END_SERVICE"
+  },
+  {
+    "offset": 641351,
+    "text": "NET_GAMESERVER_GET_CATALOG_CLOUD_CRC"
+  },
+  {
+    "offset": 641388,
+    "text": "NET_GAMESERVER_GET_PRICE"
+  },
+  {
+    "offset": 641413,
+    "text": "NET_GAMESERVER_GET_SESSION_STATE_AND_STATUS"
+  },
+  {
+    "offset": 641457,
+    "text": "NET_GAMESERVER_INIT_SESSION"
+  },
+  {
+    "offset": 641485,
+    "text": "NET_GAMESERVER_IS_CATALOG_CURRENT"
+  },
+  {
+    "offset": 641519,
+    "text": "NET_GAMESERVER_IS_SESSION_REFRESH_PENDING"
+  },
+  {
+    "offset": 641561,
+    "text": "NET_GAMESERVER_IS_SESSION_VALID"
+  },
+  {
+    "offset": 641593,
+    "text": "NET_GAMESERVER_REFRESH_SERVER_CATALOG"
+  },
+  {
+    "offset": 641631,
+    "text": "NET_GAMESERVER_RETRIEVE_CATALOG_REFRESH_STATUS"
+  },
+  {
+    "offset": 641678,
+    "text": "NET_GAMESERVER_RETRIEVE_INIT_SESSION_STATUS"
+  },
+  {
+    "offset": 641722,
+    "text": "NET_GAMESERVER_RETRIEVE_SESSION_ERROR_CODE"
+  },
+  {
+    "offset": 641765,
+    "text": "NET_GAMESERVER_RETRIEVE_START_SESSION_STATUS"
+  },
+  {
+    "offset": 641810,
+    "text": "NET_GAMESERVER_SESSION_APPLY_RECEIVED_DATA"
+  },
+  {
+    "offset": 641853,
+    "text": "NET_GAMESERVER_SET_TELEMETRY_NONCE_SEED"
+  },
+  {
+    "offset": 641893,
+    "text": "NET_GAMESERVER_START_SESSION"
+  },
+  {
+    "offset": 641922,
+    "text": "NET_GAMESERVER_START_SESSION_PENDING"
+  },
+  {
+    "offset": 641959,
+    "text": "NET_GAMESERVER_START_SESSION_RESTART"
+  },
+  {
+    "offset": 641996,
+    "text": "NET_GAMESERVER_TRANSACTION_IN_PROGRESS"
+  },
+  {
+    "offset": 642035,
+    "text": "NET_GAMESERVER_TRANSFER_BANK_TO_WALLET"
+  },
+  {
+    "offset": 642074,
+    "text": "NET_GAMESERVER_TRANSFER_BANK_TO_WALLET_GET_STATUS"
+  },
+  {
+    "offset": 642124,
+    "text": "NET_GAMESERVER_TRANSFER_CASH_SET_TELEMETRY_NONCE_SEED"
+  },
+  {
+    "offset": 642178,
+    "text": "NET_GAMESERVER_TRANSFER_WALLET_TO_BANK"
+  },
+  {
+    "offset": 642217,
+    "text": "NET_GAMESERVER_TRANSFER_WALLET_TO_BANK_GET_STATUS"
+  },
+  {
+    "offset": 642267,
+    "text": "NET_GAMESERVER_USE_SERVER_TRANSACTIONS"
+  },
+  {
+    "offset": 642350,
+    "text": "NEW_LOAD_SCENE_START"
+  },
+  {
+    "offset": 642371,
+    "text": "NEW_LOAD_SCENE_START_SPHERE"
+  },
+  {
+    "offset": 642399,
+    "text": "NEW_LOAD_SCENE_STOP"
+  },
+  {
+    "offset": 642621,
+    "text": "OPEN_ONLINE_POLICIES_MENU"
+  },
+  {
+    "offset": 642915,
+    "text": "OVERRIDE_LODSCALE_THIS_FRAME"
+  },
+  {
+    "offset": 642944,
+    "text": "OVERRIDE_MICROPHONE_SETTINGS"
+  },
+  {
+    "offset": 643198,
+    "text": "OVERRIDE_SAVE_HOUSE"
+  },
+  {
+    "offset": 643239,
+    "text": "OVERRIDE_UNDERWATER_STREAM"
+  },
+  {
+    "offset": 644013,
+    "text": "PHONEPHOTOEDITOR_IS_ACTIVE"
+  },
+  {
+    "offset": 644040,
+    "text": "PHONEPHOTOEDITOR_SET_FRAME_TXD"
+  },
+  {
+    "offset": 644071,
+    "text": "PHONEPHOTOEDITOR_TOGGLE"
+  },
+  {
+    "offset": 644895,
+    "text": "PLAYSTATS_BUY_CONTRABAND_MISSION"
+  },
+  {
+    "offset": 645545,
+    "text": "PLAYSTATS_CASINO_STORY_MISSION_ENDED"
+  },
+  {
+    "offset": 645708,
+    "text": "PLAYSTATS_CHEAT_APPLIED"
+  },
+  {
+    "offset": 645845,
+    "text": "PLAYSTATS_CRATE_DROP_MISSION_DONE"
+  },
+  {
+    "offset": 645940,
+    "text": "PLAYSTATS_DEFEND_CONTRABAND_MISSION"
+  },
+  {
+    "offset": 645976,
+    "text": "PLAYSTATS_DJ_MISSION_ENDED"
+  },
+  {
+    "offset": 646616,
+    "text": "PLAYSTATS_FM_MISSION_END"
+  },
+  {
+    "offset": 646641,
+    "text": "PLAYSTATS_FREEMODE_CASINO_MISSION_ENDED"
+  },
+  {
+    "offset": 646707,
+    "text": "PLAYSTATS_GUNRUNNING_MISSION_ENDED"
+  },
+  {
+    "offset": 646926,
+    "text": "PLAYSTATS_HEIST_SAVE_CHEAT"
+  },
+  {
+    "offset": 646992,
+    "text": "PLAYSTATS_HOLD_UP_MISSION_DONE"
+  },
+  {
+    "offset": 647082,
+    "text": "PLAYSTATS_IMPEXP_MISSION_ENDED"
+  },
+  {
+    "offset": 647113,
+    "text": "PLAYSTATS_IMPORT_EXPORT_MISSION_DONE"
+  },
+  {
+    "offset": 647182,
+    "text": "PLAYSTATS_INST_MISSION_END"
+  },
+  {
+    "offset": 647229,
+    "text": "PLAYSTATS_JOB_ACTIVITY_END"
+  },
+  {
+    "offset": 647256,
+    "text": "PLAYSTATS_JOB_BEND"
+  },
+  {
+    "offset": 647275,
+    "text": "PLAYSTATS_JOB_LTS_END"
+  },
+  {
+    "offset": 647297,
+    "text": "PLAYSTATS_JOB_LTS_ROUND_END"
+  },
+  {
+    "offset": 647325,
+    "text": "PLAYSTATS_LEAVE_JOB_CHAIN"
+  },
+  {
+    "offset": 647547,
+    "text": "PLAYSTATS_MISSION_CHECKPOINT"
+  },
+  {
+    "offset": 647576,
+    "text": "PLAYSTATS_MISSION_ENDED"
+  },
+  {
+    "offset": 647600,
+    "text": "PLAYSTATS_MISSION_OVER"
+  },
+  {
+    "offset": 647623,
+    "text": "PLAYSTATS_MISSION_STARTED"
+  },
+  {
+    "offset": 647649,
+    "text": "PLAYSTATS_MISSION_VOTE"
+  },
+  {
+    "offset": 647672,
+    "text": "PLAYSTATS_NIGHTCLUB_MISSION_ENDED"
+  },
+  {
+    "offset": 647747,
+    "text": "PLAYSTATS_NPC_PHONE"
+  },
+  {
+    "offset": 647767,
+    "text": "PLAYSTATS_ODDJOB_DONE"
+  },
+  {
+    "offset": 647950,
+    "text": "PLAYSTATS_RACE_TO_POINT_MISSION_DONE"
+  },
+  {
+    "offset": 647987,
+    "text": "PLAYSTATS_RANDOM_MISSION_DONE"
+  },
+  {
+    "offset": 648035,
+    "text": "PLAYSTATS_RECOVER_CONTRABAND_MISSION"
+  },
+  {
+    "offset": 648163,
+    "text": "PLAYSTATS_SELL_CONTRABAND_MISSION"
+  },
+  {
+    "offset": 648241,
+    "text": "PLAYSTATS_SMUGGLER_MISSION_ENDED"
+  },
+  {
+    "offset": 648274,
+    "text": "PLAYSTATS_SPENT_PI_CUSTOM_LOADOUT"
+  },
+  {
+    "offset": 648329,
+    "text": "PLAYSTATS_STARTED_SESSION_IN_OFFLINEMODE"
+  },
+  {
+    "offset": 648557,
+    "text": "PLAYSTATS_WAREHOUSE_MISSION_ENDED"
+  },
+  {
+    "offset": 648884,
+    "text": "PLAY_MISSION_COMPLETE_AUDIO"
+  },
+  {
+    "offset": 649807,
+    "text": "PRELOAD_BUSYSPINNER"
+  },
+  {
+    "offset": 649827,
+    "text": "PRELOAD_CLOUD_HAT"
+  },
+  {
+    "offset": 649845,
+    "text": "PRELOAD_SCRIPT_CONVERSATION"
+  },
+  {
+    "offset": 649873,
+    "text": "PRELOAD_SCRIPT_PHONE_CONVERSATION"
+  },
+  {
+    "offset": 649907,
+    "text": "PRELOAD_VEHICLE_AUDIO_BANK"
+  },
+  {
+    "offset": 649934,
+    "text": "PRELOAD_VEHICLE_MOD"
+  },
+  {
+    "offset": 650064,
+    "text": "PRESENCE_EVENT_UPDATESTAT_FLOAT"
+  },
+  {
+    "offset": 650096,
+    "text": "PRESENCE_EVENT_UPDATESTAT_INT"
+  },
+  {
+    "offset": 650126,
+    "text": "PRESENCE_EVENT_UPDATESTAT_INT_WITH_STRING"
+  },
+  {
+    "offset": 650198,
+    "text": "PREVENT_ARREST_STATE_THIS_FRAME"
+  },
+  {
+    "offset": 650525,
+    "text": "QUEUE_MISSION_REPEAT_LOAD"
+  },
+  {
+    "offset": 650551,
+    "text": "QUEUE_MISSION_REPEAT_SAVE"
+  },
+  {
+    "offset": 650577,
+    "text": "QUEUE_MISSION_REPEAT_SAVE_FOR_BENCHMARK_TEST"
+  },
+  {
+    "offset": 651100,
+    "text": "REGISTER_BOOL_TO_SAVE"
+  },
+  {
+    "offset": 651185,
+    "text": "REGISTER_ENUM_TO_SAVE"
+  },
+  {
+    "offset": 651207,
+    "text": "REGISTER_FLOAT_TO_SAVE"
+  },
+  {
+    "offset": 651264,
+    "text": "REGISTER_INT64_TO_SAVE"
+  },
+  {
+    "offset": 651287,
+    "text": "REGISTER_INT_TO_SAVE"
+  },
+  {
+    "offset": 651308,
+    "text": "REGISTER_NAMED_RENDERTARGET"
+  },
+  {
+    "offset": 651502,
+    "text": "REGISTER_SAVE_HOUSE"
+  },
+  {
+    "offset": 651590,
+    "text": "REGISTER_TEXT_LABEL_15_TO_SAVE"
+  },
+  {
+    "offset": 651621,
+    "text": "REGISTER_TEXT_LABEL_23_TO_SAVE"
+  },
+  {
+    "offset": 651652,
+    "text": "REGISTER_TEXT_LABEL_31_TO_SAVE"
+  },
+  {
+    "offset": 651683,
+    "text": "REGISTER_TEXT_LABEL_63_TO_SAVE"
+  },
+  {
+    "offset": 651714,
+    "text": "REGISTER_TEXT_LABEL_TO_SAVE"
+  },
+  {
+    "offset": 651883,
+    "text": "RELEASE_MISSION_AUDIO_BANK"
+  },
+  {
+    "offset": 651933,
+    "text": "RELEASE_NAMED_RENDERTARGET"
+  },
+  {
+    "offset": 651992,
+    "text": "RELEASE_PEDHEADSHOT_IMG_UPLOAD"
+  },
+  {
+    "offset": 652023,
+    "text": "RELEASE_PED_PRELOAD_PROP_DATA"
+  },
+  {
+    "offset": 652053,
+    "text": "RELEASE_PED_PRELOAD_VARIATION_DATA"
+  },
+  {
+    "offset": 652088,
+    "text": "RELEASE_PRELOAD_MODS"
+  },
+  {
+    "offset": 652205,
+    "text": "RELOAD_MAP_MENU"
+  },
+  {
+    "offset": 652221,
+    "text": "REMAP_LODSCALE_RANGE_THIS_FRAME"
+  },
+  {
+    "offset": 652253,
+    "text": "REMOTE_CHEATER_PLAYER_DETECTED"
+  },
+  {
+    "offset": 654603,
+    "text": "RENDER_FAKE_PICKUP_GLOW"
+  },
+  {
+    "offset": 654627,
+    "text": "RENDER_SCRIPT_CAMS"
+  },
+  {
+    "offset": 654646,
+    "text": "RENDER_SHADOWED_LIGHTS_WITH_NO_SHADOWS"
+  },
+  {
+    "offset": 654753,
+    "text": "REPLAY_CHECK_FOR_EVENT_THIS_FRAME"
+  },
+  {
+    "offset": 654811,
+    "text": "REPLAY_DISABLE_CAMERA_MOVEMENT_THIS_FRAME"
+  },
+  {
+    "offset": 654897,
+    "text": "REPLAY_PREVENT_RECORDING_THIS_FRAME"
+  },
+  {
+    "offset": 655522,
+    "text": "REQUEST_MISSION_AUDIO_BANK"
+  },
+  {
+    "offset": 655611,
+    "text": "REQUEST_PATH_NODES_IN_AREA_THIS_FRAME"
+  },
+  {
+    "offset": 655649,
+    "text": "REQUEST_PEDHEADSHOT_IMG_UPLOAD"
+  },
+  {
+    "offset": 655869,
+    "text": "REQUEST_RAGDOLL_BOUNDS_UPDATE"
+  },
+  {
+    "offset": 655956,
+    "text": "REQUEST_SCALEFORM_MOVIE_SKIP_RENDER_WHILE_PAUSED"
+  },
+  {
+    "offset": 656469,
+    "text": "RESERVE_LOCAL_NETWORK_MISSION_OBJECTS"
+  },
+  {
+    "offset": 656507,
+    "text": "RESERVE_LOCAL_NETWORK_MISSION_PEDS"
+  },
+  {
+    "offset": 656542,
+    "text": "RESERVE_LOCAL_NETWORK_MISSION_VEHICLES"
+  },
+  {
+    "offset": 656581,
+    "text": "RESERVE_NETWORK_MISSION_OBJECTS"
+  },
+  {
+    "offset": 656613,
+    "text": "RESERVE_NETWORK_MISSION_PEDS"
+  },
+  {
+    "offset": 656642,
+    "text": "RESERVE_NETWORK_MISSION_VEHICLES"
+  },
+  {
+    "offset": 657304,
+    "text": "RESET_PAUSED_RENDERPHASES"
+  },
+  {
+    "offset": 658246,
+    "text": "ROPE_ARE_TEXTURES_LOADED"
+  },
+  {
+    "offset": 658442,
+    "text": "ROPE_LOAD_TEXTURES"
+  },
+  {
+    "offset": 658479,
+    "text": "ROPE_SET_REFFRAMEVELOCITY_COLLIDERORDER"
+  },
+  {
+    "offset": 658542,
+    "text": "ROPE_SET_UPDATE_ORDER"
+  },
+  {
+    "offset": 658564,
+    "text": "ROPE_SET_UPDATE_PINVERTS"
+  },
+  {
+    "offset": 658589,
+    "text": "ROPE_UNLOAD_TEXTURES"
+  },
+  {
+    "offset": 658630,
+    "text": "SAVEMIGRATION_IS_MP_ENABLED"
+  },
+  {
+    "offset": 658658,
+    "text": "SAVEMIGRATION_MP_GET_ACCOUNT"
+  },
+  {
+    "offset": 658687,
+    "text": "SAVEMIGRATION_MP_GET_ACCOUNTS_STATUS"
+  },
+  {
+    "offset": 658724,
+    "text": "SAVEMIGRATION_MP_GET_STATUS"
+  },
+  {
+    "offset": 658752,
+    "text": "SAVEMIGRATION_MP_NUM_ACCOUNTS"
+  },
+  {
+    "offset": 658782,
+    "text": "SAVEMIGRATION_MP_REQUEST_ACCOUNTS"
+  },
+  {
+    "offset": 658816,
+    "text": "SAVEMIGRATION_MP_REQUEST_STATUS"
+  },
+  {
+    "offset": 658848,
+    "text": "SAVE_END_USER_BENCHMARK"
+  },
+  {
+    "offset": 658872,
+    "text": "SAVE_HIGH_QUALITY_PHOTO"
+  },
+  {
+    "offset": 658896,
+    "text": "SAVE_REPLAY_RECORDING"
+  },
+  {
+    "offset": 659238,
+    "text": "SCRIPT_IS_MOVING_MOBILE_PHONE_OFFSCREEN"
+  },
+  {
+    "offset": 659487,
+    "text": "SC_ACCOUNT_INFO_GET_NICKNAME"
+  },
+  {
+    "offset": 661108,
+    "text": "SC_INBOX_SEND_UGCSTATUPDATE_TO_RECIP_LIST"
+  },
+  {
+    "offset": 663152,
+    "text": "SET_ALLOW_CUSTOM_VEHICLE_DRIVE_BY_CAM_THIS_UPDATE"
+  },
+  {
+    "offset": 663570,
+    "text": "SET_ALL_NEUTRAL_RANDOM_PEDS_FLEE_THIS_FRAME"
+  },
+  {
+    "offset": 663639,
+    "text": "SET_ALL_RANDOM_PEDS_FLEE_THIS_FRAME"
+  },
+  {
+    "offset": 663817,
+    "text": "SET_AMBIENT_PED_RANGE_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 663894,
+    "text": "SET_AMBIENT_VEHICLE_RANGE_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 664637,
+    "text": "SET_BEAST_JUMP_THIS_FRAME"
+  },
+  {
+    "offset": 664919,
+    "text": "SET_BLIP_AS_MISSION_CREATOR_BLIP"
+  },
+  {
+    "offset": 665635,
+    "text": "SET_BLOCKING_OF_NON_TEMPORARY_EVENTS_FOR_AMBIENT_PEDS_THIS_FRAME"
+  },
+  {
+    "offset": 667055,
+    "text": "SET_CAN_DISPLAY_MINIMAP_DURING_CUTSCENE_THIS_UPDATE"
+  },
+  {
+    "offset": 667827,
+    "text": "SET_CARJACK_MISSION_REMOVAL_PARAMETERS"
+  },
+  {
+    "offset": 667884,
+    "text": "SET_CAR_GENERATORS_CAN_UPDATE_DURING_CUTSCENE"
+  },
+  {
+    "offset": 668466,
+    "text": "SET_CINEMATIC_NEWS_CHANNEL_ACTIVE_THIS_UPDATE"
+  },
+  {
+    "offset": 668823,
+    "text": "SET_CONTROL_VALUE_NEXT_FRAME"
+  },
+  {
+    "offset": 669452,
+    "text": "SET_CUTSCENES_WEAPON_FLASHLIGHT_ON_THIS_FRAME"
+  },
+  {
+    "offset": 669526,
+    "text": "SET_CUTSCENE_CAM_FAR_CLIP_THIS_UPDATE"
+  },
+  {
+    "offset": 670087,
+    "text": "SET_DESCRIPTION_FOR_UGC_MISSION_EIGHT_STRINGS"
+  },
+  {
+    "offset": 670133,
+    "text": "SET_DIP_STRAIGHT_DOWN_WHEN_CRASHING_PLANE"
+  },
+  {
+    "offset": 670271,
+    "text": "SET_DISABLE_AUTOMATIC_CRASH_TASK"
+  },
+  {
+    "offset": 670455,
+    "text": "SET_DISABLE_DECAL_RENDERING_THIS_FRAME"
+  },
+  {
+    "offset": 670753,
+    "text": "SET_DISABLE_PETROL_DECALS_IGNITING_THIS_FRAME"
+  },
+  {
+    "offset": 670799,
+    "text": "SET_DISABLE_PETROL_DECALS_RECYCLING_THIS_FRAME"
+  },
+  {
+    "offset": 670876,
+    "text": "SET_DISABLE_RANDOM_TRAINS_THIS_FRAME"
+  },
+  {
+    "offset": 672107,
+    "text": "SET_ENTITY_ALWAYS_PRERENDER"
+  },
+  {
+    "offset": 672214,
+    "text": "SET_ENTITY_AS_MISSION_ENTITY"
+  },
+  {
+    "offset": 672729,
+    "text": "SET_ENTITY_FLAG_RENDER_SMALL_SHADOW"
+  },
+  {
+    "offset": 673067,
+    "text": "SET_ENTITY_LOAD_COLLISION_FLAG"
+  },
+  {
+    "offset": 673481,
+    "text": "SET_ENTITY_RENDER_SCORCHED"
+  },
+  {
+    "offset": 673675,
+    "text": "SET_ENTITY_USE_MAX_DISTANCE_FOR_WATER_REFLECTION"
+  },
+  {
+    "offset": 673794,
+    "text": "SET_ENTITY_WATER_REFLECTION_FLAG"
+  },
+  {
+    "offset": 673979,
+    "text": "SET_EXPLOSIVE_AMMO_THIS_FRAME"
+  },
+  {
+    "offset": 674009,
+    "text": "SET_EXPLOSIVE_MELEE_THIS_FRAME"
+  },
+  {
+    "offset": 674159,
+    "text": "SET_FADE_IN_AFTER_LOAD"
+  },
+  {
+    "offset": 674233,
+    "text": "SET_FAKE_GPS_PLAYER_POSITION_THIS_FRAME"
+  },
+  {
+    "offset": 674311,
+    "text": "SET_FAKE_PAUSEMAP_PLAYER_POSITION_THIS_FRAME"
+  },
+  {
+    "offset": 674424,
+    "text": "SET_FIRE_AMMO_THIS_FRAME"
+  },
+  {
+    "offset": 674449,
+    "text": "SET_FIRST_PERSON_AIM_CAM_NEAR_CLIP_THIS_UPDATE"
+  },
+  {
+    "offset": 674496,
+    "text": "SET_FIRST_PERSON_AIM_CAM_RELATIVE_HEADING_LIMITS_THIS_UPDATE"
+  },
+  {
+    "offset": 674557,
+    "text": "SET_FIRST_PERSON_AIM_CAM_RELATIVE_PITCH_LIMITS_THIS_UPDATE"
+  },
+  {
+    "offset": 674653,
+    "text": "SET_FIRST_PERSON_AIM_CAM_ZOOM_FACTOR_LIMITS_THIS_UPDATE"
+  },
+  {
+    "offset": 675289,
+    "text": "SET_FLY_CAM_VERTICAL_CONTROLS_THIS_UPDATE"
+  },
+  {
+    "offset": 675400,
+    "text": "SET_FOLLOW_CAM_IGNORE_ATTACH_PARENT_MOVEMENT_THIS_UPDATE"
+  },
+  {
+    "offset": 675457,
+    "text": "SET_FOLLOW_PED_CAM_LADDER_ALIGN_THIS_UPDATE"
+  },
+  {
+    "offset": 675501,
+    "text": "SET_FOLLOW_PED_CAM_THIS_UPDATE"
+  },
+  {
+    "offset": 675561,
+    "text": "SET_FOLLOW_VEHICLE_CAM_HIGH_ANGLE_MODE_EVERY_UPDATE"
+  },
+  {
+    "offset": 675613,
+    "text": "SET_FOLLOW_VEHICLE_CAM_HIGH_ANGLE_MODE_THIS_UPDATE"
+  },
+  {
+    "offset": 675664,
+    "text": "SET_FOLLOW_VEHICLE_CAM_SEAT_THIS_UPDATE"
+  },
+  {
+    "offset": 675771,
+    "text": "SET_FORCED_JUMP_THIS_FRAME"
+  },
+  {
+    "offset": 675826,
+    "text": "SET_FORCE_FOOTSTEP_UPDATE"
+  },
+  {
+    "offset": 675924,
+    "text": "SET_FORCE_OBJECT_THIS_FRAME"
+  },
+  {
+    "offset": 676235,
+    "text": "SET_GAMEPLAY_CAM_ENTITY_TO_LIMIT_FOCUS_OVER_BOUNDING_SPHERE_THIS_UPDATE"
+  },
+  {
+    "offset": 676307,
+    "text": "SET_GAMEPLAY_CAM_FOLLOW_PED_THIS_UPDATE"
+  },
+  {
+    "offset": 676347,
+    "text": "SET_GAMEPLAY_CAM_IGNORE_ENTITY_COLLISION_THIS_UPDATE"
+  },
+  {
+    "offset": 676400,
+    "text": "SET_GAMEPLAY_CAM_MAX_MOTION_BLUR_STRENGTH_THIS_UPDATE"
+  },
+  {
+    "offset": 676454,
+    "text": "SET_GAMEPLAY_CAM_MOTION_BLUR_SCALING_THIS_UPDATE"
+  },
+  {
+    "offset": 677244,
+    "text": "SET_GPS_CUSTOM_ROUTE_RENDER"
+  },
+  {
+    "offset": 677355,
+    "text": "SET_GPS_MULTI_ROUTE_RENDER"
+  },
+  {
+    "offset": 678958,
+    "text": "SET_IN_VEHICLE_CAM_STATE_THIS_UPDATE"
+  },
+  {
+    "offset": 679080,
+    "text": "SET_JOB_ACTIVITY_ID_STARTED"
+  },
+  {
+    "offset": 679187,
+    "text": "SET_LAW_PEDS_CAN_ATTACK_NON_WANTED_PLAYER_THIS_FRAME"
+  },
+  {
+    "offset": 679796,
+    "text": "SET_MICROPHONE_POSITION"
+  },
+  {
+    "offset": 679924,
+    "text": "SET_MINIMAP_FOW_DO_NOT_UPDATE"
+  },
+  {
+    "offset": 680139,
+    "text": "SET_MISSION_FLAG"
+  },
+  {
+    "offset": 680156,
+    "text": "SET_MISSION_NAME"
+  },
+  {
+    "offset": 680173,
+    "text": "SET_MISSION_NAME_FOR_UGC_MISSION"
+  },
+  {
+    "offset": 680206,
+    "text": "SET_MISSION_TRAIN_AS_NO_LONGER_NEEDED"
+  },
+  {
+    "offset": 680244,
+    "text": "SET_MISSION_TRAIN_COORDS"
+  },
+  {
+    "offset": 680269,
+    "text": "SET_MOBILE_PHONE_DOF_STATE"
+  },
+  {
+    "offset": 680296,
+    "text": "SET_MOBILE_PHONE_POSITION"
+  },
+  {
+    "offset": 680322,
+    "text": "SET_MOBILE_PHONE_RADIO_STATE"
+  },
+  {
+    "offset": 680351,
+    "text": "SET_MOBILE_PHONE_ROTATION"
+  },
+  {
+    "offset": 680377,
+    "text": "SET_MOBILE_PHONE_SCALE"
+  },
+  {
+    "offset": 680550,
+    "text": "SET_MOUSE_CURSOR_THIS_FRAME"
+  },
+  {
+    "offset": 681784,
+    "text": "SET_NO_LOADING_SCREEN"
+  },
+  {
+    "offset": 682593,
+    "text": "SET_PARKED_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 683780,
+    "text": "SET_PED_ALLOW_HURT_COMBAT_FOR_ALL_MISSION_PEDS"
+  },
+  {
+    "offset": 683827,
+    "text": "SET_PED_ALLOW_MINOR_REACTIONS_AS_MISSION_PED"
+  },
+  {
+    "offset": 684049,
+    "text": "SET_PED_AO_BLOB_RENDERING"
+  },
+  {
+    "offset": 685330,
+    "text": "SET_PED_CLOTH_PIN_FRAMES"
+  },
+  {
+    "offset": 685847,
+    "text": "SET_PED_DENSITY_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 685942,
+    "text": "SET_PED_DIES_INSTANTLY_IN_WATER"
+  },
+  {
+    "offset": 686030,
+    "text": "SET_PED_DIES_IN_WATER"
+  },
+  {
+    "offset": 687428,
+    "text": "SET_PED_MAX_TIME_IN_WATER"
+  },
+  {
+    "offset": 687454,
+    "text": "SET_PED_MAX_TIME_UNDERWATER"
+  },
+  {
+    "offset": 687724,
+    "text": "SET_PED_MOVE_RATE_IN_WATER_OVERRIDE"
+  },
+  {
+    "offset": 688155,
+    "text": "SET_PED_PATH_MAY_ENTER_WATER"
+  },
+  {
+    "offset": 688184,
+    "text": "SET_PED_PATH_PREFER_TO_AVOID_WATER"
+  },
+  {
+    "offset": 688219,
+    "text": "SET_PED_PHONE_PALETTE_IDX"
+  },
+  {
+    "offset": 688372,
+    "text": "SET_PED_PRELOAD_PROP_DATA"
+  },
+  {
+    "offset": 688398,
+    "text": "SET_PED_PRELOAD_VARIATION_DATA"
+  },
+  {
+    "offset": 689132,
+    "text": "SET_PED_SHOULD_PROBE_FOR_SCENARIO_EXITS_IN_ONE_FRAME"
+  },
+  {
+    "offset": 689578,
+    "text": "SET_PED_TO_LOAD_COVER"
+  },
+  {
+    "offset": 690247,
+    "text": "SET_PED_WETNESS_ENABLED_THIS_FRAME"
+  },
+  {
+    "offset": 691664,
+    "text": "SET_PLAYER_CLOTH_PIN_FRAMES"
+  },
+  {
+    "offset": 692213,
+    "text": "SET_PLAYER_IS_REPEATING_A_MISSION"
+  },
+  {
+    "offset": 692855,
+    "text": "SET_PLAYER_PHONE_PALETTE_IDX"
+  },
+  {
+    "offset": 693468,
+    "text": "SET_PLAYER_UNDERWATER_BREATH_PERCENT_REMAINING"
+  },
+  {
+    "offset": 694077,
+    "text": "SET_POP_CONTROL_SPHERE_THIS_FRAME"
+  },
+  {
+    "offset": 694451,
+    "text": "SET_PROFILE_SETTING_SP_CHOP_MISSION_COMPLETE"
+  },
+  {
+    "offset": 694616,
+    "text": "SET_RACE_TRACK_RENDER"
+  },
+  {
+    "offset": 694638,
+    "text": "SET_RADAR_AS_EXTERIOR_THIS_FRAME"
+  },
+  {
+    "offset": 694671,
+    "text": "SET_RADAR_AS_INTERIOR_THIS_FRAME"
+  },
+  {
+    "offset": 695230,
+    "text": "SET_RANDOM_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 695533,
+    "text": "SET_RENDER_HD_ONLY"
+  },
+  {
+    "offset": 695552,
+    "text": "SET_RENDER_TRAIN_AS_DERAILED"
+  },
+  {
+    "offset": 695581,
+    "text": "SET_REPLAY_SYSTEM_PAUSED_FOR_SAVE"
+  },
+  {
+    "offset": 695953,
+    "text": "SET_SAVEGAME_LIST_UNIQUE_ID"
+  },
+  {
+    "offset": 695981,
+    "text": "SET_SAVE_HOUSE"
+  },
+  {
+    "offset": 695996,
+    "text": "SET_SAVE_MENU_ACTIVE"
+  },
+  {
+    "offset": 696017,
+    "text": "SET_SAVE_MIGRATION_TRANSACTION_ID_WARNING"
+  },
+  {
+    "offset": 696331,
+    "text": "SET_SCENARIO_PED_DENSITY_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 696404,
+    "text": "SET_SCENE_STREAMING_TRACKS_CAM_POS_THIS_FRAME"
+  },
+  {
+    "offset": 696480,
+    "text": "SET_SCRIPTED_CAMERA_IS_FIRST_PERSON_THIS_FRAME"
+  },
+  {
+    "offset": 696527,
+    "text": "SET_SCRIPTED_CONVERSION_COORD_THIS_FRAME"
+  },
+  {
+    "offset": 696901,
+    "text": "SET_SCRIPT_UPDATE_DOOR_AUDIO"
+  },
+  {
+    "offset": 697995,
+    "text": "SET_SUPER_JUMP_THIS_FRAME"
+  },
+  {
+    "offset": 698052,
+    "text": "SET_SYNCHRONIZED_SCENE_HOLD_LAST_FRAME"
+  },
+  {
+    "offset": 698208,
+    "text": "SET_TABLE_GAMES_CAMERA_THIS_UPDATE"
+  },
+  {
+    "offset": 698968,
+    "text": "SET_TEXT_RENDER_ID"
+  },
+  {
+    "offset": 699039,
+    "text": "SET_THIRD_PERSON_AIM_CAM_NEAR_CLIP_THIS_UPDATE"
+  },
+  {
+    "offset": 699086,
+    "text": "SET_THIRD_PERSON_CAM_ORBIT_DISTANCE_LIMITS_THIS_UPDATE"
+  },
+  {
+    "offset": 699141,
+    "text": "SET_THIRD_PERSON_CAM_RELATIVE_HEADING_LIMITS_THIS_UPDATE"
+  },
+  {
+    "offset": 699198,
+    "text": "SET_THIRD_PERSON_CAM_RELATIVE_PITCH_LIMITS_THIS_UPDATE"
+  },
+  {
+    "offset": 700048,
+    "text": "SET_TV_PLAYER_WATCHING_THIS_FRAME"
+  },
+  {
+    "offset": 700441,
+    "text": "SET_USE_HI_DOF_ON_SYNCED_SCENE_THIS_UPDATE"
+  },
+  {
+    "offset": 700645,
+    "text": "SET_VARIABLE_ON_UNDER_WATER_STREAM"
+  },
+  {
+    "offset": 701163,
+    "text": "SET_VEHICLE_AVOID_PLAYER_VEHICLE_RIOT_VAN_MISSION"
+  },
+  {
+    "offset": 701782,
+    "text": "SET_VEHICLE_CAN_SAVE_IN_GARAGE"
+  },
+  {
+    "offset": 701868,
+    "text": "SET_VEHICLE_CHEAT_POWER_INCREASE"
+  },
+  {
+    "offset": 702296,
+    "text": "SET_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME"
+  },
+  {
+    "offset": 705479,
+    "text": "SET_VEHICLE_REMOVE_AGGRESSIVE_CARJACK_MISSION"
+  },
+  {
+    "offset": 706107,
+    "text": "SET_VEHICLE_TURRET_SPEED_THIS_FRAME"
+  },
+  {
+    "offset": 706964,
+    "text": "SET_VEH_FORCED_RADIO_THIS_FRAME"
+  },
+  {
+    "offset": 708422,
+    "text": "SHOW_ACCOUNT_PICKER"
+  },
+  {
+    "offset": 708635,
+    "text": "SHOW_HUD_COMPONENT_THIS_FRAME"
+  },
+  {
+    "offset": 708716,
+    "text": "SHOW_SCRIPTED_HUD_COMPONENT_THIS_FRAME"
+  },
+  {
+    "offset": 708755,
+    "text": "SHOW_START_MISSION_INSTRUCTIONAL_BUTTON"
+  },
+  {
+    "offset": 708852,
+    "text": "SHUTDOWN_AND_LOAD_MOST_RECENT_SAVE"
+  },
+  {
+    "offset": 708911,
+    "text": "SHUTDOWN_LOADING_SCREEN"
+  },
+  {
+    "offset": 709703,
+    "text": "SPECIAL_ABILITY_CHARGE_ON_MISSION_FAILED"
+  },
+  {
+    "offset": 711049,
+    "text": "START_PRELOADED_CONVERSATION"
+  },
+  {
+    "offset": 711147,
+    "text": "START_SAVE_ARRAY_WITH_SIZE"
+  },
+  {
+    "offset": 711174,
+    "text": "START_SAVE_DATA"
+  },
+  {
+    "offset": 711190,
+    "text": "START_SAVE_STRUCT_WITH_SIZE"
+  },
+  {
+    "offset": 711262,
+    "text": "START_SCRIPT_PHONE_CONVERSATION"
+  },
+  {
+    "offset": 711595,
+    "text": "STAT_CLEAR_PENDING_SAVES"
+  },
+  {
+    "offset": 711620,
+    "text": "STAT_CLEAR_SLOT_FOR_RELOAD"
+  },
+  {
+    "offset": 711647,
+    "text": "STAT_CLOUD_SLOT_LOAD_FAILED"
+  },
+  {
+    "offset": 711675,
+    "text": "STAT_CLOUD_SLOT_LOAD_FAILED_CODE"
+  },
+  {
+    "offset": 711708,
+    "text": "STAT_CLOUD_SLOT_SAVE_FAILED"
+  },
+  {
+    "offset": 711894,
+    "text": "STAT_GET_BLOCK_SAVES"
+  },
+  {
+    "offset": 711929,
+    "text": "STAT_GET_CANCEL_SAVE_MIGRATION_STATUS"
+  },
+  {
+    "offset": 711998,
+    "text": "STAT_GET_CURRENT_DRIVE_NOCRASH_DISTANCE"
+  },
+  {
+    "offset": 712149,
+    "text": "STAT_GET_CURRENT_NEAR_MISS_NOCRASH_PRECISE"
+  },
+  {
+    "offset": 712378,
+    "text": "STAT_GET_LOAD_SAFE_TO_PROGRESS_TO_MP_FROM_SP"
+  },
+  {
+    "offset": 712583,
+    "text": "STAT_GET_SAVE_MIGRATION_CONSUME_CONTENT_STATUS"
+  },
+  {
+    "offset": 712630,
+    "text": "STAT_GET_SAVE_MIGRATION_STATUS"
+  },
+  {
+    "offset": 712829,
+    "text": "STAT_LOAD"
+  },
+  {
+    "offset": 712839,
+    "text": "STAT_LOAD_DIRTY_READ_DETECTED"
+  },
+  {
+    "offset": 712869,
+    "text": "STAT_LOAD_PENDING"
+  },
+  {
+    "offset": 712887,
+    "text": "STAT_LOCAL_RESET_ALL_ONLINE_CHARACTER_STATS"
+  },
+  {
+    "offset": 713103,
+    "text": "STAT_MIGRATE_SAVEGAME_GET_STATUS"
+  },
+  {
+    "offset": 713136,
+    "text": "STAT_MIGRATE_SAVEGAME_START"
+  },
+  {
+    "offset": 713198,
+    "text": "STAT_RESET_ALL_ONLINE_CHARACTER_STATS"
+  },
+  {
+    "offset": 713236,
+    "text": "STAT_ROLLBACK_SAVE_MIGRATION"
+  },
+  {
+    "offset": 713265,
+    "text": "STAT_SAVE"
+  },
+  {
+    "offset": 713275,
+    "text": "STAT_SAVE_MIGRATION_CANCEL_PENDING_OPERATION"
+  },
+  {
+    "offset": 713320,
+    "text": "STAT_SAVE_MIGRATION_CONSUME_CONTENT"
+  },
+  {
+    "offset": 713356,
+    "text": "STAT_SAVE_PENDING"
+  },
+  {
+    "offset": 713374,
+    "text": "STAT_SAVE_PENDING_OR_REQUESTED"
+  },
+  {
+    "offset": 713405,
+    "text": "STAT_SET_BLOCK_SAVES"
+  },
+  {
+    "offset": 713440,
+    "text": "STAT_SET_CHEAT_IS_ACTIVE"
+  },
+  {
+    "offset": 713597,
+    "text": "STAT_SET_OPEN_SAVETYPE_IN_JOB"
+  },
+  {
+    "offset": 713704,
+    "text": "STAT_SLOT_IS_LOADED"
+  },
+  {
+    "offset": 714369,
+    "text": "STOP_GAMEPLAY_HINT_BEING_CANCELLED_THIS_UPDATE"
+  },
+  {
+    "offset": 714608,
+    "text": "STOP_RENDERING_SCRIPT_CAMS_USING_CATCH_UP"
+  },
+  {
+    "offset": 714716,
+    "text": "STOP_SAVE_ARRAY"
+  },
+  {
+    "offset": 714732,
+    "text": "STOP_SAVE_DATA"
+  },
+  {
+    "offset": 714747,
+    "text": "STOP_SAVE_STRUCT"
+  },
+  {
+    "offset": 715059,
+    "text": "STREAMVOL_HAS_LOADED"
+  },
+  {
+    "offset": 715113,
+    "text": "SUPPRESS_AGITATION_EVENTS_NEXT_FRAME"
+  },
+  {
+    "offset": 715150,
+    "text": "SUPPRESS_AMBIENT_PED_AGGRESSIVE_CLEANUP_THIS_FRAME"
+  },
+  {
+    "offset": 715201,
+    "text": "SUPPRESS_CRIME_THIS_FRAME"
+  },
+  {
+    "offset": 715227,
+    "text": "SUPPRESS_FRONTEND_RENDERING_THIS_FRAME"
+  },
+  {
+    "offset": 715266,
+    "text": "SUPPRESS_HD_MAP_STREAMING_THIS_FRAME"
+  },
+  {
+    "offset": 715303,
+    "text": "SUPPRESS_LOSING_WANTED_LEVEL_IF_HIDDEN_THIS_FRAME"
+  },
+  {
+    "offset": 715440,
+    "text": "SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME"
+  },
+  {
+    "offset": 715476,
+    "text": "SUPPRESS_SHOCKING_EVENT_TYPE_NEXT_FRAME"
+  },
+  {
+    "offset": 715516,
+    "text": "SUPPRESS_WITNESSES_CALLING_POLICE_THIS_FRAME"
+  },
+  {
+    "offset": 715561,
+    "text": "SUPRESS_RANDOM_EVENT_THIS_FRAME"
+  },
+  {
+    "offset": 715984,
+    "text": "TASK_BOAT_MISSION"
+  },
+  {
+    "offset": 717178,
+    "text": "TASK_HELI_MISSION"
+  },
+  {
+    "offset": 717736,
+    "text": "TASK_PLANE_MISSION"
+  },
+  {
+    "offset": 717826,
+    "text": "TASK_PLAY_PHONE_GESTURE_ANIMATION"
+  },
+  {
+    "offset": 718017,
+    "text": "TASK_RELOAD_WEAPON"
+  },
+  {
+    "offset": 718577,
+    "text": "TASK_STOP_PHONE_GESTURE_ANIMATION"
+  },
+  {
+    "offset": 718823,
+    "text": "TASK_USE_MOBILE_PHONE"
+  },
+  {
+    "offset": 718845,
+    "text": "TASK_USE_MOBILE_PHONE_TIMED"
+  },
+  {
+    "offset": 719327,
+    "text": "TASK_VEHICLE_MISSION"
+  },
+  {
+    "offset": 719348,
+    "text": "TASK_VEHICLE_MISSION_COORS_TARGET"
+  },
+  {
+    "offset": 719382,
+    "text": "TASK_VEHICLE_MISSION_PED_TARGET"
+  },
+  {
+    "offset": 719847,
+    "text": "TEST_PROBE_AGAINST_ALL_WATER"
+  },
+  {
+    "offset": 719876,
+    "text": "TEST_PROBE_AGAINST_WATER"
+  },
+  {
+    "offset": 719901,
+    "text": "TEST_VERTICAL_PROBE_AGAINST_ALL_WATER"
+  },
+  {
+    "offset": 719939,
+    "text": "TEXTURE_DOWNLOAD_GET_NAME"
+  },
+  {
+    "offset": 719965,
+    "text": "TEXTURE_DOWNLOAD_HAS_FAILED"
+  },
+  {
+    "offset": 719993,
+    "text": "TEXTURE_DOWNLOAD_RELEASE"
+  },
+  {
+    "offset": 720018,
+    "text": "TEXTURE_DOWNLOAD_REQUEST"
+  },
+  {
+    "offset": 720150,
+    "text": "THEFEED_FORCE_RENDER_OFF"
+  },
+  {
+    "offset": 720175,
+    "text": "THEFEED_FORCE_RENDER_ON"
+  },
+  {
+    "offset": 720224,
+    "text": "THEFEED_GET_LAST_SHOWN_PHONE_ACTIVATABLE_FEED_ID"
+  },
+  {
+    "offset": 720273,
+    "text": "THEFEED_HIDE_THIS_FRAME"
+  },
+  {
+    "offset": 720738,
+    "text": "THEFEED_UPDATE_ITEM_TEXTURE"
+  },
+  {
+    "offset": 720789,
+    "text": "TITLE_TEXTURE_DOWNLOAD_REQUEST"
+  },
+  {
+    "offset": 720820,
+    "text": "TOGGLE_PAUSED_RENDERPHASES"
+  },
+  {
+    "offset": 721424,
+    "text": "UGC_CLEAR_OFFLINE_QUERY"
+  },
+  {
+    "offset": 721508,
+    "text": "UGC_CREATE_MISSION"
+  },
+  {
+    "offset": 721877,
+    "text": "UGC_GET_CONTENT_FILE_VERSION"
+  },
+  {
+    "offset": 722415,
+    "text": "UGC_GET_CONTENT_UPDATED_DATE"
+  },
+  {
+    "offset": 723004,
+    "text": "UGC_HAS_PERMISSION_TO_WRITE"
+  },
+  {
+    "offset": 723177,
+    "text": "UGC_LOAD_OFFLINE_QUERY"
+  },
+  {
+    "offset": 723570,
+    "text": "UGC_SET_QUERY_DATA_FROM_OFFLINE"
+  },
+  {
+    "offset": 723602,
+    "text": "UGC_SET_USING_OFFLINE_CONTENT"
+  },
+  {
+    "offset": 723632,
+    "text": "UGC_TEXTURE_DOWNLOAD_REQUEST"
+  },
+  {
+    "offset": 723661,
+    "text": "UGC_UPDATE_CONTENT"
+  },
+  {
+    "offset": 723680,
+    "text": "UGC_UPDATE_MISSION"
+  },
+  {
+    "offset": 724076,
+    "text": "UNLOAD_ALL_CLOUD_HATS"
+  },
+  {
+    "offset": 724098,
+    "text": "UNLOAD_CLOUD_HAT"
+  },
+  {
+    "offset": 724160,
+    "text": "UNLOCK_MISSION_NEWS_STORY"
+  },
+  {
+    "offset": 724413,
+    "text": "UPDATE_LIGHTS_ON_ENTITY"
+  },
+  {
+    "offset": 724437,
+    "text": "UPDATE_NAVMESH_BLOCKING_OBJECT"
+  },
+  {
+    "offset": 724468,
+    "text": "UPDATE_ONSCREEN_KEYBOARD"
+  },
+  {
+    "offset": 724493,
+    "text": "UPDATE_PED_HEAD_BLEND_DATA"
+  },
+  {
+    "offset": 724520,
+    "text": "UPDATE_PLAYER_TELEPORT"
+  },
+  {
+    "offset": 724543,
+    "text": "UPDATE_RADAR_ZOOM_TO_BLIP"
+  },
+  {
+    "offset": 724569,
+    "text": "UPDATE_SOUND_COORD"
+  },
+  {
+    "offset": 724588,
+    "text": "UPDATE_SPECIAL_ABILITY_FROM_STAT"
+  },
+  {
+    "offset": 724621,
+    "text": "UPDATE_TASK_AIM_GUN_SCRIPTED_TARGET"
+  },
+  {
+    "offset": 724657,
+    "text": "UPDATE_TASK_HANDS_UP_DURATION"
+  },
+  {
+    "offset": 724687,
+    "text": "UPDATE_TASK_SWEEP_AIM_ENTITY"
+  },
+  {
+    "offset": 724716,
+    "text": "UPDATE_TASK_SWEEP_AIM_POSITION"
+  },
+  {
+    "offset": 724747,
+    "text": "UPDATE_UNLOCKABLE_DJ_RADIO_TRACKS"
+  },
+  {
+    "offset": 724781,
+    "text": "UPDATE_WANTED_POSITION_THIS_FRAME"
+  },
+  {
+    "offset": 724856,
+    "text": "USE_DEDICATED_STUNT_CAMERA_THIS_UPDATE"
+  },
+  {
+    "offset": 725006,
+    "text": "USE_SCRIPT_CAM_FOR_AMBIENT_POPULATION_ORIGIN_THIS_FRAME"
+  },
+  {
+    "offset": 725151,
+    "text": "USE_VEHICLE_CAM_STUNT_SETTINGS_THIS_UPDATE"
+  },
+  {
+    "offset": 725275,
+    "text": "USING_MISSION_CREATOR"
+  },
+  {
+    "offset": 726099,
+    "text": "WAS_PED_SKELETON_UPDATED"
+  },
+  {
+    "offset": 726153,
+    "text": "WATER_OVERRIDE_FADE_IN"
+  },
+  {
+    "offset": 726176,
+    "text": "WATER_OVERRIDE_FADE_OUT"
+  },
+  {
+    "offset": 726200,
+    "text": "WATER_OVERRIDE_SET_OCEANNOISEMINAMPLITUDE"
+  },
+  {
+    "offset": 726242,
+    "text": "WATER_OVERRIDE_SET_OCEANWAVEAMPLITUDE"
+  },
+  {
+    "offset": 726280,
+    "text": "WATER_OVERRIDE_SET_OCEANWAVEMAXAMPLITUDE"
+  },
+  {
+    "offset": 726321,
+    "text": "WATER_OVERRIDE_SET_OCEANWAVEMINAMPLITUDE"
+  },
+  {
+    "offset": 726362,
+    "text": "WATER_OVERRIDE_SET_RIPPLEBUMPINESS"
+  },
+  {
+    "offset": 726397,
+    "text": "WATER_OVERRIDE_SET_RIPPLEDISTURB"
+  },
+  {
+    "offset": 726430,
+    "text": "WATER_OVERRIDE_SET_RIPPLEMAXBUMPINESS"
+  },
+  {
+    "offset": 726468,
+    "text": "WATER_OVERRIDE_SET_RIPPLEMINBUMPINESS"
+  },
+  {
+    "offset": 726506,
+    "text": "WATER_OVERRIDE_SET_SHOREWAVEAMPLITUDE"
+  },
+  {
+    "offset": 726544,
+    "text": "WATER_OVERRIDE_SET_SHOREWAVEMAXAMPLITUDE"
+  },
+  {
+    "offset": 726585,
+    "text": "WATER_OVERRIDE_SET_SHOREWAVEMINAMPLITUDE"
+  },
+  {
+    "offset": 726626,
+    "text": "WATER_OVERRIDE_SET_STRENGTH"
+  },
+  {
+    "offset": 726654,
+    "text": "WATER_REFLECTION_SET_SCRIPT_OBJECT_VISIBILITY"
+  },
+  {
+    "offset": 727453,
+    "text": "Menyoo.shv.dylib"
+  },
+  {
+    "offset": 727470,
+    "text": "[shv] Grand Theft Auto VI: no Menyoo"
+  },
+  {
+    "offset": 727507,
+    "text": "[shv] couldn't load plugin %s: %s"
+  },
+  {
+    "offset": 727549,
+    "text": "[shv] loaded plugin %s (%d scripts)"
+  },
+  {
+    "offset": 727585,
+    "text": "MACPORT_GTA6"
+  },
+  {
+    "offset": 727598,
+    "text": "/GTA VI/Installed/scripthook"
+  },
+  {
+    "offset": 727704,
+    "text": "~g~Script Hook~s~ ready: open the trainer for the menu"
+  },
+  {
+    "offset": 728611,
+    "text": "WEAPON_GRENADELAUNCHER"
+  },
+  {
+    "offset": 728660,
+    "text": "WEAPON_HOMINGLAUNCHER"
+  },
+  {
+    "offset": 729066,
+    "text": "~r~That vehicle isn't in this game version"
+  },
+  {
+    "offset": 729109,
+    "text": "%s isn't a vehicle in this version"
+  },
+  {
+    "offset": 729144,
+    "text": "~r~Vehicle didn't load"
+  },
+  {
+    "offset": 729167,
+    "text": "%s didn't load in 8 s"
+  },
+  {
+    "offset": 729598,
+    "text": "[shv] minimap drawn in the game's frame (%dx%d of %.0fx%.0f)"
+  },
+  {
+    "offset": 729713,
+    "text": "[shv] minimap: a %dx%d frame for a %.3f screen: left edge %.3f of the width, %.3f wide"
+  },
+  {
+    "offset": 729908,
+    "text": "[shv] texture %d: GPU upload failed"
+  },
+  {
+    "offset": 730027,
+    "text": "%s/metalshade-off"
+  },
+  {
+    "offset": 730355,
+    "text": "[fx] last 30s: %lu frames processed (%.1f fps)%s%s"
+  },
+  {
+    "offset": 730703,
+    "text": "%s/metalshade.ini"
+  },
+  {
+    "offset": 730869,
+    "text": "[fx] bloom shaders failed - bloom off"
+  },
+  {
+    "offset": 730979,
+    "text": "[fx] shader pack %s rejected - using built-in"
+  },
+  {
+    "offset": 731025,
+    "text": "%s/posthook/shaders/%s.dxbc"
+  },
+  {
+    "offset": 731061,
+    "text": "[fx] using shader pack file %s.dxbc (%ld bytes)"
+  },
+  {
+    "offset": 731109,
+    "text": "[fx] %s.dxbc is not a valid compiled shader - using built-in"
+  },
+  {
+    "offset": 731185,
+    "text": "[fx] moved reshade.ini to metalshade.ini"
+  },
+  {
+    "offset": 731226,
+    "text": "[fx] wrote default metalshade.ini"
+  },
+  {
+    "offset": 731313,
+    "text": "OFF (metalshade-off folder)"
+  },
+  {
+    "offset": 731341,
+    "text": "# MetalShade settings. Saved changes apply within 2 seconds."
+  },
+  {
+    "offset": 731402,
+    "text": "# 1 = on, 0 = off. Create a folder named metalshade-off to switch everything off."
+  },
+  {
+    "offset": 731484,
+    "text": "# (the port's ScriptHook pack: off until you switch it on, trainer > Add-ons > MetalShade)"
+  },
+  {
+    "offset": 732400,
+    "text": "[fx] scene depth can't be read (%ux MSAA, %u slices, bind 0x%x) - AO off"
+  },
+  {
+    "offset": 732701,
+    "text": "[fx] AO texture %s: CreateRenderTargetView 0x%08x"
+  },
+  {
+    "offset": 732751,
+    "text": "[fx] AO texture %s: CreateShaderResourceView 0x%08x"
+  },
+  {
+    "offset": 733016,
+    "text": "posthook-lighttune.crashed"
+  },
+  {
+    "offset": 733217,
+    "text": "Light tuning turned itself off after a crash. Delete posthook-lighttune.crashed in the app's files to retry."
+  },
+  {
+    "offset": 733326,
+    "text": "[tune] OFF: the game crashed during an earlier light update (posthook-lighttune.crashed is present)"
+  },
+  {
+    "offset": 733426,
+    "text": "Light tuning: visual settings not loaded yet"
+  },
+  {
+    "offset": 733652,
+    "text": "misc.coronas.intensityScaleWater"
+  },
+  {
+    "offset": 733714,
+    "text": "misc.coronas.sizeScaleWater"
+  },
+  {
+    "offset": 734568,
+    "text": "[net] game script never started; ScriptHookV .NET not loaded"
+  },
+  {
+    "offset": 734629,
+    "text": "ScriptHookV .NET start"
+  },
+  {
+    "offset": 734652,
+    "text": "[net] ScriptHookV .NET start threw (uncaught)"
+  },
+  {
+    "offset": 734698,
+    "text": "[net] ScriptHookV .NET started in %.0f ms (its log: ScriptHookVDotNet.log in the pack's folder)"
+  },
+  {
+    "offset": 734794,
+    "text": "(ScriptHookV .NET tick starting)"
+  },
+  {
+    "offset": 734842,
+    "text": "[net] last 30s (qos %d): %u ticks, %.2f ms per tick (%.2f in the game's natives), %d frames where scripts ran past the frame budget; %llu game calls, %.0f%% answered by the read cache"
+  },
+  {
+    "offset": 735198,
+    "text": "[net] the precompiled .NET libraries crashed the last start: back to the interpreter (delete posthook/no-full-aot to try again)"
+  },
+  {
+    "offset": 735326,
+    "text": "[net] skipped: the last .NET start crashed the game (delete posthook/dotnet-failed-5 in Files to retry)"
+  },
+  {
+    "offset": 735642,
+    "text": "loading the runtime library"
+  },
+  {
+    "offset": 735685,
+    "text": "%s/libmonosgen-2.0.dylib"
+  },
+  {
+    "offset": 735710,
+    "text": "[net] .NET runtime not loaded: %s"
+  },
+  {
+    "offset": 735744,
+    "text": "monovm_initialize"
+  },
+  {
+    "offset": 735790,
+    "text": "mono_jit_set_aot_mode"
+  },
+  {
+    "offset": 735812,
+    "text": "mono_jit_init_version"
+  },
+  {
+    "offset": 735834,
+    "text": "mono_set_signal_chaining"
+  },
+  {
+    "offset": 735859,
+    "text": "mono_set_crash_chaining"
+  },
+  {
+    "offset": 735883,
+    "text": "mono_get_corlib"
+  },
+  {
+    "offset": 735899,
+    "text": "mono_class_from_name"
+  },
+  {
+    "offset": 735920,
+    "text": "mono_class_get_method_from_name"
+  },
+  {
+    "offset": 735952,
+    "text": "mono_runtime_invoke"
+  },
+  {
+    "offset": 735972,
+    "text": "mono_string_to_utf8"
+  },
+  {
+    "offset": 735992,
+    "text": "mono_string_new"
+  },
+  {
+    "offset": 736008,
+    "text": "mono_object_to_string"
+  },
+  {
+    "offset": 736030,
+    "text": "mono_free"
+  },
+  {
+    "offset": 736040,
+    "text": "mono_aot_register_module"
+  },
+  {
+    "offset": 736065,
+    "text": "mono_trace_set_log_handler"
+  },
+  {
+    "offset": 736092,
+    "text": "mono_threads_enter_gc_unsafe_region"
+  },
+  {
+    "offset": 736128,
+    "text": "mono_threads_exit_gc_unsafe_region"
+  },
+  {
+    "offset": 736163,
+    "text": "mono_domain_assembly_open"
+  },
+  {
+    "offset": 736189,
+    "text": "mono_assembly_get_image"
+  },
+  {
+    "offset": 736213,
+    "text": "mono_install_unhandled_exception_hook"
+  },
+  {
+    "offset": 736251,
+    "text": "mono_threads_enter_gc_safe_region"
+  },
+  {
+    "offset": 736285,
+    "text": "loading the precompiled CoreLib"
+  },
+  {
+    "offset": 736317,
+    "text": "%s/libcorlib-full.dylib"
+  },
+  {
+    "offset": 736341,
+    "text": "%s/libcorlib-aot.dylib"
+  },
+  {
+    "offset": 736364,
+    "text": "mono_aot_module_System_Private_CoreLib_info"
+  },
+  {
+    "offset": 736408,
+    "text": "[net] precompiled CoreLib not loaded: %s"
+  },
+  {
+    "offset": 736525,
+    "text": "mono_aot_module_System_Collections_info"
+  },
+  {
+    "offset": 736565,
+    "text": "mono_aot_module_System_Collections_Concurrent_info"
+  },
+  {
+    "offset": 736616,
+    "text": "mono_aot_module_System_Linq_info"
+  },
+  {
+    "offset": 736649,
+    "text": "mono_aot_module_System_Drawing_Primitives_info"
+  },
+  {
+    "offset": 736696,
+    "text": "mono_aot_module_System_Memory_info"
+  },
+  {
+    "offset": 736731,
+    "text": "mono_aot_module_System_Threading_info"
+  },
+  {
+    "offset": 736769,
+    "text": "mono_aot_module_System_Runtime_InteropServices_info"
+  },
+  {
+    "offset": 737313,
+    "text": "mono_threads_set_default_stacksize"
+  },
+  {
+    "offset": 737383,
+    "text": "MONO_GC_PARAMS"
+  },
+  {
+    "offset": 737467,
+    "text": "starting the runtime (mono_jit_init)"
+  },
+  {
+    "offset": 737636,
+    "text": "get_FrameworkDescription"
+  },
+  {
+    "offset": 738097,
+    "text": "[net] mono %s%s: %s"
+  },
+  {
+    "offset": 738126,
+    "text": "%s/posthook/errors.txt"
+  },
+  {
+    "offset": 738149,
+    "text": "[native] a .NET thread hit an error nobody caught; stopping that thread"
+  },
+  {
+    "offset": 738222,
+    "text": "[net] a mod's thread hit an error nobody caught; that thread is stopped, the game keeps running:"
+  },
+  {
+    "offset": 738477,
+    "text": "PH_D3D11"
+  },
+  {
+    "offset": 738546,
+    "text": "[net] ScriptHookV .NET bridge not found (%s)"
+  },
+  {
+    "offset": 738697,
+    "text": "[net] loading ScriptHookV .NET (script mods: the pack's scripts folder, mods/scripthook/scripts)"
+  },
+  {
+    "offset": 738919,
+    "text": "library not loaded"
+  },
+  {
+    "offset": 739274,
+    "text": "[stall] scripts that were turned off after earlier crashes are back on"
+  },
+  {
+    "offset": 739389,
+    "text": "[stall] the last launch ended without a crash report. Its last moments:"
+  },
+  {
+    "offset": 739538,
+    "text": "[stall] it ended %.1f s after the .NET mods started, while running the mod script %s. That script is now turned off (the others still load). List: posthook/disabled-scripts.txt in the pack's folder (mods/scripthook)"
+  },
+  {
+    "offset": 739981,
+    "text": "the game hasn't drawn a frame for 6 s"
+  },
+  {
+    "offset": 740591,
+    "text": "MetalShade freeze report: %s"
+  },
+  {
+    "offset": 740621,
+    "text": "game frames drawn: %u; game-side script beats: %llu; .NET ticks done: %llu; game calls served: %llu"
+  },
+  {
+    "offset": 741033,
+    "text": "Menyoo"
+  },
+  {
+    "offset": 741040,
+    "text": "corlib"
+  },
+  {
+    "offset": 741060,
+    "text": "%s/crash-%04d%02d%02d-%02d%02d%02d-stack-overflow.txt"
+  },
+  {
+    "offset": 741227,
+    "text": "  ... (%d frames in total; the last ones:)"
+  },
+  {
+    "offset": 741384,
+    "text": "bus error"
+  },
+  {
+    "offset": 741411,
+    "text": "%s/crash-%04d%02d%02d-%02d%02d%02d-%s.txt"
+  },
+  {
+    "offset": 741564,
+    "text": "Something called abort() (a .NET runtime error or a failed check) and the app closed."
+  },
+  {
+    "offset": 741781,
+    "text": "A math error (like dividing by zero) and the app closed."
+  },
+  {
+    "offset": 742369,
+    "text": "Read/write error (is there enough free space?)"
+  },
+  {
+    "offset": 742679,
+    "text": " Switched off %lld file%s that crash this game version: %.300s%s"
+  },
+  {
+    "offset": 743096,
+    "text": "OpenIV's PC patcher (not needed on iPhone)"
+  },
+  {
+    "offset": 743167,
+    "text": "ScriptHookVDotNet"
+  },
+  {
+    "offset": 743185,
+    "text": "ScriptHookV.dll"
+  },
+  {
+    "offset": 743201,
+    "text": "ScriptHookV / ScriptHookV .NET itself (the iPhone version is built in)"
+  },
+  {
+    "offset": 743303,
+    "text": "a Windows loader (not needed on iPhone)"
+  },
+  {
+    "offset": 743746,
+    "text": "[asi] %s: not needed here (a Windows loader or the VI HUD's minimap); not loaded"
+  },
+  {
+    "offset": 743924,
+    "text": "[asi] %d of %d Windows script mods loaded (interpreted)"
+  },
+  {
+    "offset": 743980,
+    "text": "[asi] %.2f ms and %llu instructions a frame on average"
+  },
+  {
+    "offset": 744035,
+    "text": "MACPORT_ASI_ALL"
+  },
+  {
+    "offset": 745558,
+    "text": "MetalShade"
+  },
+  {
+    "offset": 746329,
+    "text": "Presets: Off, Light, simple&colorful (Full), or the last preset you imported. Import reads the numbers from a ReShade preset .ini, SweetFX settings or an ENB enbseries.ini and maps them onto these effects (shader code itself can't be imported)."
+  },
+  {
+    "offset": 746712,
+    "text": "Soft shadows where objects meet. Needs MSAA off. Costs the most of all effects."
+  },
+  {
+    "offset": 746842,
+    "text": "Scales the light values the game and your mods loaded (1.0 = as the mod made them). Lower these if lights or glare are too bright. The last slider turns the distant city lights from orange to modern white (lamps right next to you keep their own color). Changes apply live and are remembered."
+  },
+  {
+    "offset": 747209,
+    "text": "CAS sharpening, deband, Light color, soft vignette, glare tamed. AO, bloom and heat haze are off to keep the phone cool. You can still change anything below."
+  },
+  {
+    "offset": 747467,
+    "text": "That file has no settings these effects understand. Presets from ReShade (.ini), SweetFX (SweetFX_settings.txt) and ENB (enbseries.ini) work; ENB .fx shader files don't."
+  },
+  {
+    "offset": 747755,
+    "text": "Open / close plugin menu (Menyoo)"
+  },
+  {
+    "offset": 747898,
+    "text": "Infinite ammo (no reload)"
+  },
+  {
+    "offset": 748187,
+    "text": "The game confirms each one top-left once the trainer is closed."
+  },
+  {
+    "offset": 748454,
+    "text": "Menyoo: open it here, from Add-ons > Menyoo, or with RB + D-pad left. Touch: tap an option, swipe to scroll, tap the title or use two fingers to go back. .NET script mods are on the Mods page."
+  },
+  {
+    "offset": 749794,
+    "text": "Spawns in front of you, or with you in the driver's seat if that's on, and closes the trainer. Aircraft are best spawned in an open area. Model names are the game's (like \"zentorno\", \"kuruma2\")."
+  },
+  {
+    "offset": 750733,
+    "text": "Takes your vehicle along if you're in one, and closes the trainer so you see where you landed."
+  },
+  {
+    "offset": 751173,
+    "text": "[fx] mods: saved %s%s"
+  },
+  {
+    "offset": 751205,
+    "text": "Couldn't save"
+  },
+  {
+    "offset": 751219,
+    "text": "Saved"
+  },
+  {
+    "offset": 751398,
+    "text": "Turned off after a crash"
+  },
+  {
+    "offset": 751423,
+    "text": "Sends the key to the mods and closes the trainer. In a mod's menu: use the on-screen pad (it shows up while the menu is open) or a controller's D-pad, A and B."
+  },
+  {
+    "offset": 751583,
+    "text": "Add mods with IMPORT SCRIPT on the launcher's Mods page. Switch a mod off to keep it but not load it; tap it to delete it. Changes apply the next time you start the game."
+  },
+  {
+    "offset": 752377,
+    "text": "The trainer closes, then the key is pressed once in the game so the mod can show its menu. A mod's readme says which key opens it."
+  },
+  {
+    "offset": 752625,
+    "text": "MetalShade, Script Hook and Menyoo for this port by hihellohejo (posthook 3.4). Controller: D-pad to move, A to open, B to go back."
+  },
+  {
+    "offset": 752757,
+    "text": "Graphics: sharpening, color, bloom, AO, light tuning"
+  },
+  {
+    "offset": 752936,
+    "text": "Opens Menyoo in the game"
+  },
+  {
+    "offset": 753060,
+    "text": "[fx] trainer: opening Menyoo"
+  },
+  {
+    "offset": 753100,
+    "text": "[fx] trainer: Add-ons in the trainer's sidebar (touch and controller)"
+  },
+  {
+    "offset": 753310,
+    "text": "frame rate capped at 30 too"
+  },
+  {
+    "offset": 753387,
+    "text": "[fx] trainer: pressing key 0x%02x in the game"
+  },
+  {
+    "offset": 753510,
+    "text": "SimpleTrainer"
+  },
+  {
+    "offset": 753524,
+    "text": "Simple Trainer menu (F4)"
+  },
+  {
+    "offset": 753549,
+    "text": "NativeTrainer"
+  },
+  {
+    "offset": 753563,
+    "text": "Native Trainer menu (F4)"
+  },
+  {
+    "offset": 753588,
+    "text": "EnhancedNativeTrainer"
+  },
+  {
+    "offset": 753610,
+    "text": "Enhanced Native Trainer (F4)"
+  },
+  {
+    "offset": 753663,
+    "text": "Mission Maker"
+  },
+  {
+    "offset": 753677,
+    "text": "Mission Maker menu (F10)"
+  },
+  {
+    "offset": 753999,
+    "text": "Fix only: makes an exact copy and switches off just the files that crash this game version (recommended)."
+  },
+  {
+    "offset": 754730,
+    "text": "Saved as Shrunk/%@. Your original wasn't changed. In the Mods list, remove the old version of this mod before importing this one."
+  },
+  {
+    "offset": 754871,
+    "text": "Share / Save to Files"
+  },
+  {
+    "offset": 754976,
+    "text": "[launcher] IMPORT SCRIPT: %d file(s) installed from %lu pick(s)"
+  },
+  {
+    "offset": 755067,
+    "text": "They load the next time you start the game."
+  },
+  {
+    "offset": 755202,
+    "text": "[launcher] %sIMPORT SCRIPT and AUTO HEAT on the Mods page"
+  },
+  {
+    "offset": 755327,
+    "text": "[launcher] auto heat mode %s"
+  },
+  {
+    "offset": 755395,
+    "text": "When your phone gets hot it eases off in steps: first bloom and heat haze pause, then AO, and only if it stays hot the frame rate is capped at 30. It steps back up by itself as the phone cools. Only live settings change, nothing that needs a restart."
+  },
+  {
+    "offset": 755646,
+    "text": "Graphics and frame rate stay as you set them, even when the phone is hot."
+  },
+  {
+    "offset": 755729,
+    "text": "ASI %s: %s; not loaded."
+  },
+  {
+    "offset": 755927,
+    "text": "ASI %s: loaded at 0x%llx (%u KB)."
+  },
+  {
+    "offset": 755961,
+    "text": "ASI %s: its start-up (DllMain) reported failure; not loaded."
+  },
+  {
+    "offset": 756038,
+    "text": "ASI: frame %u: a mod menu is %s (%u draws)."
+  },
+  {
+    "offset": 757215,
+    "text": "unknown error"
+  },
+  {
+    "offset": 758617,
+    "text": "<error_category::~error_category>"
+  },
+  {
+    "offset": 758651,
+    "text": "<error_category::name>"
+  },
+  {
+    "offset": 758674,
+    "text": "<error_category::message>"
+  },
+  {
+    "offset": 758700,
+    "text": "<error_category::default_error_condition>"
+  },
+  {
+    "offset": 758742,
+    "text": "<error_category::equivalent>"
+  },
+  {
+    "offset": 758771,
+    "text": "<error_category::equivalent 2>"
+  },
+  {
+    "offset": 758853,
+    "text": ".?AVlogic_error@std@@"
+  },
+  {
+    "offset": 758875,
+    "text": ".?AVlength_error@std@@"
+  },
+  {
+    "offset": 758948,
+    "text": ".?AVruntime_error@std@@"
+  },
+  {
+    "offset": 759040,
+    "text": ".?AV_System_error@std@@"
+  },
+  {
+    "offset": 759064,
+    "text": ".?AVsystem_error@std@@"
+  },
+  {
+    "offset": 766541,
+    "text": "?_Xlength_error@std@@YAXPEBD@Z"
+  },
+  {
+    "offset": 766603,
+    "text": "?_Xruntime_error@std@@YAXPEBD@Z"
+  },
+  {
+    "offset": 766691,
+    "text": "?_Throw_Cpp_error@std@@YAXH@Z"
+  },
+  {
+    "offset": 766721,
+    "text": "?_Throw_C_error@std@@YAXH@Z"
+  },
+  {
+    "offset": 766749,
+    "text": "?_Syserror_map@std@@YAPEBDH@Z"
+  },
+  {
+    "offset": 766779,
+    "text": "?_Winerror_map@std@@YAHH@Z"
+  },
+  {
+    "offset": 767104,
+    "text": "__CxxFrameHandler4"
+  },
+  {
+    "offset": 767123,
+    "text": "__CxxFrameHandler3"
+  },
+  {
+    "offset": 767549,
+    "text": "length error"
+  },
+  {
+    "offset": 767575,
+    "text": "runtime error"
+  },
+  {
+    "offset": 768021,
+    "text": "LoadLibraryA"
+  },
+  {
+    "offset": 768034,
+    "text": "LoadLibraryW"
+  },
+  {
+    "offset": 768047,
+    "text": "LoadLibraryExW"
+  },
+  {
+    "offset": 768856,
+    "text": "GetLastError"
+  },
+  {
+    "offset": 768869,
+    "text": "SetLastError"
+  },
+  {
+    "offset": 770437,
+    "text": "getGameVersion"
+  },
+  {
+    "offset": 770601,
+    "text": "scripthookv"
+  },
+  {
+    "offset": 770762,
+    "text": "ASI: a mod started a background thread; it runs between game frames."
+  },
+  {
+    "offset": 771344,
+    "text": "ASI: game command 0x%016llx isn't in this game version; it does nothing."
+  },
+  {
+    "offset": 774619,
+    "text": "ferror"
+  },
+  {
+    "offset": 776142,
+    "text": "D3DCompile"
+  },
+  {
+    "offset": 776214,
+    "text": "the mod called terminate() (a C++ error it could not handle)"
+  },
+  {
+    "offset": 777278,
+    "text": "ASI %s: a script is busy for longer than a frame; it goes on over the next frames."
+  },
+  {
+    "offset": 777414,
+    "text": "divide error"
+  },
+  {
+    "offset": 777449,
+    "text": "ASI_TRACE_FRAME"
+  },
+  {
+    "offset": 778316,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 779844,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 780556,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 782200,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 791920,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 807464,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 816484,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 818380,
+    "text": "vkd3d-shader 1.18 (Wine bundled)"
+  },
+  {
+    "offset": 820208,
+    "text": "Permission is hereby granted, free of charge, to any person obtaining a copy"
+  },
+  {
+    "offset": 820642,
+    "text": "The above copyright notice and this permission notice shall be included in all"
+  },
+  {
+    "offset": 821545,
+    "text": "Permission to use, copy, modify, and/or distribute this software for"
+  },
+  {
+    "offset": 821683,
+    "text": "above copyright notice and this permission notice appear in all copies."
+  },
+  {
+    "offset": 826915,
+    "text": "URLByDeletingPathExtension"
+  },
+  {
+    "offset": 826971,
+    "text": "_crashed"
+  },
+  {
+    "offset": 828090,
+    "text": "attributesOfItemAtPath:error:"
+  },
+  {
+    "offset": 828458,
+    "text": "contentsOfDirectoryAtPath:error:"
+  },
+  {
+    "offset": 828592,
+    "text": "crashSwitched:"
+  },
+  {
+    "offset": 828607,
+    "text": "createDirectoryAtPath:withIntermediateDirectories:attributes:error:"
+  },
+  {
+    "offset": 828687,
+    "text": "dataWithContentsOfURL:"
+  },
+  {
+    "offset": 828829,
+    "text": "documentPicker:didPickDocumentAtURL:"
+  },
+  {
+    "offset": 828866,
+    "text": "documentPicker:didPickDocumentsAtURLs:"
+  },
+  {
+    "offset": 829040,
+    "text": "fileURLWithPath:"
+  },
+  {
+    "offset": 829104,
+    "text": "frame"
+  },
+  {
+    "offset": 829110,
+    "text": "getResourceValue:forKey:error:"
+  },
+  {
+    "offset": 829385,
+    "text": "initWithContentsOfURL:error:"
+  },
+  {
+    "offset": 829437,
+    "text": "initWithFrame:"
+  },
+  {
+    "offset": 829765,
+    "text": "loadView"
+  },
+  {
+    "offset": 829835,
+    "text": "monospacedSystemFontOfSize:weight:"
+  },
+  {
+    "offset": 829870,
+    "text": "moveItemAtPath:toPath:error:"
+  },
+  {
+    "offset": 830720,
+    "text": "reloadData"
+  },
+  {
+    "offset": 830731,
+    "text": "reloadRowsAtIndexPaths:withRowAnimation:"
+  },
+  {
+    "offset": 830772,
+    "text": "reloadSections:withRowAnimation:"
+  },
+  {
+    "offset": 830805,
+    "text": "removeItemAtPath:error:"
+  },
+  {
+    "offset": 831412,
+    "text": "setFrame:"
+  },
+  {
+    "offset": 832428,
+    "text": "stringWithContentsOfFile:encoding:error:"
+  },
+  {
+    "offset": 832469,
+    "text": "stringWithContentsOfFile:usedEncoding:error:"
+  },
+  {
+    "offset": 833286,
+    "text": "viewDidLoad"
+  },
+  {
+    "offset": 833370,
+    "text": "writeToFile:atomically:encoding:error:"
+  },
+  {
+    "offset": 834080,
+    "text": "v32@0:8@\"UIDocumentPickerViewController\"16@\"NSURL\"24"
+  },
+  {
+    "offset": 1028820,
+    "text": "Light tuning: waiting for the game to load"
+  },
+  {
+    "offset": 1035115,
+    "text": "_CGContextSaveGState"
+  },
+  {
+    "offset": 1036293,
+    "text": "_CTFontCreateWithGraphicsFont"
+  },
+  {
+    "offset": 1036719,
+    "text": "_CGImageDestinationCreateWithURL"
+  },
+  {
+    "offset": 1036842,
+    "text": "_CGImageSourceCreateWithURL"
+  },
+  {
+    "offset": 1037073,
+    "text": "_CFNotificationCenterAddObserver"
+  },
+  {
+    "offset": 1037247,
+    "text": "_CFURLCreateFromFileSystemRepresentation"
+  },
+  {
+    "offset": 1037288,
+    "text": "_NSURLFileSizeKey"
+  },
+  {
+    "offset": 1037306,
+    "text": "_NSURLVolumeAvailableCapacityForImportantUsageKey"
+  },
+  {
+    "offset": 1037790,
+    "text": "_objc_loadWeakRetained"
+  },
+  {
+    "offset": 1038341,
+    "text": "___error"
+  },
+  {
+    "offset": 1039014,
+    "text": "_dlerror"
+  },
+  {
+    "offset": 1040582,
+    "text": "_strerror"
+  },
+  {
+    "offset": 1041026,
+    "text": "_OBJC_CLASS_$_NSURL"
+  },
+  {
+    "offset": 1042291,
+    "text": "ameVersion@@YA?AW4eGameVersion@@XZ"
+  },
+  {
+    "offset": 1043057,
+    "text": "SourceReaderFromURL"
+  },
+  {
+    "offset": 1043369,
+    "text": "ameVersion"
+  },
+  {
+    "offset": 1045532,
+    "text": "UpdateLayeredWindow"
+  },
+  {
+    "offset": 1109268,
+    "text": "_?getGameVersion@@YA?AW4eGameVersion@@XZ"
+  },
+  {
+    "offset": 1110057,
+    "text": "_MFCreateSourceReaderFromURL"
+  },
+  {
+    "offset": 1110226,
+    "text": "_UpdateLayeredWindow"
+  },
+  {
+    "offset": 1110392,
+    "text": "_getGameVersion"
+  },
+  {
+    "offset": 1110489,
+    "text": "_iosMenyooState"
+  },
+  {
+    "offset": 1110505,
+    "text": "_iosMenyooToggle"
+  },
+  {
+    "offset": 1110642,
+    "text": "_macport_addon_game"
+  },
+  {
+    "offset": 1110662,
+    "text": "_macport_addon_repack"
+  },
+  {
+    "offset": 1110684,
+    "text": "_macport_addon_ui"
+  },
+  {
+    "offset": 1110976,
+    "text": "_sd_bmp_load_data"
+  },
+  {
+    "offset": 1110994,
+    "text": "_sd_bmp_load_file"
+  },
+  {
+    "offset": 1111066,
+    "text": "_sd_bmp_save"
+  },
+  {
+    "offset": 1111432,
+    "text": "_sd_g_save"
+  },
+  {
+    "offset": 1112594,
+    "text": "_CFNotificationCenterAddObserver"
+  },
+  {
+    "offset": 1112768,
+    "text": "_CFURLCreateFromFileSystemRepresentation"
+  },
+  {
+    "offset": 1113302,
+    "text": "_CGContextSaveGState"
+  },
+  {
+    "offset": 1113965,
+    "text": "_CGImageDestinationCreateWithURL"
+  },
+  {
+    "offset": 1114139,
+    "text": "_CGImageSourceCreateWithURL"
+  },
+  {
+    "offset": 1114674,
+    "text": "_CTFontCreateWithGraphicsFont"
+  },
+  {
+    "offset": 1115075,
+    "text": "_NSURLFileSizeKey"
+  },
+  {
+    "offset": 1115093,
+    "text": "_NSURLVolumeAvailableCapacityForImportantUsageKey"
+  },
+  {
+    "offset": 1115650,
+    "text": "_OBJC_CLASS_$_NSURL"
+  },
+  {
+    "offset": 1116738,
+    "text": "___error"
+  },
+  {
+    "offset": 1117533,
+    "text": "_dlerror"
+  },
+  {
+    "offset": 1118555,
+    "text": "_objc_loadWeakRetained"
+  },
+  {
+    "offset": 1119852,
+    "text": "_strerror"
+  },
+  {
+    "offset": 1120288,
+    "text": "_ph_frameworks_dir"
+  },
+  {
+    "offset": 1120856,
+    "text": "_ph_present_frame"
+  },
+  {
+    "offset": 1121242,
+    "text": "_tune_on_frame"
+  },
+  {
+    "offset": 1121451,
+    "text": "_shv_getGameVersion"
+  },
+  {
+    "offset": 1121660,
+    "text": "_mono_log"
+  },
+  {
+    "offset": 1122013,
+    "text": "_crash_guard_start"
+  },
+  {
+    "offset": 1122644,
+    "text": "_asi_frame"
+  },
+  {
+    "offset": 1123896,
+    "text": "-[FXSettingsController documentPicker:didPickDocumentsAtURLs:]"
+  },
+  {
+    "offset": 1124372,
+    "text": "-[PHPickerController viewDidLoad]"
+  },
+  {
+    "offset": 1125712,
+    "text": "_ph_close_trainer"
+  },
+  {
+    "offset": 1126268,
+    "text": "-[PHTextEditor viewDidLoad]"
+  },
+  {
+    "offset": 1126296,
+    "text": "-[PHTextEditor save]"
+  },
+  {
+    "offset": 1126317,
+    "text": "___20-[PHTextEditor save]_block_invoke"
+  },
+  {
+    "offset": 1126457,
+    "text": "-[PHModsController load]"
+  },
+  {
+    "offset": 1126846,
+    "text": "-[PHModsController crashSwitched:]"
+  },
+  {
+    "offset": 1127145,
+    "text": "-[PHAddonsController viewDidLoad]"
+  },
+  {
+    "offset": 1127528,
+    "text": "___iosMenyooToggle_block_invoke"
+  },
+  {
+    "offset": 1127647,
+    "text": "-[PHTouchView initWithFrame:]"
+  },
+  {
+    "offset": 1127837,
+    "text": "-[PHPadVC loadView]"
+  },
+  {
+    "offset": 1128544,
+    "text": "-[PHShrinkFlow documentPicker:didPickDocumentsAtURLs:]"
+  },
+  {
+    "offset": 1128599,
+    "text": "___54-[PHShrinkFlow documentPicker:didPickDocumentsAtURLs:]_block_invoke"
+  },
+  {
+    "offset": 1128672,
+    "text": "___54-[PHShrinkFlow documentPicker:didPickDocumentsAtURLs:]_block_invoke.15"
+  },
+  {
+    "offset": 1128748,
+    "text": "___54-[PHShrinkFlow documentPicker:didPickDocumentsAtURLs:]_block_invoke_2"
+  },
+  {
+    "offset": 1128823,
+    "text": "___54-[PHShrinkFlow documentPicker:didPickDocumentsAtURLs:]_block_invoke_3"
+  },
+  {
+    "offset": 1129706,
+    "text": "-[PHScriptImportFlow documentPicker:didPickDocumentsAtURLs:]"
+  },
+  {
+    "offset": 1129861,
+    "text": "_ph_launcher_start"
+  },
+  {
+    "offset": 1130141,
+    "text": "_pg_asi_load"
+  },
+  {
+    "offset": 1130201,
+    "text": "_menyooFirstOpen"
+  },
+  {
+    "offset": 1130351,
+    "text": "_unwindFrameTo"
+  },
+  {
+    "offset": 1130433,
+    "text": "_objectFrame3"
+  },
+  {
+    "offset": 1132340,
+    "text": "_p_Xlength_error"
+  },
+  {
+    "offset": 1132374,
+    "text": "_p_Xruntime_error"
+  },
+  {
+    "offset": 1132428,
+    "text": "_p_Throw_Cpp_error"
+  },
+  {
+    "offset": 1132447,
+    "text": "_p_Throw_C_error"
+  },
+  {
+    "offset": 1132464,
+    "text": "_p_Syserror_map"
+  },
+  {
+    "offset": 1132642,
+    "text": "_searchFrame"
+  },
+  {
+    "offset": 1132655,
+    "text": "_unwindFrame"
+  },
+  {
+    "offset": 1133200,
+    "text": "_k_LoadLibraryA"
+  },
+  {
+    "offset": 1133216,
+    "text": "_k_LoadLibraryW"
+  },
+  {
+    "offset": 1133730,
+    "text": "_k_GetLastError"
+  },
+  {
+    "offset": 1133746,
+    "text": "_k_SetLastError"
+  },
+  {
+    "offset": 1135033,
+    "text": "_v_getGameVersion"
+  },
+  {
+    "offset": 1138218,
+    "text": "_c_ferror"
+  },
+  {
+    "offset": 1138411,
+    "text": "_x_frameHandler"
+  },
+  {
+    "offset": 1139421,
+    "text": "_d_D3DCompile"
+  },
+  {
+    "offset": 1140306,
+    "text": "_LoadAluArgs"
+  },
+  {
+    "offset": 1140319,
+    "text": "_LoadAluFlipArgs"
+  },
+  {
+    "offset": 1140468,
+    "text": "_Load8"
+  },
+  {
+    "offset": 1140475,
+    "text": "_Load16"
+  },
+  {
+    "offset": 1140483,
+    "text": "_Load32"
+  },
+  {
+    "offset": 1140491,
+    "text": "_Load64"
+  },
+  {
+    "offset": 1140499,
+    "text": "_Load64Unlocked"
+  },
+  {
+    "offset": 1141242,
+    "text": "_WriteErrorString"
+  },
+  {
+    "offset": 1141260,
+    "text": "_WriteError"
+  },
+  {
+    "offset": 1141272,
+    "text": "_WriteErrorInit"
+  },
+  {
+    "offset": 1142448,
+    "text": "_OpFsave"
+  },
+  {
+    "offset": 1142875,
+    "text": "_LoadInstruction2"
+  },
+  {
+    "offset": 1142893,
+    "text": "_LoadInstruction"
+  },
+  {
+    "offset": 1144297,
+    "text": "_Load"
+  },
+  {
+    "offset": 1144402,
+    "text": "_LoadStr"
+  },
+  {
+    "offset": 1144969,
+    "text": "_LoadEffectiveAddress"
+  },
+  {
+    "offset": 1148849,
+    "text": "_RaiseDivideError"
+  },
+  {
+    "offset": 1150123,
+    "text": "_WriteErrorInit.cold.1"
+  },
+  {
+    "offset": 1150507,
+    "text": "_objc_msgSend$URLByDeletingPathExtension"
+  },
+  {
+    "offset": 1151165,
+    "text": "_objc_msgSend$attributesOfItemAtPath:error:"
+  },
+  {
+    "offset": 1151811,
+    "text": "_objc_msgSend$contentsOfDirectoryAtPath:error:"
+  },
+  {
+    "offset": 1152091,
+    "text": "_objc_msgSend$createDirectoryAtPath:withIntermediateDirectories:attributes:error:"
+  },
+  {
+    "offset": 1152199,
+    "text": "_objc_msgSend$dataWithContentsOfURL:"
+  },
+  {
+    "offset": 1152570,
+    "text": "_objc_msgSend$fileURLWithPath:"
+  },
+  {
+    "offset": 1152726,
+    "text": "_objc_msgSend$frame"
+  },
+  {
+    "offset": 1152746,
+    "text": "_objc_msgSend$getResourceValue:forKey:error:"
+  },
+  {
+    "offset": 1153182,
+    "text": "_objc_msgSend$initWithContentsOfURL:error:"
+  },
+  {
+    "offset": 1153262,
+    "text": "_objc_msgSend$initWithFrame:"
+  },
+  {
+    "offset": 1153893,
+    "text": "_objc_msgSend$load"
+  },
+  {
+    "offset": 1154089,
+    "text": "_objc_msgSend$monospacedSystemFontOfSize:weight:"
+  },
+  {
+    "offset": 1154138,
+    "text": "_objc_msgSend$moveItemAtPath:toPath:error:"
+  },
+  {
+    "offset": 1155237,
+    "text": "_objc_msgSend$reloadData"
+  },
+  {
+    "offset": 1155262,
+    "text": "_objc_msgSend$reloadRowsAtIndexPaths:withRowAnimation:"
+  },
+  {
+    "offset": 1155317,
+    "text": "_objc_msgSend$reloadSections:withRowAnimation:"
+  },
+  {
+    "offset": 1155364,
+    "text": "_objc_msgSend$removeItemAtPath:error:"
+  },
+  {
+    "offset": 1156488,
+    "text": "_objc_msgSend$setFrame:"
+  },
+  {
+    "offset": 1158533,
+    "text": "_objc_msgSend$stringWithContentsOfFile:encoding:error:"
+  },
+  {
+    "offset": 1158588,
+    "text": "_objc_msgSend$stringWithContentsOfFile:usedEncoding:error:"
+  },
+  {
+    "offset": 1159558,
+    "text": "_objc_msgSend$writeToFile:atomically:encoding:error:"
+  },
+  {
+    "offset": 1160331,
+    "text": "_IID_ID3D11Device"
+  },
+  {
+    "offset": 1160409,
+    "text": "_IID_ID3D11Texture2D"
+  },
+  {
+    "offset": 1160526,
+    "text": "_kMenyooPadKeys"
+  },
+  {
+    "offset": 1160542,
+    "text": "_p_Throw_Cpp_error.errc"
+  },
+  {
+    "offset": 1162172,
+    "text": "_p_Throw_Cpp_error.text"
+  },
+  {
+    "offset": 1165350,
+    "text": "_OBJC_IVAR_$_PHModsController._crashed"
+  },
+  {
+    "offset": 1167534,
+    "text": "_g_presentFrame"
+  },
+  {
+    "offset": 1168707,
+    "text": "_g_frameBest"
+  },
+  {
+    "offset": 1168985,
+    "text": "_apply.frameNo"
+  },
+  {
+    "offset": 1169078,
+    "text": "_tune_on_frame.frames"
+  },
+  {
+    "offset": 1169306,
+    "text": "_g_frameOverruns"
+  },
+  {
+    "offset": 1169393,
+    "text": "_p_monovm_initialize"
+  },
+  {
+    "offset": 1169414,
+    "text": "_p_mono_jit_set_aot_mode"
+  },
+  {
+    "offset": 1169439,
+    "text": "_p_mono_jit_init_version"
+  },
+  {
+    "offset": 1169464,
+    "text": "_p_mono_set_signal_chaining"
+  },
+  {
+    "offset": 1169492,
+    "text": "_p_mono_set_crash_chaining"
+  },
+  {
+    "offset": 1169519,
+    "text": "_p_mono_get_corlib"
+  },
+  {
+    "offset": 1169538,
+    "text": "_p_mono_class_from_name"
+  },
+  {
+    "offset": 1169562,
+    "text": "_p_mono_class_get_method_from_name"
+  },
+  {
+    "offset": 1169597,
+    "text": "_p_mono_runtime_invoke"
+  },
+  {
+    "offset": 1169620,
+    "text": "_p_mono_string_to_utf8"
+  },
+  {
+    "offset": 1169643,
+    "text": "_p_mono_string_new"
+  },
+  {
+    "offset": 1169662,
+    "text": "_p_mono_object_to_string"
+  },
+  {
+    "offset": 1169687,
+    "text": "_p_mono_free"
+  },
+  {
+    "offset": 1169700,
+    "text": "_p_mono_aot_register_module"
+  },
+  {
+    "offset": 1169728,
+    "text": "_p_mono_trace_set_log_handler"
+  },
+  {
+    "offset": 1169758,
+    "text": "_p_mono_threads_enter_gc_unsafe_region"
+  },
+  {
+    "offset": 1169797,
+    "text": "_p_mono_threads_exit_gc_unsafe_region"
+  },
+  {
+    "offset": 1169835,
+    "text": "_p_mono_domain_assembly_open"
+  },
+  {
+    "offset": 1169864,
+    "text": "_p_mono_assembly_get_image"
+  },
+  {
+    "offset": 1169891,
+    "text": "_p_mono_install_unhandled_exception_hook"
+  },
+  {
+    "offset": 1169932,
+    "text": "_p_mono_threads_enter_gc_safe_region"
+  },
+  {
+    "offset": 1170007,
+    "text": "_g_bgFrame"
+  },
+  {
+    "offset": 1170067,
+    "text": "_crash_guard_start.started"
+  },
+  {
+    "offset": 1170284,
+    "text": "_g_loaded"
+  },
+  {
+    "offset": 1170294,
+    "text": "_asi_frame.frames"
+  },
+  {
+    "offset": 1170312,
+    "text": "_asi_frame.micros"
+  },
+  {
+    "offset": 1170330,
+    "text": "_asi_frame.instructions"
+  },
+  {
+    "offset": 1171564,
+    "text": "ScriptHookV-5555494436483056eda53b6caec6a6cda0c0a532"
+  }
+]

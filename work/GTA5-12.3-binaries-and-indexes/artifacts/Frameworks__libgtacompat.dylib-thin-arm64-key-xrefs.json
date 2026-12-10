@@ -1,0 +1,3620 @@
+[
+  {
+    "stringVA": "0x21d67a",
+    "text": "MACPORT_BOOT_LOGO",
+    "refVA": "0x5300",
+    "function": {
+      "name": "__Z13bootlogo_showPv",
+      "va": "0x5264"
+    }
+  },
+  {
+    "stringVA": "0x21d68c",
+    "text": "[macport] boot logo: off (MACPORT_BOOT_LOGO=0)\n",
+    "refVA": "0x568c",
+    "function": {
+      "name": "__Z13bootlogo_showPv",
+      "va": "0x5264"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x5324",
+    "function": {
+      "name": "__Z13bootlogo_showPv",
+      "va": "0x5264"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0xe088",
+    "function": {
+      "name": "__ZL12PageSectionsi",
+      "va": "0xb6a0"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x1e1cc",
+    "function": {
+      "name": "__ZL17TrainerCategoriesb",
+      "va": "0x1e180"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x1f1ec",
+    "function": {
+      "name": "__ZL15OnlineHidesItemRK4Itemb",
+      "va": "0x1f1c8"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x39640",
+    "function": {
+      "name": "__ZL11Gta6Playingv",
+      "va": "0x39638"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x3a2e4",
+    "function": {
+      "name": "__ZL16InteriorSectionsv",
+      "va": "0x39b38"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x3a440",
+    "function": {
+      "name": "__ZL16InteriorSectionsv",
+      "va": "0x39b38"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x3c1f0",
+    "function": {
+      "name": "__ZL14AllPedSectionsv",
+      "va": "0x3bda0"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x9fff4",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0xa0880",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0xaa748",
+    "function": {
+      "name": "-[MPLauncherViewController reloadGta6]",
+      "va": "0xaa6d0"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0xababc",
+    "function": {
+      "name": "-[MPLauncherViewController gta6PlayTapped]",
+      "va": "0xaba20"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0xb1b78",
+    "function": {
+      "name": "-[MPLauncherViewController gta6OptionToggled:]",
+      "va": "0xb1864"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x141520",
+    "function": {
+      "name": "__ZL8Gta6Packv",
+      "va": "0x141514"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x189124",
+    "function": {
+      "name": "_compat_MapPlacements",
+      "va": "0x189078"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x198e88",
+    "function": {
+      "name": "-[TCOverlay defHidden:aiming:]",
+      "va": "0x198cd0"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x19903c",
+    "function": {
+      "name": "__ZL10OnlinePlayv",
+      "va": "0x19902c"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x199180",
+    "function": {
+      "name": "__ZL8Gta6Playv",
+      "va": "0x199178"
+    }
+  },
+  {
+    "stringVA": "0x21d6bc",
+    "text": "MACPORT_GTA6",
+    "refVA": "0x19c07c",
+    "function": {
+      "name": "-[TCOverlay refresh]",
+      "va": "0x19ade0"
+    }
+  },
+  {
+    "stringVA": "0x21d749",
+    "text": "[macport] boot logo: no picture in the app (ios/launcher/boot-logo-*.webp)\n",
+    "refVA": "0x5670",
+    "function": {
+      "name": "__Z13bootlogo_showPv",
+      "va": "0x5264"
+    }
+  },
+  {
+    "stringVA": "0x21d79c",
+    "text": "GTA Online",
+    "refVA": "0x542c",
+    "function": {
+      "name": "__Z13bootlogo_showPv",
+      "va": "0x5264"
+    }
+  },
+  {
+    "stringVA": "0x21d7ad",
+    "text": "[macport] boot logo: can't read %s\n",
+    "refVA": "0x5b34",
+    "function": {
+      "name": "____Z13bootlogo_showPv_block_invoke_2",
+      "va": "0x5a70"
+    }
+  },
+  {
+    "stringVA": "0x21d7dc",
+    "text": "[macport] boot logo: %s (%s %.0fx%.0f, shown from %zux%zu px), %.2f s after it went up\n",
+    "refVA": "0x5c44",
+    "function": {
+      "name": "____Z13bootlogo_showPv_block_invoke_2",
+      "va": "0x5a70"
+    }
+  },
+  {
+    "stringVA": "0x21d834",
+    "text": "MACPORT_BOOT_LOGO_TRACE",
+    "refVA": "0x61d8",
+    "function": {
+      "name": "____Z13bootlogo_showPv_block_invoke_2",
+      "va": "0x5a70"
+    }
+  },
+  {
+    "stringVA": "0x21d84c",
+    "text": "[macport] boot logo: at %.2f s scale %.3f opacity %.2f, logo %.0fx%.0f pt in %.0fx%.0f\n",
+    "refVA": "0x6a44",
+    "function": {
+      "name": "____Z13bootlogo_showPv_block_invoke_3",
+      "va": "0x6914"
+    }
+  },
+  {
+    "stringVA": "0x21d8e7",
+    "text": "still loading after 180 s, the loading screen shown",
+    "refVA": "0x6bd8",
+    "function": {
+      "name": "____Z13bootlogo_showPv_block_invoke.98",
+      "va": "0x6bb8"
+    }
+  },
+  {
+    "stringVA": "0x21d91b",
+    "text": "[macport] boot logo: the load at %d%%, %.1f s after it went up\n",
+    "refVA": "0x6d10",
+    "function": {
+      "name": "___compat_BootLogoProgress_block_invoke",
+      "va": "0x6ca0"
+    }
+  },
+  {
+    "stringVA": "0x21d968",
+    "text": "[macport] boot logo: %s after %.1f s (the load's last stage %.0f%%)\n",
+    "refVA": "0x6500",
+    "function": {
+      "name": "__ZL3EndPKcd",
+      "va": "0x646c"
+    }
+  },
+  {
+    "stringVA": "0x21d9be",
+    "text": "[macport] boot logo: staying up for free roam (%s, %.1f s)\n",
+    "refVA": "0x6fac",
+    "function": {
+      "name": "___compat_BootLogo_block_invoke",
+      "va": "0x6eac"
+    }
+  },
+  {
+    "stringVA": "0x21d9be",
+    "text": "[macport] boot logo: staying up for free roam (%s, %.1f s)\n",
+    "refVA": "0x7018",
+    "function": {
+      "name": "___compat_BootLogo_block_invoke",
+      "va": "0x6eac"
+    }
+  },
+  {
+    "stringVA": "0x21dc29",
+    "text": "saved",
+    "refVA": "0x29b9c",
+    "function": {
+      "name": "-[CRPanel close:]",
+      "va": "0x298bc"
+    }
+  },
+  {
+    "stringVA": "0x21e4e0",
+    "text": "online dress on %.2f",
+    "refVA": "0x207fc",
+    "function": {
+      "name": "-[CMTrainerController setDressing:page:]",
+      "va": "0x2076c"
+    }
+  },
+  {
+    "stringVA": "0x21e4f5",
+    "text": "online dress off",
+    "refVA": "0x207f4",
+    "function": {
+      "name": "-[CMTrainerController setDressing:page:]",
+      "va": "0x2076c"
+    }
+  },
+  {
+    "stringVA": "0x21e4f5",
+    "text": "online dress off",
+    "refVA": "0x20910",
+    "function": {
+      "name": "-[CMTrainerController closeTrainer]",
+      "va": "0x208ec"
+    }
+  },
+  {
+    "stringVA": "0x21e6d4",
+    "text": "online join ",
+    "refVA": "0x2b770",
+    "function": {
+      "name": "_compat_OnlineAskJoinPassword",
+      "va": "0x2b72c"
+    }
+  },
+  {
+    "stringVA": "0x21e6d4",
+    "text": "online join ",
+    "refVA": "0x43b74",
+    "function": {
+      "name": "__ZL10OnlineJoinRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE",
+      "va": "0x43b54"
+    }
+  },
+  {
+    "stringVA": "0x21e7c2",
+    "text": "online notice The server's public session is hosted by a game from before 13 Nov that asks for its own password. Join again once its host changes, or ask them to update.",
+    "refVA": "0x2bb2c",
+    "function": {
+      "name": "___compat_OnlineAskJoinPassword_block_invoke",
+      "va": "0x2bb2c"
+    }
+  },
+  {
+    "stringVA": "0x21e875",
+    "text": "[trainer] story mode's switches kept from last time: 0x%llx\n",
+    "refVA": "0x2c604",
+    "function": {
+      "name": "____ZL16LoadSwitchesOncev_block_invoke",
+      "va": "0x2c3e8"
+    }
+  },
+  {
+    "stringVA": "0x21ec61",
+    "text": "Your Online character",
+    "refVA": "0xe8b4",
+    "function": {
+      "name": "__ZL12PageSectionsi",
+      "va": "0xb6a0"
+    }
+  },
+  {
+    "stringVA": "0x21eca5",
+    "text": "online me",
+    "refVA": "0xe8d4",
+    "function": {
+      "name": "__ZL12PageSectionsi",
+      "va": "0xb6a0"
+    }
+  },
+  {
+    "stringVA": "0x21f82f",
+    "text": "Phone call",
+    "refVA": "0x2dbf0",
+    "function": {
+      "name": "__ZL14OnlineSectionsv",
+      "va": "0x2d98c"
+    }
+  },
+  {
+    "stringVA": "0x21f83a",
+    "text": "phone",
+    "refVA": "0x2dbf8",
+    "function": {
+      "name": "__ZL14OnlineSectionsv",
+      "va": "0x2d98c"
+    }
+  },
+  {
+    "stringVA": "0x21f83a",
+    "text": "phone",
+    "refVA": "0x198fa0",
+    "function": {
+      "name": "-[TCOverlay defHidden:aiming:]",
+      "va": "0x198cd0"
+    }
+  },
+  {
+    "stringVA": "0x21f840",
+    "text": "Phone, texting",
+    "refVA": "0x2dc04",
+    "function": {
+      "name": "__ZL14OnlineSectionsv",
+      "va": "0x2d98c"
+    }
+  },
+  {
+    "stringVA": "0x221765",
+    "text": "online outfit wear ",
+    "refVA": "0x44fd8",
+    "function": {
+      "name": "__ZL10OutfitStepi",
+      "va": "0x44f0c"
+    }
+  },
+  {
+    "stringVA": "0x2365a7",
+    "text": "guard online",
+    "refVA": "0xe258",
+    "function": {
+      "name": "__ZL12PageSectionsi",
+      "va": "0xb6a0"
+    }
+  },
+  {
+    "stringVA": "0x237a78",
+    "text": "Jobs in free roam",
+    "refVA": "0x1e2ec",
+    "function": {
+      "name": "__ZL17TrainerCategoriesb",
+      "va": "0x1e180"
+    }
+  },
+  {
+    "stringVA": "0x237a8a",
+    "text": "Races, deathmatches, missions",
+    "refVA": "0x1e344",
+    "function": {
+      "name": "__ZL17TrainerCategoriesb",
+      "va": "0x1e180"
+    }
+  },
+  {
+    "stringVA": "0x237aaf",
+    "text": "cheat ",
+    "refVA": "0x1f310",
+    "function": {
+      "name": "__ZL15OnlineHidesItemRK4Itemb",
+      "va": "0x1f1c8"
+    }
+  },
+  {
+    "stringVA": "0x2380ad",
+    "text": "macport DXBC reflector",
+    "refVA": "0x504c8",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110Reflection7GetDescEP18_D3D11_SHADER_DESC",
+      "va": "0x504a8"
+    }
+  },
+  {
+    "stringVA": "0x2380f6",
+    "text": "/.macport_decrypted",
+    "refVA": "0x518e0",
+    "function": {
+      "name": "__ZN6compat16ApplyDataPatchesERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES8_PFviiPKcE",
+      "va": "0x50c64"
+    }
+  },
+  {
+    "stringVA": "0x2380f6",
+    "text": "/.macport_decrypted",
+    "refVA": "0x1c3eec",
+    "function": {
+      "name": "__ZL19PrepareAndStartGamePv",
+      "va": "0x1c3c48"
+    }
+  },
+  {
+    "stringVA": "0x23810c",
+    "text": "/update/update2.rpf",
+    "refVA": "0x51a64",
+    "function": {
+      "name": "__ZN6compat13CheckOct18FixERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPNS0_6vectorIS6_NS4_IS6_EEEE",
+      "va": "0x519a8"
+    }
+  },
+  {
+    "stringVA": "0x2382fd",
+    "text": "[macport] %s\n",
+    "refVA": "0x55984",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238416",
+    "text": "  (its frames couldn't be read)\n",
+    "refVA": "0x5443c",
+    "function": {
+      "name": "__ZN6compatL10DumpThreadEijPKc",
+      "va": "0x542e0"
+    }
+  },
+  {
+    "stringVA": "0x238463",
+    "text": "%s/crash-%04d%02d%02d-%02d%02d%02d.txt",
+    "refVA": "0x5615c",
+    "function": {
+      "name": "__ZN6compatL12OpenCrashLogEPcm",
+      "va": "0x56080"
+    }
+  },
+  {
+    "stringVA": "0x23850e",
+    "text": "macport_WriteGpuAllocs",
+    "refVA": "0x1cb228",
+    "function": {
+      "name": "__ZN6compatL10HangReportEPKc.cold.1",
+      "va": "0x1cb210"
+    }
+  },
+  {
+    "stringVA": "0x23850e",
+    "text": "macport_WriteGpuAllocs",
+    "refVA": "0x1cb264",
+    "function": {
+      "name": "__ZN6compatL10HangReportEPKc.cold.2",
+      "va": "0x1cb24c"
+    }
+  },
+  {
+    "stringVA": "0x2386b3",
+    "text": "\n[macport] exit() called at %.1f s, from:\n",
+    "refVA": "0x54a40",
+    "function": {
+      "name": "__ZN6compatL9ExitTraceEv",
+      "va": "0x5493c"
+    }
+  },
+  {
+    "stringVA": "0x2386de",
+    "text": "\n*** GTA V (%s) crashed: %s at %p, thread %u \"%s\"\n",
+    "refVA": "0x54d40",
+    "function": {
+      "name": "__ZN6compatL6ReportEPKcPvP17__darwin_ucontexti",
+      "va": "0x54cac"
+    }
+  },
+  {
+    "stringVA": "0x238817",
+    "text": "fatal error: %s\n",
+    "refVA": "0x54eec",
+    "function": {
+      "name": "__ZN6compatL6ReportEPKcPvP17__darwin_ucontexti",
+      "va": "0x54cac"
+    }
+  },
+  {
+    "stringVA": "0x238861",
+    "text": "crash log: %s\n",
+    "refVA": "0x5516c",
+    "function": {
+      "name": "__ZN6compatL6ReportEPKcPvP17__darwin_ucontexti",
+      "va": "0x54cac"
+    }
+  },
+  {
+    "stringVA": "0x2389fe",
+    "text": "\n--- also crashed while this report was written ---\n",
+    "refVA": "0x56c94",
+    "function": {
+      "name": "__ZN6compatL16WriteLateCrashesEi",
+      "va": "0x56c40"
+    }
+  },
+  {
+    "stringVA": "0x238a7b",
+    "text": "crash-",
+    "refVA": "0x55b54",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238a9a",
+    "text": "[macport] previous run: log run.prev.log, last written %s; %s%s\n",
+    "refVA": "0x55ca4",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238adb",
+    "text": "an older build's log, so which crash report is its own can't be told",
+    "refVA": "0x55c88",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238b2d",
+    "text": "no crash or hang report (iOS ended it, in the background or for memory, or it was closed)",
+    "refVA": "0x55c78",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238b87",
+    "text": "[macport] memory",
+    "refVA": "0x55cf8",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238b98",
+    "text": "[macport] previous run's last memory line: %s\n",
+    "refVA": "0x55d84",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238bc7",
+    "text": "[macport] app:",
+    "refVA": "0x55d90",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238bd6",
+    "text": "[macport] previous run's last app event: %s\n",
+    "refVA": "0x55e1c",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238c03",
+    "text": "[macport] state: player",
+    "refVA": "0x55e28",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238c1b",
+    "text": "[macport] previous run's last state: %s\n",
+    "refVA": "0x55eb4",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238c44",
+    "text": "[macport] previous run's last line: %s\n",
+    "refVA": "0x55f4c",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238c7c",
+    "text": "kern.osproductversion",
+    "refVA": "0x55814",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238c92",
+    "text": "kern.osversion",
+    "refVA": "0x55838",
+    "function": {
+      "name": "__ZL13CompatStartupv",
+      "va": "0x555ac"
+    }
+  },
+  {
+    "stringVA": "0x238da6",
+    "text": "MACPORT_NO_MESH",
+    "refVA": "0x59aa0",
+    "function": {
+      "name": "__ZZ24compat_GpuHasMeshShadersENK3$_0clEv",
+      "va": "0x59a94"
+    }
+  },
+  {
+    "stringVA": "0x238fbf",
+    "text": "fleeca_job",
+    "refVA": "0x59c84",
+    "function": {
+      "name": "__ZL9HeistDataP8NSString",
+      "va": "0x59c24"
+    }
+  },
+  {
+    "stringVA": "0x238fbf",
+    "text": "fleeca_job",
+    "refVA": "0x5cf34",
+    "function": {
+      "name": "__Z10heist_listv",
+      "va": "0x5cebc"
+    }
+  },
+  {
+    "stringVA": "0x238fbf",
+    "text": "fleeca_job",
+    "refVA": "0x5d32c",
+    "function": {
+      "name": "__Z10heist_listv",
+      "va": "0x5cebc"
+    }
+  },
+  {
+    "stringVA": "0x23b88f",
+    "text": "fib_job",
+    "refVA": "0x59e7c",
+    "function": {
+      "name": "__ZL9HeistDataP8NSString",
+      "va": "0x59c24"
+    }
+  },
+  {
+    "stringVA": "0x23b88f",
+    "text": "fib_job",
+    "refVA": "0x5d038",
+    "function": {
+      "name": "__Z10heist_listv",
+      "va": "0x5cebc"
+    }
+  },
+  {
+    "stringVA": "0x23b88f",
+    "text": "fib_job",
+    "refVA": "0x5d444",
+    "function": {
+      "name": "__Z10heist_listv",
+      "va": "0x5cebc"
+    }
+  },
+  {
+    "stringVA": "0x23cad9",
+    "text": "[macport] vertical mode: no CAPortalLayer, the panel shows no minimap\n",
+    "refVA": "0x5ee08",
+    "function": {
+      "name": "-[MPHudPanel initWithFrame:source:]",
+      "va": "0x5ea58"
+    }
+  },
+  {
+    "stringVA": "0x23cc89",
+    "text": "Error %u",
+    "refVA": "0x68a50",
+    "function": {
+      "name": "_FormatMessageA",
+      "va": "0x68a1c"
+    }
+  },
+  {
+    "stringVA": "0x23cc89",
+    "text": "Error %u",
+    "refVA": "0x68b50",
+    "function": {
+      "name": "_FormatMessageW",
+      "va": "0x68b1c"
+    }
+  },
+  {
+    "stringVA": "0x23cca0",
+    "text": "[macport] VirtualAlloc reserved %zu MB at %#lx:",
+    "refVA": "0x69684",
+    "function": {
+      "name": "_VirtualAlloc",
+      "va": "0x69398"
+    }
+  },
+  {
+    "stringVA": "0x23ce3b",
+    "text": "/Frameworks",
+    "refVA": "0x6af70",
+    "function": {
+      "name": "_LoadLibraryA",
+      "va": "0x6ac7c"
+    }
+  },
+  {
+    "stringVA": "0x23ce47",
+    "text": "/../Frameworks",
+    "refVA": "0x6b060",
+    "function": {
+      "name": "_LoadLibraryA",
+      "va": "0x6ac7c"
+    }
+  },
+  {
+    "stringVA": "0x23cec0",
+    "text": "[macport] thread %u \"%s\": user-interactive QoS\n",
+    "refVA": "0x7072c",
+    "function": {
+      "name": "__ZN6compatL17ApplyPrioritySelfEi",
+      "va": "0x706c4"
+    }
+  },
+  {
+    "stringVA": "0x23d01f",
+    "text": "MACPORT_LAUNCHER_LANGUAGE",
+    "refVA": "0x71804",
+    "function": {
+      "name": "__ZL8L10nLoadv",
+      "va": "0x717d4"
+    }
+  },
+  {
+    "stringVA": "0x23d2d1",
+    "text": "MACPORT_DEBUGLOG",
+    "refVA": "0x78c14",
+    "function": {
+      "name": "_compat_DetailedLog",
+      "va": "0x78bf4"
+    }
+  },
+  {
+    "stringVA": "0x23d2eb",
+    "text": "[macport] renderer: %s\n",
+    "refVA": "0x78fd0",
+    "function": {
+      "name": "_compat_NativeMetal",
+      "va": "0x78f84"
+    }
+  },
+  {
+    "stringVA": "0x23d303",
+    "text": "Metal (the native renderer)",
+    "refVA": "0x78fbc",
+    "function": {
+      "name": "_compat_NativeMetal",
+      "va": "0x78f84"
+    }
+  },
+  {
+    "stringVA": "0x23fb7e",
+    "text": "version",
+    "refVA": "0xf52e0",
+    "function": {
+      "name": "__ZL16OivParseManifestP6NSDataR5XmlElRNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE",
+      "va": "0xf4f20"
+    }
+  },
+  {
+    "stringVA": "0x240659",
+    "text": "[launcher] not saved: %s\n",
+    "refVA": "0x983ac",
+    "function": {
+      "name": "-[MPLauncherViewController showGame:]",
+      "va": "0x982ec"
+    }
+  },
+  {
+    "stringVA": "0x240659",
+    "text": "[launcher] not saved: %s\n",
+    "refVA": "0x9f44c",
+    "function": {
+      "name": "-[MPLauncherViewController launchWithAccount:]",
+      "va": "0x9f0bc"
+    }
+  },
+  {
+    "stringVA": "0x2408de",
+    "text": "[launcher] quit\n",
+    "refVA": "0x9d934",
+    "function": {
+      "name": "-[MPLauncherViewController quitTapped]",
+      "va": "0x9d8c8"
+    }
+  },
+  {
+    "stringVA": "0x240ae7",
+    "text": "[launcher] continue\n",
+    "refVA": "0x9f15c",
+    "function": {
+      "name": "-[MPLauncherViewController launchWithAccount:]",
+      "va": "0x9f0bc"
+    }
+  },
+  {
+    "stringVA": "0x240b5a",
+    "text": "BLACKPORT_STORY_PROCESS",
+    "refVA": "0x9f2f8",
+    "function": {
+      "name": "-[MPLauncherViewController launchWithAccount:]",
+      "va": "0x9f0bc"
+    }
+  },
+  {
+    "stringVA": "0x240b5a",
+    "text": "BLACKPORT_STORY_PROCESS",
+    "refVA": "0x9f6f4",
+    "function": {
+      "name": "-[MPLauncherViewController launchWithAccount:]",
+      "va": "0x9f0bc"
+    }
+  },
+  {
+    "stringVA": "0x240b86",
+    "text": "[launcher] Grand Theft Auto VI\n",
+    "refVA": "0x9f3f8",
+    "function": {
+      "name": "-[MPLauncherViewController launchWithAccount:]",
+      "va": "0x9f0bc"
+    }
+  },
+  {
+    "stringVA": "0x240bc4",
+    "text": "[launcher] %s\n",
+    "refVA": "0x9f584",
+    "function": {
+      "name": "-[MPLauncherViewController launchWithAccount:]",
+      "va": "0x9f0bc"
+    }
+  },
+  {
+    "stringVA": "0x241469",
+    "text": "[launcher] GTA Online%s: %s%s\n",
+    "refVA": "0xa903c",
+    "function": {
+      "name": "-[MPLauncherViewController launchOnline:creator:]",
+      "va": "0xa8ea0"
+    }
+  },
+  {
+    "stringVA": "0x241d38",
+    "text": "[launcher] MSAA: on, %dx from commandline.txt's -multiSample (purple lines or crashes on Apple GPUs)\n",
+    "refVA": "0xb9b1c",
+    "function": {
+      "name": "___32-[MPLauncherViewController scan]_block_invoke",
+      "va": "0xb94e0"
+    }
+  },
+  {
+    "stringVA": "0x242ca3",
+    "text": "[launcher] MSAA: %s\n",
+    "refVA": "0xced94",
+    "function": {
+      "name": "-[MPLauncherViewController msaaOffTapped]",
+      "va": "0xcecd4"
+    }
+  },
+  {
+    "stringVA": "0x242ca3",
+    "text": "[launcher] MSAA: %s\n",
+    "refVA": "0xcee10",
+    "function": {
+      "name": "-[MPLauncherViewController msaaOffTapped]",
+      "va": "0xcecd4"
+    }
+  },
+  {
+    "stringVA": "0x242fc8",
+    "text": "[launcher] community server: %s\n",
+    "refVA": "0xd05f4",
+    "function": {
+      "name": "-[MPLauncherViewController serverTyped:]",
+      "va": "0xd0374"
+    }
+  },
+  {
+    "stringVA": "0x243029",
+    "text": "[launcher] server password: %s\n",
+    "refVA": "0xd0c9c",
+    "function": {
+      "name": "-[MPLauncherViewController serverPasswordTyped:]",
+      "va": "0xd0b94"
+    }
+  },
+  {
+    "stringVA": "0x243052",
+    "text": "[launcher] voice chat microphone: off\n",
+    "refVA": "0xd12ac",
+    "function": {
+      "name": "-[MPLauncherViewController micTapped]",
+      "va": "0xd1250"
+    }
+  },
+  {
+    "stringVA": "0x243079",
+    "text": "[launcher] voice chat microphone: %s\n",
+    "refVA": "0xd14b4",
+    "function": {
+      "name": "___37-[MPLauncherViewController micTapped]_block_invoke_2",
+      "va": "0xd1430"
+    }
+  },
+  {
+    "stringVA": "0x2430c8",
+    "text": "[launcher] session password: %s\n",
+    "refVA": "0xd1638",
+    "function": {
+      "name": "-[MPLauncherViewController passwordTyped:]",
+      "va": "0xd1530"
+    }
+  },
+  {
+    "stringVA": "0x2430e9",
+    "text": "[launcher] language: %s\n",
+    "refVA": "0xd1b2c",
+    "function": {
+      "name": "-[MPLauncherViewController useLanguage:]",
+      "va": "0xd1890"
+    }
+  },
+  {
+    "stringVA": "0x243193",
+    "text": "[launcher] user music: %lu imported, %lu not\n",
+    "refVA": "0xd2108",
+    "function": {
+      "name": "-[MPLauncherViewController importMusicFrom:]",
+      "va": "0xd1ca8"
+    }
+  },
+  {
+    "stringVA": "0x24324d",
+    "text": "[launcher] graphics settings imported: %s\n",
+    "refVA": "0xd2c4c",
+    "function": {
+      "name": "-[MPLauncherViewController importGraphicsData:]",
+      "va": "0xd2bc4"
+    }
+  },
+  {
+    "stringVA": "0x2432a2",
+    "text": "[launcher] shown after Exit Game (the game waits)\n",
+    "refVA": "0xd5b2c",
+    "function": {
+      "name": "__Z23launcher_present_resumeP16UIViewControllerU13block_pointerFvvES2_",
+      "va": "0xd5924"
+    }
+  },
+  {
+    "stringVA": "0x2432d5",
+    "text": "[launcher] shown\n",
+    "refVA": "0xd5dcc",
+    "function": {
+      "name": "__Z16launcher_presentP16UIViewControllerU13block_pointerFvvE",
+      "va": "0xd5c5c"
+    }
+  },
+  {
+    "stringVA": "0x243314",
+    "text": "MACPORT_RENDERER",
+    "refVA": "0x7901c",
+    "function": {
+      "name": "__ZL18LauncherWantsMetalv",
+      "va": "0x78ff4"
+    }
+  },
+  {
+    "stringVA": "0x2438a2",
+    "text": "iPhone",
+    "refVA": "0x1b501c",
+    "function": {
+      "name": "_macwin_screen_info",
+      "va": "0x1b4f7c"
+    }
+  },
+  {
+    "stringVA": "0x2442f0",
+    "text": "MACPORT_LAUNCHER_CHIP",
+    "refVA": "0xd63dc",
+    "function": {
+      "name": "____ZL8ChipNamev_block_invoke",
+      "va": "0xd63cc"
+    }
+  },
+  {
+    "stringVA": "0x2442f0",
+    "text": "MACPORT_LAUNCHER_CHIP",
+    "refVA": "0xdd10c",
+    "function": {
+      "name": "____ZL7A12Pathv_block_invoke",
+      "va": "0xdd0f8"
+    }
+  },
+  {
+    "stringVA": "0x2445ca",
+    "text": "[launcher] wrote %s\n",
+    "refVA": "0x825d8",
+    "function": {
+      "name": "__ZL9WriteDataP8NSStringP6NSData",
+      "va": "0x824a8"
+    }
+  },
+  {
+    "stringVA": "0x2445df",
+    "text": "[launcher] couldn't write %s: %s\n",
+    "refVA": "0x82614",
+    "function": {
+      "name": "__ZL9WriteDataP8NSStringP6NSData",
+      "va": "0x824a8"
+    }
+  },
+  {
+    "stringVA": "0x244863",
+    "text": "blackport.character-save",
+    "refVA": "0xd9408",
+    "function": {
+      "name": "____ZL16BPCharacterQueuev_block_invoke",
+      "va": "0xd9400"
+    }
+  },
+  {
+    "stringVA": "0x2450aa",
+    "text": "[launcher] GTA VI: map.xml written (useImportedMap true)\n",
+    "refVA": "0x98c28",
+    "function": {
+      "name": "__ZL16Gta6SeedSettingsv",
+      "va": "0x9887c"
+    }
+  },
+  {
+    "stringVA": "0x2457ee",
+    "text": "BLACKPORT_CHARACTER_ROOT",
+    "refVA": "0x9e904",
+    "function": {
+      "name": "___68-[MPLauncherViewController prepareOnlineCharacter:benchmark:choice:]_block_invoke",
+      "va": "0x9e6e4"
+    }
+  },
+  {
+    "stringVA": "0x2457ee",
+    "text": "BLACKPORT_CHARACTER_ROOT",
+    "refVA": "0x160714",
+    "function": {
+      "name": "__ZL18CharacterOnlineDirv",
+      "va": "0x160708"
+    }
+  },
+  {
+    "stringVA": "0x2458b0",
+    "text": "[launcher] the South Beach map removed: %s\n",
+    "refVA": "0x9ff38",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x24593a",
+    "text": "[launcher] GTA VI: the HUD's own character switch off (GTA6Hud.ini [Swap]): Jason and Lucia are the game's\n",
+    "refVA": "0xa00c4",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x2459bb",
+    "text": "[launcher] GTA VI: its character cards script %s\n",
+    "refVA": "0xa0170",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x245a79",
+    "text": "[launcher] GTA VI: starts on the 100%% save (%lu file%s of its own saves put aside)\n",
+    "refVA": "0xa05e0",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x245afa",
+    "text": "[launcher] GTA VI: map.xml useImportedMap %s: the %s map's folder is %s now\n",
+    "refVA": "0xdf8f8",
+    "function": {
+      "name": "__ZL29UniversalMapLoaderApplyConfigv",
+      "va": "0xdf1ac"
+    }
+  },
+  {
+    "stringVA": "0x245b47",
+    "text": "[launcher] GTA VI: map.xml useImportedMap %s: the %s map couldn't be moved: %s\n",
+    "refVA": "0xdf634",
+    "function": {
+      "name": "__ZL29UniversalMapLoaderApplyConfigv",
+      "va": "0xdf1ac"
+    }
+  },
+  {
+    "stringVA": "0x245bc4",
+    "text": "[launcher] GTA VI: the %s map couldn't be switched off: %s\n",
+    "refVA": "0xa090c",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x245bc4",
+    "text": "[launcher] GTA VI: the %s map couldn't be switched off: %s\n",
+    "refVA": "0xa0934",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x245c25",
+    "text": "[launcher] GTA VI: the %s map switched off (mods/%s): the beta plays on GTA V's map\n",
+    "refVA": "0xa0848",
+    "function": {
+      "name": "__ZL13Gta6SetLaunchb",
+      "va": "0x9f8ac"
+    }
+  },
+  {
+    "stringVA": "0x245d4f",
+    "text": "[launcher] GTA VI: launch options %s%s\n",
+    "refVA": "0xe0658",
+    "function": {
+      "name": "__ZL23Gta6UpdateLaunchOptionsv",
+      "va": "0xdfb68"
+    }
+  },
+  {
+    "stringVA": "0x245d4f",
+    "text": "[launcher] GTA VI: launch options %s%s\n",
+    "refVA": "0xe0690",
+    "function": {
+      "name": "__ZL23Gta6UpdateLaunchOptionsv",
+      "va": "0xdfb68"
+    }
+  },
+  {
+    "stringVA": "0x245f4d",
+    "text": "server:",
+    "refVA": "0xa4c60",
+    "function": {
+      "name": "-[MPLauncherViewController reloadNearby]",
+      "va": "0xa465c"
+    }
+  },
+  {
+    "stringVA": "0x2465e1",
+    "text": "[launcher] GTA VI installed: %lu downloads, %lu lines, %lu problems\n",
+    "refVA": "0xafa80",
+    "function": {
+      "name": "__ZL11Gta6InstallP14NSMutableArrayIP8NSStringES3_",
+      "va": "0xac664"
+    }
+  },
+  {
+    "stringVA": "0x246897",
+    "text": "[launcher] GTA VI: %d of its files taken out of GTA V's mods\n",
+    "refVA": "0xaf9a4",
+    "function": {
+      "name": "__ZL11Gta6InstallP14NSMutableArrayIP8NSStringES3_",
+      "va": "0xac664"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0x7b640",
+    "function": {
+      "name": "-[MPLauncherConfig init]",
+      "va": "0x79dd4"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0x806ec",
+    "function": {
+      "name": "-[MPLauncherConfig graphicsImport:summary:]",
+      "va": "0x804a4"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0x9a984",
+    "function": {
+      "name": "__ZL7Presetsv",
+      "va": "0x99ff0"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0xb3fe8",
+    "function": {
+      "name": "-[MPLauncherViewController reloadData]",
+      "va": "0xb3448"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0xb4048",
+    "function": {
+      "name": "-[MPLauncherViewController reloadData]",
+      "va": "0xb3448"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0xb407c",
+    "function": {
+      "name": "-[MPLauncherViewController reloadData]",
+      "va": "0xb3448"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0xd5154",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x246c34",
+    "text": "MACPORT_LAUNCHER_TIER",
+    "refVA": "0xd53e4",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x246cc8",
+    "text": "[launcher] save imported into %s (%lu bytes)\n",
+    "refVA": "0xb8c74",
+    "function": {
+      "name": "-[MPLauncherViewController importPlan:rejected:]",
+      "va": "0xb86cc"
+    }
+  },
+  {
+    "stringVA": "0x246d09",
+    "text": "[launcher] October 18 patch: %s%s\n",
+    "refVA": "0xb9aa0",
+    "function": {
+      "name": "___32-[MPLauncherViewController scan]_block_invoke",
+      "va": "0xb94e0"
+    }
+  },
+  {
+    "stringVA": "0x246d4d",
+    "text": "can't tell (no update2.rpf with those scripts)",
+    "refVA": "0xb9a74",
+    "function": {
+      "name": "___32-[MPLauncherViewController scan]_block_invoke",
+      "va": "0xb94e0"
+    }
+  },
+  {
+    "stringVA": "0x247aff",
+    "text": "%s is version %u (this game reads %u)",
+    "refVA": "0x115fdc",
+    "function": {
+      "name": "__ZL15ForeignResourceRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEjj",
+      "va": "0x115e30"
+    }
+  },
+  {
+    "stringVA": "0x247c81",
+    "text": " uncompressed made the phone's",
+    "refVA": "0x1157c4",
+    "function": {
+      "name": "__ZL10RepackTreeR7ModNodeP8NSStringRNSt3__16vectorINS3_12basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEENS8_ISA_EEEE",
+      "va": "0x1156c8"
+    }
+  },
+  {
+    "stringVA": "0x247e18",
+    "text": "unsupported OpenIV package version ",
+    "refVA": "0xf5348",
+    "function": {
+      "name": "__ZL16OivParseManifestP6NSDataR5XmlElRNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE",
+      "va": "0xf4f20"
+    }
+  },
+  {
+    "stringVA": "0x247f58",
+    "text": "menyooStuff/",
+    "refVA": "0xf5a60",
+    "function": {
+      "name": "__ZL21InstallScriptHookPackP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP12NSDictionaryP8NSStringP14NSMutableArrayISC_ESF_",
+      "va": "0xf54d8"
+    }
+  },
+  {
+    "stringVA": "0x248270",
+    "text": ": made from another version of the game's own (its records differ), so the game's stays",
+    "refVA": "0xfaf88",
+    "function": {
+      "name": "__ZL16ImportLooseFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_b",
+      "va": "0xf6aa4"
+    }
+  },
+  {
+    "stringVA": "0x2486a7",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n",
+    "refVA": "0xfc884",
+    "function": {
+      "name": "__ZL16ImportLooseFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_b",
+      "va": "0xf6aa4"
+    }
+  },
+  {
+    "stringVA": "0x2486a7",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n",
+    "refVA": "0xfc924",
+    "function": {
+      "name": "__ZL16ImportLooseFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_b",
+      "va": "0xf6aa4"
+    }
+  },
+  {
+    "stringVA": "0x2486a7",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n",
+    "refVA": "0x123d58",
+    "function": {
+      "name": "__ZL7OivTrimR9OivImportPNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x122ee0"
+    }
+  },
+  {
+    "stringVA": "0x248b88",
+    "text": " DLC packs this game's data doesn't have (online content)",
+    "refVA": "0x101acc",
+    "function": {
+      "name": "__ZL20ImportReplacementOivP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEERKNS1_12basic_stringIcNS1_11char_traitsIcEENS4_IcEEEEP6NSDataP8NSStringbP19NSMutableDictionaryP14NSMutableArrayISJ_ESO_b",
+      "va": "0x1011cc"
+    }
+  },
+  {
+    "stringVA": "0x249005",
+    "text": "> isn't something the launcher knows",
+    "refVA": "0x130190",
+    "function": {
+      "name": "__ZL6OivRunR9OivImportRK5XmlElPKNSt3__16vectorINS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS9_ISB_EEEEiRKSB_",
+      "va": "0x12f9c4"
+    }
+  },
+  {
+    "stringVA": "0x2490f7",
+    "text": ": this game's data doesn't have it (online content)",
+    "refVA": "0x1308bc",
+    "function": {
+      "name": "__ZL6OivRunR9OivImportRK5XmlElPKNSt3__16vectorINS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEENS9_ISB_EEEEiRKSB_",
+      "va": "0x12f9c4"
+    }
+  },
+  {
+    "stringVA": "0x249231",
+    "text": ": the title update's patch of a DLC pack isn't read from the mods folder yet",
+    "refVA": "0x134b98",
+    "function": {
+      "name": "__ZL10OivBlockedR9OivImportRKNSt3__16vectorINS1_12basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS6_IS8_EEEERKS8_",
+      "va": "0x13487c"
+    }
+  },
+  {
+    "stringVA": "0x24961c",
+    "text": "Cannot save OpenIV XML result within the size limit.",
+    "refVA": "0x135a4c",
+    "function": {
+      "name": "__Z10OivEditXmlRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_RS5_S8_",
+      "va": "0x1356ac"
+    }
+  },
+  {
+    "stringVA": "0x2496de",
+    "text": "OpenIV XML command has an invalid element payload.",
+    "refVA": "0x137b1c",
+    "function": {
+      "name": "__ZN14oiv_xml_detail5applyEP7_xmlDocP8_xmlNodeRmRNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE",
+      "va": "0x13754c"
+    }
+  },
+  {
+    "stringVA": "0x249818",
+    "text": "Cannot read OpenIV XML payload.",
+    "refVA": "0x137e2c",
+    "function": {
+      "name": "__ZN14oiv_xml_detail5applyEP7_xmlDocP8_xmlNodeRmRNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE",
+      "va": "0x13754c"
+    }
+  },
+  {
+    "stringVA": "0x24998c",
+    "text": ": its Legacy copy (the Enhanced one is for the other version of the game)",
+    "refVA": "0x108ec8",
+    "function": {
+      "name": "__ZL14ImportPedFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x106054"
+    }
+  },
+  {
+    "stringVA": "0x249aa2",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<CPedModelInfo__InitDataList>\n  <residentTxd />\n  <residentAnims />\n  <InitDatas>\n",
+    "refVA": "0x10aae0",
+    "function": {
+      "name": "__ZL14ImportPedFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x106054"
+    }
+  },
+  {
+    "stringVA": "0x24b79b",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<SSetupData>\n  <deviceName>%s</deviceName>\n  <datFile>content.xml</datFile>\n  <timeStamp>27/10/2026 12:00:00</timeStamp>\n  <nameHash>%s</nameHash>\n  <contentChangeSets />\n  <contentChangeSetGroups>\n    <Item>\n      <NameHash>GROUP_STARTUP</NameHash>\n      <ContentChangeSets>\n        <Item>%s_AUTOGEN</Item>\n      </ContentChangeSets>\n    </Item>\n  </contentChangeSetGroups>\n  <startupScript />\n  <scriptCallstackSize value=\"0\" />\n  <type>EXTRACONTENT_COMPAT_PA",
+    "refVA": "0x10ab5c",
+    "function": {
+      "name": "__ZL14ImportPedFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x106054"
+    }
+  },
+  {
+    "stringVA": "0x24b79b",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<SSetupData>\n  <deviceName>%s</deviceName>\n  <datFile>content.xml</datFile>\n  <timeStamp>27/10/2026 12:00:00</timeStamp>\n  <nameHash>%s</nameHash>\n  <contentChangeSets />\n  <contentChangeSetGroups>\n    <Item>\n      <NameHash>GROUP_STARTUP</NameHash>\n      <ContentChangeSets>\n        <Item>%s_AUTOGEN</Item>\n      </ContentChangeSets>\n    </Item>\n  </contentChangeSetGroups>\n  <startupScript />\n  <scriptCallstackSize value=\"0\" />\n  <type>EXTRACONTENT_COMPAT_PA",
+    "refVA": "0x10ec4c",
+    "function": {
+      "name": "__ZL14ImportMapFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x10d764"
+    }
+  },
+  {
+    "stringVA": "0x24ba46",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<CDataFileMgr__ContentsOfDataFileXml>\n  <disabledFiles />\n  <includedXmlFiles />\n  <includedDataFiles />\n  <dataFiles>\n    <Item>\n      <filename>{DEVICE}:/%PLATFORM%/models/cdimages/{NAME}.rpf</filename>\n      <fileType>RPF_FILE</fileType>\n      <overlay value=\"false\" />\n      <disabled value=\"true\" />\n      <persistent value=\"true\" />\n    </Item>\n    <Item>\n      <filename>{DEVICE}:/common/data/peds.meta</filename>\n      <fileType>PED_METADATA_FILE</fileT",
+    "refVA": "0x10ac88",
+    "function": {
+      "name": "__ZL14ImportPedFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x106054"
+    }
+  },
+  {
+    "stringVA": "0x24bfce",
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<CDataFileMgr__ContentsOfDataFileXml>\n  <disabledFiles />\n  <includedXmlFiles />\n  <includedDataFiles />\n  <dataFiles>\n    <Item>\n      <filename>",
+    "refVA": "0x10e9e8",
+    "function": {
+      "name": "__ZL14ImportMapFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x10d764"
+    }
+  },
+  {
+    "stringVA": "0x24c1fb",
+    "text": "\n      </filesToEnable>\n      <txdToLoad />\n      <txdToUnload />\n      <residentResources />\n      <unregisterResources />\n    </Item>\n  </contentChangeSets>\n  <patchFiles />\n</CDataFileMgr__ContentsOfDataFileXml>\n",
+    "refVA": "0x10eb9c",
+    "function": {
+      "name": "__ZL14ImportMapFilesP7__sFILERKNSt3__16vectorI8ZipEntryNS1_9allocatorIS3_EEEEP8NSStringP14NSMutableArrayISA_ESD_",
+      "va": "0x10d764"
+    }
+  },
+  {
+    "stringVA": "0x24d463",
+    "text": "[launcher] vertical mode: Aspect Ratio %s (was %s)\n",
+    "refVA": "0xa1060",
+    "function": {
+      "name": "__ZL18ApplyVerticalShapeb",
+      "va": "0xa0e94"
+    }
+  },
+  {
+    "stringVA": "0x24d497",
+    "text": "[launcher] landscape: Aspect Ratio %s again\n",
+    "refVA": "0xa1108",
+    "function": {
+      "name": "__ZL18ApplyVerticalShapeb",
+      "va": "0xa0e94"
+    }
+  },
+  {
+    "stringVA": "0x24d4c4",
+    "text": "[launcher] %s: Resolution %s (was %s)\n",
+    "refVA": "0xa1434",
+    "function": {
+      "name": "__ZL18ApplyVerticalShapeb",
+      "va": "0xa0e94"
+    }
+  },
+  {
+    "stringVA": "0x24d510",
+    "text": "[launcher] benchmark options removed from commandline.txt\n",
+    "refVA": "0xd4aa8",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d563",
+    "text": "[launcher] settings.xml: Windowed / VSync moved to Fullscreen / Off (once)\n",
+    "refVA": "0xd4d00",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d5c3",
+    "text": "[launcher] settings.xml: DirectX %s moved to DirectX 11 (once)\n",
+    "refVA": "0xd4e94",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d608",
+    "text": "[launcher] settings.xml: DirectX %s moved to DirectX 10 (this GPU's argument buffers are tier 1)\n",
+    "refVA": "0xd5058",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d67e",
+    "text": "[launcher] settings.xml: Aspect Ratio Auto moved to 19.5:9 (once)\n",
+    "refVA": "0xd5690",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d6d7",
+    "text": "[launcher] 2 GB settings: couldn't write %s (again at the next start)\n",
+    "refVA": "0xd5334",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d71e",
+    "text": "[launcher] 2 GB settings: %lu rows moved to the 2 GB set (once)%s\n",
+    "refVA": "0xd53a4",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d7eb",
+    "text": "[launcher] Updated Low world streaming from 300/96 to 400/96 MB\n",
+    "refVA": "0xd54d8",
+    "function": {
+      "name": "__Z15launcher_wantedP24UISceneConnectionOptions",
+      "va": "0xd4978"
+    }
+  },
+  {
+    "stringVA": "0x24d82c",
+    "text": "[macport] pictures: %d checked%s\n",
+    "refVA": "0x13bc40",
+    "function": {
+      "name": "___compat_ArtOk_block_invoke",
+      "va": "0x13b920"
+    }
+  },
+  {
+    "stringVA": "0x24d866",
+    "text": "[macport] audio: no output unit yet (%d); made when the app is active again\n",
+    "refVA": "0x13bd38",
+    "function": {
+      "name": "_macport_audio_open",
+      "va": "0x13bcd8"
+    }
+  },
+  {
+    "stringVA": "0x24d8b3",
+    "text": "[macport] audio: output didn't start (%d); trying again later\n",
+    "refVA": "0x13bffc",
+    "function": {
+      "name": "_macport_audio_start",
+      "va": "0x13bed4"
+    }
+  },
+  {
+    "stringVA": "0x24d8f2",
+    "text": "[macport] audio: new output unit (%s)\n",
+    "refVA": "0x13c258",
+    "function": {
+      "name": "_macport_audio_resume",
+      "va": "0x13c1b8"
+    }
+  },
+  {
+    "stringVA": "0x24d919",
+    "text": "[macport] audio: output %s (%s; %s, no callback for %llu ms)%s\n",
+    "refVA": "0x13c394",
+    "function": {
+      "name": "_macport_audio_resume",
+      "va": "0x13c1b8"
+    }
+  },
+  {
+    "stringVA": "0x24d9ed",
+    "text": "MACPORT_AUDIO_STALL_TEST",
+    "refVA": "0x13bf04",
+    "function": {
+      "name": "_macport_audio_start",
+      "va": "0x13bed4"
+    }
+  },
+  {
+    "stringVA": "0x24da28",
+    "text": "macport audio stall test",
+    "refVA": "0x13c434",
+    "function": {
+      "name": "__ZNSt3__114__thread_proxyB8nn200100INS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEZL14StartStallTestvE3$_0EEEEEPvS9_",
+      "va": "0x13c40c"
+    }
+  },
+  {
+    "stringVA": "0x24da41",
+    "text": "[macport] audio: stall test: output stopped for %.0f s\n",
+    "refVA": "0x13c4a0",
+    "function": {
+      "name": "__ZNSt3__114__thread_proxyB8nn200100INS_5tupleIJNS_10unique_ptrINS_15__thread_structENS_14default_deleteIS3_EEEEZL14StartStallTestvE3$_0EEEEEPvS9_",
+      "va": "0x13c40c"
+    }
+  },
+  {
+    "stringVA": "0x24dd07",
+    "text": "online notice Voice chat's microphone is off: switch it on in the launcher, Settings › GTA Online",
+    "refVA": "0x13d528",
+    "function": {
+      "name": "_macpad_get",
+      "va": "0x13caa8"
+    }
+  },
+  {
+    "stringVA": "0x24dd6b",
+    "text": "macport.rumble",
+    "refVA": "0x1cbba4",
+    "function": {
+      "name": "_macpad_rumble.cold.1",
+      "va": "0x1cbb8c"
+    }
+  },
+  {
+    "stringVA": "0x24dd6b",
+    "text": "macport.rumble",
+    "refVA": "0x1cbbe4",
+    "function": {
+      "name": "_macpad_rumble.cold.2",
+      "va": "0x1cbbcc"
+    }
+  },
+  {
+    "stringVA": "0x24dd6b",
+    "text": "macport.rumble",
+    "refVA": "0x1cbc24",
+    "function": {
+      "name": "____ZL17RumbleMakeChannelP12GCControllerP8NSString_block_invoke.cold.1",
+      "va": "0x1cbc0c"
+    }
+  },
+  {
+    "stringVA": "0x24dd6b",
+    "text": "macport.rumble",
+    "refVA": "0x1cbc64",
+    "function": {
+      "name": "__ZL12RumbleFailedP15MPRumbleChannelPKcP7NSErrord.cold.1",
+      "va": "0x1cbc4c"
+    }
+  },
+  {
+    "stringVA": "0x24deac",
+    "text": "[macport] user music: can't open %s (%d)\n",
+    "refVA": "0x13f44c",
+    "function": {
+      "name": "_compat_MediaOpen",
+      "va": "0x13f37c"
+    }
+  },
+  {
+    "stringVA": "0x24ded6",
+    "text": "[macport] user music: %s isn't audio it can play (%d)\n",
+    "refVA": "0x13f574",
+    "function": {
+      "name": "_compat_MediaOpen",
+      "va": "0x13f37c"
+    }
+  },
+  {
+    "stringVA": "0x24df0d",
+    "text": "[macport] user music: no 16-bit stereo from %s (%d)\n",
+    "refVA": "0x13f5fc",
+    "function": {
+      "name": "_compat_MediaOpen",
+      "va": "0x13f37c"
+    }
+  },
+  {
+    "stringVA": "0x24df49",
+    "text": "[macport] user music: %s: %.0f Hz, %u channel%s, %.1f s, \"%s\" by \"%s\"\n",
+    "refVA": "0x13f828",
+    "function": {
+      "name": "_compat_MediaOpen",
+      "va": "0x13f37c"
+    }
+  },
+  {
+    "stringVA": "0x24df90",
+    "text": "[macport] user music: damaged audio from %.1f s (%d), the track ends there\n",
+    "refVA": "0x13fb1c",
+    "function": {
+      "name": "_compat_MediaRead",
+      "va": "0x13f92c"
+    }
+  },
+  {
+    "stringVA": "0x24dfdc",
+    "text": "[macport] user music: damaged audio from %.1f s to %.2f s skipped (%d)\n",
+    "refVA": "0x13f99c",
+    "function": {
+      "name": "_compat_MediaRead",
+      "va": "0x13f92c"
+    }
+  },
+  {
+    "stringVA": "0x24e024",
+    "text": "[macport] user music: decoding at %.1f s, first %d frames peak %d of 32767\n",
+    "refVA": "0x13fc40",
+    "function": {
+      "name": "_compat_MediaRead",
+      "va": "0x13f92c"
+    }
+  },
+  {
+    "stringVA": "0x24e076",
+    "text": "macport_addon_repack",
+    "refVA": "0x1420cc",
+    "function": {
+      "name": "__Z14modhost_repackv",
+      "va": "0x14209c"
+    }
+  },
+  {
+    "stringVA": "0x24e08b",
+    "text": "[macport] add-on: the ScriptHook pack (mods/%s) is switched off\n",
+    "refVA": "0x141be4",
+    "function": {
+      "name": "_compat_ModAddon",
+      "va": "0x141b14"
+    }
+  },
+  {
+    "stringVA": "0x24e0de",
+    "text": "[macport] add-on: the ScriptHook pack is in mods/%s, but this app has no ScriptHookV.dylib\n",
+    "refVA": "0x141ef4",
+    "function": {
+      "name": "_compat_ModAddon",
+      "va": "0x141b14"
+    }
+  },
+  {
+    "stringVA": "0x24e13a",
+    "text": "[macport] add-on: ScriptHookV.dylib didn't load: %s\n",
+    "refVA": "0x141f14",
+    "function": {
+      "name": "_compat_ModAddon",
+      "va": "0x141b14"
+    }
+  },
+  {
+    "stringVA": "0x24e16f",
+    "text": "macport_addon_ui",
+    "refVA": "0x141e5c",
+    "function": {
+      "name": "_compat_ModAddon",
+      "va": "0x141b14"
+    }
+  },
+  {
+    "stringVA": "0x24e180",
+    "text": "[macport] add-on: ScriptHook pack %s%s, ScriptHookV.dylib loaded\n",
+    "refVA": "0x141f3c",
+    "function": {
+      "name": "_compat_ModAddon",
+      "va": "0x141b14"
+    }
+  },
+  {
+    "stringVA": "0x24e1dd",
+    "text": "[macport] etc: %llu images, %llu k blocks, %.0f ms transcoding in the last %.0f s (longest %.1f ms); %llu images, %llu k blocks arrived converted\n",
+    "refVA": "0x144454",
+    "function": {
+      "name": "__ZN10compat_etc24etc_account_preconvertedEjj",
+      "va": "0x1442d8"
+    }
+  },
+  {
+    "stringVA": "0x24e1dd",
+    "text": "[macport] etc: %llu images, %llu k blocks, %.0f ms transcoding in the last %.0f s (longest %.1f ms); %llu images, %llu k blocks arrived converted\n",
+    "refVA": "0x1446e8",
+    "function": {
+      "name": "__ZN10compat_etc19etc_transcode_imageEPKhmPhmjji",
+      "va": "0x14448c"
+    }
+  },
+  {
+    "stringVA": "0x24e2b8",
+    "text": "[movie] %s: %ux%u, %u frames at %.2f fps%s\n",
+    "refVA": "0x14771c",
+    "function": {
+      "name": "_compat_MovieOpen",
+      "va": "0x146eac"
+    }
+  },
+  {
+    "stringVA": "0x24e321",
+    "text": "MACPORT_ONLINE_ID",
+    "refVA": "0x149e80",
+    "function": {
+      "name": "_compat_OnlineDeviceSecret",
+      "va": "0x149e44"
+    }
+  },
+  {
+    "stringVA": "0x24e321",
+    "text": "MACPORT_ONLINE_ID",
+    "refVA": "0x14ac9c",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e346",
+    "text": "MACPORT_ONLINE_CODE",
+    "refVA": "0x14ebe4",
+    "function": {
+      "name": "__Z19online_session_codeb",
+      "va": "0x14ebc8"
+    }
+  },
+  {
+    "stringVA": "0x24e361",
+    "text": "MACPORT_ONLINE_NAME",
+    "refVA": "0x14acc0",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e361",
+    "text": "MACPORT_ONLINE_NAME",
+    "refVA": "0x1539f0",
+    "function": {
+      "name": "_compat_OnlineSetName",
+      "va": "0x1537a0"
+    }
+  },
+  {
+    "stringVA": "0x24e361",
+    "text": "MACPORT_ONLINE_NAME",
+    "refVA": "0x155c80",
+    "function": {
+      "name": "_compat_OnlineSaveCharacter",
+      "va": "0x155138"
+    }
+  },
+  {
+    "stringVA": "0x24e375",
+    "text": "[online] the profile's name is \"%s\" now\n",
+    "refVA": "0x153b1c",
+    "function": {
+      "name": "_compat_OnlineSetName",
+      "va": "0x1537a0"
+    }
+  },
+  {
+    "stringVA": "0x24e41a",
+    "text": "MACPORT_CREATOR_DUMP",
+    "refVA": "0x158690",
+    "function": {
+      "name": "_compat_OnlineSetCounts",
+      "va": "0x158658"
+    }
+  },
+  {
+    "stringVA": "0x24e41a",
+    "text": "MACPORT_CREATOR_DUMP",
+    "refVA": "0x158c6c",
+    "function": {
+      "name": "_compat_OnlineSetApparel",
+      "va": "0x158c38"
+    }
+  },
+  {
+    "stringVA": "0x24e450",
+    "text": "[online] clothes by name (%s): %zu items, %zu tops, %zu pants, %zu shoes, %zu hats\n",
+    "refVA": "0x159404",
+    "function": {
+      "name": "_compat_OnlineSetApparel",
+      "va": "0x158c38"
+    }
+  },
+  {
+    "stringVA": "0x24e4a9",
+    "text": "MACPORT_CREATOR_TEST",
+    "refVA": "0x159a70",
+    "function": {
+      "name": "_compat_OnlineCreatorOpen",
+      "va": "0x1599e4"
+    }
+  },
+  {
+    "stringVA": "0x24e4d0",
+    "text": "MACPORT_TEST_SESSION_INFO",
+    "refVA": "0x1cc004",
+    "function": {
+      "name": "_compat_OnlineSetSessionInfo.cold.1",
+      "va": "0x1cbfec"
+    }
+  },
+  {
+    "stringVA": "0x24e4f2",
+    "text": "[online] test: %s\n",
+    "refVA": "0x15ab0c",
+    "function": {
+      "name": "_compat_OnlineSetSessionInfo",
+      "va": "0x15a780"
+    }
+  },
+  {
+    "stringVA": "0x24e528",
+    "text": "'s GTA V sandbox session: open the GTA Online page in the launcher (or the trainer's Online page), then Join with this copied. ",
+    "refVA": "0x15b7e8",
+    "function": {
+      "name": "__Z21online_invite_messagev",
+      "va": "0x15b5bc"
+    }
+  },
+  {
+    "stringVA": "0x24e5c0",
+    "text": ": in the launcher's GTA Online page pick Join, then Enter Code or Paste Invite with this message copied. ",
+    "refVA": "0x15b6f4",
+    "function": {
+      "name": "__Z21online_invite_messagev",
+      "va": "0x15b5bc"
+    }
+  },
+  {
+    "stringVA": "0x24e637",
+    "text": "MACPORT_ONLINE",
+    "refVA": "0x148b50",
+    "function": {
+      "name": "__ZL16DecideModeLockedv",
+      "va": "0x148b20"
+    }
+  },
+  {
+    "stringVA": "0x24e6ed",
+    "text": "MACPORT_ONLINE_SERVER",
+    "refVA": "0x14adf0",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e703",
+    "text": "MACPORT_ONLINE_LISTED",
+    "refVA": "0x14ae10",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e719",
+    "text": "MACPORT_ONLINE_PASSWORD",
+    "refVA": "0x14ae34",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e731",
+    "text": "MACPORT_ONLINE_JOIN_PASSWORD",
+    "refVA": "0x14ae54",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e74e",
+    "text": "MACPORT_ONLINE_SERVER_PASSWORD",
+    "refVA": "0x14ae74",
+    "function": {
+      "name": "__ZL17LoadProfileLockedv",
+      "va": "0x149f0c"
+    }
+  },
+  {
+    "stringVA": "0x24e802",
+    "text": "BLACKPORT-FRIENDS-1\n",
+    "refVA": "0x14dc44",
+    "function": {
+      "name": "__ZNK9blackport12SavedFriends4SaveERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x14dbfc"
+    }
+  },
+  {
+    "stringVA": "0x24e960",
+    "text": "blackport-2|",
+    "refVA": "0x162278",
+    "function": {
+      "name": "__ZN9blackport6online12BonjourEpochEv",
+      "va": "0x162250"
+    }
+  },
+  {
+    "stringVA": "0x24e96d",
+    "text": "[online] nearby: %s (%d)\n",
+    "refVA": "0x162388",
+    "function": {
+      "name": "__ZL14AdvertCallbackP16_DNSServiceRef_tjiPKcS2_S2_Pv",
+      "va": "0x16235c"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cbf70",
+    "function": {
+      "name": "__ZL12UpdateAdvertRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE.cold.1",
+      "va": "0x1cbf58"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cc048",
+    "function": {
+      "name": "__Z13online_browseb.cold.1",
+      "va": "0x1cc030"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cc088",
+    "function": {
+      "name": "____Z13online_browseb_block_invoke.cold.1",
+      "va": "0x1cc070"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cc0c8",
+    "function": {
+      "name": "__ZL14BrowseCallbackP16_DNSServiceRef_tjjiPKcS2_S2_Pv.cold.1",
+      "va": "0x1cc0b0"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cc100",
+    "function": {
+      "name": "_compat_OnlinePublicAddress.cold.1",
+      "va": "0x1cc0e8"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cc140",
+    "function": {
+      "name": "___compat_OnlinePublicAddress_block_invoke.cold.1",
+      "va": "0x1cc128"
+    }
+  },
+  {
+    "stringVA": "0x24e996",
+    "text": "macport.online.bonjour",
+    "refVA": "0x1cc180",
+    "function": {
+      "name": "____ZL12UpdateAdvertRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE_block_invoke.cold.1",
+      "va": "0x1cc168"
+    }
+  },
+  {
+    "stringVA": "0x24e9ad",
+    "text": "[online] router: %s (UDP %u -> %u.%u.%u.%u:%u, error %d, ttl %u)\n",
+    "refVA": "0x15c3b8",
+    "function": {
+      "name": "__ZL15MappingCallbackP16_DNSServiceRef_tjjijjttjPv",
+      "va": "0x15c290"
+    }
+  },
+  {
+    "stringVA": "0x24ea01",
+    "text": "MACPORT_P2P_LOG_TIME",
+    "refVA": "0x185510",
+    "function": {
+      "name": "__GLOBAL__sub_I_p2p.cpp",
+      "va": "0x1854f0"
+    }
+  },
+  {
+    "stringVA": "0x24ea38",
+    "text": " (the server's session)",
+    "refVA": "0x1672b4",
+    "function": {
+      "name": "__Z16p2p_game_sessionRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEbS7_S7_b",
+      "va": "0x166e34"
+    }
+  },
+  {
+    "stringVA": "0x24eaa7",
+    "text": "Looking up the server…",
+    "refVA": "0x16a2d4",
+    "function": {
+      "name": "__Z15p2p_server_viewv",
+      "va": "0x16a150"
+    }
+  },
+  {
+    "stringVA": "0x24eaf3",
+    "text": "Address lookup failed. Check the server address.",
+    "refVA": "0x16a6dc",
+    "function": {
+      "name": "__Z15p2p_server_viewv",
+      "va": "0x16a150"
+    }
+  },
+  {
+    "stringVA": "0x24eb59",
+    "text": "Server refused the connection. Try again later.",
+    "refVA": "0x16a420",
+    "function": {
+      "name": "__Z15p2p_server_viewv",
+      "va": "0x16a150"
+    }
+  },
+  {
+    "stringVA": "0x24eb89",
+    "text": "Server password required. Set it in GTA Online settings.",
+    "refVA": "0x16a71c",
+    "function": {
+      "name": "__Z15p2p_server_viewv",
+      "va": "0x16a150"
+    }
+  },
+  {
+    "stringVA": "0x24ebc2",
+    "text": "Server password rejected. Check the saved password.",
+    "refVA": "0x16a714",
+    "function": {
+      "name": "__Z15p2p_server_viewv",
+      "va": "0x16a150"
+    }
+  },
+  {
+    "stringVA": "0x24ec65",
+    "text": "This game used solo scripts or trainer cheats. Quit and reopen the game to join multiplayer.",
+    "refVA": "0x16d0fc",
+    "function": {
+      "name": "_compat_P2pJoin",
+      "va": "0x16cfcc"
+    }
+  },
+  {
+    "stringVA": "0x24ed7f",
+    "text": "the server ",
+    "refVA": "0x16d4d4",
+    "function": {
+      "name": "_compat_P2pJoin",
+      "va": "0x16cfcc"
+    }
+  },
+  {
+    "stringVA": "0x24ee14",
+    "text": "blackport-p2p-2|",
+    "refVA": "0x16fab0",
+    "function": {
+      "name": "__ZN9blackport6online11KeyMaterialERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEENS0_10PeerFormatE",
+      "va": "0x16fa08"
+    }
+  },
+  {
+    "stringVA": "0x24ee8a",
+    "text": "dht.transmissionbt.com:6881",
+    "refVA": "0x170694",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_17ResolveEy",
+      "va": "0x1705a8"
+    }
+  },
+  {
+    "stringVA": "0x24eeed",
+    "text": "[p2p] internet: %zu STUN server addresses, %zu DHT routers\n",
+    "refVA": "0x170a54",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_17ResolveEy",
+      "va": "0x1705a8"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1737d4",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14LoopEPv",
+      "va": "0x171a44"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1cc1b8",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_112StartSessionERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEij.cold.1",
+      "va": "0x1cc1a0"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1cc1f0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_111RouterStartEPv.cold.1",
+      "va": "0x1cc1d8"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1cc2c0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18JoinTickEj.cold.1",
+      "va": "0x1cc2a8"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1cc304",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18JoinTickEj.cold.2",
+      "va": "0x1cc2ec"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1cc33c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_113BonjourBrowseEPv.cold.1",
+      "va": "0x1cc324"
+    }
+  },
+  {
+    "stringVA": "0x24ef29",
+    "text": "macport.p2p.router",
+    "refVA": "0x1cc380",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_112BonjourFoundEP16_DNSServiceRef_tjjiPKcS3_S3_Pv.cold.1",
+      "va": "0x1cc368"
+    }
+  },
+  {
+    "stringVA": "0x24ef3c",
+    "text": "[p2p] router: %s (error %d, ttl %u)\n",
+    "refVA": "0x1710e0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_111RouterReplyEP16_DNSServiceRef_tjjijjttjPv",
+      "va": "0x170f84"
+    }
+  },
+  {
+    "stringVA": "0x24ef3c",
+    "text": "[p2p] router: %s (error %d, ttl %u)\n",
+    "refVA": "0x171114",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_111RouterReplyEP16_DNSServiceRef_tjjijjttjPv",
+      "va": "0x170f84"
+    }
+  },
+  {
+    "stringVA": "0x24efaf",
+    "text": "Waiting for the selected community server to approve this session…",
+    "refVA": "0x1691d4",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f04c",
+    "text": " on the server and the internet (BitTorrent's DHT)…",
+    "refVA": "0x1692cc",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f2cc",
+    "text": " Through the server ",
+    "refVA": "0x16981c",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f30e",
+    "text": " The server ",
+    "refVA": "0x169a04",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f30e",
+    "text": " The server ",
+    "refVA": "0x169ac0",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f30e",
+    "text": " The server ",
+    "refVA": "0x169b54",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f31b",
+    "text": " has a join password (launcher › Settings › GTA Online): players find the session through the DHT.",
+    "refVA": "0x169a3c",
+    "function": {
+      "name": "__Z8p2p_viewv",
+      "va": "0x168e84"
+    }
+  },
+  {
+    "stringVA": "0x24f440",
+    "text": "MACPORT_P2P_LOG",
+    "refVA": "0x16a898",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f450",
+    "text": "MACPORT_P2P_NO_LAN",
+    "refVA": "0x16a8b4",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f463",
+    "text": "MACPORT_P2P_NO_INVITE_ADDRS",
+    "refVA": "0x16a8cc",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f47f",
+    "text": "MACPORT_P2P_NO_DIRECT",
+    "refVA": "0x16a8e4",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f49d",
+    "text": "MACPORT_P2P_TEST_HAIRPIN",
+    "refVA": "0x16a974",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f4b6",
+    "text": "MACPORT_P2P_TEST_FILTER",
+    "refVA": "0x16a98c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f4ce",
+    "text": "MACPORT_P2P_NO_DHT",
+    "refVA": "0x16a9a4",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110EnsureNodeEv",
+      "va": "0x16a81c"
+    }
+  },
+  {
+    "stringVA": "0x24f531",
+    "text": "MACPORT_P2P_PORT",
+    "refVA": "0x171860",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110OpenSocketEt",
+      "va": "0x171744"
+    }
+  },
+  {
+    "stringVA": "0x24f542",
+    "text": "macport.p2p",
+    "refVA": "0x171a6c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14LoopEPv",
+      "va": "0x171a44"
+    }
+  },
+  {
+    "stringVA": "0x24f5b8",
+    "text": "[p2p] DHT: %s from %s: error %.*s\n",
+    "refVA": "0x1728a8",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14LoopEPv",
+      "va": "0x171a44"
+    }
+  },
+  {
+    "stringVA": "0x24f796",
+    "text": "[p2p] %s (%s): through the server %s, %d ms\n",
+    "refVA": "0x17d858",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_110ChooseBestERNS_4PeerEj",
+      "va": "0x17d590"
+    }
+  },
+  {
+    "stringVA": "0x24f873",
+    "text": "[p2p] server %s: connected using relay protocol %u\n",
+    "refVA": "0x17958c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24f8ab",
+    "text": "[p2p] server %s (%s): %s\n",
+    "refVA": "0x17aa38",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24f8ab",
+    "text": "[p2p] server %s (%s): %s\n",
+    "refVA": "0x17acd0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24f8c5",
+    "text": "The server ",
+    "refVA": "0x17a80c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24f8d1",
+    "text": " has a join password: type it in launcher › Settings › GTA Online › Server Password",
+    "refVA": "0x17abac",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24f92b",
+    "text": " didn't take this password: its owner may have changed it (launcher › Settings › GTA Online › Server Password)",
+    "refVA": "0x17aba4",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24f9d9",
+    "text": "[p2p] server %s (%s): refused this device (full, or too many players from this address)\n",
+    "refVA": "0x17a928",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fa32",
+    "text": "[p2p] server \"%s\": weapons in its own session: %s (0x%03llx)\n",
+    "refVA": "0x17adf0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fa90",
+    "text": "[p2p] server \"%s\" (%s): registered%s, %d ms, %u public session%s, %u player%s\n",
+    "refVA": "0x17af4c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fb09",
+    "text": "connected to the server \"%s\" (%d ms): asking it where the host is",
+    "refVA": "0x17afc0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fb4b",
+    "text": "nobody hosts the server's session %s: the server \"%s\" named this device its host",
+    "refVA": "0x17b0b0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fb9c",
+    "text": "[p2p] server's session %s: nobody hosts it, this device is next: hosting it\n",
+    "refVA": "0x17b104",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fbe9",
+    "text": "the server \"%s\" has no session %s yet: looking on the internet too",
+    "refVA": "0x17a1c8",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fc2c",
+    "text": "the server knows the host: trying its %zu address%s and the server's relay",
+    "refVA": "0x1791e4",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fc77",
+    "text": "[p2p] server \"%s\": its operator took %s out of the session\n",
+    "refVA": "0x179fa0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fcb3",
+    "text": "The server's operator took the session's host out of it.",
+    "refVA": "0x179fcc",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fcec",
+    "text": "[p2p] server: a player is joining from %s; trying its addresses and the server's relay\n",
+    "refVA": "0x178d60",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18OnServerEPKhmj",
+      "va": "0x178968"
+    }
+  },
+  {
+    "stringVA": "0x24fd44",
+    "text": "Update Black Port to join online.",
+    "refVA": "0x17e9b0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_119RequireOnlineUpdateEjRKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES8_j",
+      "va": "0x17e92c"
+    }
+  },
+  {
+    "stringVA": "0x24fd66",
+    "text": "[p2p] server requires online revision %u: %s\n",
+    "refVA": "0x17ed54",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_119RequireOnlineUpdateEjRKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES8_j",
+      "va": "0x17e92c"
+    }
+  },
+  {
+    "stringVA": "0x24fea7",
+    "text": "MACPORT_P2P_TEST_CUT",
+    "refVA": "0x1cc234",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14TickEj.cold.1",
+      "va": "0x1cc21c"
+    }
+  },
+  {
+    "stringVA": "0x24ff14",
+    "text": "[p2p] server %s: no answer for 35 s\n",
+    "refVA": "0x17429c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14TickEj",
+      "va": "0x1738bc"
+    }
+  },
+  {
+    "stringVA": "0x24ff39",
+    "text": "[p2p] server %s: no answer\n",
+    "refVA": "0x174200",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14TickEj",
+      "va": "0x1738bc"
+    }
+  },
+  {
+    "stringVA": "0x24ff55",
+    "text": "[p2p] server %s: %s\n",
+    "refVA": "0x182a2c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_113ResolveServerENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEy",
+      "va": "0x18244c"
+    }
+  },
+  {
+    "stringVA": "0x24ff55",
+    "text": "[p2p] server %s: %s\n",
+    "refVA": "0x182a6c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_113ResolveServerENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEy",
+      "va": "0x18244c"
+    }
+  },
+  {
+    "stringVA": "0x24ff7e",
+    "text": "[p2p] server %s: no such address\n",
+    "refVA": "0x182acc",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_113ResolveServerENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEy",
+      "va": "0x18244c"
+    }
+  },
+  {
+    "stringVA": "0x24ffa0",
+    "text": "[p2p] server %s: trying another address %s\n",
+    "refVA": "0x175200",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14TickEj",
+      "va": "0x1738bc"
+    }
+  },
+  {
+    "stringVA": "0x24ffcc",
+    "text": "gtavmp-server|",
+    "refVA": "0x174fdc",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14TickEj",
+      "va": "0x1738bc"
+    }
+  },
+  {
+    "stringVA": "0x250036",
+    "text": "The selected community server requires the correct Server Password before joining.",
+    "refVA": "0x180244",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18JoinTickEj",
+      "va": "0x180050"
+    }
+  },
+  {
+    "stringVA": "0x250089",
+    "text": "The selected community server refused admission. It may be full; try again later.",
+    "refVA": "0x1803e0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18JoinTickEj",
+      "va": "0x180050"
+    }
+  },
+  {
+    "stringVA": "0x2500db",
+    "text": "The selected community server did not approve this session. Check that it is running the matching Black Port server and try again.",
+    "refVA": "0x180444",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_18JoinTickEj",
+      "va": "0x180050"
+    }
+  },
+  {
+    "stringVA": "0x25056e",
+    "text": "MACPORT_P2P_DEBUG_PATHS",
+    "refVA": "0x1cc27c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_14TickEj.cold.2",
+      "va": "0x1cc264"
+    }
+  },
+  {
+    "stringVA": "0x2505da",
+    "text": "the server",
+    "refVA": "0x16acf0",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_111RemovalTextEijRKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+      "va": "0x16abfc"
+    }
+  },
+  {
+    "stringVA": "0x2505e5",
+    "text": "the server \"",
+    "refVA": "0x16ac40",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_111RemovalTextEijRKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+      "va": "0x16abfc"
+    }
+  },
+  {
+    "stringVA": "0x25065f",
+    "text": "[p2p] server: %s\n",
+    "refVA": "0x16df8c",
+    "function": {
+      "name": "__ZN12_GLOBAL__N_111TakePendingEj",
+      "va": "0x16d760"
+    }
+  },
+  {
+    "stringVA": "0x25071b",
+    "text": "[macport] mods: %s/%s: %d placements\n",
+    "refVA": "0x18943c",
+    "function": {
+      "name": "_compat_MapPlacements",
+      "va": "0x189078"
+    }
+  },
+  {
+    "stringVA": "0x250916",
+    "text": ", Blackport build %s (%.12s)",
+    "refVA": "0x18b38c",
+    "function": {
+      "name": "_macwin_build_label",
+      "va": "0x18b288"
+    }
+  },
+  {
+    "stringVA": "0x25098f",
+    "text": "[macport] Low Power Mode %s\n",
+    "refVA": "0x18bef8",
+    "function": {
+      "name": "_macwin_power_text",
+      "va": "0x18bd38"
+    }
+  },
+  {
+    "stringVA": "0x250a74",
+    "text": "[macport] power: %s found, its properties aren't readable (0x%x)\n",
+    "refVA": "0x18b4b8",
+    "function": {
+      "name": "_macwin_power_sample",
+      "va": "0x18b3d4"
+    }
+  },
+  {
+    "stringVA": "0x250a74",
+    "text": "[macport] power: %s found, its properties aren't readable (0x%x)\n",
+    "refVA": "0x18b530",
+    "function": {
+      "name": "_macwin_power_sample",
+      "va": "0x18b3d4"
+    }
+  },
+  {
+    "stringVA": "0x250ac9",
+    "text": "[macport] power: %s readable, Temperature %s, Voltage %s, InstantAmperage %s, telemetry %s\n  keys: %s\n",
+    "refVA": "0x18b764",
+    "function": {
+      "name": "_macwin_power_sample",
+      "va": "0x18b3d4"
+    }
+  },
+  {
+    "stringVA": "0x250b54",
+    "text": "[macport] power: no readable battery entry; temperature and total power not shown\n",
+    "refVA": "0x18b554",
+    "function": {
+      "name": "_macwin_power_sample",
+      "va": "0x18b3d4"
+    }
+  },
+  {
+    "stringVA": "0x250ba7",
+    "text": "SystemLoad",
+    "refVA": "0x18ba68",
+    "function": {
+      "name": "_macwin_power_sample",
+      "va": "0x18b3d4"
+    }
+  },
+  {
+    "stringVA": "0x2521ba",
+    "text": "iosMenyooToggle",
+    "refVA": "0x1a36e0",
+    "function": {
+      "name": "__ZL12MenyooTogglev",
+      "va": "0x1a36b0"
+    }
+  },
+  {
+    "stringVA": "0x2524d6",
+    "text": "iosMenyooState",
+    "refVA": "0x1a8c80",
+    "function": {
+      "name": "-[TCOverlay stanceCheck]",
+      "va": "0x1a8c14"
+    }
+  },
+  {
+    "stringVA": "0x252655",
+    "text": "[macport] display: up to %d Hz\n",
+    "refVA": "0x1b1868",
+    "function": {
+      "name": "-[MacwinSceneDelegate scene:willConnectToSession:options:]",
+      "va": "0x1b12c8"
+    }
+  },
+  {
+    "stringVA": "0x2526f8",
+    "text": "voice chat's microphone",
+    "refVA": "0x1b2314",
+    "function": {
+      "name": "_compat_AudioCategoryRefresh",
+      "va": "0x1b2314"
+    }
+  },
+  {
+    "stringVA": "0x252719",
+    "text": "MACPORT_SCREEN_PIXELS",
+    "refVA": "0x1b04c8",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x252719",
+    "text": "MACPORT_SCREEN_PIXELS",
+    "refVA": "0x1b507c",
+    "function": {
+      "name": "_macwin_screen_pixels",
+      "va": "0x1b5058"
+    }
+  },
+  {
+    "stringVA": "0x252770",
+    "text": "[macport] orientation: %s\n",
+    "refVA": "0x1b5b14",
+    "function": {
+      "name": "____ZL18RequestOrientationv_block_invoke",
+      "va": "0x1b5ad8"
+    }
+  },
+  {
+    "stringVA": "0x25278b",
+    "text": "the launcher's setting",
+    "refVA": "0x1b03ac",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x2527a2",
+    "text": "[macport] game screen %dx%d%s\n",
+    "refVA": "0x1b041c",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x2527fd",
+    "text": "DXMT_METALFX_SPATIAL_SWAPCHAIN",
+    "refVA": "0x1b043c",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x2527fd",
+    "text": "DXMT_METALFX_SPATIAL_SWAPCHAIN",
+    "refVA": "0x1b044c",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x25281c",
+    "text": "[macport] vertical mode: MetalFX off for this session\n",
+    "refVA": "0x1b0468",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x252871",
+    "text": "[macport] GPU samples BC: textures as ETC2/EAC (converted archives, the iPhone's path)\n",
+    "refVA": "0x1b0578",
+    "function": {
+      "name": "__ZL12StartGameNowv",
+      "va": "0x1b0370"
+    }
+  },
+  {
+    "stringVA": "0x2528c9",
+    "text": "[macport] vertical mode: the screen didn't turn, starting in landscape\n",
+    "refVA": "0x1b5b74",
+    "function": {
+      "name": "____ZL9StartGamev_block_invoke",
+      "va": "0x1b5b4c"
+    }
+  },
+  {
+    "stringVA": "0x252911",
+    "text": "[macport] app: %s at %.1f s (footprint %llu MB, %zu MB left)\n",
+    "refVA": "0x1b1d24",
+    "function": {
+      "name": "-[MacwinSceneDelegate sceneDidBecomeActive:]",
+      "va": "0x1b1c74"
+    }
+  },
+  {
+    "stringVA": "0x252911",
+    "text": "[macport] app: %s at %.1f s (footprint %llu MB, %zu MB left)\n",
+    "refVA": "0x1b2014",
+    "function": {
+      "name": "-[MacwinSceneDelegate sceneWillResignActive:]",
+      "va": "0x1b1f64"
+    }
+  },
+  {
+    "stringVA": "0x252911",
+    "text": "[macport] app: %s at %.1f s (footprint %llu MB, %zu MB left)\n",
+    "refVA": "0x1b21ac",
+    "function": {
+      "name": "-[MacwinSceneDelegate sceneDidEnterBackground:]",
+      "va": "0x1b20fc"
+    }
+  },
+  {
+    "stringVA": "0x252911",
+    "text": "[macport] app: %s at %.1f s (footprint %llu MB, %zu MB left)\n",
+    "refVA": "0x1b2294",
+    "function": {
+      "name": "-[MacwinSceneDelegate sceneWillEnterForeground:]",
+      "va": "0x1b21e4"
+    }
+  },
+  {
+    "stringVA": "0x25294f",
+    "text": "[macport] keyboard / mouse in use: touch controls hidden\n",
+    "refVA": "0x1aeb54",
+    "function": {
+      "name": "-[MacwinView touchAt:type:event:]",
+      "va": "0x1ae994"
+    }
+  },
+  {
+    "stringVA": "0x25294f",
+    "text": "[macport] keyboard / mouse in use: touch controls hidden\n",
+    "refVA": "0x1af504",
+    "function": {
+      "name": "-[MacwinView hover:]",
+      "va": "0x1af3a4"
+    }
+  },
+  {
+    "stringVA": "0x25294f",
+    "text": "[macport] keyboard / mouse in use: touch controls hidden\n",
+    "refVA": "0x1b66f8",
+    "function": {
+      "name": "__ZL11MouseButtonib",
+      "va": "0x1b65c8"
+    }
+  },
+  {
+    "stringVA": "0x25294f",
+    "text": "[macport] keyboard / mouse in use: touch controls hidden\n",
+    "refVA": "0x1b67f4",
+    "function": {
+      "name": "____ZL13WatchKeyboardP10GCKeyboard_block_invoke",
+      "va": "0x1b6714"
+    }
+  },
+  {
+    "stringVA": "0x25294f",
+    "text": "[macport] keyboard / mouse in use: touch controls hidden\n",
+    "refVA": "0x1b6b38",
+    "function": {
+      "name": "____ZL10WatchMouseP7GCMouse_block_invoke",
+      "va": "0x1b6adc"
+    }
+  },
+  {
+    "stringVA": "0x25294f",
+    "text": "[macport] keyboard / mouse in use: touch controls hidden\n",
+    "refVA": "0x1b6cf4",
+    "function": {
+      "name": "____ZL10WatchMouseP7GCMouse_block_invoke_6",
+      "va": "0x1b6c78"
+    }
+  },
+  {
+    "stringVA": "0x252989",
+    "text": "[macport] touch in use: touch controls back\n",
+    "refVA": "0x1aeaf0",
+    "function": {
+      "name": "-[MacwinView touchAt:type:event:]",
+      "va": "0x1ae994"
+    }
+  },
+  {
+    "stringVA": "0x2529b6",
+    "text": "[macport] keyboard connected\n",
+    "refVA": "0x1b5d80",
+    "function": {
+      "name": "____ZL18SetUpKeyboardMousev_block_invoke",
+      "va": "0x1b5d58"
+    }
+  },
+  {
+    "stringVA": "0x2529d4",
+    "text": "[macport] keyboard disconnected\n",
+    "refVA": "0x1b5e48",
+    "function": {
+      "name": "____ZL18SetUpKeyboardMousev_block_invoke_2",
+      "va": "0x1b5e20"
+    }
+  },
+  {
+    "stringVA": "0x2529f5",
+    "text": "[macport] mouse connected: %s\n",
+    "refVA": "0x1b5fb4",
+    "function": {
+      "name": "____ZL18SetUpKeyboardMousev_block_invoke_3",
+      "va": "0x1b5f54"
+    }
+  },
+  {
+    "stringVA": "0x252a14",
+    "text": "[macport] mouse disconnected (%lu left)\n",
+    "refVA": "0x1b6308",
+    "function": {
+      "name": "____ZL18SetUpKeyboardMousev_block_invoke_4",
+      "va": "0x1b62c4"
+    }
+  },
+  {
+    "stringVA": "0x252a3d",
+    "text": "[macport] keyboard %s, %lu mice\n",
+    "refVA": "0x1b1704",
+    "function": {
+      "name": "-[MacwinSceneDelegate scene:willConnectToSession:options:]",
+      "va": "0x1b12c8"
+    }
+  },
+  {
+    "stringVA": "0x252b08",
+    "text": "[macport] pointer %s\n",
+    "refVA": "0x1b0b98",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252b4c",
+    "text": "[macport] pointer lock %s by iPadOS (window %.0fx%.0f of a %.0fx%.0f screen, %lu mice)\n",
+    "refVA": "0x1b0c4c",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252bb3",
+    "text": "[macport] pointer: %s\n",
+    "refVA": "0x1b0d0c",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252c4d",
+    "text": "online notice An iPhone can't keep a mouse's cursor inside a game: it stays on screen and stops at the edges. An iPad in full screen keeps it in",
+    "refVA": "0x1b0e24",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252cde",
+    "text": "online notice The mouse stays in the game only in full screen: click the window's green button (top left), or Settings › Multitasking & Gestures › Full Screen Apps",
+    "refVA": "0x1b0e14",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252d86",
+    "text": "online notice iPadOS didn't lock the mouse to the game: Settings › Multitasking & Gestures › Full Screen Apps keeps it in the game",
+    "refVA": "0x1b0e0c",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252e0d",
+    "text": "[macport] pointer: iPadOS keeps it free (%s, window %.0fx%.0f of a %.0fx%.0f screen): the player was told how to go full screen\n",
+    "refVA": "0x1b0e68",
+    "function": {
+      "name": "-[MacwinTicker tick:]",
+      "va": "0x1b0a38"
+    }
+  },
+  {
+    "stringVA": "0x252ea9",
+    "text": "[macport] audio session: category not set (%s)\n",
+    "refVA": "0x1b24b4",
+    "function": {
+      "name": "__ZL16SetAudioCategoryPKc",
+      "va": "0x1b2320"
+    }
+  },
+  {
+    "stringVA": "0x252ed9",
+    "text": "[macport] audio session: %s%s%s%s\n",
+    "refVA": "0x1b2530",
+    "function": {
+      "name": "__ZL16SetAudioCategoryPKc",
+      "va": "0x1b2320"
+    }
+  },
+  {
+    "stringVA": "0x252f31",
+    "text": ", the microphone on for voice chat",
+    "refVA": "0x1b246c",
+    "function": {
+      "name": "__ZL16SetAudioCategoryPKc",
+      "va": "0x1b2320"
+    }
+  },
+  {
+    "stringVA": "0x252f31",
+    "text": ", the microphone on for voice chat",
+    "refVA": "0x1b2500",
+    "function": {
+      "name": "__ZL16SetAudioCategoryPKc",
+      "va": "0x1b2320"
+    }
+  },
+  {
+    "stringVA": "0x252f54",
+    "text": "[macport] audio session: not active yet (%s: %s)\n",
+    "refVA": "0x1b1efc",
+    "function": {
+      "name": "__ZL11ResumeAudioPKcb",
+      "va": "0x1b1e24"
+    }
+  },
+  {
+    "stringVA": "0x252f86",
+    "text": "[macport] audio session: interrupted (a call, a timer or an alarm, Siri, another app; reason %d) at %.1f s\n",
+    "refVA": "0x1b6eb8",
+    "function": {
+      "name": "____ZL17SetUpAudioSessionv_block_invoke",
+      "va": "0x1b6da8"
+    }
+  },
+  {
+    "stringVA": "0x252ff2",
+    "text": "[macport] audio session: interruption ended at %.1f s\n",
+    "refVA": "0x1b6e84",
+    "function": {
+      "name": "____ZL17SetUpAudioSessionv_block_invoke",
+      "va": "0x1b6da8"
+    }
+  },
+  {
+    "stringVA": "0x25303c",
+    "text": "[macport] audio session: the media server was reset\n",
+    "refVA": "0x1b6f50",
+    "function": {
+      "name": "____ZL17SetUpAudioSessionv_block_invoke_2",
+      "va": "0x1b6f38"
+    }
+  },
+  {
+    "stringVA": "0x253087",
+    "text": "media server reset",
+    "refVA": "0x1b6fa4",
+    "function": {
+      "name": "____ZL17SetUpAudioSessionv_block_invoke_2",
+      "va": "0x1b6f38"
+    }
+  },
+  {
+    "stringVA": "0x25309a",
+    "text": "[macport] audio session: route now %s (reason %d)\n",
+    "refVA": "0x1b70c0",
+    "function": {
+      "name": "____ZL17SetUpAudioSessionv_block_invoke_3",
+      "va": "0x1b6fd0"
+    }
+  },
+  {
+    "stringVA": "0x2530d3",
+    "text": "macport memory log",
+    "refVA": "0x1b2854",
+    "function": {
+      "name": "__ZL15MemoryLogThreadPv",
+      "va": "0x1b2820"
+    }
+  },
+  {
+    "stringVA": "0x25311a",
+    "text": "[macport] memory breakdown: internal %llu MB, compressed %llu MB, graphics ledger %lld MB (+%lld compressed)",
+    "refVA": "0x1b2a5c",
+    "function": {
+      "name": "__ZL15MemoryLogThreadPv",
+      "va": "0x1b2820"
+    }
+  },
+  {
+    "stringVA": "0x253194",
+    "text": "MACPORT_MEMLOG",
+    "refVA": "0x1b2c10",
+    "function": {
+      "name": "__ZL15MemoryLogThreadPv",
+      "va": "0x1b2820"
+    }
+  },
+  {
+    "stringVA": "0x2531a3",
+    "text": "[macport] game heaps: %s\n",
+    "refVA": "0x1b2bf0",
+    "function": {
+      "name": "__ZL15MemoryLogThreadPv",
+      "va": "0x1b2820"
+    }
+  },
+  {
+    "stringVA": "0x2531bd",
+    "text": "[macport] GPU %s: BC %d, 32-bit float filtering %d, Apple6 %d Apple7 %d Apple8 %d Apple9 %d, argument buffers tier %d\n",
+    "refVA": "0x1b2de4",
+    "function": {
+      "name": "__ZL9LogMemoryPKc",
+      "va": "0x1b2c4c"
+    }
+  },
+  {
+    "stringVA": "0x253234",
+    "text": "[macport] memory%s: footprint %llu MB (peak %llu), %zu MB left, Metal %llu MB, thermal %s\n",
+    "refVA": "0x1b2e54",
+    "function": {
+      "name": "__ZL9LogMemoryPKc",
+      "va": "0x1b2c4c"
+    }
+  },
+  {
+    "stringVA": "0x25328f",
+    "text": "[macport] power: %s; display link %.0f Hz\n",
+    "refVA": "0x1b2e88",
+    "function": {
+      "name": "__ZL9LogMemoryPKc",
+      "va": "0x1b2c4c"
+    }
+  },
+  {
+    "stringVA": "0x2532ba",
+    "text": "[macport] threads (CPU since the last line, %% of a core): %s\n",
+    "refVA": "0x1b2ebc",
+    "function": {
+      "name": "__ZL9LogMemoryPKc",
+      "va": "0x1b2c4c"
+    }
+  },
+  {
+    "stringVA": "0x253385",
+    "text": "MACPORT_LINK_HZ",
+    "refVA": "0x1cc88c",
+    "function": {
+      "name": "__ZL9LinkRangei.cold.1",
+      "va": "0x1cc874"
+    }
+  },
+  {
+    "stringVA": "0x2533e3",
+    "text": "MACPORT_TEST_KEYS",
+    "refVA": "0x1bb7b4",
+    "function": {
+      "name": "__ZN6compatL4PumpEd",
+      "va": "0x1bb710"
+    }
+  },
+  {
+    "stringVA": "0x2533f5",
+    "text": "[macport] test %s button %s\n",
+    "refVA": "0x1bb9d0",
+    "function": {
+      "name": "__ZN6compatL4PumpEd",
+      "va": "0x1bb710"
+    }
+  },
+  {
+    "stringVA": "0x253412",
+    "text": "[macport] test pinch %s\n",
+    "refVA": "0x1bb8a0",
+    "function": {
+      "name": "__ZN6compatL4PumpEd",
+      "va": "0x1bb710"
+    }
+  },
+  {
+    "stringVA": "0x25342f",
+    "text": "[macport] test key %u %s\n",
+    "refVA": "0x1bba18",
+    "function": {
+      "name": "__ZN6compatL4PumpEd",
+      "va": "0x1bb710"
+    }
+  },
+  {
+    "stringVA": "0x253459",
+    "text": "Grand Theft Auto V can't find its game data.\n\nIn the Files app, move the GTAV folder (with common.rpf and the other .rpf files) to On My iPhone > GTA V, then start the app again.",
+    "refVA": "0x1c3d2c",
+    "function": {
+      "name": "__ZL19PrepareAndStartGamePv",
+      "va": "0x1c3c48"
+    }
+  },
+  {
+    "stringVA": "0x25357f",
+    "text": "datapatch: no patches and no .macport_decrypted marker: assuming the data is already decrypted\n",
+    "refVA": "0x1c3f54",
+    "function": {
+      "name": "__ZL19PrepareAndStartGamePv",
+      "va": "0x1c3c48"
+    }
+  },
+  {
+    "stringVA": "0x253676",
+    "text": "MACPORT_NO_MESSAGEBOX",
+    "refVA": "0x1bec88",
+    "function": {
+      "name": "__ZL14MessageBoxUtf8RKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_j",
+      "va": "0x1bec2c"
+    }
+  },
+  {
+    "stringVA": "0x25370c",
+    "text": "[voice] capture: no microphone\n",
+    "refVA": "0x1c6914",
+    "function": {
+      "name": "__Z19voice_capture_startP9VoiceRingd",
+      "va": "0x1c6580"
+    }
+  },
+  {
+    "stringVA": "0x25372c",
+    "text": "[voice] capture: microphone format cannot be converted\n",
+    "refVA": "0x1c694c",
+    "function": {
+      "name": "__Z19voice_capture_startP9VoiceRingd",
+      "va": "0x1c6580"
+    }
+  },
+  {
+    "stringVA": "0x2537ab",
+    "text": "[voice] capture: the microphone (%.0f Hz, %u channel%s)\n",
+    "refVA": "0x1c68b4",
+    "function": {
+      "name": "__Z19voice_capture_startP9VoiceRingd",
+      "va": "0x1c6580"
+    }
+  },
+  {
+    "stringVA": "0x2538cc",
+    "text": "MACPORT_VOICE_TEST",
+    "refVA": "0x1c624c",
+    "function": {
+      "name": "__ZL10MakeEngined",
+      "va": "0x1c6160"
+    }
+  },
+  {
+    "stringVA": "0x253967",
+    "text": "MACPORT_VOICE_TONE",
+    "refVA": "0x1cc96c",
+    "function": {
+      "name": "__Z19voice_capture_startP9VoiceRingd.cold.1",
+      "va": "0x1cc954"
+    }
+  },
+  {
+    "stringVA": "0x253967",
+    "text": "MACPORT_VOICE_TONE",
+    "refVA": "0x1cc9b4",
+    "function": {
+      "name": "__Z19voice_capture_startP9VoiceRingd.cold.2",
+      "va": "0x1cc99c"
+    }
+  },
+  {
+    "stringVA": "0x253967",
+    "text": "MACPORT_VOICE_TONE",
+    "refVA": "0x1cc9f8",
+    "function": {
+      "name": "_compat_VoiceMicOn.cold.1",
+      "va": "0x1cc9e0"
+    }
+  },
+  {
+    "stringVA": "0x253967",
+    "text": "MACPORT_VOICE_TONE",
+    "refVA": "0x1cca40",
+    "function": {
+      "name": "____Z19voice_capture_startP9VoiceRingd_block_invoke.cold.1",
+      "va": "0x1cca28"
+    }
+  },
+  {
+    "stringVA": "0x253abf",
+    "text": "/System/Library/CoreServices/SystemVersion.plist",
+    "refVA": "0x1caea4",
+    "function": {
+      "name": "__initializeAvailabilityCheck",
+      "va": "0x1cad54"
+    }
+  },
+  {
+    "stringVA": "0x253af0",
+    "text": "ProductVersion",
+    "refVA": "0x1caf6c",
+    "function": {
+      "name": "__initializeAvailabilityCheck",
+      "va": "0x1cad54"
+    }
+  }
+]

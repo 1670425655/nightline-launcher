@@ -1,0 +1,3746 @@
+[
+  {
+    "stringVA": "0x23c470",
+    "text": "iOS port: memory module ready (entity lists via ScriptHook, PC byte patterns disabled)",
+    "refVA": "0x4278",
+    "function": {
+      "name": "__ZN9GTAmemory4InitEv",
+      "va": "0x423c"
+    }
+  },
+  {
+    "stringVA": "0x23c5c6",
+    "text": "Loaded language file ",
+    "refVA": "0xa6e4",
+    "function": {
+      "name": "__ZN8Language25SetSelectedLangFromConfigEv",
+      "va": "0xa4a8"
+    }
+  },
+  {
+    "stringVA": "0x23c5dc",
+    "text": "Unable to load language file ",
+    "refVA": "0xa814",
+    "function": {
+      "name": "__ZN8Language25SetSelectedLangFromConfigEv",
+      "va": "0xa4a8"
+    }
+  },
+  {
+    "stringVA": "0x23d6c8",
+    "text": "type_error",
+    "refVA": "0x135d4",
+    "function": {
+      "name": "__ZN8nlohmann16json_abi_v3_11_26detail10type_error6createIPNS0_10basic_jsonINSt3__13mapENS5_6vectorENS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEbxydSB_NS0_14adl_serializerENS7_IhNSB_IhEEEEEELi0EEES2_iRKSD_T_",
+      "va": "0x135a8"
+    }
+  },
+  {
+    "stringVA": "0x23d6c8",
+    "text": "type_error",
+    "refVA": "0x16768",
+    "function": {
+      "name": "__ZN8nlohmann16json_abi_v3_11_26detail10type_error6createIPKNS0_10basic_jsonINSt3__13mapENS5_6vectorENS5_12basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEEbxydSB_NS0_14adl_serializerENS7_IhNSB_IhEEEEEELi0EEES2_iRKSD_T_",
+      "va": "0x1673c"
+    }
+  },
+  {
+    "stringVA": "0x23d734",
+    "text": "parse_error",
+    "refVA": "0xfd5c",
+    "function": {
+      "name": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_error6createIDnLi0EEES2_iRKNS1_10position_tERKNSt3__112basic_stringIcNS7_11char_traitsIcEENS7_9allocatorIcEEEET_",
+      "va": "0xfd28"
+    }
+  },
+  {
+    "stringVA": "0x23d740",
+    "text": "parse error",
+    "refVA": "0xfdcc",
+    "function": {
+      "name": "__ZN8nlohmann16json_abi_v3_11_26detail11parse_error6createIDnLi0EEES2_iRKNS1_10position_tERKNSt3__112basic_stringIcNS7_11char_traitsIcEENS7_9allocatorIcEEEET_",
+      "va": "0xfd28"
+    }
+  },
+  {
+    "stringVA": "0x23d763",
+    "text": "syntax error ",
+    "refVA": "0xff98",
+    "function": {
+      "name": "__ZN8nlohmann16json_abi_v3_11_26detail6parserINS0_10basic_jsonINSt3__13mapENS4_6vectorENS4_12basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEbxydSA_NS0_14adl_serializerENS6_IhNSA_IhEEEEEENS1_20input_stream_adapterEE17exception_messageENS1_10lexer_baseISG_E10token_typeERKSC_",
+      "va": "0xff5c"
+    }
+  },
+  {
+    "stringVA": "0x23d8b3",
+    "text": "MenyooExtras",
+    "refVA": "0x18400",
+    "function": {
+      "name": "__ZN4Menu4baseEv",
+      "va": "0x183c0"
+    }
+  },
+  {
+    "stringVA": "0x23d8b3",
+    "text": "MenyooExtras",
+    "refVA": "0x18420",
+    "function": {
+      "name": "__ZN4Menu4baseEv",
+      "va": "0x183c0"
+    }
+  },
+  {
+    "stringVA": "0x23dd90",
+    "text": "menyooConfig.ini",
+    "refVA": "0x1f6b0",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigInitEv",
+      "va": "0x1f66c"
+    }
+  },
+  {
+    "stringVA": "0x23dd90",
+    "text": "menyooConfig.ini",
+    "refVA": "0x28c54",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigSaveEv",
+      "va": "0x23680"
+    }
+  },
+  {
+    "stringVA": "0x23dda1",
+    "text": "Failed to load menyooConfig from ",
+    "refVA": "0x1f750",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigInitEv",
+      "va": "0x1f66c"
+    }
+  },
+  {
+    "stringVA": "0x23ddc3",
+    "text": "menyooConfig.ini.",
+    "refVA": "0x1f798",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigInitEv",
+      "va": "0x1f66c"
+    }
+  },
+  {
+    "stringVA": "0x23e270",
+    "text": "AddToDbAsMissionEntities",
+    "refVA": "0x20e20",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigReadEv",
+      "va": "0x1f834"
+    }
+  },
+  {
+    "stringVA": "0x23e270",
+    "text": "AddToDbAsMissionEntities",
+    "refVA": "0x259f8",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigSaveEv",
+      "va": "0x23680"
+    }
+  },
+  {
+    "stringVA": "0x23e289",
+    "text": "TeleportToReferenceWhenLoadingFile",
+    "refVA": "0x20e58",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigReadEv",
+      "va": "0x1f834"
+    }
+  },
+  {
+    "stringVA": "0x23e289",
+    "text": "TeleportToReferenceWhenLoadingFile",
+    "refVA": "0x25a60",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigSaveEv",
+      "va": "0x23680"
+    }
+  },
+  {
+    "stringVA": "0x23eaf2",
+    "text": "vehicle_menyoo_customs_lsc",
+    "refVA": "0x22c20",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigReadEv",
+      "va": "0x1f834"
+    }
+  },
+  {
+    "stringVA": "0x23eaf2",
+    "text": "vehicle_menyoo_customs_lsc",
+    "refVA": "0x28864",
+    "function": {
+      "name": "__ZN10MenuConfig10ConfigSaveEv",
+      "va": "0x23680"
+    }
+  },
+  {
+    "stringVA": "0x23ebca",
+    "text": "Menyoo PC v",
+    "refVA": "0x2c510",
+    "function": {
+      "name": "__ZN4Menu10justopenedEv",
+      "va": "0x2c4e0"
+    }
+  },
+  {
+    "stringVA": "0x23ebfd",
+    "text": "scr_fbi4_trucks_crash",
+    "refVA": "0x123450",
+    "function": {
+      "name": "__GLOBAL__sub_I_PtfxSubs.cpp",
+      "va": "0x121a00"
+    }
+  },
+  {
+    "stringVA": "0x23ef80",
+    "text": "~b~Note:~s~ Enable again if water level is incorrect/changes.",
+    "refVA": "0x35f68",
+    "function": {
+      "name": "__Z14drive_on_water6GTApedRi",
+      "va": "0x359c4"
+    }
+  },
+  {
+    "stringVA": "0x23f175",
+    "text": "If you are having issues at this point, load a saved game.",
+    "refVA": "0x3fcf4",
+    "function": {
+      "name": "__ZN15_ManualRespawn_22Check_self_death_modelEv",
+      "va": "0x3f8f0"
+    }
+  },
+  {
+    "stringVA": "0x23f22e",
+    "text": "scr_oddjobtraffickingair",
+    "refVA": "0x4037c",
+    "function": {
+      "name": "__ZN14_MeteorShower_12MeteorShower18DoMeteorShowerTickEv",
+      "va": "0x40080"
+    }
+  },
+  {
+    "stringVA": "0x23f22e",
+    "text": "scr_oddjobtraffickingair",
+    "refVA": "0x122c3c",
+    "function": {
+      "name": "__GLOBAL__sub_I_PtfxSubs.cpp",
+      "va": "0x121a00"
+    }
+  },
+  {
+    "stringVA": "0x23f247",
+    "text": "scr_ojdg4_water_exp",
+    "refVA": "0x40384",
+    "function": {
+      "name": "__ZN14_MeteorShower_12MeteorShower18DoMeteorShowerTickEv",
+      "va": "0x40080"
+    }
+  },
+  {
+    "stringVA": "0x23f247",
+    "text": "scr_ojdg4_water_exp",
+    "refVA": "0x122d60",
+    "function": {
+      "name": "__GLOBAL__sub_I_PtfxSubs.cpp",
+      "va": "0x121a00"
+    }
+  },
+  {
+    "stringVA": "0x23f604",
+    "text": "Menyoo Help:~n~",
+    "refVA": "0x486b8",
+    "function": {
+      "name": "__GLOBAL__sub_I_CustomHelpText.cpp",
+      "va": "0x486a0"
+    }
+  },
+  {
+    "stringVA": "0x23f648",
+    "text": "[DX-HOOK] Loading texture: ",
+    "refVA": "0x487b4",
+    "function": {
+      "name": "__ZN9DxHookIMG9DxTexture4LoadERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x4877c"
+    }
+  },
+  {
+    "stringVA": "0x23f8cd",
+    "text": "TheJewelStoreJob",
+    "refVA": "0x4a174",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23f978",
+    "text": "TheSharmootaJob",
+    "refVA": "0x49b84",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23faf3",
+    "text": "GrenadeLauncher",
+    "refVA": "0x49c7c",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23fd05",
+    "text": "OnMission",
+    "refVA": "0x4afac",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23fd67",
+    "text": "OnMissionPolice",
+    "refVA": "0x49d94",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23fd67",
+    "text": "OnMissionPolice",
+    "refVA": "0x4b144",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23fd77",
+    "text": "OnMissionLost",
+    "refVA": "0x49dac",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23fd85",
+    "text": "OnMissionVagos",
+    "refVA": "0x49dc4",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x23fded",
+    "text": "GTAOMission",
+    "refVA": "0x4b354",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x24084e",
+    "text": "Terrorbyte",
+    "refVA": "0x4e600",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x24084e",
+    "text": "Terrorbyte",
+    "refVA": "0x1a232c",
+    "function": {
+      "name": "__GLOBAL__sub_I_Nightclubs.cpp",
+      "va": "0x1a1d48"
+    }
+  },
+  {
+    "stringVA": "0x240b45",
+    "text": "InactiveMission",
+    "refVA": "0x4f3dc",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAblip.cpp",
+      "va": "0x49778"
+    }
+  },
+  {
+    "stringVA": "0x240c98",
+    "text": "ShotgunSmallMonolithic",
+    "refVA": "0x570d0",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAped.cpp",
+      "va": "0x56fe0"
+    }
+  },
+  {
+    "stringVA": "0x240cbc",
+    "text": "ShotgunLargeMonolithic",
+    "refVA": "0x5710c",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAped.cpp",
+      "va": "0x56fe0"
+    }
+  },
+  {
+    "stringVA": "0x240e39",
+    "text": "Car_Crash_Light",
+    "refVA": "0x576b0",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAped.cpp",
+      "va": "0x56fe0"
+    }
+  },
+  {
+    "stringVA": "0x240e49",
+    "text": "Car_Crash_Heavy",
+    "refVA": "0x576d0",
+    "function": {
+      "name": "__GLOBAL__sub_I_GTAped.cpp",
+      "va": "0x56fe0"
+    }
+  },
+  {
+    "stringVA": "0x2417b8",
+    "text": "Phone_SoundSet_Default",
+    "refVA": "0x68d94",
+    "function": {
+      "name": "__ZN4Game5Print15PrintBottomLeftENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEb",
+      "va": "0x68c40"
+    }
+  },
+  {
+    "stringVA": "0x2417b8",
+    "text": "Phone_SoundSet_Default",
+    "refVA": "0x69358",
+    "function": {
+      "name": "__ZN4Game5Print15PrintBottomLeftENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_S9_S9_ibb",
+      "va": "0x6915c"
+    }
+  },
+  {
+    "stringVA": "0x2417e0",
+    "text": "~r~Error:~s~ Invalid Input.",
+    "refVA": "0x697c4",
+    "function": {
+      "name": "__ZN4Game5Print23PrintError_InvalidInputEv",
+      "va": "0x697a0"
+    }
+  },
+  {
+    "stringVA": "0x2417fc",
+    "text": "~r~Error:~s~ Invalid Model.",
+    "refVA": "0x69850",
+    "function": {
+      "name": "__ZN4Game5Print23PrintError_InvalidModelEv",
+      "va": "0x6982c"
+    }
+  },
+  {
+    "stringVA": "0x241ae0",
+    "text": "Metal Detector",
+    "refVA": "0x86074",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x241e8a",
+    "text": "Grenade Launcher",
+    "refVA": "0x86b3c",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x241e9b",
+    "text": "Firework Launcher",
+    "refVA": "0x86bc0",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x241ead",
+    "text": "Homing Launcher",
+    "refVA": "0x86c24",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x241ebd",
+    "text": "Compact Grenade Launcher",
+    "refVA": "0x87080",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x241ee2",
+    "text": "EMP Launcher",
+    "refVA": "0x870d8",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x2420ec",
+    "text": "Metallic Gold",
+    "refVA": "0x8780c",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x2420fa",
+    "text": "Metallic Platinum",
+    "refVA": "0x87834",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x24210c",
+    "text": "Metallic Gray & Lilca",
+    "refVA": "0x8784c",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x242122",
+    "text": "Metallic Purple & Lime",
+    "refVA": "0x87878",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x242139",
+    "text": "Metallic Red",
+    "refVA": "0x878a4",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x242146",
+    "text": "Metallic Green",
+    "refVA": "0x878c4",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x242155",
+    "text": "Metallic Blue",
+    "refVA": "0x878e8",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x242163",
+    "text": "Metallic White & Aqua",
+    "refVA": "0x8790c",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x242179",
+    "text": "Metallic Red & Yellow",
+    "refVA": "0x87930",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x2428a7",
+    "text": "Season's Greetings Frame",
+    "refVA": "0x7e110",
+    "function": {
+      "name": "___cxx_global_var_init.227",
+      "va": "0x7db44"
+    }
+  },
+  {
+    "stringVA": "0x24291f",
+    "text": "Gilded Gun Metal Finish",
+    "refVA": "0x7e37c",
+    "function": {
+      "name": "___cxx_global_var_init.227",
+      "va": "0x7db44"
+    }
+  },
+  {
+    "stringVA": "0x24291f",
+    "text": "Gilded Gun Metal Finish",
+    "refVA": "0x8288c",
+    "function": {
+      "name": "___cxx_global_var_init.406",
+      "va": "0x816c0"
+    }
+  },
+  {
+    "stringVA": "0x24291f",
+    "text": "Gilded Gun Metal Finish",
+    "refVA": "0x8bb2c",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x243313",
+    "text": "Etched Gun Metal Finish",
+    "refVA": "0x82a08",
+    "function": {
+      "name": "___cxx_global_var_init.406",
+      "va": "0x816c0"
+    }
+  },
+  {
+    "stringVA": "0x243313",
+    "text": "Etched Gun Metal Finish",
+    "refVA": "0x8a8b0",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x244b2a",
+    "text": "COMPONENT_EMPLAUNCHER_CLIP_01",
+    "refVA": "0x8de28",
+    "function": {
+      "name": "__GLOBAL__sub_I_WeaponIndivs.cpp",
+      "va": "0x85d54"
+    }
+  },
+  {
+    "stringVA": "0x2456db",
+    "text": "SAVE_REPLAY_CLIP",
+    "refVA": "0x97cac",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x2456ff",
+    "text": "CELLPHONE_UP",
+    "refVA": "0x97d04",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24570c",
+    "text": "CELLPHONE_DOWN",
+    "refVA": "0x97d24",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24571b",
+    "text": "CELLPHONE_LEFT",
+    "refVA": "0x97d50",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24572a",
+    "text": "CELLPHONE_RIGHT",
+    "refVA": "0x97d7c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24573a",
+    "text": "CELLPHONE_SELECT",
+    "refVA": "0x97d9c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24574b",
+    "text": "CELLPHONE_CANCEL",
+    "refVA": "0x97db4",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24575c",
+    "text": "CELLPHONE_OPTION",
+    "refVA": "0x97dd0",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24576d",
+    "text": "CELLPHONE_EXTRA_OPTION",
+    "refVA": "0x97df4",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x245784",
+    "text": "CELLPHONE_SCROLL_FORWARD",
+    "refVA": "0x97e30",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24579d",
+    "text": "CELLPHONE_SCROLL_BACKWARD",
+    "refVA": "0x97e68",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x2457b7",
+    "text": "CELLPHONE_CAMERA_FOCUS_LOCK",
+    "refVA": "0x97ea8",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x2457d3",
+    "text": "CELLPHONE_CAMERA_GRID",
+    "refVA": "0x97ed4",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x2457e9",
+    "text": "CELLPHONE_CAMERA_SELFIE",
+    "refVA": "0x97f10",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x245801",
+    "text": "CELLPHONE_CAMERA_DOF",
+    "refVA": "0x97f2c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x245816",
+    "text": "CELLPHONE_CAMERA_EXPRESSION",
+    "refVA": "0x97f7c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x245b7d",
+    "text": "ENTER_CHEAT_CODE",
+    "refVA": "0x9889c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x246018",
+    "text": "REPLAY_SAVE",
+    "refVA": "0x9948c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x2460d0",
+    "text": "REPLAY_TIMELINE_SAVE",
+    "refVA": "0x99624",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x246753",
+    "text": "INACTIVE_MISSION",
+    "refVA": "0x9a7d0",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24745b",
+    "text": "frame_pickup_1",
+    "refVA": "0x9c9cc",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24745b",
+    "text": "frame_pickup_1",
+    "refVA": "0x9d798",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24746a",
+    "text": "frame_pickup_2",
+    "refVA": "0x9c9e0",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x24746a",
+    "text": "frame_pickup_2",
+    "refVA": "0x9d7a8",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247479",
+    "text": "frame_pickup_3",
+    "refVA": "0x9c9f0",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247479",
+    "text": "frame_pickup_3",
+    "refVA": "0x9d7b8",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247488",
+    "text": "frame_pickup_4",
+    "refVA": "0x9ca08",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247488",
+    "text": "frame_pickup_4",
+    "refVA": "0x9d7c8",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247b56",
+    "text": "transmission_f",
+    "refVA": "0x9d43c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247b56",
+    "text": "transmission_f",
+    "refVA": "0x9e568",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247b65",
+    "text": "transmission_m",
+    "refVA": "0x9d454",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247b65",
+    "text": "transmission_m",
+    "refVA": "0x9e578",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247b74",
+    "text": "transmission_r",
+    "refVA": "0x9d46c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247b74",
+    "text": "transmission_r",
+    "refVA": "0x9e588",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247d13",
+    "text": "StayInLastFrame",
+    "refVA": "0x9ee98",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247d3c",
+    "text": "UpperBody StayInLastFrame",
+    "refVA": "0x9ef6c",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247d71",
+    "text": "SecondTask StayInLastFrame",
+    "refVA": "0x9eff8",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247dbb",
+    "text": "UpperBody SecondTask StayInLastFrame",
+    "refVA": "0x9f0d4",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247e0d",
+    "text": "262152 StayInLastFrame",
+    "refVA": "0x9f1f0",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247e4d",
+    "text": "DisableRootMotion StayInLastFrame",
+    "refVA": "0x9f298",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x247ed8",
+    "text": "Upperbody SecondTask UnkUnk StayInLastFrame",
+    "refVA": "0x9f3bc",
+    "function": {
+      "name": "__GLOBAL__sub_I_enums.cpp",
+      "va": "0x96274"
+    }
+  },
+  {
+    "stringVA": "0x248118",
+    "text": "Reload Data From File",
+    "refVA": "0xa094c",
+    "function": {
+      "name": "__ZN3sub19AnimalRiding_catind16Sub_AnimalRidingEv",
+      "va": "0xa07a8"
+    }
+  },
+  {
+    "stringVA": "0x248219",
+    "text": "Loaded cutscene names from ",
+    "refVA": "0xa2764",
+    "function": {
+      "name": "__ZN3sub21CutscenePlayer_catind22PopulateCutsceneLabelsEv",
+      "va": "0xa2584"
+    }
+  },
+  {
+    "stringVA": "0x248770",
+    "text": " ~p~unloaded~s~.",
+    "refVA": "0xd1ff0",
+    "function": {
+      "name": "__ZN3sub14MapMods_catind9GTAmapmod6UnloadEb",
+      "va": "0xd1f10"
+    }
+  },
+  {
+    "stringVA": "0x248781",
+    "text": " ~b~loaded~s~.",
+    "refVA": "0xd2478",
+    "function": {
+      "name": "__ZN3sub14MapMods_catind9GTAmapmod4LoadEb",
+      "va": "0xd2374"
+    }
+  },
+  {
+    "stringVA": "0x2489a3",
+    "text": "In-Game Mobile Phone",
+    "refVA": "0xd5360",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x2489b8",
+    "text": "cellphone_controller",
+    "refVA": "0xd5420",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x2489b8",
+    "text": "cellphone_controller",
+    "refVA": "0xd54c0",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x2489b8",
+    "text": "cellphone_controller",
+    "refVA": "0xd5e98",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248aa0",
+    "text": "appmpjoblistnew",
+    "refVA": "0xd5d7c",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248aa0",
+    "text": "appmpjoblistnew",
+    "refVA": "0xd5d9c",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248b23",
+    "text": "cellphone_flashhand",
+    "refVA": "0xd5eb8",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248b37",
+    "text": "cheat_controller",
+    "refVA": "0xd5ed4",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248c03",
+    "text": "emergencycalllauncher",
+    "refVA": "0xd6030",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248c49",
+    "text": "fmmc_launcher",
+    "refVA": "0xd60ac",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248cba",
+    "text": "fm_mission_controller",
+    "refVA": "0xd6174",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248cd0",
+    "text": "fm_mission_creator",
+    "refVA": "0xd6194",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248d36",
+    "text": "mission_stat_alerter",
+    "refVA": "0xd6278",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248d4b",
+    "text": "mission_stat_watcher",
+    "refVA": "0xd6298",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248d78",
+    "text": "net_cloud_mission_loader",
+    "refVA": "0xd6300",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248d91",
+    "text": "net_rank_tunable_loader",
+    "refVA": "0xd6320",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x248e54",
+    "text": "taxilauncher",
+    "refVA": "0xd6498",
+    "function": {
+      "name": "__ZN3sub7MiscOpsEv",
+      "va": "0xd475c"
+    }
+  },
+  {
+    "stringVA": "0x249024",
+    "text": "Water Hack",
+    "refVA": "0xd9da4",
+    "function": {
+      "name": "__ZN3sub16WaterHack_catind13Sub_WaterHackEv",
+      "va": "0xd9d70"
+    }
+  },
+  {
+    "stringVA": "0x249534",
+    "text": "Surrender",
+    "refVA": "0xf776c",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x2497b7",
+    "text": "special_ped@mountain_dancer@monologue_1@monologue_1a",
+    "refVA": "0xf7ce8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x249896",
+    "text": "oddjobs@assassinate@multi@yachttarget@lapdance",
+    "refVA": "0xf7ea0",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x249af9",
+    "text": "oddjobs@bailbond_hobotwitchy",
+    "refVA": "0xf84b0",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x249b4e",
+    "text": "oddjobs@bailbond_hobodepressed",
+    "refVA": "0xf85c8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x249c70",
+    "text": "oddjobs@basejump@",
+    "refVA": "0xf8844",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x249ebc",
+    "text": "oddjobs@bailbond_mountain",
+    "refVA": "0xf8ec8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0xe00ec",
+    "function": {
+      "name": "__ZN3sub24AddAnimationToFavouritesENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEERKS6_",
+      "va": "0xe0028"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x101b80",
+    "function": {
+      "name": "__ZN3sub30ComponentChanger_Outfit_catind6CreateE9GTAentityNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x101a1c"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x10d2c8",
+    "function": {
+      "name": "__ZN3sub20PedFavourites_catind18AddPedToFavouritesEN8GTAmodel5ModelERKNSt3__112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE",
+      "va": "0x10d1a8"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x10df4c",
+    "function": {
+      "name": "__ZN3sub20PedFavourites_catind17Sub_PedFavouritesEv",
+      "va": "0x10ddd8"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x12f5f4",
+    "function": {
+      "name": "__ZN3sub7Spooner20FavouritesManagement19AddPropToFavouritesERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEj",
+      "va": "0x12f4f4"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x13a7d8",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x13b898",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x168738",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus24Sub_SpawnProp_FavouritesEv",
+      "va": "0x16861c"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1a8a94",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv",
+      "va": "0x1a8950"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1d5658",
+    "function": {
+      "name": "__ZN3sub40SpawnVehicle_AddVehicleModelToFavouritesEN8GTAmodel5ModelERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x1d5520"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1d6864",
+    "function": {
+      "name": "__ZN3sub23SpawnVehicle_FavouritesEv",
+      "va": "0x1d66f4"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1d8084",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1f2120",
+    "function": {
+      "name": "__ZN3sub23WeaponFavourites_catind21AddWeaponToFavouritesEjRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x1f1ff8"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1f2c90",
+    "function": {
+      "name": "__ZN3sub23WeaponFavourites_catind20Sub_WeaponFavouritesEv",
+      "va": "0x1f2b54"
+    }
+  },
+  {
+    "stringVA": "0x24a1cf",
+    "text": "version",
+    "refVA": "0x1f5cb0",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind6CreateE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x1f5c60"
+    }
+  },
+  {
+    "stringVA": "0x24a3c2",
+    "text": "special_ped@mime@monologue_8@monologue_8a",
+    "refVA": "0xe10fc",
+    "function": {
+      "name": "__ZN3sub13AnimationSub_Ev",
+      "va": "0xe0770"
+    }
+  },
+  {
+    "stringVA": "0x24a405",
+    "text": "special_ped@mime@monologue_7@monologue_7a",
+    "refVA": "0xe1198",
+    "function": {
+      "name": "__ZN3sub13AnimationSub_Ev",
+      "va": "0xe0770"
+    }
+  },
+  {
+    "stringVA": "0x24a5f6",
+    "text": "savecouch@",
+    "refVA": "0xe175c",
+    "function": {
+      "name": "__ZN3sub13AnimationSub_Ev",
+      "va": "0xe0770"
+    }
+  },
+  {
+    "stringVA": "0x24a61c",
+    "text": "savem_default@",
+    "refVA": "0xe17f0",
+    "function": {
+      "name": "__ZN3sub13AnimationSub_Ev",
+      "va": "0xe0770"
+    }
+  },
+  {
+    "stringVA": "0x24a8bc",
+    "text": "~r~Error~s~: No favourites found. Go to ~b~Custom Input~s~ and add an animation to the favourites.",
+    "refVA": "0xe33f4",
+    "function": {
+      "name": "__ZN3sub23AnimationSub_FavouritesEv",
+      "va": "0xe3320"
+    }
+  },
+  {
+    "stringVA": "0x24d40a",
+    "text": "world_human_partying_female_partying_cellphone",
+    "refVA": "0xf4b48",
+    "function": {
+      "name": "___cxx_global_var_init.448",
+      "va": "0xf0950"
+    }
+  },
+  {
+    "stringVA": "0x24e7ab",
+    "text": "Standing With Phone",
+    "refVA": "0xf9b3c",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x24e7d8",
+    "text": "Standing With Phone 2",
+    "refVA": "0xf9b98",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedAnimation.cpp",
+      "va": "0xf726c"
+    }
+  },
+  {
+    "stringVA": "0x24f812",
+    "text": "Weapon Animations (Doesn't Save)",
+    "refVA": "0xedd1c",
+    "function": {
+      "name": "__ZN3sub14MovementGroup_Ev",
+      "va": "0xeb16c"
+    }
+  },
+  {
+    "stringVA": "0x24fbbe",
+    "text": "~r~Error:~s~ No decal overlays available for this ped model.",
+    "refVA": "0xfd0a8",
+    "function": {
+      "name": "__ZN3sub16PedDecals_catind31ComponentChanger_OpenSub_DecalsEv",
+      "va": "0xfd004"
+    }
+  },
+  {
+    "stringVA": "0x2505e3",
+    "text": "~r~Error:~s~ Either the ped died or it isn't an MP freemode model.",
+    "refVA": "0x1005e8",
+    "function": {
+      "name": "__ZN3sub22PedHeadFeatures_catind8Sub_MainEv",
+      "va": "0xffd1c"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x101b44",
+    "function": {
+      "name": "__ZN3sub30ComponentChanger_Outfit_catind6CreateE9GTAentityNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x101a1c"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x101c48",
+    "function": {
+      "name": "__ZN3sub30ComponentChanger_Outfit_catind6CreateE9GTAentityNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x101a1c"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x1039e8",
+    "function": {
+      "name": "__ZN3sub30ComponentChanger_Outfit_catind5ApplyE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEbbbbbb",
+      "va": "0x101e50"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x106b20",
+    "function": {
+      "name": "__ZN3sub25ComponentChanger_Outfits2Ev",
+      "va": "0x105d20"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x13a614",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x13aad4",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x13b6e0",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x13bb94",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x13d290",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement22LoadPlacementsFromFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x13c35c"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x15866c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x1d8048",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x1d9d84",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x1dce74",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind21VehSaver_ReadFromFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE9GTAentity",
+      "va": "0x1da8a0"
+    }
+  },
+  {
+    "stringVA": "0x2507dc",
+    "text": "StartTaskSequencesOnLoad",
+    "refVA": "0x1e0904",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19Sub_VehSaver_InItemEv",
+      "va": "0x1e006c"
+    }
+  },
+  {
+    "stringVA": "0x2509a0",
+    "text": "Save Outfit To File",
+    "refVA": "0x104398",
+    "function": {
+      "name": "__ZN3sub24ComponentChanger_OutfitsEv",
+      "va": "0x104174"
+    }
+  },
+  {
+    "stringVA": "0x250ab4",
+    "text": "~r~Error:~s~ Unable to overwrite file.",
+    "refVA": "0x1062f8",
+    "function": {
+      "name": "__ZN3sub25ComponentChanger_Outfits2Ev",
+      "va": "0x105d20"
+    }
+  },
+  {
+    "stringVA": "0x250ab4",
+    "text": "~r~Error:~s~ Unable to overwrite file.",
+    "refVA": "0x157cd0",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x250ab4",
+    "text": "~r~Error:~s~ Unable to overwrite file.",
+    "refVA": "0x1f8678",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind19Sub_Loadouts_InItemEv",
+      "va": "0x1f7f48"
+    }
+  },
+  {
+    "stringVA": "0x250aef",
+    "text": "~r~Error:~s~ Unable to rename file.",
+    "refVA": "0x106564",
+    "function": {
+      "name": "__ZN3sub25ComponentChanger_Outfits2Ev",
+      "va": "0x105d20"
+    }
+  },
+  {
+    "stringVA": "0x250aef",
+    "text": "~r~Error:~s~ Unable to rename file.",
+    "refVA": "0x157b10",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x250aef",
+    "text": "~r~Error:~s~ Unable to rename file.",
+    "refVA": "0x15ad1c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus30Sub_SaveFiles_Load_LegacySP00NEv",
+      "va": "0x15a80c"
+    }
+  },
+  {
+    "stringVA": "0x250b27",
+    "text": "~r~Error:~s~ Unable to delete file.",
+    "refVA": "0x10667c",
+    "function": {
+      "name": "__ZN3sub25ComponentChanger_Outfits2Ev",
+      "va": "0x105d20"
+    }
+  },
+  {
+    "stringVA": "0x250b27",
+    "text": "~r~Error:~s~ Unable to delete file.",
+    "refVA": "0x157db0",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x250b27",
+    "text": "~r~Error:~s~ Unable to delete file.",
+    "refVA": "0x15ae90",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus30Sub_SaveFiles_Load_LegacySP00NEv",
+      "va": "0x15a80c"
+    }
+  },
+  {
+    "stringVA": "0x250c62",
+    "text": "~r~Error:~s~ Unable to add ped model.",
+    "refVA": "0x10e2b4",
+    "function": {
+      "name": "__ZN3sub20PedFavourites_catind17Sub_PedFavouritesEv",
+      "va": "0x10ddd8"
+    }
+  },
+  {
+    "stringVA": "0x251007",
+    "text": "SCREAM_TERROR",
+    "refVA": "0x115be8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x251258",
+    "text": "CRASH_GENERIC",
+    "refVA": "0x1163fc",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x25131e",
+    "text": "WAVELOAD_PAIN_MALE",
+    "refVA": "0x1167d8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x25133d",
+    "text": "WAVELOAD_PAIN_FEMALE",
+    "refVA": "0x11682c",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x251c9b",
+    "text": "Scream Terror (Male)",
+    "refVA": "0x118190",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x251cb0",
+    "text": "Scream Terror (Female)",
+    "refVA": "0x118208",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x2524e9",
+    "text": "Force Preload Only",
+    "refVA": "0x11acd8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x2524fc",
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY",
+    "refVA": "0x11ad08",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x25251d",
+    "text": "Force Preload Only Shouted",
+    "refVA": "0x11ad38",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252538",
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY_SHOUTED",
+    "refVA": "0x11ad78",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252561",
+    "text": "Force Preload Only Shouted Clear",
+    "refVA": "0x11adb0",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252582",
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY_SHOUTED_CLEAR",
+    "refVA": "0x11adec",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x2525b1",
+    "text": "Force Preload Only Shouted Critical",
+    "refVA": "0x11ae34",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x2525d5",
+    "text": "SPEECH_PARAMS_FORCE_PRELOAD_ONLY_SHOUTED_CRITICAL",
+    "refVA": "0x11ae74",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252607",
+    "text": "Megaphone",
+    "refVA": "0x11ae9c",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252611",
+    "text": "SPEECH_PARAMS_MEGAPHONE",
+    "refVA": "0x11aec8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252629",
+    "text": "Force Megaphone",
+    "refVA": "0x11aee8",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252639",
+    "text": "SPEECH_PARAMS_FORCE_MEGAPHONE",
+    "refVA": "0x11af24",
+    "function": {
+      "name": "__GLOBAL__sub_I_PedSpeech.cpp",
+      "va": "0x1155a8"
+    }
+  },
+  {
+    "stringVA": "0x252af0",
+    "text": "Walk underwater",
+    "refVA": "0x11cb68",
+    "function": {
+      "name": "__ZN3sub10PlayerOps_Ev",
+      "va": "0x11c09c"
+    }
+  },
+  {
+    "stringVA": "0x252cc6",
+    "text": "Is (Nearby) Car (MAY CRASH)",
+    "refVA": "0x11fa14",
+    "function": {
+      "name": "__GLOBAL__sub_I_PlayerOptions.cpp",
+      "va": "0x11f98c"
+    }
+  },
+  {
+    "stringVA": "0x252cfc",
+    "text": "Has Overflowing Diaper (MAY CRASH)",
+    "refVA": "0x11fab4",
+    "function": {
+      "name": "__GLOBAL__sub_I_PlayerOptions.cpp",
+      "va": "0x11f98c"
+    }
+  },
+  {
+    "stringVA": "0x252d67",
+    "text": "~r~Error:~s~ No longer in memory.",
+    "refVA": "0x11ecbc",
+    "function": {
+      "name": "__ZN3sub17CloneCompanionSubEv",
+      "va": "0x11e730"
+    }
+  },
+  {
+    "stringVA": "0x252d67",
+    "text": "~r~Error:~s~ No longer in memory.",
+    "refVA": "0x1cd350",
+    "function": {
+      "name": "__ZN3sub9PVOpsSub_Ev",
+      "va": "0x1ccee4"
+    }
+  },
+  {
+    "stringVA": "0x252d67",
+    "text": "~r~Error:~s~ No longer in memory.",
+    "refVA": "0x1cd404",
+    "function": {
+      "name": "__ZN3sub9PVOpsSub_Ev",
+      "va": "0x1ccee4"
+    }
+  },
+  {
+    "stringVA": "0x252d67",
+    "text": "~r~Error:~s~ No longer in memory.",
+    "refVA": "0x1cd48c",
+    "function": {
+      "name": "__ZN3sub9PVOpsSub_Ev",
+      "va": "0x1ccee4"
+    }
+  },
+  {
+    "stringVA": "0x25308a",
+    "text": "Water Splash",
+    "refVA": "0x122130",
+    "function": {
+      "name": "__GLOBAL__sub_I_PtfxSubs.cpp",
+      "va": "0x121a00"
+    }
+  },
+  {
+    "stringVA": "0x2530a1",
+    "text": "scr_fbi5_ped_water_splash",
+    "refVA": "0x122184",
+    "function": {
+      "name": "__GLOBAL__sub_I_PtfxSubs.cpp",
+      "va": "0x121a00"
+    }
+  },
+  {
+    "stringVA": "0x2534a8",
+    "text": "Water Explosion",
+    "refVA": "0x122d00",
+    "function": {
+      "name": "__GLOBAL__sub_I_PtfxSubs.cpp",
+      "va": "0x121a00"
+    }
+  },
+  {
+    "stringVA": "0x2538dd",
+    "text": "Sync Menyoo With Config File",
+    "refVA": "0x1241cc",
+    "function": {
+      "name": "__ZN3sub8SettingsEv",
+      "va": "0x123d0c"
+    }
+  },
+  {
+    "stringVA": "0x253a1a",
+    "text": "Reload Language Files",
+    "refVA": "0x125750",
+    "function": {
+      "name": "__ZN3sub16SettingsLanguageEv",
+      "va": "0x125638"
+    }
+  },
+  {
+    "stringVA": "0x253ac7",
+    "text": "~r~Error:~s~ Max spawn count reached.",
+    "refVA": "0x12876c",
+    "function": {
+      "name": "__ZN3sub7Spooner16EntityManagement7AddPropERKN8GTAmodel5ModelERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEEb",
+      "va": "0x1286ec"
+    }
+  },
+  {
+    "stringVA": "0x253ac7",
+    "text": "~r~Error:~s~ Max spawn count reached.",
+    "refVA": "0x129638",
+    "function": {
+      "name": "__ZN3sub7Spooner16EntityManagement6AddPedERKN8GTAmodel5ModelERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEEb",
+      "va": "0x1295c8"
+    }
+  },
+  {
+    "stringVA": "0x253ac7",
+    "text": "~r~Error:~s~ Max spawn count reached.",
+    "refVA": "0x129df0",
+    "function": {
+      "name": "__ZN3sub7Spooner16EntityManagement10AddVehicleERKN8GTAmodel5ModelERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEEb",
+      "va": "0x129d84"
+    }
+  },
+  {
+    "stringVA": "0x253def",
+    "text": "~r~Error:~s~ Invalid model.\n Check suggested locations: [",
+    "refVA": "0x1292a4",
+    "function": {
+      "name": "__ZN3sub7Spooner16EntityManagement7AddPropERKN8GTAmodel5ModelERKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEEb",
+      "va": "0x1286ec"
+    }
+  },
+  {
+    "stringVA": "0x254487",
+    "text": "IPLsToLoad",
+    "refVA": "0x13a51c",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x254487",
+    "text": "IPLsToLoad",
+    "refVA": "0x13a954",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x254487",
+    "text": "IPLsToLoad",
+    "refVA": "0x13b5e8",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x254487",
+    "text": "IPLsToLoad",
+    "refVA": "0x13ba14",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x254487",
+    "text": "IPLsToLoad",
+    "refVA": "0x13c744",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement22LoadPlacementsFromFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x13c35c"
+    }
+  },
+  {
+    "stringVA": "0x254492",
+    "text": "IPLsToUnload",
+    "refVA": "0x13a530",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x254492",
+    "text": "IPLsToUnload",
+    "refVA": "0x13b5fc",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x13a644",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x13ab04",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x13b710",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x13bbc4",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x13d2c8",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement22LoadPlacementsFromFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x13c35c"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x1589ac",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x2544d9",
+    "text": "ImgLoadingCoords",
+    "refVA": "0x158ddc",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x254501",
+    "text": "load_mp_maps",
+    "refVA": "0x13a968",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x254501",
+    "text": "load_mp_maps",
+    "refVA": "0x13ba28",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x254501",
+    "text": "load_mp_maps",
+    "refVA": "0x13c758",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement22LoadPlacementsFromFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x13c35c"
+    }
+  },
+  {
+    "stringVA": "0x25450e",
+    "text": "load_sp_maps",
+    "refVA": "0x13a988",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x25450e",
+    "text": "load_sp_maps",
+    "refVA": "0x13ba48",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement15SaveWorldToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEERNS2_6vectorIiNS6_IiEEEERNSB_INS0_13SpoonerMarkerENS6_ISF_EEEE",
+      "va": "0x13b3f0"
+    }
+  },
+  {
+    "stringVA": "0x25450e",
+    "text": "load_sp_maps",
+    "refVA": "0x13c77c",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement22LoadPlacementsFromFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x13c35c"
+    }
+  },
+  {
+    "stringVA": "0x254559",
+    "text": "Press ~INPUT_LOOK_BEHIND~ to save ",
+    "refVA": "0x13ad28",
+    "function": {
+      "name": "__ZN3sub7Spooner14FileManagement12SaveDbToFileERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEEb",
+      "va": "0x13a304"
+    }
+  },
+  {
+    "stringVA": "0x254c31",
+    "text": "~b~Note:~s~ Spooner Mode instructions only appear when Menyoo is closed.",
+    "refVA": "0x152a70",
+    "function": {
+      "name": "__ZN3sub7Spooner11SpoonerMode6TurnOnEv",
+      "va": "0x1529d4"
+    }
+  },
+  {
+    "stringVA": "0x254c7a",
+    "text": "~r~Error:~s~ Menu not opened yet.",
+    "refVA": "0x152a14",
+    "function": {
+      "name": "__ZN3sub7Spooner11SpoonerMode6TurnOnEv",
+      "va": "0x1529d4"
+    }
+  },
+  {
+    "stringVA": "0x254cfe",
+    "text": "Manage Saved Files",
+    "refVA": "0x153e08",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus15Sub_SpoonerMainEv",
+      "va": "0x153bcc"
+    }
+  },
+  {
+    "stringVA": "0x254cfe",
+    "text": "Manage Saved Files",
+    "refVA": "0x154cb8",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254e6a",
+    "text": "Teleport To Reference When Loading File",
+    "refVA": "0x154414",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus12Sub_SettingsEv",
+      "va": "0x154040"
+    }
+  },
+  {
+    "stringVA": "0x254f21",
+    "text": "Reload Model List Files",
+    "refVA": "0x15468c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus12Sub_SettingsEv",
+      "va": "0x154040"
+    }
+  },
+  {
+    "stringVA": "0x254f39",
+    "text": "Save Database To File (",
+    "refVA": "0x154d18",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f64",
+    "text": "File ~b~saved~s~.",
+    "refVA": "0x154fa4",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f64",
+    "text": "File ~b~saved~s~.",
+    "refVA": "0x155324",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f64",
+    "text": "File ~b~saved~s~.",
+    "refVA": "0x155750",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f64",
+    "text": "File ~b~saved~s~.",
+    "refVA": "0x1da10c",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x254f76",
+    "text": "~r~Error:~s~ Unable to save file.",
+    "refVA": "0x155024",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f76",
+    "text": "~r~Error:~s~ Unable to save file.",
+    "refVA": "0x1553a4",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f76",
+    "text": "~r~Error:~s~ Unable to save file.",
+    "refVA": "0x1557c8",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254f76",
+    "text": "~r~Error:~s~ Unable to save file.",
+    "refVA": "0x1da1f8",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x254f98",
+    "text": "Save World To File (",
+    "refVA": "0x155088",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254fad",
+    "text": "Save Range To File (",
+    "refVA": "0x155420",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus13Sub_SaveFilesEv",
+      "va": "0x154c48"
+    }
+  },
+  {
+    "stringVA": "0x254fdf",
+    "text": "Load Placements",
+    "refVA": "0x15778c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x254fdf",
+    "text": "Load Placements",
+    "refVA": "0x15a9a0",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus30Sub_SaveFiles_Load_LegacySP00NEv",
+      "va": "0x15a80c"
+    }
+  },
+  {
+    "stringVA": "0x254fef",
+    "text": "File ~b~loaded~s~.",
+    "refVA": "0x157808",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x254fef",
+    "text": "File ~b~loaded~s~.",
+    "refVA": "0x15aa18",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus30Sub_SaveFiles_Load_LegacySP00NEv",
+      "va": "0x15a80c"
+    }
+  },
+  {
+    "stringVA": "0x255002",
+    "text": "~r~Error:~s~ Unable to load file.",
+    "refVA": "0x157858",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x255002",
+    "text": "~r~Error:~s~ Unable to load file.",
+    "refVA": "0x15aa68",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus30Sub_SaveFiles_Load_LegacySP00NEv",
+      "va": "0x15a80c"
+    }
+  },
+  {
+    "stringVA": "0x255002",
+    "text": "~r~Error:~s~ Unable to load file.",
+    "refVA": "0x1da974",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind21VehSaver_ReadFromFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE9GTAentity",
+      "va": "0x1da8a0"
+    }
+  },
+  {
+    "stringVA": "0x2550b8",
+    "text": "Enter filename with extension (file should be in menyooStuff/Audio):",
+    "refVA": "0x158504",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x25516a",
+    "text": "CD-Image Loading Coordinates",
+    "refVA": "0x158dc4",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus18Sub_SaveFiles_LoadEv",
+      "va": "0x157574"
+    }
+  },
+  {
+    "stringVA": "0x255597",
+    "text": "Menyoo Customs",
+    "refVA": "0x15e140",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus21Sub_SelectedEntityOpsEv",
+      "va": "0x15c894"
+    }
+  },
+  {
+    "stringVA": "0x255597",
+    "text": "Menyoo Customs",
+    "refVA": "0x1bd448",
+    "function": {
+      "name": "__ZN3sub8ModShop_Ev",
+      "va": "0x1bcc20"
+    }
+  },
+  {
+    "stringVA": "0x255597",
+    "text": "Menyoo Customs",
+    "refVA": "0x1ca0ec",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x255651",
+    "text": "~r~Error:~s~ There is an entity held in Spooner Mode.",
+    "refVA": "0x16037c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus24Sub_QuickManualPlacementEv",
+      "va": "0x16032c"
+    }
+  },
+  {
+    "stringVA": "0x255687",
+    "text": "~r~Error:~s~ No valid entities found in the database.",
+    "refVA": "0x16045c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus24Sub_QuickManualPlacementEv",
+      "va": "0x16032c"
+    }
+  },
+  {
+    "stringVA": "0x2557b0",
+    "text": "Speech Player  (Doesn't Save)",
+    "refVA": "0x163b18",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x2557ce",
+    "text": "Voice Changer  (Doesn't Save)",
+    "refVA": "0x163b7c",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x2557ec",
+    "text": "Explosions  (Doesn't Save)",
+    "refVA": "0x163be8",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x255807",
+    "text": "Attach Objects (Doesn't Save)",
+    "refVA": "0x163c48",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x255825",
+    "text": "Companion (7 Max) (Doesn't Save)",
+    "refVA": "0x163cbc",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x255846",
+    "text": "Piggyback Ride  (Doesn't Save)",
+    "refVA": "0x163dc0",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x255865",
+    "text": "Shoulder Ride  (Doesn't Save)",
+    "refVA": "0x163ee0",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x2558ee",
+    "text": "~r~Error:~s~ Can't do that to yourself.",
+    "refVA": "0x164224",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x2558ee",
+    "text": "~r~Error:~s~ Can't do that to yourself.",
+    "refVA": "0x164408",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x255916",
+    "text": "~r~Error:~s~ No Waypoint Set.",
+    "refVA": "0x1646f4",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus10Sub_PedOpsEv",
+      "va": "0x163390"
+    }
+  },
+  {
+    "stringVA": "0x255ae5",
+    "text": "~r~Error:~s~ Unable to add model.",
+    "refVA": "0x1689e8",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus24Sub_SpawnProp_FavouritesEv",
+      "va": "0x16861c"
+    }
+  },
+  {
+    "stringVA": "0x255ae5",
+    "text": "~r~Error:~s~ Unable to add model.",
+    "refVA": "0x1d6bc0",
+    "function": {
+      "name": "__ZN3sub23SpawnVehicle_FavouritesEv",
+      "va": "0x1d66f4"
+    }
+  },
+  {
+    "stringVA": "0x255ae5",
+    "text": "~r~Error:~s~ Unable to add model.",
+    "refVA": "0x1d6e40",
+    "function": {
+      "name": "__ZN3sub23SpawnVehicle_FavouritesEv",
+      "va": "0x1d66f4"
+    }
+  },
+  {
+    "stringVA": "0x255c25",
+    "text": "Water Hydrant",
+    "refVA": "0x16adb4",
+    "function": {
+      "name": "__ZN3sub15PedExplosionSubEv",
+      "va": "0x16a950"
+    }
+  },
+  {
+    "stringVA": "0x255c25",
+    "text": "Water Hydrant",
+    "refVA": "0x1ee53c",
+    "function": {
+      "name": "__ZN3sub10KaboomGun_Ev",
+      "va": "0x1ee278"
+    }
+  },
+  {
+    "stringVA": "0x25614f",
+    "text": "~r~Error:~s~ Entity is not in the Spooner Database",
+    "refVA": "0x1792c8",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus25Sub_TaskSequence_TaskListEv",
+      "va": "0x1790d0"
+    }
+  },
+  {
+    "stringVA": "0x2561a9",
+    "text": "~r~Error:~s~ Task list is empty.",
+    "refVA": "0x1793b4",
+    "function": {
+      "name": "__ZN3sub7Spooner8Submenus25Sub_TaskSequence_TaskListEv",
+      "va": "0x1790d0"
+    }
+  },
+  {
+    "stringVA": "0x256d0a",
+    "text": "xs_x18intmod_back_frames",
+    "refVA": "0x17e38c",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x25853d",
+    "text": "xs_x18intvip_lift_frames",
+    "refVA": "0x181540",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x2589d0",
+    "text": "xs_x18intvip_windows_frames",
+    "refVA": "0x181e58",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x2589ec",
+    "text": "xs_x18intvip_windows_frames_em",
+    "refVA": "0x181e90",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x258a0b",
+    "text": "xs_x18intvip_windows_frames_em001",
+    "refVA": "0x181ed4",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x258a2d",
+    "text": "xs_x18intvip_windows_frames_em002",
+    "refVA": "0x181f04",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x258a4f",
+    "text": "xs_x18intvip_windows_frames_em003",
+    "refVA": "0x181f40",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x258a71",
+    "text": "xs_x18intvip_windows_frames_em004",
+    "refVA": "0x181f70",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x258a93",
+    "text": "xs_x18intvip_windows_frames_em005",
+    "refVA": "0x181fac",
+    "function": {
+      "name": "__GLOBAL__sub_I_ArenaWar.cpp",
+      "va": "0x17d47c"
+    }
+  },
+  {
+    "stringVA": "0x25ad18",
+    "text": "Mission Carpark",
+    "refVA": "0x19a3b4",
+    "function": {
+      "name": "__GLOBAL__sub_I_Locations.cpp",
+      "va": "0x1980f0"
+    }
+  },
+  {
+    "stringVA": "0x25ae8c",
+    "text": "CS1_02_cf_offmission",
+    "refVA": "0x192b28",
+    "function": {
+      "name": "___cxx_global_var_init.262",
+      "va": "0x1926e0"
+    }
+  },
+  {
+    "stringVA": "0x25b0a7",
+    "text": "post_hiest_unload",
+    "refVA": "0x193360",
+    "function": {
+      "name": "___cxx_global_var_init.262",
+      "va": "0x1926e0"
+    }
+  },
+  {
+    "stringVA": "0x25b158",
+    "text": "refit_unload",
+    "refVA": "0x193634",
+    "function": {
+      "name": "___cxx_global_var_init.262",
+      "va": "0x1926e0"
+    }
+  },
+  {
+    "stringVA": "0x25b7ad",
+    "text": "Monochrome 1",
+    "refVA": "0x19626c",
+    "function": {
+      "name": "___cxx_global_var_init.417",
+      "va": "0x195724"
+    }
+  },
+  {
+    "stringVA": "0x25b7ba",
+    "text": "Monochrome 2",
+    "refVA": "0x19635c",
+    "function": {
+      "name": "___cxx_global_var_init.417",
+      "va": "0x195724"
+    }
+  },
+  {
+    "stringVA": "0x25b7c7",
+    "text": "Monochrome 3",
+    "refVA": "0x19644c",
+    "function": {
+      "name": "___cxx_global_var_init.417",
+      "va": "0x195724"
+    }
+  },
+  {
+    "stringVA": "0x25ba33",
+    "text": "Bridge (Train Crash Location)",
+    "refVA": "0x19e86c",
+    "function": {
+      "name": "__GLOBAL__sub_I_Locations.cpp",
+      "va": "0x1980f0"
+    }
+  },
+  {
+    "stringVA": "0x25bb32",
+    "text": "Trench (Plane Crash Location)",
+    "refVA": "0x19ed50",
+    "function": {
+      "name": "__GLOBAL__sub_I_Locations.cpp",
+      "va": "0x1980f0"
+    }
+  },
+  {
+    "stringVA": "0x25bb50",
+    "text": "Plane_crash_trench",
+    "refVA": "0x19ed80",
+    "function": {
+      "name": "__GLOBAL__sub_I_Locations.cpp",
+      "va": "0x1980f0"
+    }
+  },
+  {
+    "stringVA": "0x25bc0f",
+    "text": "Underwater",
+    "refVA": "0x19f37c",
+    "function": {
+      "name": "__GLOBAL__sub_I_Locations.cpp",
+      "va": "0x1980f0"
+    }
+  },
+  {
+    "stringVA": "0x25bc1a",
+    "text": "Online Related",
+    "refVA": "0x19f3a4",
+    "function": {
+      "name": "__GLOBAL__sub_I_Locations.cpp",
+      "va": "0x1980f0"
+    }
+  },
+  {
+    "stringVA": "0x25dff4",
+    "text": "Mission Objective",
+    "refVA": "0x1a777c",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus16Sub_TeleportMainEv",
+      "va": "0x1a7668"
+    }
+  },
+  {
+    "stringVA": "0x25e02b",
+    "text": "Update to current",
+    "refVA": "0x1a7c08",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus16Sub_CustomCoordsEv",
+      "va": "0x1a7ae8"
+    }
+  },
+  {
+    "stringVA": "0x25e049",
+    "text": "SavedMapLocations.xml",
+    "refVA": "0x1a89c8",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv",
+      "va": "0x1a8950"
+    }
+  },
+  {
+    "stringVA": "0x25e05f",
+    "text": "SavedMapLocations",
+    "refVA": "0x1a8adc",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv",
+      "va": "0x1a8950"
+    }
+  },
+  {
+    "stringVA": "0x25e05f",
+    "text": "SavedMapLocations",
+    "refVA": "0x1a8b94",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv",
+      "va": "0x1a8950"
+    }
+  },
+  {
+    "stringVA": "0x25e071",
+    "text": "Save Current Location",
+    "refVA": "0x1a8bb0",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv",
+      "va": "0x1a8950"
+    }
+  },
+  {
+    "stringVA": "0x25e08b",
+    "text": "Location ~b~saved~s~.",
+    "refVA": "0x1a8f00",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind8Submenus18Sub_SavedLocationsEv",
+      "va": "0x1a8950"
+    }
+  },
+  {
+    "stringVA": "0x25e3a0",
+    "text": "~r~Error:~s~ Too many entities in world.",
+    "refVA": "0x1a9e20",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind6Yachts11CreateYachtERNS1_23YachtBuildInfoStructureE",
+      "va": "0x1a9db0"
+    }
+  },
+  {
+    "stringVA": "0x25e3e1",
+    "text": "~r~Error:~s~ Unable to build yacht. Try again.",
+    "refVA": "0x1aa404",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind6Yachts11CreateYachtERNS1_23YachtBuildInfoStructureE",
+      "va": "0x1a9db0"
+    }
+  },
+  {
+    "stringVA": "0x25e5c5",
+    "text": "Menyoo Yacht",
+    "refVA": "0x1acecc",
+    "function": {
+      "name": "__ZN3sub24TeleportLocations_catind6Yachts11CreateYachtERNS1_23YachtBuildInfoStructureE",
+      "va": "0x1a9db0"
+    }
+  },
+  {
+    "stringVA": "0x25ec87",
+    "text": "Gun Metal",
+    "refVA": "0x1c87c4",
+    "function": {
+      "name": "__GLOBAL__sub_I_VehicleModShop.cpp",
+      "va": "0x1c6b40"
+    }
+  },
+  {
+    "stringVA": "0x25eef4",
+    "text": "Standard Metallic",
+    "refVA": "0x1ba760",
+    "function": {
+      "name": "__ZN3sub12MSPaints_RGBEv",
+      "va": "0x1ba6e0"
+    }
+  },
+  {
+    "stringVA": "0x25ef06",
+    "text": "Dark Metallic",
+    "refVA": "0x1ba7a4",
+    "function": {
+      "name": "__ZN3sub12MSPaints_RGBEv",
+      "va": "0x1ba6e0"
+    }
+  },
+  {
+    "stringVA": "0x25ef14",
+    "text": "Bright Metallic",
+    "refVA": "0x1ba7d0",
+    "function": {
+      "name": "__ZN3sub12MSPaints_RGBEv",
+      "va": "0x1ba6e0"
+    }
+  },
+  {
+    "stringVA": "0x25ef24",
+    "text": "Brushed Metal",
+    "refVA": "0x1ba848",
+    "function": {
+      "name": "__ZN3sub12MSPaints_RGBEv",
+      "va": "0x1ba6e0"
+    }
+  },
+  {
+    "stringVA": "0x25f1d4",
+    "text": "~r~Error:~s~ Vehicle has no extras.",
+    "refVA": "0x1bf510",
+    "function": {
+      "name": "__ZN3sub8ModShop_Ev",
+      "va": "0x1bcc20"
+    }
+  },
+  {
+    "stringVA": "0x25f763",
+    "text": "Drive On Water",
+    "refVA": "0x1cad78",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cb340",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cb3dc",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cb8fc",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cbbc0",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cbc2c",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cbc98",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cc1f0",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cc2a4",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cc370",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cc420",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cc484",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cc504",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f7cd",
+    "text": "~r~Error:~s~ You are not in a vehicle.",
+    "refVA": "0x1cd274",
+    "function": {
+      "name": "__ZN3sub9PVOpsSub_Ev",
+      "va": "0x1ccee4"
+    }
+  },
+  {
+    "stringVA": "0x25f7f4",
+    "text": "~r~Error:~s~ You are not in a helicopter.",
+    "refVA": "0x1cb850",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25f8bd",
+    "text": "You can drive and walk on water now!",
+    "refVA": "0x1cbdf8",
+    "function": {
+      "name": "__ZN3sub10VehicleOpsEv",
+      "va": "0x1c9c64"
+    }
+  },
+  {
+    "stringVA": "0x25fb05",
+    "text": "Water Hydrants",
+    "refVA": "0x1cdfd0",
+    "function": {
+      "name": "__ZN3sub15VehicleWeapons_Ev",
+      "va": "0x1cdd48"
+    }
+  },
+  {
+    "stringVA": "0x25fd73",
+    "text": "Saved Vehicles",
+    "refVA": "0x1d3b18",
+    "function": {
+      "name": "__ZN3sub13SpawnVehicle_Ev",
+      "va": "0x1d3a14"
+    }
+  },
+  {
+    "stringVA": "0x25fd73",
+    "text": "Saved Vehicles",
+    "refVA": "0x1de37c",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind12Sub_VehSaverEv",
+      "va": "0x1de2a4"
+    }
+  },
+  {
+    "stringVA": "0x25fe89",
+    "text": "Reload Previews",
+    "refVA": "0x1d4d04",
+    "function": {
+      "name": "__ZN3sub20SpawnVehicle_OptionsEv",
+      "va": "0x1d4608"
+    }
+  },
+  {
+    "stringVA": "0x25ff2e",
+    "text": "~r~Error:~s~ Unable to remove model.",
+    "refVA": "0x1d6ea4",
+    "function": {
+      "name": "__ZN3sub23SpawnVehicle_FavouritesEv",
+      "va": "0x1d66f4"
+    }
+  },
+  {
+    "stringVA": "0x25ff66",
+    "text": "~r~Error:~s~ Invalid vehicle.",
+    "refVA": "0x1d7fa8",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x25ff84",
+    "text": "menyoo_ver",
+    "refVA": "0x1d80e0",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x25ff84",
+    "text": "menyoo_ver",
+    "refVA": "0x1f5d0c",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind6CreateE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x1f5c60"
+    }
+  },
+  {
+    "stringVA": "0x25ff9f",
+    "text": "Vehicle saved - ",
+    "refVA": "0x1da14c",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x25ffb5",
+    "text": "Unable to save vehicle.",
+    "refVA": "0x1da238",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19VehSaver_SaveToFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE10GTAvehicle",
+      "va": "0x1d7ec8"
+    }
+  },
+  {
+    "stringVA": "0x25ffcd",
+    "text": "Unable to load vehicle file ",
+    "refVA": "0x1da924",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind21VehSaver_ReadFromFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE9GTAentity",
+      "va": "0x1da8a0"
+    }
+  },
+  {
+    "stringVA": "0x25ffea",
+    "text": "Loaded vehicle file ",
+    "refVA": "0x1dd318",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind21VehSaver_ReadFromFileENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE9GTAentity",
+      "va": "0x1da8a0"
+    }
+  },
+  {
+    "stringVA": "0x26007b",
+    "text": "Saved Vehicle Carvariations",
+    "refVA": "0x1de084",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind11saveCarVarsE10GTAvehicle",
+      "va": "0x1ddb98"
+    }
+  },
+  {
+    "stringVA": "0x2600b8",
+    "text": "Save Current Vehicle",
+    "refVA": "0x1de6d8",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind12Sub_VehSaverEv",
+      "va": "0x1de2a4"
+    }
+  },
+  {
+    "stringVA": "0x2600d3",
+    "text": "~r~Error~s~ renaming file.",
+    "refVA": "0x1e0c64",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19Sub_VehSaver_InItemEv",
+      "va": "0x1e006c"
+    }
+  },
+  {
+    "stringVA": "0x2600d3",
+    "text": "~r~Error~s~ renaming file.",
+    "refVA": "0x1f8508",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind19Sub_Loadouts_InItemEv",
+      "va": "0x1f7f48"
+    }
+  },
+  {
+    "stringVA": "0x2600ee",
+    "text": "~r~Error~s~ deleting file.",
+    "refVA": "0x1e0640",
+    "function": {
+      "name": "__ZN3sub19VehicleSaver_catind19Sub_VehSaver_InItemEv",
+      "va": "0x1e006c"
+    }
+  },
+  {
+    "stringVA": "0x2600ee",
+    "text": "~r~Error~s~ deleting file.",
+    "refVA": "0x1f86f0",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind19Sub_Loadouts_InItemEv",
+      "va": "0x1f7f48"
+    }
+  },
+  {
+    "stringVA": "0x2602f7",
+    "text": "~b~Note:~s~ You cannot use other Menyoo weapon mods with this on.",
+    "refVA": "0x1ec658",
+    "function": {
+      "name": "__ZN3sub9WeaponopsEv",
+      "va": "0x1eb8c4"
+    }
+  },
+  {
+    "stringVA": "0x26083e",
+    "text": "~r~Error:~s~ Unable to add weapon.",
+    "refVA": "0x1f304c",
+    "function": {
+      "name": "__ZN3sub23WeaponFavourites_catind20Sub_WeaponFavouritesEv",
+      "va": "0x1f2b54"
+    }
+  },
+  {
+    "stringVA": "0x26083e",
+    "text": "~r~Error:~s~ Unable to add weapon.",
+    "refVA": "0x1f32a4",
+    "function": {
+      "name": "__ZN3sub23WeaponFavourites_catind20Sub_WeaponFavouritesEv",
+      "va": "0x1f2b54"
+    }
+  },
+  {
+    "stringVA": "0x26088d",
+    "text": "~r~Error:~s~ Unable to remove weapon.",
+    "refVA": "0x1f3304",
+    "function": {
+      "name": "__ZN3sub23WeaponFavourites_catind20Sub_WeaponFavouritesEv",
+      "va": "0x1f2b54"
+    }
+  },
+  {
+    "stringVA": "0x26099f",
+    "text": "Loadout",
+    "refVA": "0x1f5cf8",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind6CreateE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x1f5c60"
+    }
+  },
+  {
+    "stringVA": "0x26099f",
+    "text": "Loadout",
+    "refVA": "0x1f6078",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind5ApplyE6GTApedRKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE",
+      "va": "0x1f600c"
+    }
+  },
+  {
+    "stringVA": "0x2609c8",
+    "text": "Save Current Loadout",
+    "refVA": "0x1f656c",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind12Sub_LoadoutsEv",
+      "va": "0x1f64e0"
+    }
+  },
+  {
+    "stringVA": "0x2609dd",
+    "text": "Enter loadout name:",
+    "refVA": "0x1f728c",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind12Sub_LoadoutsEv",
+      "va": "0x1f64e0"
+    }
+  },
+  {
+    "stringVA": "0x2609f1",
+    "text": "Loadout ~b~saved~s~.",
+    "refVA": "0x1f7460",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind12Sub_LoadoutsEv",
+      "va": "0x1f64e0"
+    }
+  },
+  {
+    "stringVA": "0x260a06",
+    "text": "~r~Error:~s~ Unable to save loadout.",
+    "refVA": "0x1f7508",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind12Sub_LoadoutsEv",
+      "va": "0x1f64e0"
+    }
+  },
+  {
+    "stringVA": "0x260a2b",
+    "text": "Loadout ~b~applied~s~.",
+    "refVA": "0x1f825c",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind19Sub_Loadouts_InItemEv",
+      "va": "0x1f7f48"
+    }
+  },
+  {
+    "stringVA": "0x260a42",
+    "text": "~r~Error~s~ applying loadout.",
+    "refVA": "0x1f82ac",
+    "function": {
+      "name": "__ZN3sub22WeaponsLoadouts_catind19Sub_Loadouts_InItemEv",
+      "va": "0x1f7f48"
+    }
+  },
+  {
+    "stringVA": "0x260b42",
+    "text": "Water Hack (For Waves At Beaches)",
+    "refVA": "0x1fa684",
+    "function": {
+      "name": "__ZN3sub11WeatherOps_Ev",
+      "va": "0x1f9e9c"
+    }
+  },
+  {
+    "stringVA": "0x260c03",
+    "text": "/menyooStuff",
+    "refVA": "0x1fc358",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c10",
+    "text": "/menyooStuff/Vehicle",
+    "refVA": "0x1fc380",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c25",
+    "text": "/menyooStuff/Outfit",
+    "refVA": "0x1fc3a8",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c39",
+    "text": "/menyooStuff/Spooner",
+    "refVA": "0x1fc3cc",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c4e",
+    "text": "/menyooStuff/Audio",
+    "refVA": "0x1fc3f0",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c61",
+    "text": "/menyooStuff/Graphics",
+    "refVA": "0x1fc40c",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c77",
+    "text": "/menyooStuff/Graphics/Speedo",
+    "refVA": "0x1fc44c",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260c94",
+    "text": "/menyooStuff/WeaponsLoadout",
+    "refVA": "0x1fc48c",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260cb0",
+    "text": "/menyooStuff/Language",
+    "refVA": "0x1fc4b0",
+    "function": {
+      "name": "__GLOBAL__sub_I_ExePath.cpp",
+      "va": "0x1fc328"
+    }
+  },
+  {
+    "stringVA": "0x260cdb",
+    "text": "menyooLog.txt",
+    "refVA": "0x1fcb8c",
+    "function": {
+      "name": "__GLOBAL__sub_I_FileLogger.cpp",
+      "va": "0x1fcb78"
+    }
+  },
+  {
+    "stringVA": "0x260ce9",
+    "text": "Menyoo ",
+    "refVA": "0x1fc61c",
+    "function": {
+      "name": "__ZN3ige10FileLoggerC2ENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE",
+      "va": "0x1fc508"
+    }
+  },
+  {
+    "stringVA": "0x260d03",
+    "text": "ERROR: ",
+    "refVA": "0x1fcab4",
+    "function": {
+      "name": "__ZlsRNSt3__114basic_ofstreamIcNS_11char_traitsIcEEEEN3ige7LogTypeE",
+      "va": "0x1fca18"
+    }
+  },
+  {
+    "stringVA": "0x260e01",
+    "text": "/menyooConfig.ini",
+    "refVA": "0x1ff480",
+    "function": {
+      "name": "__ZL24ios_prepare_menyoo_stuffv",
+      "va": "0x1ff3b0"
+    }
+  },
+  {
+    "stringVA": "0x260e13",
+    "text": "/scripts/menyooStuff",
+    "refVA": "0x1ff7d4",
+    "function": {
+      "name": "__ZL24ios_prepare_menyoo_stuffv",
+      "va": "0x1ff3b0"
+    }
+  },
+  {
+    "stringVA": "0x260f2e",
+    "text": "No error",
+    "refVA": "0x20ad94",
+    "function": {
+      "name": "__ZNK4pugi18xpath_parse_result11descriptionEv",
+      "va": "0x20ad90"
+    }
+  },
+  {
+    "stringVA": "0x261134",
+    "text": "Unknown error",
+    "refVA": "0x207fc4",
+    "function": {
+      "name": "__ZNK4pugi16xml_parse_result11descriptionEv",
+      "va": "0x207fa8"
+    }
+  },
+  {
+    "stringVA": "0x26129d",
+    "text": "<?xml version=\"1.0\"",
+    "refVA": "0x2099f8",
+    "function": {
+      "name": "__ZNK4pugi12xml_document4saveERNS_10xml_writerEPKcjNS_12xml_encodingE",
+      "va": "0x209924"
+    }
+  },
+  {
+    "stringVA": "0x2612fd",
+    "text": "_result.error",
+    "refVA": "0x20a5e4",
+    "function": {
+      "name": "__ZN4pugi15xpath_exceptionC2ERKNS_18xpath_parse_resultE",
+      "va": "0x20a598"
+    }
+  },
+  {
+    "stringVA": "0x2612fd",
+    "text": "_result.error",
+    "refVA": "0x20a658",
+    "function": {
+      "name": "__ZN4pugi15xpath_exceptionC1ERKNS_18xpath_parse_resultE",
+      "va": "0x20a60c"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20ad60",
+    "function": {
+      "name": "__ZN4pugi18xpath_parse_resultC2Ev",
+      "va": "0x20ad60"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20ad70",
+    "function": {
+      "name": "__ZN4pugi18xpath_parse_resultC1Ev",
+      "va": "0x20ad70"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20c114",
+    "function": {
+      "name": "__ZN4pugi11xpath_queryC2EPKcPNS_18xpath_variable_setE",
+      "va": "0x20c0d8"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20c878",
+    "function": {
+      "name": "__ZN4pugi11xpath_queryC2Ev",
+      "va": "0x20c878"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20c88c",
+    "function": {
+      "name": "__ZN4pugi11xpath_queryC1Ev",
+      "va": "0x20c88c"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20c9d0",
+    "function": {
+      "name": "__ZN4pugi11xpath_queryC2EOS0_",
+      "va": "0x20c9d0"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20c9f8",
+    "function": {
+      "name": "__ZN4pugi11xpath_queryC1EOS0_",
+      "va": "0x20c9f8"
+    }
+  },
+  {
+    "stringVA": "0x26133c",
+    "text": "Internal error",
+    "refVA": "0x20ca9c",
+    "function": {
+      "name": "__ZN4pugi11xpath_queryaSEOS0_",
+      "va": "0x20ca20"
+    }
+  },
+  {
+    "stringVA": "0x261952",
+    "text": "error_oom",
+    "refVA": "0x21b8c4",
+    "function": {
+      "name": "_OUTLINED_FUNCTION_28",
+      "va": "0x21b8c4"
+    }
+  },
+  {
+    "stringVA": "0x26195c",
+    "text": "_alloc->_error",
+    "refVA": "0x21b8d4",
+    "function": {
+      "name": "_OUTLINED_FUNCTION_28",
+      "va": "0x21b8c4"
+    }
+  },
+  {
+    "stringVA": "0x2622d7",
+    "text": "load_stream_data_noseek",
+    "refVA": "0x208a74",
+    "function": {
+      "name": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIcNS1_11char_traitsIcEEEEjNS_12xml_encodingE",
+      "va": "0x208634"
+    }
+  },
+  {
+    "stringVA": "0x2622d7",
+    "text": "load_stream_data_noseek",
+    "refVA": "0x208abc",
+    "function": {
+      "name": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIcNS1_11char_traitsIcEEEEjNS_12xml_encodingE",
+      "va": "0x208634"
+    }
+  },
+  {
+    "stringVA": "0x2622d7",
+    "text": "load_stream_data_noseek",
+    "refVA": "0x208f7c",
+    "function": {
+      "name": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIwNS1_11char_traitsIwEEEEj",
+      "va": "0x208b54"
+    }
+  },
+  {
+    "stringVA": "0x2622d7",
+    "text": "load_stream_data_noseek",
+    "refVA": "0x208fc4",
+    "function": {
+      "name": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIwNS1_11char_traitsIwEEEEj",
+      "va": "0x208b54"
+    }
+  },
+  {
+    "stringVA": "0x26232d",
+    "text": "load_stream_data_seek",
+    "refVA": "0x208a98",
+    "function": {
+      "name": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIcNS1_11char_traitsIcEEEEjNS_12xml_encodingE",
+      "va": "0x208634"
+    }
+  },
+  {
+    "stringVA": "0x26232d",
+    "text": "load_stream_data_seek",
+    "refVA": "0x208fa0",
+    "function": {
+      "name": "__ZN4pugi12xml_document4loadERNSt3__113basic_istreamIwNS1_11char_traitsIwEEEEj",
+      "va": "0x208b54"
+    }
+  },
+  {
+    "stringVA": "0x262363",
+    "text": "[Menyoo] %s: %s\n",
+    "refVA": "0x21bdc8",
+    "function": {
+      "name": "_MessageBoxA",
+      "va": "0x21bd94"
+    }
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "name": "___gss_c_nt_hostbased_service_oid_desc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___gss_c_nt_user_name_oid_desc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___gss_krb5_mechanism_oid_desc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___gss_ntlm_mechanism_oid_desc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___gss_spnego_mechanism_oid_desc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_fail",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "___stack_chk_guard",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_free",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_accept_sec_context",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_acquire_cred",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_acquire_cred_with_password",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_delete_sec_context",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_display_name",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_display_status",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_get_mic",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_import_name",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_indicate_mechs",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_init_sec_context",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_inquire_context",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_oid_equal",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_release_buffer",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_release_cred",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_release_name",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_release_oid_set",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_unwrap",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_verify_mic",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_gss_wrap",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_malloc",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memchr",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memcmp",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_memcpy",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "dyld_stub_binder",
+    "type": 1,
+    "sect": 0,
+    "value": 0
+  },
+  {
+    "name": "_NetSecurityNative_InitiateCredSpNego",
+    "type": 15,
+    "sect": 1,
+    "value": 16384
+  },
+  {
+    "name": "_NetSecurityNative_DeleteSecContext",
+    "type": 15,
+    "sect": 1,
+    "value": 16496
+  },
+  {
+    "name": "_NetSecurityNative_DisplayMinorStatus",
+    "type": 15,
+    "sect": 1,
+    "value": 16504
+  },
+  {
+    "name": "_NetSecurityNative_DisplayMajorStatus",
+    "type": 15,
+    "sect": 1,
+    "value": 16620
+  },
+  {
+    "name": "_NetSecurityNative_ImportUserName",
+    "type": 15,
+    "sect": 1,
+    "value": 16736
+  },
+  {
+    "name": "_NetSecurityNative_ImportPrincipalName",
+    "type": 15,
+    "sect": 1,
+    "value": 16828
+  },
+  {
+    "name": "_NetSecurityNative_InitSecContext",
+    "type": 15,
+    "sect": 1,
+    "value": 17092
+  },
+  {
+    "name": "_NetSecurityNative_InitSecContextEx",
+    "type": 15,
+    "sect": 1,
+    "value": 17356
+  },
+  {
+    "name": "_NetSecurityNative_AcceptSecContext",
+    "type": 15,
+    "sect": 1,
+    "value": 17660
+  },
+  {
+    "name": "_NetSecurityNative_GetUser",
+    "type": 15,
+    "sect": 1,
+    "value": 17876
+  },
+  {
+    "name": "_NetSecurityNative_ReleaseCred",
+    "type": 15,
+    "sect": 1,
+    "value": 18056
+  },
+  {
+    "name": "_NetSecurityNative_ReleaseGssBuffer",
+    "type": 15,
+    "sect": 1,
+    "value": 18060
+  },
+  {
+    "name": "_NetSecurityNative_ReleaseName",
+    "type": 15,
+    "sect": 1,
+    "value": 18144
+  },
+  {
+    "name": "_NetSecurityNative_Wrap",
+    "type": 15,
+    "sect": 1,
+    "value": 18148
+  },
+  {
+    "name": "_NetSecurityNative_Unwrap",
+    "type": 15,
+    "sect": 1,
+    "value": 18280
+  },
+  {
+    "name": "_NetSecurityNative_GetMic",
+    "type": 15,
+    "sect": 1,
+    "value": 18412
+  },
+  {
+    "name": "_NetSecurityNative_VerifyMic",
+    "type": 15,
+    "sect": 1,
+    "value": 18524
+  },
+  {
+    "name": "_NetSecurityNative_AcquireAcceptorCred",
+    "type": 15,
+    "sect": 1,
+    "value": 18624
+  },
+  {
+    "name": "_NetSecurityNative_InitiateCredWithPassword",
+    "type": 15,
+    "sect": 1,
+    "value": 18656
+  },
+  {
+    "name": "_NetSecurityNative_IsNtlmInstalled",
+    "type": 15,
+    "sect": 1,
+    "value": 18768
+  },
+  {
+    "name": "_NetSecurityNative_EnsureGssInitialized",
+    "type": 15,
+    "sect": 1,
+    "value": 19008
+  },
+  {
+    "name": "__dyld_private",
+    "type": 14,
+    "sect": 8,
+    "value": 33040
+  },
+  {
+    "name": "_sccsid",
+    "type": 14,
+    "sect": 8,
+    "value": 33048
+  }
+]

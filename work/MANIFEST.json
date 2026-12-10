@@ -1,0 +1,331 @@
+{
+  "package": "GTA5-12.3-source-recovery",
+  "generatedAt": "2026-12-08T12:53:53.777Z",
+  "entries": [
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/CMakeLists.txt",
+      "bytes": 373,
+      "sha256": "ccd4c4b7357344ebd6fd39772efae155eb5baaa54a560be62e1507ff1274e05c"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__d3d11.dylib.S",
+      "bytes": 85700,
+      "sha256": "cc3f53a1a0aa2225351ceb7ab80a63ce8814002ccc9af8e8f818e7a3506bc870"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__dxgi.dylib.S",
+      "bytes": 98009,
+      "sha256": "6f8c33db2bf4a2d435d571fd1206520d5bbce8a953b31532c21e36381ff8a517"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__libgtacompat.dylib.S",
+      "bytes": 167871,
+      "sha256": "d250a7b1bc5da2359739a148e7c29505e25c1151e8b731a2db24fa33ee5240c1"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__libgtamsl.dylib.S",
+      "bytes": 131279,
+      "sha256": "618d5ca9fcc341165499398b67dd5ce53a6572a2f89c47c4d84ea48215d085f9"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__Menyoo.shv.dylib.S",
+      "bytes": 102867,
+      "sha256": "0ca8299cd6dcc24f6bdef7132d9143edb6940d460d69ed63a14a34ef8c1d74c6"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__ScriptHookV.dylib.S",
+      "bytes": 79524,
+      "sha256": "303f49250995957aed92cbab77565e3efe7bcaaa03a82012156df129d5708291"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/Frameworks__winemetal.dylib.S",
+      "bytes": 117389,
+      "sha256": "b36a2fe81e3228f49ef79d6639ebbcdd8526c0b407cd1b50088bd6ad7b85205c"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/disasm/GTA5.S",
+      "bytes": 267417,
+      "sha256": "ee4325b9938219b059b4352b286173f224123fd7cc9a5fa8ead542e9022c3a9e"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/include/Frameworks__libgtacompat.dylib.objc.h",
+      "bytes": 52726,
+      "sha256": "0bde8605461699135135cea4169d3f3739e97cbc557ef45f144ea542dcf03ab2"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/include/Frameworks__ScriptHookV.dylib.objc.h",
+      "bytes": 19554,
+      "sha256": "19f58396baff372bbc7613d7cbb5e8a4bd51f90e299a2ec26e3dfc9c656cd58e"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/include/recovered_registry.h",
+      "bytes": 375,
+      "sha256": "f23b75cf3152ca51c8c36f779121aac7014299ffb0d801fa134ad588b878f995"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/manifest.json",
+      "bytes": 1764,
+      "sha256": "d716da41bb38046af3ec6d75b57176415c73003ab600765d1a1625dcb763537d"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__d3d11.dylib.tsv",
+      "bytes": 2630071,
+      "sha256": "b47d6eadeb22594f38664639f30a0c36d44e2baab56e462b698cfc50828cebca"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__dxgi.dylib.tsv",
+      "bytes": 109614,
+      "sha256": "be098e7075e0dbd0b7bf7f7553c8a48734b4925d0f94e8331934ed12712c06b6"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__libgtacompat.dylib.tsv",
+      "bytes": 1061312,
+      "sha256": "35885895f28fb9a8f132da53d6bcd40cd27208194a2a9df60a0374eeb736641b"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__libgtamsl.dylib.tsv",
+      "bytes": 1181778,
+      "sha256": "336e8b90e39b4c9a5e0c5adc3e62635d55d62cd248913c4f833dceea8bbcb0df"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__Menyoo.shv.dylib.tsv",
+      "bytes": 850054,
+      "sha256": "c030efa6895a188e3224dfa5794a43765c9436326ac5d78bbf88c9c4d200a86b"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__ScriptHookV.dylib.tsv",
+      "bytes": 152402,
+      "sha256": "da7e353a52f3f512c5af8a518a148f4ec323d07bf4fc8f277fd611880644287b"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/Frameworks__winemetal.dylib.tsv",
+      "bytes": 10601870,
+      "sha256": "3c1d1bc36effb00ab19bbbca546cef284ee73b46d79d9c29f42c5853636851af"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/GTA5.tsv",
+      "bytes": 27750341,
+      "sha256": "86fdfabec3fb2d09481f5404cf5e2c93601343865b9e871ec34e95d9bfa5845f"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/launcher.tsv",
+      "bytes": 469468,
+      "sha256": "2f03adbb5d6fa8f66e9eb15cfc435cbba49c4330d8929bf066ac4d9e536a9eab"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/online.tsv",
+      "bytes": 2436701,
+      "sha256": "c725bd2c4cf91077b8b29593dbd9c6dd874167c34bb77f3c7ff8f15eed386446"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/other.tsv",
+      "bytes": 33337247,
+      "sha256": "483043b4a9f50d8ac82a66ac0c7124fda88a482240c07285ca2f883bf5e8c3e0"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/render.tsv",
+      "bytes": 4751911,
+      "sha256": "f8e06a7e0df14524807cec95884fc6096687c6d70b6ab0f4a33f1a35551eab8f"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/runtime.tsv",
+      "bytes": 4273624,
+      "sha256": "5d1e89a76b226848f116e3ee4a37de124580ea143a8fed1bd79eae76ec4c6cbe"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/maps/trainer.tsv",
+      "bytes": 600195,
+      "sha256": "517e7ce1efb113d0cfc3f264f68e8ba4d598966bca5cf31c84adc35ac5871ebd"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/README.md",
+      "bytes": 2395,
+      "sha256": "edde4794822c8b0c1b02929dbb4d370f85d33aebc95f705c681d14f2532e4610"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/src/main.cpp",
+      "bytes": 330,
+      "sha256": "cc52039188dfa355beaf34243c503febd8fce1b9cd2c6bf622a1dca8b25bba08"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/src/recovered_registry.cpp",
+      "bytes": 2288088,
+      "sha256": "06172548113b744e62972305247cad7661c622ee30fb0699c4836068885a19e1"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__d3d11.dylib.json",
+      "bytes": 30994,
+      "sha256": "8359eb74dddc31660bfad4ee41f87a12d2f8772b8f44329bbbe00d92121c9d12"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__d3d11.dylib.S",
+      "bytes": 148336,
+      "sha256": "c64fc63c0eea51fcb4acfe8837c5502d2dcba56c371ef9d584e94cc368677d8f"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__dxgi.dylib.json",
+      "bytes": 26123,
+      "sha256": "e4753541f3805153db40ad528f76595435ebbabeb233946adbba438c8624b213"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__dxgi.dylib.S",
+      "bytes": 192540,
+      "sha256": "77b98f7432aba241f8f055d067cf1fed20c875440cbb827110e66ebe707e3824"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__libgtacompat.dylib.json",
+      "bytes": 44208,
+      "sha256": "0f9c51ad93dc445195e94e0cc7c5cdd85679b03c2e52fe6cfdd30a2423e21396"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__libgtacompat.dylib.S",
+      "bytes": 306545,
+      "sha256": "7c762981144e9aec766c802f8f33399fe3cd90cf7c2ceaa45caa29cc3589a200"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__libgtamsl.dylib.json",
+      "bytes": 24316,
+      "sha256": "504d4c5df785e83760abc1b5f6d2086c2c64a5f1f144ba485636a47eb475e257"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__libgtamsl.dylib.S",
+      "bytes": 160376,
+      "sha256": "98b2322339eaa5a8df9adb5d530c6ea23bf668ae602451243fb4166defa2575c"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__Menyoo.shv.dylib.json",
+      "bytes": 34657,
+      "sha256": "0e24830ae4c352fbdd211282690add35e64746dd078c0164450506dd580b7b72"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__Menyoo.shv.dylib.S",
+      "bytes": 326172,
+      "sha256": "33da28e26a7db3dcf41245c3a4b1f7ce67dbddb1f2d3576fb1f1055abcc6ea87"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__ScriptHookV.dylib.json",
+      "bytes": 11844,
+      "sha256": "2a758113adcc5e25216a38641eb108094fb7b73b3bbc0a975b942dc9d35bafe3"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__ScriptHookV.dylib.S",
+      "bytes": 103512,
+      "sha256": "ea124360b574f47d3f264f8e84a41c5595b51ff151981622f1b6f0aeb210e43c"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__winemetal.dylib.json",
+      "bytes": 24846,
+      "sha256": "00d2d00333de14986eb8245c743c512fd8754a2bee2f365883d27bbe82a98474"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/Frameworks__winemetal.dylib.S",
+      "bytes": 91889,
+      "sha256": "4548fe8e9145d6f08f5d12568aa14f4b9654985658ef2391be65df1f52a47600"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/GTA5.json",
+      "bytes": 32843,
+      "sha256": "dc27a16302d4bae63514a5b883308fe0e0add6863539a29809516ab269783d39"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/GTA5.S",
+      "bytes": 257654,
+      "sha256": "fa8841d6d3f8d6448873de7143356c09f65338484010f50f86651a2b464b1123"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/recovered/targeted/manifest.json",
+      "bytes": 1721,
+      "sha256": "6fbe4cf3a4a9f566df8d9acd66d79256cc74a9915f6ed57ebed771b067dace75"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/report/inventory.md",
+      "bytes": 2259,
+      "sha256": "1fec82a0e7eef336e85bd2b361f0ab5b592347e07165fc9f6f58cc975019047e"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/report/reverse-analysis.md",
+      "bytes": 3125,
+      "sha256": "31ac4ba4422ce15e19f0b89fce277fc9b23e6d9f92cba748c9c8f3027881d8b7"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/SOURCE-RECOVERY.md",
+      "bytes": 6100,
+      "sha256": "40f099d9c5d949f4991e7f2bed7d1e069b61db1b495e8545555bfc3d6dfa29f6"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/source-verbatim/Info.plist",
+      "bytes": 4638,
+      "sha256": "27d6afeff82c9860aeb32121fc8dd24e447bf0bdec7fa68ec2a4bde6463227fb"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/source-verbatim/launcher_template.json",
+      "bytes": 267241,
+      "sha256": "6f783b5e9fef7f94e14a9839d2413d6fd1a141900d92f17c0d7d92d64de1eb44"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/source-verbatim/launcher_zh-Hans.json",
+      "bytes": 369501,
+      "sha256": "f22c001cdf25ad0e1a4c8e073d76cbb6311042c0eeb8e9e8c8c89e00e45bb3fe"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/source-verbatim/metal_pipelines.txt",
+      "bytes": 200871,
+      "sha256": "0eba897815de229a193091c285700f152e101e1ce2b5ef0f867e4eead82e21f3"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/arm64tool.mjs",
+      "bytes": 11175,
+      "sha256": "7f572d83c2cdd0c75a6bfe1ebd5775b6e0e652b976009d7460922ae4f77244d1"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/bplist.mjs",
+      "bytes": 3684,
+      "sha256": "5b6c08a17198c10210842a5f75ad37bf4007fde39fccb4036e5338f58bb44a49"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/build-recovered-project.mjs",
+      "bytes": 12369,
+      "sha256": "5e1a75f28bca111eefb6fae272cafb155463821dd15e2d211f543fb9d86a2e75"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/ipa-reverse-report.mjs",
+      "bytes": 9411,
+      "sha256": "b28fad9fa0a9dfe5e1dfd90fb0a41597c1af87d0239661822b3981eca9393771"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/macho.mjs",
+      "bytes": 4265,
+      "sha256": "c76ed5e18c103fa46bb382c45228950d6611df2dd1372ea33e05ae7b6b7e61b0"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/objc-dump.mjs",
+      "bytes": 4533,
+      "sha256": "2194c3f76d0512df8f64ddbd85fd5f272924a67f5abcc783bd07e867bfa5400e"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/package-recovery.mjs",
+      "bytes": 6346,
+      "sha256": "ea0dbbd1f6c6eed5ba4d3f81206a67bb277ecca77ac769b08eba341fb028c8cb"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/scan.mjs",
+      "bytes": 10291,
+      "sha256": "78e6faae7429585f3f8ca00b703441c4355b879f68e65bfd6aa448cf8b6c60d2"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/targeted-disasm.mjs",
+      "bytes": 5290,
+      "sha256": "32e263ed22f8f200127e662a36e9913ff3cdc97b797b623a3d8dd03a41bf5930"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/validate-recovery.mjs",
+      "bytes": 5190,
+      "sha256": "33b20c965298ff331ce3a439427746e88658d9f509fa73b8c488851ceb0cb8f4"
+    },
+    {
+      "path": "GTA5-12.3-source-recovery/tools/zip.mjs",
+      "bytes": 3849,
+      "sha256": "b363572c9b90d765fcefe9f39d0483411e4b420a1ddcb4d53870daddd5756343"
+    }
+  ]
+}

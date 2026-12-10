@@ -1,0 +1,149 @@
+{
+  "slice": "thin-arm64",
+  "sections": [
+    {
+      "seg": "__TEXT",
+      "name": "__text",
+      "addr": "0x4000",
+      "offset": 16384,
+      "size": 16952
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stubs",
+      "addr": "0x8238",
+      "offset": 33336,
+      "size": 1536
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__stub_helper",
+      "addr": "0x8838",
+      "offset": 34872,
+      "size": 1560
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__const",
+      "addr": "0x8e50",
+      "offset": 36432,
+      "size": 124
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__cstring",
+      "addr": "0x8ecc",
+      "offset": 36556,
+      "size": 853
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__unwind_info",
+      "addr": "0x9224",
+      "offset": 37412,
+      "size": 368
+    },
+    {
+      "seg": "__TEXT",
+      "name": "__eh_frame",
+      "addr": "0x9398",
+      "offset": 37784,
+      "size": 216
+    },
+    {
+      "seg": "__DATA",
+      "name": "__got",
+      "addr": "0xc000",
+      "offset": 49152,
+      "size": 312
+    },
+    {
+      "seg": "__DATA",
+      "name": "__const",
+      "addr": "0xc138",
+      "offset": 49464,
+      "size": 72
+    },
+    {
+      "seg": "__DATA",
+      "name": "__cfstring",
+      "addr": "0xc180",
+      "offset": 49536,
+      "size": 1120
+    },
+    {
+      "seg": "__DATA",
+      "name": "__la_symbol_ptr",
+      "addr": "0xc5e0",
+      "offset": 50656,
+      "size": 1024
+    },
+    {
+      "seg": "__DATA",
+      "name": "__data",
+      "addr": "0xc9e0",
+      "offset": 51680,
+      "size": 85
+    },
+    {
+      "seg": "__DATA",
+      "name": "__bss",
+      "addr": "0xca38",
+      "offset": 0,
+      "size": 40
+    }
+  ],
+  "strings": {
+    "__TEXT.__cstring": [
+      "OSStatus %d",
+      "algid:sign:RSA:digest-PKCS1v15:MD5",
+      "TrustResultDetails",
+      "StatusCodes",
+      "NotValidBefore",
+      "ValidLeaf",
+      "ValidIntermediates",
+      "ValidRoot",
+      "TemporalValidity",
+      "Revocation",
+      "KeyUsage",
+      "AnchorTrusted",
+      "BasicConstraints",
+      "BasicConstraintsCA",
+      "BasicConstraintsPathLen",
+      "UsageConstraints",
+      "BlackListedLeaf",
+      "BlackListedKey",
+      "RevocationResponseRequired",
+      "MissingIntermediate",
+      "CriticalExtensions",
+      "NameConstraints",
+      "PolicyConstraints",
+      "UnparseableExtension",
+      "WeakLeaf",
+      "WeakIntermediates",
+      "WeakRoot",
+      "WeakKeySize",
+      "WeakSignature",
+      "NonEmptySubject",
+      "GrayListedKey",
+      "CTRequired",
+      "GrayListedLeaf",
+      "IdLinkage",
+      "DuplicateExtension",
+      "kCFAllocatorNull",
+      "CFDataCreateWithBytesNoCopy",
+      "CFPropertyListCreateWithData",
+      "CFPropertyListCreateFromXMLData",
+      "CFStringCreateWithCStringNoCopy",
+      "CFDictionaryGetValue",
+      "CFGetTypeID",
+      "CFStringGetTypeID",
+      "CFStringGetCString",
+      "CFRelease",
+      "/System/Library/CoreServices/SystemVersion.plist",
+      "r",
+      "ProductVersion",
+      "%d.%d.%d"
+    ]
+  }
+}

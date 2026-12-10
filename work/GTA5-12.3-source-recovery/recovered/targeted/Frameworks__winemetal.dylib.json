@@ -1,0 +1,726 @@
+{
+  "binary": "Frameworks__winemetal.dylib",
+  "count": 120,
+  "targets": [
+    {
+      "name": "_MTLDevice_recommendedMaxWorkingSetSize",
+      "address": "0x4100",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_currentAllocatedSize",
+      "address": "0x4134",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_name",
+      "address": "0x4168",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newCommandQueue",
+      "address": "0x41d4",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandQueue_commandBuffer",
+      "address": "0x4240",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_commit",
+      "address": "0x4274",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_waitUntilCompleted",
+      "address": "0x42a4",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_status",
+      "address": "0x42d4",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newSharedEvent",
+      "address": "0x4308",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLSharedEvent_signaledValue",
+      "address": "0x433c",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_encodeSignalEvent",
+      "address": "0x4370",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newBuffer",
+      "address": "0x43a4",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newSamplerState",
+      "address": "0x43d8",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newDepthStencilState",
+      "address": "0x440c",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newTexture",
+      "address": "0x4440",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLBuffer_newTexture",
+      "address": "0x4474",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_newTextureView",
+      "address": "0x44ac",
+      "bytes": 92,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_minimumLinearTextureAlignmentForPixelFormat",
+      "address": "0x4508",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newLibrary",
+      "address": "0x4544",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLLibrary_newFunction",
+      "address": "0x4594",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newComputePipelineState",
+      "address": "0x4638",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_blitCommandEncoder",
+      "address": "0x4688",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_computeCommandEncoder",
+      "address": "0x46bc",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_renderCommandEncoder",
+      "address": "0x46f8",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandEncoder_endEncoding",
+      "address": "0x4730",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newRenderPipelineState",
+      "address": "0x4760",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newMeshRenderPipelineState",
+      "address": "0x47b0",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLBlitCommandEncoder_encodeCommands",
+      "address": "0x4800",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLComputeCommandEncoder_encodeCommands",
+      "address": "0x4830",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLRenderCommandEncoder_encodeCommands",
+      "address": "0x4860",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_pixelFormat",
+      "address": "0x4890",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_width",
+      "address": "0x48c4",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_height",
+      "address": "0x48f8",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_depth",
+      "address": "0x492c",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_arrayLength",
+      "address": "0x4960",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_mipmapLevelCount",
+      "address": "0x4994",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_replaceRegion",
+      "address": "0x49c8",
+      "bytes": 88,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLBuffer_didModifyRange",
+      "address": "0x4a20",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_presentDrawable",
+      "address": "0x4a54",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_presentDrawableAfterMinimumDuration",
+      "address": "0x4a84",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_supportsFamily",
+      "address": "0x4ab8",
+      "bytes": 68,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_supportsBCTextureCompression",
+      "address": "0x4afc",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_supportsTextureSampleCount",
+      "address": "0x4b38",
+      "bytes": 68,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_hasUnifiedMemory",
+      "address": "0x4b7c",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCaptureManager_sharedCaptureManager",
+      "address": "0x4bb8",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCaptureManager_startCapture",
+      "address": "0x4bec",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCaptureManager_stopCapture",
+      "address": "0x4c20",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newTemporalScaler",
+      "address": "0x4c50",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newSpatialScaler",
+      "address": "0x4c84",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_encodeTemporalScale",
+      "address": "0x4cb8",
+      "bytes": 68,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_encodeSpatialScale",
+      "address": "0x4cfc",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MetalDrawable_texture",
+      "address": "0x4e7c",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MetalLayer_nextDrawable",
+      "address": "0x4eb0",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_supportsFXSpatialScaler",
+      "address": "0x4ee4",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_supportsFXTemporalScaler",
+      "address": "0x4f20",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MetalLayer_setProps",
+      "address": "0x4f5c",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MetalLayer_getProps",
+      "address": "0x4f8c",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_CreateMetalViewFromHWND",
+      "address": "0x4fbc",
+      "bytes": 72,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_ReleaseMetalView",
+      "address": "0x5004",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandEncoder_setLabel",
+      "address": "0x5034",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_setShouldMaximizeConcurrentCompilation",
+      "address": "0x5064",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_error",
+      "address": "0x5098",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_logs",
+      "address": "0x50cc",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLLogContainer_enumerate",
+      "address": "0x5100",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MetalLayer_setColorSpace",
+      "address": "0x5178",
+      "bytes": 64,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MetalLayer_getEDRValue",
+      "address": "0x5254",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLLibrary_newFunctionWithConstants",
+      "address": "0x5284",
+      "bytes": 88,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_encodeWaitForEvent",
+      "address": "0x53c8",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLSharedEvent_signalValue",
+      "address": "0x53fc",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLSharedEvent_setWin32EventAtValue",
+      "address": "0x542c",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newFence",
+      "address": "0x5460",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newEvent",
+      "address": "0x5494",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLBuffer_updateContents",
+      "address": "0x54c8",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newBinaryArchive",
+      "address": "0x55f8",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLBinaryArchive_serialize",
+      "address": "0x5648",
+      "bytes": 72,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_WMTSetMetalShaderCachePath",
+      "address": "0x5798",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newSharedTexture",
+      "address": "0x57d4",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLSharedEvent_createMachPort",
+      "address": "0x5918",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newSharedEventWithMachPort",
+      "address": "0x5950",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_registryID",
+      "address": "0x598c",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLSharedEvent_waitUntilSignaledValue",
+      "address": "0x59c0",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCounterSampleBuffer_newTimestampBuffer",
+      "address": "0x59fc",
+      "bytes": 60,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCounterSampleBuffer_resolveCounterRange",
+      "address": "0x5a38",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_blitCommandEncoderWithSampleBuffers",
+      "address": "0x5a70",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandBuffer_property",
+      "address": "0x5aa8",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newTileRenderPipelineState",
+      "address": "0x5ae0",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newResidencySet",
+      "address": "0x5b30",
+      "bytes": 80,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLResidencySet_addAllocations",
+      "address": "0x5b80",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLResidencySet_removeAllocations",
+      "address": "0x5bb4",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLResidencySet_removeAllAllocations",
+      "address": "0x5be8",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLResidencySet_commit",
+      "address": "0x5c18",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLCommandQueue_addResidencySet",
+      "address": "0x5c48",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newHeap",
+      "address": "0x5c78",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_heapBufferSizeAndAlign",
+      "address": "0x5cac",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_heapTextureSizeAndAlign",
+      "address": "0x5ce4",
+      "bytes": 52,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLHeap_newBuffer",
+      "address": "0x5d18",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLHeap_newTexture",
+      "address": "0x5d50",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newIndirectCommandBuffer",
+      "address": "0x5d88",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLDevice_newLibraryWithSource",
+      "address": "0x5dc0",
+      "bytes": 84,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MTLTexture_getBytes",
+      "address": "0x5e14",
+      "bytes": 88,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_to_metal_pixel_format",
+      "address": "0x6288",
+      "bytes": 280,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_fill_texture_descriptor",
+      "address": "0x63a0",
+      "bytes": 276,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_extract_texture_descriptor",
+      "address": "0x64b4",
+      "bytes": 152,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "_MacportAddPresentedHandler",
+      "address": "0x654c",
+      "bytes": 96,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "___MacportAddPresentedHandler_block_invoke",
+      "address": "0x65ac",
+      "bytes": 56,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLCopyAllDevices",
+      "address": "0x6940",
+      "bytes": 132,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_recommendedMaxWorkingSetSize",
+      "address": "0x69c4",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_currentAllocatedSize",
+      "address": "0x69f0",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_name",
+      "address": "0x6a1c",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_newCommandQueue",
+      "address": "0x6a7c",
+      "bytes": 48,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLCommandQueue_commandBuffer",
+      "address": "0x6adc",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLCommandBuffer_commit",
+      "address": "0x6b08",
+      "bytes": 72,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLCommandBuffer_waitUntilCompleted",
+      "address": "0x6b50",
+      "bytes": 28,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLCommandBuffer_status",
+      "address": "0x6b6c",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_newSharedEvent",
+      "address": "0x6b98",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLSharedEvent_signaledValue",
+      "address": "0x6bc4",
+      "bytes": 44,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLCommandBuffer_encodeSignalEvent",
+      "address": "0x6bf0",
+      "bytes": 36,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_newBuffer",
+      "address": "0x6c14",
+      "bytes": 204,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_newSamplerState",
+      "address": "0x6ce0",
+      "bytes": 420,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    },
+    {
+      "name": "__MTLDevice_newDepthStencilState",
+      "address": "0x6e84",
+      "bytes": 372,
+      "group": "CreateMetal|Metal|Pipeline|Shader|Render|MTL|Present|Surface|Texture|Fence|Command"
+    }
+  ]
+}

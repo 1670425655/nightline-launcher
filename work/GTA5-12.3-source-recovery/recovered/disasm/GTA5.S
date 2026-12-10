@@ -1,0 +1,6267 @@
+// arm64 关键函数摘录: GTA5
+// 由 IPA 中的 arm64 Mach-O 生成；每段最多 128 字节，供 Hopper/Ghidra 继续标注。
+
+// [launcher] __ZL21MacportGameHeapReportPci @ 0x1000047ec
+0x1000047ec:  a9ba6ffc  .word 0xa9ba6ffc
+0x1000047f0:  a90167fa  .word 0xa90167fa
+0x1000047f4:  a9025ff8  .word 0xa9025ff8
+0x1000047f8:  a90357f6  .word 0xa90357f6
+0x1000047fc:  a9044ff4  .word 0xa9044ff4
+0x100004800:  a9057bfd  .word 0xa9057bfd
+0x100004804:  910143fd  add x29, x31, #0x50
+0x100004808:  d13783ff  sub x31, x31, #0xde0
+0x10000480c:  aa0103fa  orr x26, x31, x1
+0x100004810:  aa0003f8  orr x24, x31, x0
+0x100004814:  90013948  adrp x8, #0x272c000
+0x100004818:  f9474908  ldr x8, [x8, #0xe90]
+0x10000481c:  f9400108  ldr x8, [x8, #0x0]
+0x100004820:  f81a03a8  .word 0xf81a03a8
+0x100004824:  9001b368  adrp x8, #0x3670000
+0x100004828:  91240108  add x8, x8, #0x900
+0x10000482c:  08dffd08  .word 0x08dffd08
+0x100004830:  36003f28  tbz x8, #0, 0x100005014
+0x100004834:  9001b368  adrp x8, #0x3670000
+0x100004838:  9001aed9  adrp x25, #0x35dc000
+0x10000483c:  910e6339  add x25, x25, #0x398
+0x100004840:  3963e109  ldrb w9, [x8, #0x8f8]
+0x100004844:  b9400b28  ldr w8, [x25, #0x8]
+0x100004848:  7100053f  cmp w9, #0x1
+0x10000484c:  7a400904  .word 0x7a400904
+0x100004850:  540014a0  b.eq 0x100004ae4
+0x100004854:  a902e3fa  .word 0xa902e3fa
+0x100004858:  79448329  .word 0x79448329
+0x10000485c:  911743ea  add x10, x31, #0x5d0
+0x100004860:  f9001fea  str x10, [x31, #0x38]
+0x100004864:  34000a69  cbz x9, 0x1000049b0
+0x100004868:  d280001a  mov x26, #0x0
+
+// [launcher] __ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZL28MacportStreamingModuleReportvE3$_0PZL28MacportStreamingModuleReportvE3RowLb0EEEvT1_S6_T0_NS_15iterator_traitsIS6_E15difference_typeEb @ 0x100005028
+0x100005028:  d10203ff  sub x31, x31, #0x80
+0x10000502c:  a9026ffc  .word 0xa9026ffc
+0x100005030:  a90367fa  .word 0xa90367fa
+0x100005034:  a9045ff8  .word 0xa9045ff8
+0x100005038:  a90557f6  .word 0xa90557f6
+0x10000503c:  a9064ff4  .word 0xa9064ff4
+0x100005040:  a9077bfd  .word 0xa9077bfd
+0x100005044:  9101c3fd  add x29, x31, #0x70
+0x100005048:  aa0303f7  orr x23, x31, x3
+0x10000504c:  aa0203f6  orr x22, x31, x2
+0x100005050:  aa0103f4  orr x20, x31, x1
+0x100005054:  aa0003f3  orr x19, x31, x0
+0x100005058:  d1008295  sub x21, x20, #0x20
+0x10000505c:  d101029b  sub x27, x20, #0x40
+0x100005060:  d101829c  sub x28, x20, #0x60
+0x100005064:  aa1303f8  orr x24, x31, x19
+0x100005068:  aa1803f3  orr x19, x31, x24
+0x10000506c:  cb180288  .word 0xcb180288
+0x100005070:  9345fd09  .word 0x9345fd09
+0x100005074:  f1000928  cmp w9, #0x2
+0x100005078:  540000ac  b.gt 0x10000508c
+0x10000507c:  54006083  b.cc 0x100005c8c
+0x100005080:  f100093f  cmp w9, #0x2
+0x100005084:  54000101  b.ne 0x1000050a4
+0x100005088:  140001e8  b 0x100005828
+0x10000508c:  f1000d3f  cmp w9, #0x3
+0x100005090:  54003e60  b.eq 0x10000585c
+0x100005094:  f100113f  cmp w9, #0x4
+0x100005098:  54004000  b.eq 0x100005898
+0x10000509c:  f100153f  cmp w9, #0x5
+0x1000050a0:  54003700  b.eq 0x100005780
+0x1000050a4:  f1005d3f  cmp w9, #0x17
+
+// [launcher] __ZNSt3__17__sort4B8nn200100INS_17_ClassicAlgPolicyERZL28MacportStreamingModuleReportvE3$_0PZL28MacportStreamingModuleReportvE3RowLi0EEEvT1_S6_S6_S6_T0_ @ 0x100005cac
+0x100005cac:  d10443ff  sub x31, x31, #0x110
+0x100005cb0:  a9106ffc  .word 0xa9106ffc
+0x100005cb4:  a940a428  .word 0xa940a428
+0x100005cb8:  8b080128  .word 0x8b080128
+0x100005cbc:  a940a809  .word 0xa940a809
+0x100005cc0:  8b09014a  .word 0x8b09014a
+0x100005cc4:  a940ac49  .word 0xa940ac49
+0x100005cc8:  8b090169  .word 0x8b090169
+0x100005ccc:  eb0a011f  subs w31, w8, #0x280
+0x100005cd0:  540000e9  b.ls 0x100005cec
+0x100005cd4:  eb08013f  subs w31, w9, #0x200
+0x100005cd8:  540002c9  b.ls 0x100005d30
+0x100005cdc:  ad400001  .word 0xad400001
+0x100005ce0:  ad400843  .word 0xad400843
+0x100005ce4:  ad000803  .word 0xad000803
+0x100005ce8:  1400001f  b 0x100005d64
+0x100005cec:  eb08013f  subs w31, w9, #0x200
+0x100005cf0:  540003c9  b.ls 0x100005d68
+0x100005cf4:  ad400021  .word 0xad400021
+0x100005cf8:  ad400843  .word 0xad400843
+0x100005cfc:  ad000823  .word 0xad000823
+0x100005d00:  ad000041  .word 0xad000041
+0x100005d04:  a940a428  .word 0xa940a428
+0x100005d08:  8b080128  .word 0x8b080128
+0x100005d0c:  a940a809  .word 0xa940a809
+0x100005d10:  8b090149  .word 0x8b090149
+0x100005d14:  eb09011f  subs w31, w8, #0x240
+0x100005d18:  54000289  b.ls 0x100005d68
+0x100005d1c:  ad400001  .word 0xad400001
+0x100005d20:  ad400823  .word 0xad400823
+0x100005d24:  ad000803  .word 0xad000803
+0x100005d28:  ad000021  .word 0xad000021
+
+// [launcher] __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERZL28MacportStreamingModuleReportvE3$_0PZL28MacportStreamingModuleReportvE3RowEEbT1_S6_T0_ @ 0x100005dec
+0x100005dec:  a9bd6ffc  .word 0xa9bd6ffc
+0x100005df0:  a9014ff4  .word 0xa9014ff4
+0x100005df4:  a9027bfd  .word 0xa9027bfd
+0x100005df8:  910083fd  add x29, x31, #0x20
+0x100005dfc:  d10783ff  sub x31, x31, #0x1e0
+0x100005e00:  cb000028  .word 0xcb000028
+0x100005e04:  9345fd08  .word 0x9345fd08
+0x100005e08:  f100091f  cmp w8, #0x2
+0x100005e0c:  5400008c  b.gt 0x100005e1c
+0x100005e10:  54000722  b.cs 0x100005ef4
+0x100005e14:  52800028  movz w8, #0x1
+0x100005e18:  140000d5  b 0x10000616c
+0x100005e1c:  f1000d1f  cmp w8, #0x3
+0x100005e20:  54000860  b.eq 0x100005f2c
+0x100005e24:  f100111f  cmp w8, #0x4
+0x100005e28:  54000be0  b.eq 0x100005fa4
+0x100005e2c:  f100151f  cmp w8, #0x5
+0x100005e30:  540009c1  b.ne 0x100005f68
+0x100005e34:  aa0103f4  orr x20, x31, x1
+0x100005e38:  91008001  add x1, x0, #0x20
+0x100005e3c:  91010002  add x2, x0, #0x40
+0x100005e40:  91018003  add x3, x0, #0x60
+0x100005e44:  aa0003f3  orr x19, x31, x0
+0x100005e48:  97ffff99  b 0x100005cac
+0x100005e4c:  a97eaa89  .word 0xa97eaa89
+0x100005e50:  8b090149  .word 0x8b090149
+0x100005e54:  a946ae6a  .word 0xa946ae6a
+0x100005e58:  8b0a016a  .word 0x8b0a016a
+0x100005e5c:  eb0a013f  subs w31, w9, #0x280
+0x100005e60:  54fffda9  b.ls 0x100005e14
+0x100005e64:  ad430261  .word 0xad430261
+0x100005e68:  ad7f0a83  .word 0xad7f0a83
+
+// [render] __ZL12GetGameFramev @ 0x1000065a0
+0x1000065a0:  d0014d68  adrp x8, #0x29b4000
+0x1000065a4:  91146108  add x8, x8, #0x518
+0x1000065a8:  b9400500  ldr w0, [x8, #0x4]
+0x1000065ac:  d65f03c0  ret x30
+
+// [runtime] __ZN4rage5atMapIjPKcNS_11atMapHashFnIjEENS_11atMapEqualsIjEENS_11atMapMemoryIjS2_EEE6InsertIjEERKNS_10atMapEntryIjS2_EERKT_RKS2_ @ 0x1000090c0
+0x1000090c0:  a9bc5ff8  .word 0xa9bc5ff8
+0x1000090c4:  a90157f6  .word 0xa90157f6
+0x1000090c8:  a9024ff4  .word 0xa9024ff4
+0x1000090cc:  a9037bfd  .word 0xa9037bfd
+0x1000090d0:  9100c3fd  add x29, x31, #0x30
+0x1000090d4:  aa0203f4  orr x20, x31, x2
+0x1000090d8:  aa0103f5  orr x21, x31, x1
+0x1000090dc:  aa0003f3  orr x19, x31, x0
+0x1000090e0:  79401008  .word 0x79401008
+0x1000090e4:  35000528  cbnz x8, 0x100009188
+0x1000090e8:  f0014d20  adrp x0, #0x29b0000
+0x1000090ec:  91336000  add x0, x0, #0xcd8
+0x1000090f0:  f9400008  ldr x8, [x0, #0x0]
+0x1000090f4:  d63f0100  .word 0xd63f0100
+0x1000090f8:  aa0003f6  orr x22, x31, x0
+0x1000090fc:  b9400008  ldr w8, [x0, #0x0]
+0x100009100:  11000508  add w8, w8, #0x1
+0x100009104:  b9000008  str w8, [x0, #0x0]
+0x100009108:  90019477  adrp x23, #0x3295000
+0x10000910c:  9103c2f7  add x23, x23, #0xf0
+0x100009110:  f94002e0  ldr x0, [x23, #0x0]
+0x100009114:  b40000c0  cbz x0, 0x10000912c
+0x100009118:  f9400008  ldr x8, [x0, #0x0]
+0x10000911c:  f9400908  ldr x8, [x8, #0x10]
+0x100009120:  d0012021  adrp x1, #0x240f000
+0x100009124:  912d9c21  add x1, x1, #0xb67
+0x100009128:  d63f0100  .word 0xd63f0100
+0x10000912c:  52800168  movz w8, #0xb
+0x100009130:  79001268  .word 0x79001268
+0x100009134:  52800b00  movz w0, #0x58
+0x100009138:  97ffebfb  b 0x100004124
+0x10000913c:  d2800009  mov x9, #0x0
+
+// [runtime] __ZN4rage5atMapINS_11ConstStringENS_10atFunctor3IvPPKciNS_10atFunctor1IvS4_EEEENS_11atMapHashFnIS1_EENS_11atMapEqualsIS1_EENS_11atMapMemoryIS1_S8_EEE6InsertIS1_EERKNS_10atMapEntryIS1_S8_EERKT_RKS8_ @ 0x1000098b8
+0x1000098b8:  a9bb67fa  .word 0xa9bb67fa
+0x1000098bc:  a9015ff8  .word 0xa9015ff8
+0x1000098c0:  a90257f6  .word 0xa90257f6
+0x1000098c4:  a9034ff4  .word 0xa9034ff4
+0x1000098c8:  a9047bfd  .word 0xa9047bfd
+0x1000098cc:  910103fd  add x29, x31, #0x40
+0x1000098d0:  aa0203f4  orr x20, x31, x2
+0x1000098d4:  aa0103f5  orr x21, x31, x1
+0x1000098d8:  aa0003f3  orr x19, x31, x0
+0x1000098dc:  79401008  .word 0x79401008
+0x1000098e0:  35000528  cbnz x8, 0x100009984
+0x1000098e4:  f0014d20  adrp x0, #0x29b0000
+0x1000098e8:  91336000  add x0, x0, #0xcd8
+0x1000098ec:  f9400008  ldr x8, [x0, #0x0]
+0x1000098f0:  d63f0100  .word 0xd63f0100
+0x1000098f4:  aa0003f6  orr x22, x31, x0
+0x1000098f8:  b9400008  ldr w8, [x0, #0x0]
+0x1000098fc:  11000508  add w8, w8, #0x1
+0x100009900:  b9000008  str w8, [x0, #0x0]
+0x100009904:  90019477  adrp x23, #0x3295000
+0x100009908:  9103c2f7  add x23, x23, #0xf0
+0x10000990c:  f94002e0  ldr x0, [x23, #0x0]
+0x100009910:  b40000c0  cbz x0, 0x100009928
+0x100009914:  f9400008  ldr x8, [x0, #0x0]
+0x100009918:  f9400908  ldr x8, [x8, #0x10]
+0x10000991c:  d0012021  adrp x1, #0x240f000
+0x100009920:  912d9c21  add x1, x1, #0xb67
+0x100009924:  d63f0100  .word 0xd63f0100
+0x100009928:  52800168  movz w8, #0xb
+0x10000992c:  79001268  .word 0x79001268
+0x100009930:  52800b00  movz w0, #0x58
+0x100009934:  97ffe9fc  b 0x100004124
+
+// [other] __ZN4rage16AutoIdDescriptorC2EjPKcPKS0_i @ 0x10000ab60
+0x10000ab60:  a9be4ff4  .word 0xa9be4ff4
+0x10000ab64:  a9017bfd  .word 0xa9017bfd
+0x10000ab68:  910043fd  add x29, x31, #0x10
+0x10000ab6c:  aa0003f3  orr x19, x31, x0
+0x10000ab70:  2901fc1f  .word 0x2901fc1f
+0x10000ab74:  f0013908  adrp x8, #0x272d000
+0x10000ab78:  911ec108  add x8, x8, #0x7b0
+0x10000ab7c:  f9000008  str x8, [x0, #0x0]
+0x10000ab80:  b9000801  str w1, [x0, #0x8]
+0x10000ab84:  a902fc03  .word 0xa902fc03
+0x10000ab88:  3900e01f  strb w31, [x0, #0x38]
+0x10000ab8c:  3900e404  strb w4, [x0, #0x39]
+0x10000ab90:  f9001002  str x2, [x0, #0x20]
+0x10000ab94:  91005000  add x0, x0, #0x14
+0x10000ab98:  94000005  b 0x10000abac
+0x10000ab9c:  aa1303e0  orr x0, x31, x19
+0x10000aba0:  a9417bfd  .word 0xa9417bfd
+0x10000aba4:  a8c24ff4  .word 0xa8c24ff4
+0x10000aba8:  d65f03c0  ret x30
+
+// [other] __ZN4rage16AutoIdDescriptorC2EjjPKcPKS0_ @ 0x10000adac
+0x10000adac:  a9be4ff4  .word 0xa9be4ff4
+0x10000adb0:  a9017bfd  .word 0xa9017bfd
+0x10000adb4:  910043fd  add x29, x31, #0x10
+0x10000adb8:  aa0003f3  orr x19, x31, x0
+0x10000adbc:  29010801  .word 0x29010801
+0x10000adc0:  f0013908  adrp x8, #0x272d000
+0x10000adc4:  911ec108  add x8, x8, #0x7b0
+0x10000adc8:  f9000008  str x8, [x0, #0x0]
+0x10000adcc:  b900101f  str w31, [x0, #0x10]
+0x10000add0:  a902fc04  .word 0xa902fc04
+0x10000add4:  52800028  movz w8, #0x1
+0x10000add8:  79007008  .word 0x79007008
+0x10000addc:  f9001003  str x3, [x0, #0x20]
+0x10000ade0:  91005000  add x0, x0, #0x14
+0x10000ade4:  97ffff72  b 0x10000abac
+0x10000ade8:  aa1303e0  orr x0, x31, x19
+0x10000adec:  a9417bfd  .word 0xa9417bfd
+0x10000adf0:  a8c24ff4  .word 0xa8c24ff4
+0x10000adf4:  d65f03c0  ret x30
+
+// [other] __ZNK4rage16AutoIdDescriptor11GetFullNameEPci @ 0x10000adf8
+0x10000adf8:  a9bd57f6  .word 0xa9bd57f6
+0x10000adfc:  a9014ff4  .word 0xa9014ff4
+0x10000ae00:  a9027bfd  .word 0xa9027bfd
+0x10000ae04:  910083fd  add x29, x31, #0x20
+0x10000ae08:  aa0203f5  orr x21, x31, x2
+0x10000ae0c:  aa0103f3  orr x19, x31, x1
+0x10000ae10:  aa0003f4  orr x20, x31, x0
+0x10000ae14:  f9401400  ldr x0, [x0, #0x28]
+0x10000ae18:  f100001f  cmp w0, #0x0
+0x10000ae1c:  fa541004  .word 0xfa541004
+0x10000ae20:  54000201  b.ne 0x10000ae60
+0x10000ae24:  93407ea9  .word 0x93407ea9
+0x10000ae28:  aa1303e8  orr x8, x31, x19
+0x10000ae2c:  f1000529  cmp w9, #0x1
+0x10000ae30:  54000740  b.eq 0x10000af18
+0x10000ae34:  d2800008  mov x8, #0x0
+0x10000ae38:  f940128a  ldr x10, [x20, #0x20]
+0x10000ae3c:  b400028a  cbz x10, 0x10000ae8c
+0x10000ae40:  3868c94b  .word 0x3868c94b
+0x10000ae44:  340000ab  cbz x11, 0x10000ae58
+0x10000ae48:  38286a6b  .word 0x38286a6b
+0x10000ae4c:  91000508  add x8, x8, #0x1
+0x10000ae50:  eb08013f  subs w31, w9, #0x200
+0x10000ae54:  54ffff41  b.ne 0x10000ae3c
+0x10000ae58:  8b080268  .word 0x8b080268
+0x10000ae5c:  1400002f  b 0x10000af18
+0x10000ae60:  aa1303e1  orr x1, x31, x19
+0x10000ae64:  aa1503e2  orr x2, x31, x21
+0x10000ae68:  97ffffe4  b 0x10000adf8
+0x10000ae6c:  340000f5  cbz x21, 0x10000ae88
+0x10000ae70:  93407eb5  .word 0x93407eb5
+0x10000ae74:  b4000113  cbz x19, 0x10000ae94
+
+// [other] __ZNK4rage16AutoIdDescriptor18GetReverseFullNameEPci @ 0x10000af30
+0x10000af30:  a9bb67fa  .word 0xa9bb67fa
+0x10000af34:  a9015ff8  .word 0xa9015ff8
+0x10000af38:  a90257f6  .word 0xa90257f6
+0x10000af3c:  a9034ff4  .word 0xa9034ff4
+0x10000af40:  a9047bfd  .word 0xa9047bfd
+0x10000af44:  910103fd  add x29, x31, #0x40
+0x10000af48:  aa0203f4  orr x20, x31, x2
+0x10000af4c:  aa0103f3  orr x19, x31, x1
+0x10000af50:  aa0003f5  orr x21, x31, x0
+0x10000af54:  93407e96  .word 0x93407e96
+0x10000af58:  aa0103e8  orr x8, x31, x1
+0x10000af5c:  f10006d7  cmp w22, #0x1
+0x10000af60:  540001a0  b.eq 0x10000af94
+0x10000af64:  d2800008  mov x8, #0x0
+0x10000af68:  f94012a9  ldr x9, [x21, #0x20]
+0x10000af6c:  b4000129  cbz x9, 0x10000af90
+0x10000af70:  3868c92a  .word 0x3868c92a
+0x10000af74:  340000aa  cbz x10, 0x10000af88
+0x10000af78:  38286a6a  .word 0x38286a6a
+0x10000af7c:  91000508  add x8, x8, #0x1
+0x10000af80:  eb0802ff  subs w31, w23, #0x200
+0x10000af84:  54ffff41  b.ne 0x10000af6c
+0x10000af88:  8b080268  .word 0x8b080268
+0x10000af8c:  14000002  b 0x10000af94
+0x10000af90:  aa1303e8  orr x8, x31, x19
+0x10000af94:  3900011f  strb w31, [x8, #0x0]
+0x10000af98:  f94016b8  ldr x24, [x21, #0x28]
+0x10000af9c:  f100031f  cmp w24, #0x0
+0x10000afa0:  fa551304  .word 0xfa551304
+0x10000afa4:  54000101  b.ne 0x10000afc4
+0x10000afa8:  aa1303e0  orr x0, x31, x19
+0x10000afac:  a9447bfd  .word 0xa9447bfd
+
+// [other] __ZN4rage14AutoIdRegistry8RegisterEPNS_16AutoIdDescriptorE @ 0x10000b17c
+0x10000b17c:  f9400008  ldr x8, [x0, #0x0]
+0x10000b180:  f9001828  str x8, [x1, #0x30]
+0x10000b184:  f9000001  str x1, [x0, #0x0]
+0x10000b188:  3940e028  ldrb w8, [x1, #0x38]
+0x10000b18c:  7100051f  cmp w8, #0x1
+0x10000b190:  54000081  b.ne 0x10000b1a0
+0x10000b194:  b9401408  ldr w8, [x0, #0x14]
+0x10000b198:  11000508  add w8, w8, #0x1
+0x10000b19c:  b9001408  str w8, [x0, #0x14]
+0x10000b1a0:  b9401008  ldr w8, [x0, #0x10]
+0x10000b1a4:  11000508  add w8, w8, #0x1
+0x10000b1a8:  b9001008  str w8, [x0, #0x10]
+0x10000b1ac:  d65f03c0  ret x30
+
+// [other] __ZN4rage14AutoIdRegistry10UnregisterEPNS_16AutoIdDescriptorE @ 0x10000b1b0
+0x10000b1b0:  d280000a  mov x10, #0x0
+0x10000b1b4:  aa0003e8  orr x8, x31, x0
+0x10000b1b8:  aa0a03e9  orr x9, x31, x10
+0x10000b1bc:  f940010a  ldr x10, [x8, #0x0]
+0x10000b1c0:  9100c148  add x8, x10, #0x30
+0x10000b1c4:  eb01015f  subs w31, w10, #0x40
+0x10000b1c8:  54ffff81  b.ne 0x10000b1b8
+0x10000b1cc:  b4000201  cbz x1, 0x10000b20c
+0x10000b1d0:  f940010a  ldr x10, [x8, #0x0]
+0x10000b1d4:  9100c12b  add x11, x9, #0x30
+0x10000b1d8:  f100013f  cmp w9, #0x0
+0x10000b1dc:  9a8b0009  csel w9, w0, w11, eq
+0x10000b1e0:  f900012a  str x10, [x9, #0x0]
+0x10000b1e4:  f900011f  str x31, [x8, #0x0]
+0x10000b1e8:  3940e028  ldrb w8, [x1, #0x38]
+0x10000b1ec:  7100051f  cmp w8, #0x1
+0x10000b1f0:  54000081  b.ne 0x10000b200
+0x10000b1f4:  b9401408  ldr w8, [x0, #0x14]
+0x10000b1f8:  51000508  sub w8, w8, #0x1
+0x10000b1fc:  b9001408  str w8, [x0, #0x14]
+0x10000b200:  b9401008  ldr w8, [x0, #0x10]
+0x10000b204:  51000508  sub w8, w8, #0x1
+0x10000b208:  b9001008  str w8, [x0, #0x10]
+0x10000b20c:  d65f03c0  ret x30
+
+// [other] __ZN4rage16AutoIdDescriptorD1Ev @ 0x100017b2c
+0x100017b2c:  d65f03c0  ret x30
+0x100017b30:  17ffb225  b 0x1000043c4
+0x100017b34:  a9bd57f6  .word 0xa9bd57f6
+0x100017b38:  a9014ff4  .word 0xa9014ff4
+
+// [other] __ZN4rage16AutoIdDescriptorD0Ev @ 0x100017b30
+0x100017b30:  17ffb225  b 0x1000043c4
+0x100017b34:  a9bd57f6  .word 0xa9bd57f6
+0x100017b38:  a9014ff4  .word 0xa9014ff4
+0x100017b3c:  a9027bfd  .word 0xa9027bfd
+
+// [runtime] __ZN4rage5atMapIjPKcNS_11atMapHashFnIjEENS_11atMapEqualsIjEENS_11atMapMemoryIjS2_EEE9RecomputeEv @ 0x100018ddc
+0x100018ddc:  39403c08  ldrb w8, [x0, #0xf]
+0x100018de0:  34000da8  cbz x8, 0x100018f94
+0x100018de4:  a9bc5ff8  .word 0xa9bc5ff8
+0x100018de8:  a90157f6  .word 0xa90157f6
+0x100018dec:  a9024ff4  .word 0xa9024ff4
+0x100018df0:  a9037bfd  .word 0xa9037bfd
+0x100018df4:  9100c3fd  add x29, x31, #0x30
+0x100018df8:  aa0003f3  orr x19, x31, x0
+0x100018dfc:  79401016  .word 0x79401016
+0x100018e00:  71002edf  cmp w22, #0xb
+0x100018e04:  54000062  b.cs 0x100018e10
+0x100018e08:  52800177  movz w23, #0xb
+0x100018e0c:  1400003b  b 0x100018ef8
+0x100018e10:  710076df  cmp w22, #0x1d
+0x100018e14:  54000062  b.cs 0x100018e20
+0x100018e18:  528003b7  movz w23, #0x1d
+0x100018e1c:  14000037  b 0x100018ef8
+0x100018e20:  7100eedf  cmp w22, #0x3b
+0x100018e24:  54000062  b.cs 0x100018e30
+0x100018e28:  52800777  movz w23, #0x3b
+0x100018e2c:  14000033  b 0x100018ef8
+0x100018e30:  7101aedf  cmp w22, #0x6b
+0x100018e34:  54000062  b.cs 0x100018e40
+0x100018e38:  52800d77  movz w23, #0x6b
+0x100018e3c:  1400002f  b 0x100018ef8
+0x100018e40:  7102fedf  cmp w22, #0xbf
+0x100018e44:  54000062  b.cs 0x100018e50
+0x100018e48:  528017f7  movz w23, #0xbf
+0x100018e4c:  1400002b  b 0x100018ef8
+0x100018e50:  71052edf  cmp w22, #0x14b
+0x100018e54:  54000062  b.cs 0x100018e60
+0x100018e58:  52802977  movz w23, #0x14b
+
+// [runtime] __ZN4rage5atMapINS_11ConstStringENS_10atFunctor3IvPPKciNS_10atFunctor1IvS4_EEEENS_11atMapHashFnIS1_EENS_11atMapEqualsIS1_EENS_11atMapMemoryIS1_S8_EEE17RecomputeInternalEt @ 0x100018f98
+0x100018f98:  a9bd57f6  .word 0xa9bd57f6
+0x100018f9c:  a9014ff4  .word 0xa9014ff4
+0x100018fa0:  a9027bfd  .word 0xa9027bfd
+0x100018fa4:  910083fd  add x29, x31, #0x20
+0x100018fa8:  aa0103f5  orr x21, x31, x1
+0x100018fac:  aa0003f3  orr x19, x31, x0
+0x100018fb0:  d37d7eb6  .word 0xd37d7eb6
+0x100018fb4:  aa1603e0  orr x0, x31, x22
+0x100018fb8:  97ffac5b  b 0x100004124
+0x100018fbc:  aa0003f4  orr x20, x31, x0
+0x100018fc0:  34000095  cbz x21, 0x100018fd0
+0x100018fc4:  aa1403e0  orr x0, x31, x20
+0x100018fc8:  aa1603e1  orr x1, x31, x22
+0x100018fcc:  948fc3c4  b 0x102409edc
+0x100018fd0:  7940126a  .word 0x7940126a
+0x100018fd4:  3400044a  cbz x10, 0x10001905c
+0x100018fd8:  d2800008  mov x8, #0x0
+0x100018fdc:  14000005  b 0x100018ff0
+0x100018fe0:  7940126a  .word 0x7940126a
+0x100018fe4:  91000508  add x8, x8, #0x1
+0x100018fe8:  eb2a411f  subs w31, w8, #0xa90
+0x100018fec:  54000382  b.cs 0x10001905c
+0x100018ff0:  f9400269  ldr x9, [x19, #0x0]
+0x100018ff4:  f8687929  .word 0xf8687929
+0x100018ff8:  b5000169  cbnz x9, 0x100019024
+0x100018ffc:  17fffffa  b 0x100018fe4
+0x100019000:  5280000a  movz w10, #0x0
+0x100019004:  f940112b  ldr x11, [x9, #0x20]
+0x100019008:  1ad5094c  csel w12, w10, w21, eq
+0x10001900c:  1b15a98a  csel w10, w12, w21, ge
+0x100019010:  f86a5a8c  .word 0xf86a5a8c
+0x100019014:  f900112c  str x12, [x9, #0x20]
+
+// [other] __ZNSt3__111__introsortINS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_Lb0EEEvT1_S8_T0_NS_15iterator_traitsIS8_E15difference_typeEb @ 0x100019080
+0x100019080:  a9ba6ffc  .word 0xa9ba6ffc
+0x100019084:  a90167fa  .word 0xa90167fa
+0x100019088:  a9025ff8  .word 0xa9025ff8
+0x10001908c:  a90357f6  .word 0xa90357f6
+0x100019090:  a9044ff4  .word 0xa9044ff4
+0x100019094:  a9057bfd  .word 0xa9057bfd
+0x100019098:  910143fd  add x29, x31, #0x50
+0x10001909c:  d108c3ff  sub x31, x31, #0x230
+0x1000190a0:  aa0403f7  orr x23, x31, x4
+0x1000190a4:  aa0203f5  orr x21, x31, x2
+0x1000190a8:  aa0103f3  orr x19, x31, x1
+0x1000190ac:  aa0003f4  orr x20, x31, x0
+0x1000190b0:  f0013888  adrp x8, #0x272c000
+0x1000190b4:  f9474908  ldr x8, [x8, #0xe90]
+0x1000190b8:  f9400108  ldr x8, [x8, #0x0]
+0x1000190bc:  f81a03a8  .word 0xf81a03a8
+0x1000190c0:  d1002276  sub x22, x19, #0x8
+0x1000190c4:  d1004269  sub x9, x19, #0x10
+0x1000190c8:  d1006268  sub x8, x19, #0x18
+0x1000190cc:  a900a7e8  .word 0xa900a7e8
+0x1000190d0:  aa1403fb  orr x27, x31, x20
+0x1000190d4:  52800028  movz w8, #0x1
+0x1000190d8:  cb030108  .word 0xcb030108
+0x1000190dc:  aa1b03f4  orr x20, x31, x27
+0x1000190e0:  aa0803f8  orr x24, x31, x8
+0x1000190e4:  cb1b0268  .word 0xcb1b0268
+0x1000190e8:  9343fd08  .word 0x9343fd08
+0x1000190ec:  f100091f  cmp w8, #0x2
+0x1000190f0:  540000ac  b.gt 0x100019104
+0x1000190f4:  540017a3  b.cc 0x1000193e8
+0x1000190f8:  f100091f  cmp w8, #0x2
+0x1000190fc:  54000101  b.ne 0x10001911c
+
+// [other] __ZNSt3__17__sort3B8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_Li0EEEbT1_S8_S8_T0_ @ 0x100019460
+0x100019460:  a9bc6ffc  .word 0xa9bc6ffc
+0x100019464:  a90157f6  .word 0xa90157f6
+0x100019468:  a9024ff4  .word 0xa9024ff4
+0x10001946c:  a9037bfd  .word 0xa9037bfd
+0x100019470:  9100c3fd  add x29, x31, #0x30
+0x100019474:  d10843ff  sub x31, x31, #0x210
+0x100019478:  f0013888  adrp x8, #0x272c000
+0x10001947c:  f9474908  ldr x8, [x8, #0xe90]
+0x100019480:  f9400108  ldr x8, [x8, #0x0]
+0x100019484:  f81c83a8  .word 0xf81c83a8
+0x100019488:  f9400033  ldr x19, [x1, #0x0]
+0x10001948c:  f9400014  ldr x20, [x0, #0x0]
+0x100019490:  3940e269  ldrb w9, [x19, #0x38]
+0x100019494:  3940e288  ldrb w8, [x20, #0x38]
+0x100019498:  7100053f  cmp w9, #0x1
+0x10001949c:  54000101  b.ne 0x1000194bc
+0x1000194a0:  34000228  cbz x8, 0x1000194e4
+0x1000194a4:  b9400e68  ldr w8, [x19, #0xc]
+0x1000194a8:  b9400e8a  ldr w10, [x20, #0xc]
+0x1000194ac:  52800029  movz w9, #0x1
+0x1000194b0:  6b0a011f  subs w31, w8, #0x280
+0x1000194b4:  540001a3  b.cc 0x1000194e8
+0x1000194b8:  14000067  b 0x100019654
+0x1000194bc:  52800009  movz w9, #0x0
+0x1000194c0:  eb14027f  subs w31, w19, #0x500
+0x1000194c4:  54000c80  b.eq 0x100019654
+0x1000194c8:  37000c68  tbz x8, #0, 0x100019654
+0x1000194cc:  39c0e668  .word 0x39c0e668
+0x1000194d0:  39c0e689  .word 0x39c0e689
+0x1000194d4:  6b09011f  subs w31, w8, #0x240
+0x1000194d8:  5400050a  b.ge 0x100019578
+0x1000194dc:  52800009  movz w9, #0x0
+
+// [other] __ZNSt3__17__sort4B8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_Li0EEEvT1_S8_S8_S8_T0_ @ 0x100019848
+0x100019848:  a9bc5ff8  .word 0xa9bc5ff8
+0x10001984c:  a90157f6  .word 0xa90157f6
+0x100019850:  a9024ff4  .word 0xa9024ff4
+0x100019854:  a9037bfd  .word 0xa9037bfd
+0x100019858:  9100c3fd  add x29, x31, #0x30
+0x10001985c:  d10843ff  sub x31, x31, #0x210
+0x100019860:  aa0303f6  orr x22, x31, x3
+0x100019864:  aa0203f5  orr x21, x31, x2
+0x100019868:  aa0103f3  orr x19, x31, x1
+0x10001986c:  aa0003f4  orr x20, x31, x0
+0x100019870:  f0013888  adrp x8, #0x272c000
+0x100019874:  f9474908  ldr x8, [x8, #0xe90]
+0x100019878:  f9400108  ldr x8, [x8, #0x0]
+0x10001987c:  f81c83a8  .word 0xf81c83a8
+0x100019880:  aa0403e3  orr x3, x31, x4
+0x100019884:  97fffef7  b 0x100019460
+0x100019888:  f94002c0  ldr x0, [x22, #0x0]
+0x10001988c:  f94002b7  ldr x23, [x21, #0x0]
+0x100019890:  3940e009  ldrb w9, [x0, #0x38]
+0x100019894:  3940e2e8  ldrb w8, [x23, #0x38]
+0x100019898:  7100053f  cmp w9, #0x1
+0x10001989c:  540000e1  b.ne 0x1000198b8
+0x1000198a0:  340001a8  cbz x8, 0x1000198d4
+0x1000198a4:  b9400c08  ldr w8, [x0, #0xc]
+0x1000198a8:  b9400ee9  ldr w9, [x23, #0xc]
+0x1000198ac:  6b09011f  subs w31, w8, #0x240
+0x1000198b0:  54000123  b.cc 0x1000198d4
+0x1000198b4:  14000062  b 0x100019a3c
+0x1000198b8:  eb17001f  subs w31, w0, #0x5c0
+0x1000198bc:  54000c00  b.eq 0x100019a3c
+0x1000198c0:  37000be8  tbz x8, #0, 0x100019a3c
+0x1000198c4:  39c0e408  .word 0x39c0e408
+
+// [other] __ZNSt3__17__sort5B8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_Li0EEEvT1_S8_S8_S8_S8_T0_ @ 0x100019a70
+0x100019a70:  a9bb6ffc  .word 0xa9bb6ffc
+0x100019a74:  a9015ff8  .word 0xa9015ff8
+0x100019a78:  a90257f6  .word 0xa90257f6
+0x100019a7c:  a9034ff4  .word 0xa9034ff4
+0x100019a80:  a9047bfd  .word 0xa9047bfd
+0x100019a84:  910103fd  add x29, x31, #0x40
+0x100019a88:  d10843ff  sub x31, x31, #0x210
+0x100019a8c:  aa0403f7  orr x23, x31, x4
+0x100019a90:  aa0303f6  orr x22, x31, x3
+0x100019a94:  aa0203f5  orr x21, x31, x2
+0x100019a98:  aa0103f3  orr x19, x31, x1
+0x100019a9c:  aa0003f4  orr x20, x31, x0
+0x100019aa0:  f0013888  adrp x8, #0x272c000
+0x100019aa4:  f9474908  ldr x8, [x8, #0xe90]
+0x100019aa8:  f9400108  ldr x8, [x8, #0x0]
+0x100019aac:  f81b83a8  .word 0xf81b83a8
+0x100019ab0:  aa0503e4  orr x4, x31, x5
+0x100019ab4:  97ffff65  b 0x100019848
+0x100019ab8:  f94002e0  ldr x0, [x23, #0x0]
+0x100019abc:  f94002d8  ldr x24, [x22, #0x0]
+0x100019ac0:  3940e009  ldrb w9, [x0, #0x38]
+0x100019ac4:  3940e308  ldrb w8, [x24, #0x38]
+0x100019ac8:  7100053f  cmp w9, #0x1
+0x100019acc:  540000e1  b.ne 0x100019ae8
+0x100019ad0:  340001a8  cbz x8, 0x100019b04
+0x100019ad4:  b9400c08  ldr w8, [x0, #0xc]
+0x100019ad8:  b9400f09  ldr w9, [x24, #0xc]
+0x100019adc:  6b09011f  subs w31, w8, #0x240
+0x100019ae0:  54000123  b.cc 0x100019b04
+0x100019ae4:  14000086  b 0x100019cfc
+0x100019ae8:  eb18001f  subs w31, w0, #0x600
+0x100019aec:  54001080  b.eq 0x100019cfc
+
+// [other] __ZNSt3__116__insertion_sortB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_EEvT1_S8_T0_ @ 0x100019d34
+0x100019d34:  a9ba6ffc  .word 0xa9ba6ffc
+0x100019d38:  a90167fa  .word 0xa90167fa
+0x100019d3c:  a9025ff8  .word 0xa9025ff8
+0x100019d40:  a90357f6  .word 0xa90357f6
+0x100019d44:  a9044ff4  .word 0xa9044ff4
+0x100019d48:  a9057bfd  .word 0xa9057bfd
+0x100019d4c:  910143fd  add x29, x31, #0x50
+0x100019d50:  d10843ff  sub x31, x31, #0x210
+0x100019d54:  f0013888  adrp x8, #0x272c000
+0x100019d58:  f9474908  ldr x8, [x8, #0xe90]
+0x100019d5c:  f9400108  ldr x8, [x8, #0x0]
+0x100019d60:  f81a83a8  .word 0xf81a83a8
+0x100019d64:  eb01001f  subs w31, w0, #0x40
+0x100019d68:  54000c40  b.eq 0x100019ef0
+0x100019d6c:  aa0103f3  orr x19, x31, x1
+0x100019d70:  aa0003f4  orr x20, x31, x0
+0x100019d74:  91002008  add x8, x0, #0x8
+0x100019d78:  eb01011f  subs w31, w8, #0x40
+0x100019d7c:  54000ba0  b.eq 0x100019ef0
+0x100019d80:  d2800017  mov x23, #0x0
+0x100019d84:  aa1403f8  orr x24, x31, x20
+0x100019d88:  14000007  b 0x100019da4
+0x100019d8c:  aa1403e8  orr x8, x31, x20
+0x100019d90:  f9000115  str x21, [x8, #0x0]
+0x100019d94:  91002308  add x8, x24, #0x8
+0x100019d98:  910022f7  add x23, x23, #0x8
+0x100019d9c:  eb13011f  subs w31, w8, #0x4c0
+0x100019da0:  54000a80  b.eq 0x100019ef0
+0x100019da4:  aa1803f9  orr x25, x31, x24
+0x100019da8:  aa0803f8  orr x24, x31, x8
+0x100019dac:  a9405736  .word 0xa9405736
+0x100019db0:  3940e2a9  ldrb w9, [x21, #0x38]
+
+// [other] __ZNSt3__126__insertion_sort_unguardedB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_EEvT1_S8_T0_ @ 0x100019f2c
+0x100019f2c:  a9bb6ffc  .word 0xa9bb6ffc
+0x100019f30:  a9015ff8  .word 0xa9015ff8
+0x100019f34:  a90257f6  .word 0xa90257f6
+0x100019f38:  a9034ff4  .word 0xa9034ff4
+0x100019f3c:  a9047bfd  .word 0xa9047bfd
+0x100019f40:  910103fd  add x29, x31, #0x40
+0x100019f44:  d10843ff  sub x31, x31, #0x210
+0x100019f48:  f0013888  adrp x8, #0x272c000
+0x100019f4c:  f9474908  ldr x8, [x8, #0xe90]
+0x100019f50:  f9400108  ldr x8, [x8, #0x0]
+0x100019f54:  f81b83a8  .word 0xf81b83a8
+0x100019f58:  eb01001f  subs w31, w0, #0x40
+0x100019f5c:  540009c0  b.eq 0x10001a094
+0x100019f60:  aa0103f3  orr x19, x31, x1
+0x100019f64:  aa0003f4  orr x20, x31, x0
+0x100019f68:  14000002  b 0x100019f70
+0x100019f6c:  f9000315  str x21, [x24, #0x0]
+0x100019f70:  91002288  add x8, x20, #0x8
+0x100019f74:  eb13011f  subs w31, w8, #0x4c0
+0x100019f78:  540008e0  b.eq 0x10001a094
+0x100019f7c:  aa1403f7  orr x23, x31, x20
+0x100019f80:  aa0803f4  orr x20, x31, x8
+0x100019f84:  a94056f6  .word 0xa94056f6
+0x100019f88:  3940e2a9  ldrb w9, [x21, #0x38]
+0x100019f8c:  3940e2c8  ldrb w8, [x22, #0x38]
+0x100019f90:  7100053f  cmp w9, #0x1
+0x100019f94:  540000e1  b.ne 0x100019fb0
+0x100019f98:  340001a8  cbz x8, 0x100019fcc
+0x100019f9c:  b9400ea8  ldr w8, [x21, #0xc]
+0x100019fa0:  b9400ec9  ldr w9, [x22, #0xc]
+0x100019fa4:  6b09011f  subs w31, w8, #0x240
+0x100019fa8:  54fffe42  b.cs 0x100019f70
+
+// [other] __ZNSt3__131__partition_with_equals_on_leftB8nn200100INS_17_ClassicAlgPolicyEPPN4rage16AutoIdDescriptorERNS3_7CompareEEET0_S8_S8_T1_ @ 0x10001a0cc
+0x10001a0cc:  a9bc5ff8  .word 0xa9bc5ff8
+0x10001a0d0:  a90157f6  .word 0xa90157f6
+0x10001a0d4:  a9024ff4  .word 0xa9024ff4
+0x10001a0d8:  a9037bfd  .word 0xa9037bfd
+0x10001a0dc:  9100c3fd  add x29, x31, #0x30
+0x10001a0e0:  d10843ff  sub x31, x31, #0x210
+0x10001a0e4:  aa0103f5  orr x21, x31, x1
+0x10001a0e8:  aa0003f3  orr x19, x31, x0
+0x10001a0ec:  d0013888  adrp x8, #0x272c000
+0x10001a0f0:  f9474908  ldr x8, [x8, #0xe90]
+0x10001a0f4:  f9400108  ldr x8, [x8, #0x0]
+0x10001a0f8:  f81c83a8  .word 0xf81c83a8
+0x10001a0fc:  f9400014  ldr x20, [x0, #0x0]
+0x10001a100:  f85f8036  .word 0xf85f8036
+0x10001a104:  3940e289  ldrb w9, [x20, #0x38]
+0x10001a108:  3940e2c8  ldrb w8, [x22, #0x38]
+0x10001a10c:  7100053f  cmp w9, #0x1
+0x10001a110:  540000e1  b.ne 0x10001a12c
+0x10001a114:  340001a8  cbz x8, 0x10001a148
+0x10001a118:  b9400e88  ldr w8, [x20, #0xc]
+0x10001a11c:  b9400ec9  ldr w9, [x22, #0xc]
+0x10001a120:  6b09011f  subs w31, w8, #0x240
+0x10001a124:  54000123  b.cc 0x10001a148
+0x10001a128:  14000038  b 0x10001a208
+0x10001a12c:  eb16029f  subs w31, w20, #0x580
+0x10001a130:  540006c0  b.eq 0x10001a208
+0x10001a134:  370006a8  tbz x8, #0, 0x10001a208
+0x10001a138:  39c0e688  .word 0x39c0e688
+0x10001a13c:  39c0e6c9  .word 0x39c0e6c9
+0x10001a140:  6b09011f  subs w31, w8, #0x240
+0x10001a144:  5400048a  b.ge 0x10001a1d4
+0x10001a148:  91002276  add x22, x19, #0x8
+
+// [other] __ZNSt3__132__partition_with_equals_on_rightB8nn200100INS_17_ClassicAlgPolicyEPPN4rage16AutoIdDescriptorERNS3_7CompareEEENS_4pairIT0_bEES9_S9_T1_ @ 0x10001a488
+0x10001a488:  a9bb6ffc  .word 0xa9bb6ffc
+0x10001a48c:  a9015ff8  .word 0xa9015ff8
+0x10001a490:  a90257f6  .word 0xa90257f6
+0x10001a494:  a9034ff4  .word 0xa9034ff4
+0x10001a498:  a9047bfd  .word 0xa9047bfd
+0x10001a49c:  910103fd  add x29, x31, #0x40
+0x10001a4a0:  d10843ff  sub x31, x31, #0x210
+0x10001a4a4:  aa0103f3  orr x19, x31, x1
+0x10001a4a8:  aa0003f5  orr x21, x31, x0
+0x10001a4ac:  d2800018  mov x24, #0x0
+0x10001a4b0:  d0013888  adrp x8, #0x272c000
+0x10001a4b4:  f9474908  ldr x8, [x8, #0xe90]
+0x10001a4b8:  f9400108  ldr x8, [x8, #0x0]
+0x10001a4bc:  f81b83a8  .word 0xf81b83a8
+0x10001a4c0:  f9400014  ldr x20, [x0, #0x0]
+0x10001a4c4:  14000002  b 0x10001a4cc
+0x10001a4c8:  91002318  add x24, x24, #0x8
+0x10001a4cc:  8b1802a8  .word 0x8b1802a8
+0x10001a4d0:  f9400500  ldr x0, [x8, #0x8]
+0x10001a4d4:  3940e009  ldrb w9, [x0, #0x38]
+0x10001a4d8:  3940e288  ldrb w8, [x20, #0x38]
+0x10001a4dc:  7100053f  cmp w9, #0x1
+0x10001a4e0:  540000e1  b.ne 0x10001a4fc
+0x10001a4e4:  34ffff28  cbz x8, 0x10001a4c8
+0x10001a4e8:  b9400c08  ldr w8, [x0, #0xc]
+0x10001a4ec:  b9400e89  ldr w9, [x20, #0xc]
+0x10001a4f0:  6b09011f  subs w31, w8, #0x240
+0x10001a4f4:  54fffea3  b.cc 0x10001a4c8
+0x10001a4f8:  14000014  b 0x10001a548
+0x10001a4fc:  eb14001f  subs w31, w0, #0x500
+0x10001a500:  54000240  b.eq 0x10001a548
+0x10001a504:  37000228  tbz x8, #0, 0x10001a548
+
+// [other] __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_EEbT1_S8_T0_ @ 0x10001a7d8
+0x10001a7d8:  a9ba6ffc  .word 0xa9ba6ffc
+0x10001a7dc:  a90167fa  .word 0xa90167fa
+0x10001a7e0:  a9025ff8  .word 0xa9025ff8
+0x10001a7e4:  a90357f6  .word 0xa90357f6
+0x10001a7e8:  a9044ff4  .word 0xa9044ff4
+0x10001a7ec:  a9057bfd  .word 0xa9057bfd
+0x10001a7f0:  910143fd  add x29, x31, #0x50
+0x10001a7f4:  d10843ff  sub x31, x31, #0x210
+0x10001a7f8:  aa0203e5  orr x5, x31, x2
+0x10001a7fc:  aa0103f4  orr x20, x31, x1
+0x10001a800:  aa0003f3  orr x19, x31, x0
+0x10001a804:  d0013888  adrp x8, #0x272c000
+0x10001a808:  f9474908  ldr x8, [x8, #0xe90]
+0x10001a80c:  f9400108  ldr x8, [x8, #0x0]
+0x10001a810:  f81a03a8  .word 0xf81a03a8
+0x10001a814:  cb000028  .word 0xcb000028
+0x10001a818:  9343fd08  .word 0x9343fd08
+0x10001a81c:  f100091f  cmp w8, #0x2
+0x10001a820:  5400008c  b.gt 0x10001a830
+0x10001a824:  54000222  b.cs 0x10001a868
+0x10001a828:  52800028  movz w8, #0x1
+0x10001a82c:  140000aa  b 0x10001aad4
+0x10001a830:  f1000d1f  cmp w8, #0x3
+0x10001a834:  54000360  b.eq 0x10001a8a0
+0x10001a838:  f100111f  cmp w8, #0x4
+0x10001a83c:  54001160  b.eq 0x10001aa68
+0x10001a840:  f100151f  cmp w8, #0x5
+0x10001a844:  540003c1  b.ne 0x10001a8bc
+0x10001a848:  d1002284  sub x4, x20, #0x8
+0x10001a84c:  91002261  add x1, x19, #0x8
+0x10001a850:  91004262  add x2, x19, #0x10
+0x10001a854:  91006263  add x3, x19, #0x18
+
+// [other] __ZNSt3__119__partial_sort_implB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_S7_EET1_S8_S8_T2_OT0_ @ 0x10001ab50
+0x10001ab50:  a9bb67fa  .word 0xa9bb67fa
+0x10001ab54:  a9015ff8  .word 0xa9015ff8
+0x10001ab58:  a90257f6  .word 0xa90257f6
+0x10001ab5c:  a9034ff4  .word 0xa9034ff4
+0x10001ab60:  a9047bfd  .word 0xa9047bfd
+0x10001ab64:  910103fd  add x29, x31, #0x40
+0x10001ab68:  d10843ff  sub x31, x31, #0x210
+0x10001ab6c:  aa0203f6  orr x22, x31, x2
+0x10001ab70:  d0013888  adrp x8, #0x272c000
+0x10001ab74:  f9474908  ldr x8, [x8, #0xe90]
+0x10001ab78:  f9400108  ldr x8, [x8, #0x0]
+0x10001ab7c:  f81b83a8  .word 0xf81b83a8
+0x10001ab80:  eb01001f  subs w31, w0, #0x40
+0x10001ab84:  54000c00  b.eq 0x10001ad04
+0x10001ab88:  aa0303f3  orr x19, x31, x3
+0x10001ab8c:  aa0103f7  orr x23, x31, x1
+0x10001ab90:  aa0003f4  orr x20, x31, x0
+0x10001ab94:  cb000028  .word 0xcb000028
+0x10001ab98:  9343fd15  .word 0x9343fd15
+0x10001ab9c:  f1000aa8  cmp w21, #0x2
+0x10001aba0:  5400018b  b.lt 0x10001abd0
+0x10001aba4:  d341fd08  .word 0xd341fd08
+0x10001aba8:  91000519  add x25, x8, #0x1
+0x10001abac:  8b080e98  .word 0x8b080e98
+0x10001abb0:  aa1403e0  orr x0, x31, x20
+0x10001abb4:  aa1303e1  orr x1, x31, x19
+0x10001abb8:  aa1503e2  orr x2, x31, x21
+0x10001abbc:  aa1803e3  orr x3, x31, x24
+0x10001abc0:  94000060  b 0x10001ad40
+0x10001abc4:  d1002318  sub x24, x24, #0x8
+0x10001abc8:  d1000739  sub x25, x25, #0x1
+0x10001abcc:  b5ffff39  cbnz x25, 0x10001abb0
+
+// [other] __ZNSt3__111__sift_downB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_EEvT1_OT0_NS_15iterator_traitsIS8_E15difference_typeES8_ @ 0x10001ad40
+0x10001ad40:  a9ba6ffc  .word 0xa9ba6ffc
+0x10001ad44:  a90167fa  .word 0xa90167fa
+0x10001ad48:  a9025ff8  .word 0xa9025ff8
+0x10001ad4c:  a90357f6  .word 0xa90357f6
+0x10001ad50:  a9044ff4  .word 0xa9044ff4
+0x10001ad54:  a9057bfd  .word 0xa9057bfd
+0x10001ad58:  910143fd  add x29, x31, #0x50
+0x10001ad5c:  d10843ff  sub x31, x31, #0x210
+0x10001ad60:  d0013888  adrp x8, #0x272c000
+0x10001ad64:  f9474908  ldr x8, [x8, #0xe90]
+0x10001ad68:  f9400108  ldr x8, [x8, #0x0]
+0x10001ad6c:  f81a03a8  .word 0xf81a03a8
+0x10001ad70:  f1000849  cmp w2, #0x2
+0x10001ad74:  540014eb  b.lt 0x10001b010
+0x10001ad78:  cb000068  .word 0xcb000068
+0x10001ad7c:  d341fd35  .word 0xd341fd35
+0x10001ad80:  eb880ebf  .word 0xeb880ebf
+0x10001ad84:  5400146b  b.lt 0x10001b010
+0x10001ad88:  9342fd08  .word 0x9342fd08
+0x10001ad8c:  91000517  add x23, x8, #0x1
+0x10001ad90:  8b170c16  .word 0x8b170c16
+0x10001ad94:  91000914  add x20, x8, #0x2
+0x10001ad98:  eb02029f  subs w31, w20, #0x80
+0x10001ad9c:  540002ea  b.ge 0x10001adf8
+0x10001ada0:  f94002c8  ldr x8, [x22, #0x0]
+0x10001ada4:  aa1603f8  orr x24, x31, x22
+0x10001ada8:  f8408f13  .word 0xf8408f13
+0x10001adac:  3940e10a  ldrb w10, [x8, #0x38]
+0x10001adb0:  3940e269  ldrb w9, [x19, #0x38]
+0x10001adb4:  7100055f  cmp w10, #0x1
+0x10001adb8:  540000e1  b.ne 0x10001add4
+0x10001adbc:  340001a9  cbz x9, 0x10001adf0
+
+// [other] __ZNSt3__117__floyd_sift_downB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_EET1_S8_OT0_NS_15iterator_traitsIS8_E15difference_typeE @ 0x10001b0a0
+0x10001b0a0:  a9ba6ffc  .word 0xa9ba6ffc
+0x10001b0a4:  a90167fa  .word 0xa90167fa
+0x10001b0a8:  a9025ff8  .word 0xa9025ff8
+0x10001b0ac:  a90357f6  .word 0xa90357f6
+0x10001b0b0:  a9044ff4  .word 0xa9044ff4
+0x10001b0b4:  a9057bfd  .word 0xa9057bfd
+0x10001b0b8:  910143fd  add x29, x31, #0x50
+0x10001b0bc:  d10843ff  sub x31, x31, #0x210
+0x10001b0c0:  aa0203f4  orr x20, x31, x2
+0x10001b0c4:  aa0003f3  orr x19, x31, x0
+0x10001b0c8:  d2800017  mov x23, #0x0
+0x10001b0cc:  b0013888  adrp x8, #0x272c000
+0x10001b0d0:  f9474908  ldr x8, [x8, #0xe90]
+0x10001b0d4:  f9400108  ldr x8, [x8, #0x0]
+0x10001b0d8:  f81a83a8  .word 0xf81a83a8
+0x10001b0dc:  d1000848  sub x8, x2, #0x2
+0x10001b0e0:  8b48fd08  .word 0x8b48fd08
+0x10001b0e4:  9341fd16  .word 0x9341fd16
+0x10001b0e8:  14000007  b 0x10001b104
+0x10001b0ec:  aa1903f3  orr x19, x31, x25
+0x10001b0f0:  aa1a03f7  orr x23, x31, x26
+0x10001b0f4:  f9400268  ldr x8, [x19, #0x0]
+0x10001b0f8:  f9000308  str x8, [x24, #0x0]
+0x10001b0fc:  eb1602ff  subs w31, w23, #0x580
+0x10001b100:  5400056c  b.gt 0x10001b1ac
+0x10001b104:  aa1303f8  orr x24, x31, x19
+0x10001b108:  8b170e79  .word 0x8b170e79
+0x10001b10c:  91002333  add x19, x25, #0x8
+0x10001b110:  d37ffae8  .word 0xd37ffae8
+0x10001b114:  52800029  movz w9, #0x1
+0x10001b118:  b37ffae9  .word 0xb37ffae9
+0x10001b11c:  aa0903f7  orr x23, x31, x9
+
+// [other] __ZNSt3__19__sift_upB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor7CompareEPPS3_EEvT1_S8_OT0_NS_15iterator_traitsIS8_E15difference_typeE @ 0x10001b1ec
+0x10001b1ec:  a9bb6ffc  .word 0xa9bb6ffc
+0x10001b1f0:  a9015ff8  .word 0xa9015ff8
+0x10001b1f4:  a90257f6  .word 0xa90257f6
+0x10001b1f8:  a9034ff4  .word 0xa9034ff4
+0x10001b1fc:  a9047bfd  .word 0xa9047bfd
+0x10001b200:  910103fd  add x29, x31, #0x40
+0x10001b204:  d10843ff  sub x31, x31, #0x210
+0x10001b208:  b0013888  adrp x8, #0x272c000
+0x10001b20c:  f9474908  ldr x8, [x8, #0xe90]
+0x10001b210:  f9400108  ldr x8, [x8, #0x0]
+0x10001b214:  f81b83a8  .word 0xf81b83a8
+0x10001b218:  f1000877  cmp w3, #0x2
+0x10001b21c:  5400088b  b.lt 0x10001b32c
+0x10001b220:  aa0003f3  orr x19, x31, x0
+0x10001b224:  d341fef6  .word 0xd341fef6
+0x10001b228:  8b160c15  .word 0x8b160c15
+0x10001b22c:  f94002a0  ldr x0, [x21, #0x0]
+0x10001b230:  f85f8034  .word 0xf85f8034
+0x10001b234:  3940e009  ldrb w9, [x0, #0x38]
+0x10001b238:  3940e288  ldrb w8, [x20, #0x38]
+0x10001b23c:  7100053f  cmp w9, #0x1
+0x10001b240:  540000e1  b.ne 0x10001b25c
+0x10001b244:  340001a8  cbz x8, 0x10001b278
+0x10001b248:  b9400c08  ldr w8, [x0, #0xc]
+0x10001b24c:  b9400e89  ldr w9, [x20, #0xc]
+0x10001b250:  6b09011f  subs w31, w8, #0x240
+0x10001b254:  54000123  b.cc 0x10001b278
+0x10001b258:  14000035  b 0x10001b32c
+0x10001b25c:  eb14001f  subs w31, w0, #0x500
+0x10001b260:  54000660  b.eq 0x10001b32c
+0x10001b264:  37000648  tbz x8, #0, 0x10001b32c
+0x10001b268:  39c0e408  .word 0x39c0e408
+
+// [other] __ZNSt3__111__introsortINS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor4ByIdEPPS3_Lb0EEEvT1_S8_T0_NS_15iterator_traitsIS8_E15difference_typeEb @ 0x10001b3a8
+0x10001b3a8:  a9bb67fa  .word 0xa9bb67fa
+0x10001b3ac:  a9015ff8  .word 0xa9015ff8
+0x10001b3b0:  a90257f6  .word 0xa90257f6
+0x10001b3b4:  a9034ff4  .word 0xa9034ff4
+0x10001b3b8:  a9047bfd  .word 0xa9047bfd
+0x10001b3bc:  910103fd  add x29, x31, #0x40
+0x10001b3c0:  aa0403f7  orr x23, x31, x4
+0x10001b3c4:  aa0303f6  orr x22, x31, x3
+0x10001b3c8:  aa0203f5  orr x21, x31, x2
+0x10001b3cc:  aa0103f3  orr x19, x31, x1
+0x10001b3d0:  aa0003f4  orr x20, x31, x0
+0x10001b3d4:  aa1403f8  orr x24, x31, x20
+0x10001b3d8:  aa1803f4  orr x20, x31, x24
+0x10001b3dc:  cb180268  .word 0xcb180268
+0x10001b3e0:  9343fd0b  .word 0x9343fd0b
+0x10001b3e4:  f100097f  cmp w11, #0x2
+0x10001b3e8:  540000ac  b.gt 0x10001b3fc
+0x10001b3ec:  54003fa3  b.cc 0x10001bbe0
+0x10001b3f0:  f100097f  cmp w11, #0x2
+0x10001b3f4:  54000101  b.ne 0x10001b414
+0x10001b3f8:  14000153  b 0x10001b944
+0x10001b3fc:  f1000d7f  cmp w11, #0x3
+0x10001b400:  54002b40  b.eq 0x10001b968
+0x10001b404:  f100117f  cmp w11, #0x4
+0x10001b408:  54002c60  b.eq 0x10001b994
+0x10001b40c:  f100157f  cmp w11, #0x5
+0x10001b410:  54002820  b.eq 0x10001b914
+0x10001b414:  f1005d7f  cmp w11, #0x17
+0x10001b418:  54002eed  b.le 0x10001b9f4
+0x10001b41c:  b4003316  cbz x22, 0x10001ba7c
+0x10001b420:  d341fd68  .word 0xd341fd68
+0x10001b424:  8b080e89  .word 0x8b080e89
+
+// [other] __ZNSt3__17__sort5B8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor4ByIdEPPS3_Li0EEEvT1_S8_S8_S8_S8_T0_ @ 0x10001bbf8
+0x10001bbf8:  f9400028  ldr x8, [x1, #0x0]
+0x10001bbfc:  f9400009  ldr x9, [x0, #0x0]
+0x10001bc00:  b9400d0b  ldr w11, [x8, #0xc]
+0x10001bc04:  b9400d2d  ldr w13, [x9, #0xc]
+0x10001bc08:  f940004a  ldr x10, [x2, #0x0]
+0x10001bc0c:  b9400d4c  ldr w12, [x10, #0xc]
+0x10001bc10:  6b0d017f  subs w31, w11, #0x340
+0x10001bc14:  540000a2  b.cs 0x10001bc28
+0x10001bc18:  6b0b019f  subs w31, w12, #0x2c0
+0x10001bc1c:  54000222  b.cs 0x10001bc60
+0x10001bc20:  f900000a  str x10, [x0, #0x0]
+0x10001bc24:  14000017  b 0x10001bc80
+0x10001bc28:  6b0b019f  subs w31, w12, #0x2c0
+0x10001bc2c:  54000302  b.cs 0x10001bc8c
+0x10001bc30:  f900002a  str x10, [x1, #0x0]
+0x10001bc34:  f9000048  str x8, [x2, #0x0]
+0x10001bc38:  f9400029  ldr x9, [x1, #0x0]
+0x10001bc3c:  f940000a  ldr x10, [x0, #0x0]
+0x10001bc40:  b9400d2b  ldr w11, [x9, #0xc]
+0x10001bc44:  b9400d4c  ldr w12, [x10, #0xc]
+0x10001bc48:  6b0c017f  subs w31, w11, #0x300
+0x10001bc4c:  54000222  b.cs 0x10001bc90
+0x10001bc50:  f9000009  str x9, [x0, #0x0]
+0x10001bc54:  f900002a  str x10, [x1, #0x0]
+0x10001bc58:  f9400048  ldr x8, [x2, #0x0]
+0x10001bc5c:  1400000d  b 0x10001bc90
+0x10001bc60:  f9000008  str x8, [x0, #0x0]
+0x10001bc64:  f9000029  str x9, [x1, #0x0]
+0x10001bc68:  f9400048  ldr x8, [x2, #0x0]
+0x10001bc6c:  b9400d0a  ldr w10, [x8, #0xc]
+0x10001bc70:  b9400d2b  ldr w11, [x9, #0xc]
+0x10001bc74:  6b0b015f  subs w31, w10, #0x2c0
+
+// [other] __ZNSt3__127__insertion_sort_incompleteB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor4ByIdEPPS3_EEbT1_S8_T0_ @ 0x10001bd70
+0x10001bd70:  a9bf7bfd  .word 0xa9bf7bfd
+0x10001bd74:  910003fd  add x29, x31, #0x0
+0x10001bd78:  cb000028  .word 0xcb000028
+0x10001bd7c:  9343fd08  .word 0x9343fd08
+0x10001bd80:  f100091f  cmp w8, #0x2
+0x10001bd84:  540000cc  b.gt 0x10001bd9c
+0x10001bd88:  54000262  b.cs 0x10001bdd4
+0x10001bd8c:  52800028  movz w8, #0x1
+0x10001bd90:  12000100  .word 0x12000100
+0x10001bd94:  a8c17bfd  .word 0xa8c17bfd
+0x10001bd98:  d65f03c0  ret x30
+0x10001bd9c:  f1000d1f  cmp w8, #0x3
+0x10001bda0:  54000320  b.eq 0x10001be04
+0x10001bda4:  f100111f  cmp w8, #0x4
+0x10001bda8:  540006c0  b.eq 0x10001be80
+0x10001bdac:  f100151f  cmp w8, #0x5
+0x10001bdb0:  54000401  b.ne 0x10001be30
+0x10001bdb4:  aa0203e5  orr x5, x31, x2
+0x10001bdb8:  d1002024  sub x4, x1, #0x8
+0x10001bdbc:  91002001  add x1, x0, #0x8
+0x10001bdc0:  91004002  add x2, x0, #0x10
+0x10001bdc4:  91006003  add x3, x0, #0x18
+0x10001bdc8:  97ffff8c  b 0x10001bbf8
+0x10001bdcc:  52800028  movz w8, #0x1
+0x10001bdd0:  17fffff0  b 0x10001bd90
+0x10001bdd4:  f100091f  cmp w8, #0x2
+0x10001bdd8:  540002c1  b.ne 0x10001be30
+0x10001bddc:  f85f8028  .word 0xf85f8028
+0x10001bde0:  f9400009  ldr x9, [x0, #0x0]
+0x10001bde4:  b9400d0a  ldr w10, [x8, #0xc]
+0x10001bde8:  b9400d2b  ldr w11, [x9, #0xc]
+0x10001bdec:  6b0b015f  subs w31, w10, #0x2c0
+
+// [other] __ZNSt3__119__partial_sort_implB8nn200100INS_17_ClassicAlgPolicyERN4rage16AutoIdDescriptor4ByIdEPPS3_S7_EET1_S8_S8_T2_OT0_ @ 0x10001c0ac
+0x10001c0ac:  eb01001f  subs w31, w0, #0x40
+0x10001c0b0:  54001160  b.eq 0x10001c2dc
+0x10001c0b4:  a9bf4ff4  .word 0xa9bf4ff4
+0x10001c0b8:  cb00002a  .word 0xcb00002a
+0x10001c0bc:  9343fd48  .word 0x9343fd48
+0x10001c0c0:  f100090b  cmp w8, #0x2
+0x10001c0c4:  540007ab  b.lt 0x10001c1b8
+0x10001c0c8:  d341fd69  .word 0xd341fd69
+0x10001c0cc:  aa0903ec  orr x12, x31, x9
+0x10001c0d0:  14000006  b 0x10001c0e8
+0x10001c0d4:  f900022f  str x15, [x17, #0x0]
+0x10001c0d8:  d100058d  sub x13, x12, #0x1
+0x10001c0dc:  f100019f  cmp w12, #0x0
+0x10001c0e0:  aa0d03ec  orr x12, x31, x13
+0x10001c0e4:  540006ad  b.le 0x10001c1b8
+0x10001c0e8:  d37df18f  .word 0xd37df18f
+0x10001c0ec:  eb8f0d3f  .word 0xeb8f0d3f
+0x10001c0f0:  54ffff4b  b.lt 0x10001c0d8
+0x10001c0f4:  9342fdee  .word 0x9342fdee
+0x10001c0f8:  b24001d0  .word 0xb24001d0
+0x10001c0fc:  8b100c0d  .word 0x8b100c0d
+0x10001c100:  910009d1  add x17, x14, #0x2
+0x10001c104:  f94001ae  ldr x14, [x13, #0x0]
+0x10001c108:  eb08023f  subs w31, w17, #0x200
+0x10001c10c:  5400012a  b.ge 0x10001c130
+0x10001c110:  aa0d03e3  orr x3, x31, x13
+0x10001c114:  f8408c64  .word 0xf8408c64
+0x10001c118:  b9400dc5  ldr w5, [x14, #0xc]
+0x10001c11c:  b9400c86  ldr w6, [x4, #0xc]
+0x10001c120:  6b0600bf  subs w31, w5, #0x180
+0x10001c124:  9a8e308e  csel w14, w4, w14, cc
+0x10001c128:  9a8d306d  csel w13, w3, w13, cc
+
+// [runtime] __ZNK4rage17atPoolBaseTracker18GetActualMemoryUseEv @ 0x100023f08
+0x100023f08:  a9be4ff4  .word 0xa9be4ff4
+0x100023f0c:  a9017bfd  .word 0xa9017bfd
+0x100023f10:  910043fd  add x29, x31, #0x10
+0x100023f14:  aa0003f3  orr x19, x31, x0
+0x100023f18:  f9400008  ldr x8, [x0, #0x0]
+0x100023f1c:  f9400d08  ldr x8, [x8, #0x18]
+0x100023f20:  d63f0100  .word 0xd63f0100
+0x100023f24:  aa0003f4  orr x20, x31, x0
+0x100023f28:  f9400268  ldr x8, [x19, #0x0]
+0x100023f2c:  f9400d08  ldr x8, [x8, #0x18]
+0x100023f30:  aa1303e0  orr x0, x31, x19
+0x100023f34:  d63f0100  .word 0xd63f0100
+0x100023f38:  f9400668  ldr x8, [x19, #0x8]
+0x100023f3c:  b9401908  ldr w8, [x8, #0x18]
+0x100023f40:  1b007d08  csel w8, w8, w0, vc
+0x100023f44:  0b140908  .word 0x0b140908
+0x100023f48:  1100e100  add w0, w8, #0x38
+0x100023f4c:  a9417bfd  .word 0xa9417bfd
+0x100023f50:  a8c24ff4  .word 0xa8c24ff4
+0x100023f54:  d65f03c0  ret x30
+
+// [runtime] __ZNK4rage11PoolTracker13GetMemoryUsedEv @ 0x100023f58
+0x100023f58:  a9be4ff4  .word 0xa9be4ff4
+0x100023f5c:  a9017bfd  .word 0xa9017bfd
+0x100023f60:  910043fd  add x29, x31, #0x10
+0x100023f64:  aa0003f3  orr x19, x31, x0
+0x100023f68:  f9400008  ldr x8, [x0, #0x0]
+0x100023f6c:  f9400908  ldr x8, [x8, #0x10]
+0x100023f70:  d63f0100  .word 0xd63f0100
+0x100023f74:  aa0003f4  orr x20, x31, x0
+0x100023f78:  f9400268  ldr x8, [x19, #0x0]
+0x100023f7c:  f9400d08  ldr x8, [x8, #0x18]
+0x100023f80:  aa1303e0  orr x0, x31, x19
+0x100023f84:  d63f0100  .word 0xd63f0100
+0x100023f88:  1b147c00  csel w0, w0, w20, vc
+0x100023f8c:  a9417bfd  .word 0xa9417bfd
+0x100023f90:  a8c24ff4  .word 0xa8c24ff4
+0x100023f94:  d65f03c0  ret x30
+
+// [runtime] __ZN4rage12fwScriptGuid8InitPoolENS_15MemoryBucketIdsEi @ 0x1000240e4
+0x1000240e4:  a9bc5ff8  .word 0xa9bc5ff8
+0x1000240e8:  a90157f6  .word 0xa90157f6
+0x1000240ec:  a9024ff4  .word 0xa9024ff4
+0x1000240f0:  a9037bfd  .word 0xa9037bfd
+0x1000240f4:  9100c3fd  add x29, x31, #0x30
+0x1000240f8:  aa0003e8  orr x8, x31, x0
+0x1000240fc:  90014c60  adrp x0, #0x29b0000
+0x100024100:  91396000  add x0, x0, #0xe58
+0x100024104:  f9400009  ldr x9, [x0, #0x0]
+0x100024108:  d63f0120  .word 0xd63f0120
+0x10002410c:  aa0003f3  orr x19, x31, x0
+0x100024110:  b9400017  ldr w23, [x0, #0x0]
+0x100024114:  3100051f  .word 0x3100051f
+0x100024118:  54000040  b.eq 0x100024120
+0x10002411c:  b9000268  str w8, [x19, #0x0]
+0x100024120:  52800a00  movz w0, #0x50
+0x100024124:  97ff7fca  b 0x10000404c
+0x100024128:  aa0003f4  orr x20, x31, x0
+0x10002412c:  90014c88  adrp x8, #0x29b4000
+0x100024130:  f9408115  ldr x21, [x8, #0x100]
+0x100024134:  f0011f56  adrp x22, #0x240f000
+0x100024138:  912fcad6  add x22, x22, #0xbf2
+0x10002413c:  52800000  movz w0, #0x0
+0x100024140:  52951ae1  movz w1, #0xa8d7
+0x100024144:  72ae6221  movk w1, #0x7311, lsl #16
+0x100024148:  aa1603e2  orr x2, x31, x22
+0x10002414c:  97ff937a  b 0x100008f34
+0x100024150:  aa1503e0  orr x0, x31, x21
+0x100024154:  52951ae1  movz w1, #0xa8d7
+0x100024158:  72ae6221  movk w1, #0x7311, lsl #16
+0x10002415c:  52805782  movz w2, #0x2bc
+0x100024160:  94000026  b 0x1000241f8
+
+// [other] __ZN4rage12fwScriptGuid12AutoIdDesc__D1Ev @ 0x1000245a8
+0x1000245a8:  a9be4ff4  .word 0xa9be4ff4
+0x1000245ac:  a9017bfd  .word 0xa9017bfd
+0x1000245b0:  910043fd  add x29, x31, #0x10
+0x1000245b4:  aa0003f3  orr x19, x31, x0
+0x1000245b8:  d0013848  adrp x8, #0x272e000
+0x1000245bc:  91122108  add x8, x8, #0x488
+0x1000245c0:  f9000008  str x8, [x0, #0x0]
+0x1000245c4:  900147a8  adrp x8, #0x2918000
+0x1000245c8:  911f4108  add x8, x8, #0x7d0
+0x1000245cc:  08dffd08  .word 0x08dffd08
+0x1000245d0:  36000128  tbz x8, #0, 0x1000245f4
+0x1000245d4:  d0014580  adrp x0, #0x28d6000
+0x1000245d8:  9129c000  add x0, x0, #0xa70
+0x1000245dc:  aa1303e1  orr x1, x31, x19
+0x1000245e0:  97ff9af4  b 0x10000b1b0
+0x1000245e4:  aa1303e0  orr x0, x31, x19
+0x1000245e8:  a9417bfd  .word 0xa9417bfd
+0x1000245ec:  a8c24ff4  .word 0xa8c24ff4
+0x1000245f0:  d65f03c0  ret x30
+0x1000245f4:  948e8bdd  b 0x1023c7568
+0x1000245f8:  17fffff7  b 0x1000245d4
+
+// [other] __ZN4rage12fwScriptGuidD1Ev @ 0x100024628
+0x100024628:  b0013848  adrp x8, #0x272d000
+0x10002462c:  91248108  add x8, x8, #0x920
+0x100024630:  f9000008  str x8, [x0, #0x0]
+0x100024634:  d001a988  adrp x8, #0x3556000
+0x100024638:  91216108  add x8, x8, #0x858
+0x10002463c:  39400d08  ldrb w8, [x8, #0x3]
+0x100024640:  7100191f  cmp w8, #0x6
+0x100024644:  54000463  b.cc 0x1000246d0
+0x100024648:  d10103ff  sub x31, x31, #0x40
+0x10002464c:  a9024ff4  .word 0xa9024ff4
+0x100024650:  a9037bfd  .word 0xa9037bfd
+0x100024654:  9100c3fd  add x29, x31, #0x30
+0x100024658:  f0014c6a  adrp x10, #0x29b3000
+0x10002465c:  f9450148  ldr x8, [x10, #0xa00]
+0x100024660:  f9400109  ldr x9, [x8, #0x0]
+0x100024664:  aa0003f3  orr x19, x31, x0
+0x100024668:  cb090009  .word 0xcb090009
+0x10002466c:  b980150b  .word 0xb980150b
+0x100024670:  9acb0d29  csel w9, w9, w11, eq
+0x100024674:  eb29c13f  subs w31, w9, #0xa70
+0x100024678:  aa0803eb  orr x11, x31, x8
+0x10002467c:  54000060  b.eq 0x100024688
+0x100024680:  d43e0000  .word 0xd43e0000
+0x100024684:  f945014b  ldr x11, [x10, #0xa00]
+0x100024688:  f9400508  ldr x8, [x8, #0x8]
+0x10002468c:  3869c908  .word 0x3869c908
+0x100024690:  2a092108  orr w8, w8, w9
+0x100024694:  b9402169  ldr w9, [x11, #0x20]
+0x100024698:  13007529  .word 0x13007529
+0x10002469c:  b940116a  ldr w10, [x11, #0x10]
+0x1000246a0:  f9000bea  str x10, [x31, #0x10]
+0x1000246a4:  d001a980  adrp x0, #0x3556000
+
+// [other] __ZN4rage12fwScriptGuidD0Ev @ 0x1000246d4
+0x1000246d4:  d10103ff  sub x31, x31, #0x40
+0x1000246d8:  a9024ff4  .word 0xa9024ff4
+0x1000246dc:  a9037bfd  .word 0xa9037bfd
+0x1000246e0:  9100c3fd  add x29, x31, #0x30
+0x1000246e4:  aa0003f3  orr x19, x31, x0
+0x1000246e8:  b0013848  adrp x8, #0x272d000
+0x1000246ec:  91248108  add x8, x8, #0x920
+0x1000246f0:  f9000008  str x8, [x0, #0x0]
+0x1000246f4:  d001a988  adrp x8, #0x3556000
+0x1000246f8:  91216108  add x8, x8, #0x858
+0x1000246fc:  39400d08  ldrb w8, [x8, #0x3]
+0x100024700:  f0014c74  adrp x20, #0x29b3000
+0x100024704:  7100191f  cmp w8, #0x6
+0x100024708:  54000323  b.cc 0x10002476c
+0x10002470c:  f9450288  ldr x8, [x20, #0xa00]
+0x100024710:  f9400109  ldr x9, [x8, #0x0]
+0x100024714:  cb090269  .word 0xcb090269
+0x100024718:  b980150a  .word 0xb980150a
+0x10002471c:  9aca0d29  csel w9, w9, w10, eq
+0x100024720:  eb29c13f  subs w31, w9, #0xa70
+0x100024724:  aa0803ea  orr x10, x31, x8
+0x100024728:  54000060  b.eq 0x100024734
+0x10002472c:  d43e0000  .word 0xd43e0000
+0x100024730:  f945028a  ldr x10, [x20, #0xa00]
+0x100024734:  f9400508  ldr x8, [x8, #0x8]
+0x100024738:  3869c908  .word 0x3869c908
+0x10002473c:  2a092108  orr w8, w8, w9
+0x100024740:  b9402149  ldr w9, [x10, #0x20]
+0x100024744:  13007529  .word 0x13007529
+0x100024748:  b940114a  ldr w10, [x10, #0x10]
+0x10002474c:  f9000bea  str x10, [x31, #0x10]
+0x100024750:  d001a980  adrp x0, #0x3556000
+
+// [other] __ZN4rage12fwScriptGuid10CreateGuidERNS_16fwExtensibleBaseE @ 0x100024784
+0x100024784:  d10183ff  sub x31, x31, #0x60
+0x100024788:  a90357f6  .word 0xa90357f6
+0x10002478c:  a9044ff4  .word 0xa9044ff4
+0x100024790:  a9057bfd  .word 0xa9057bfd
+0x100024794:  910143fd  add x29, x31, #0x50
+0x100024798:  aa0003f3  orr x19, x31, x0
+0x10002479c:  f0014c75  adrp x21, #0x29b3000
+0x1000247a0:  b94a16a1  ldr w1, [x21, #0xa14]
+0x1000247a4:  91004000  add x0, x0, #0x10
+0x1000247a8:  94801573  b 0x102029d74
+0x1000247ac:  aa0003f4  orr x20, x31, x0
+0x1000247b0:  f0014c76  adrp x22, #0x29b3000
+0x1000247b4:  b5000120  cbnz x0, 0x1000247d8
+0x1000247b8:  f94502c0  ldr x0, [x22, #0xa00]
+0x1000247bc:  94004369  b 0x100035560
+0x1000247c0:  aa0003e1  orr x1, x31, x0
+0x1000247c4:  b0013848  adrp x8, #0x272d000
+0x1000247c8:  91248108  add x8, x8, #0x920
+0x1000247cc:  a9004c08  .word 0xa9004c08
+0x1000247d0:  91004260  add x0, x19, #0x10
+0x1000247d4:  947ffd29  b 0x102023c78
+0x1000247d8:  b94a16a1  ldr w1, [x21, #0xa14]
+0x1000247dc:  91004260  add x0, x19, #0x10
+0x1000247e0:  94801565  b 0x102029d74
+0x1000247e4:  b40001a0  cbz x0, 0x100024818
+0x1000247e8:  f94502c8  ldr x8, [x22, #0xa00]
+0x1000247ec:  f9400109  ldr x9, [x8, #0x0]
+0x1000247f0:  cb090009  .word 0xcb090009
+0x1000247f4:  b980150a  .word 0xb980150a
+0x1000247f8:  9aca0d29  csel w9, w9, w10, eq
+0x1000247fc:  eb29c13f  subs w31, w9, #0xa70
+0x100024800:  54000040  b.eq 0x100024808
+
+// [other] __ZN4rage12fwScriptGuid10DeleteGuidERNS_16fwExtensibleBaseE @ 0x10002489c
+0x10002489c:  f0014c68  adrp x8, #0x29b3000
+0x1000248a0:  b94a1501  ldr w1, [x8, #0xa14]
+0x1000248a4:  91004000  add x0, x0, #0x10
+0x1000248a8:  1480159e  b 0x102029f20
+
+// [other] __ZN4rage12fwScriptGuid15GetGuidFromBaseERNS_16fwExtensibleBaseE @ 0x1000248ac
+0x1000248ac:  a9bf7bfd  .word 0xa9bf7bfd
+0x1000248b0:  910003fd  add x29, x31, #0x0
+0x1000248b4:  f0014c68  adrp x8, #0x29b3000
+0x1000248b8:  b94a1501  ldr w1, [x8, #0xa14]
+0x1000248bc:  91004000  add x0, x0, #0x10
+0x1000248c0:  9480152d  b 0x102029d74
+0x1000248c4:  b40001a0  cbz x0, 0x1000248f8
+0x1000248c8:  f0014c68  adrp x8, #0x29b3000
+0x1000248cc:  f9450108  ldr x8, [x8, #0xa00]
+0x1000248d0:  f9400109  ldr x9, [x8, #0x0]
+0x1000248d4:  cb090009  .word 0xcb090009
+0x1000248d8:  b980150a  .word 0xb980150a
+0x1000248dc:  9aca0d29  csel w9, w9, w10, eq
+0x1000248e0:  eb29c13f  subs w31, w9, #0xa70
+0x1000248e4:  54000040  b.eq 0x1000248ec
+0x1000248e8:  d43e0000  .word 0xd43e0000
+0x1000248ec:  f9400508  ldr x8, [x8, #0x8]
+0x1000248f0:  3869c908  .word 0x3869c908
+0x1000248f4:  2a092100  orr w0, w8, w9
+0x1000248f8:  a8c17bfd  .word 0xa8c17bfd
+0x1000248fc:  d65f03c0  ret x30
+
+// [other] __ZN4rage12fwScriptGuid15GetBaseFromGuidEi @ 0x100024900
+0x100024900:  3100041f  .word 0x3100041f
+0x100024904:  54000240  b.eq 0x10002494c
+0x100024908:  f0014c68  adrp x8, #0x29b3000
+0x10002490c:  f9450108  ldr x8, [x8, #0xa00]
+0x100024910:  13087c09  .word 0x13087c09
+0x100024914:  b940110a  ldr w10, [x8, #0x10]
+0x100024918:  6b0a013f  subs w31, w9, #0x280
+0x10002491c:  540001c2  b.cs 0x100024954
+0x100024920:  f940050a  ldr x10, [x8, #0x8]
+0x100024924:  3869494a  .word 0x3869494a
+0x100024928:  6b20015f  subs w31, w10, #0x800
+0x10002492c:  54000101  b.ne 0x10002494c
+0x100024930:  f940010a  ldr x10, [x8, #0x0]
+0x100024934:  b9401508  ldr w8, [x8, #0x14]
+0x100024938:  1b097d08  csel w8, w8, w9, vc
+0x10002493c:  ab080148  .word 0xab080148
+0x100024940:  54000060  b.eq 0x10002494c
+0x100024944:  f9400500  ldr x0, [x8, #0x8]
+0x100024948:  d65f03c0  ret x30
+0x10002494c:  d2800000  mov x0, #0x0
+0x100024950:  d65f03c0  ret x30
+0x100024954:  d4200020  .word 0xd4200020
+
+// [runtime] __ZN4rage13scriptHandler19atDScriptObjectNode8InitPoolENS_15MemoryBucketIdsEi @ 0x100024958
+0x100024958:  a9bc5ff8  .word 0xa9bc5ff8
+0x10002495c:  a90157f6  .word 0xa90157f6
+0x100024960:  a9024ff4  .word 0xa9024ff4
+0x100024964:  a9037bfd  .word 0xa9037bfd
+0x100024968:  9100c3fd  add x29, x31, #0x30
+0x10002496c:  aa0003e8  orr x8, x31, x0
+0x100024970:  90014c60  adrp x0, #0x29b0000
+0x100024974:  91396000  add x0, x0, #0xe58
+0x100024978:  f9400009  ldr x9, [x0, #0x0]
+0x10002497c:  d63f0120  .word 0xd63f0120
+0x100024980:  aa0003f3  orr x19, x31, x0
+0x100024984:  b9400017  ldr w23, [x0, #0x0]
+0x100024988:  3100051f  .word 0x3100051f
+0x10002498c:  54000040  b.eq 0x100024994
+0x100024990:  b9000268  str w8, [x19, #0x0]
+0x100024994:  52800a00  movz w0, #0x50
+0x100024998:  97ff7dad  b 0x10000404c
+0x10002499c:  aa0003f4  orr x20, x31, x0
+0x1000249a0:  90014c88  adrp x8, #0x29b4000
+0x1000249a4:  f9408115  ldr x21, [x8, #0x100]
+0x1000249a8:  f0011f56  adrp x22, #0x240f000
+0x1000249ac:  9130f2d6  add x22, x22, #0xc3c
+0x1000249b0:  52800000  movz w0, #0x0
+0x1000249b4:  5285b521  movz w1, #0x2da9
+0x1000249b8:  72a7dd41  movk w1, #0x3eea, lsl #16
+0x1000249bc:  aa1603e2  orr x2, x31, x22
+0x1000249c0:  97ff915d  b 0x100008f34
+0x1000249c4:  aa1503e0  orr x0, x31, x21
+0x1000249c8:  5285b521  movz w1, #0x2da9
+0x1000249cc:  72a7dd41  movk w1, #0x3eea, lsl #16
+0x1000249d0:  52800022  movz w2, #0x1
+0x1000249d4:  97fffe09  b 0x1000241f8
+
+// [runtime] __ZN4rage13scriptHandlerC2ERNS_9scrThreadE @ 0x100024a70
+0x100024a70:  b0013848  adrp x8, #0x272d000
+0x100024a74:  91256108  add x8, x8, #0x958
+0x100024a78:  a9007c08  .word 0xa9007c08
+0x100024a7c:  a901041f  .word 0xa901041f
+0x100024a80:  4f00e400  .word 0x4f00e400
+0x100024a84:  ad010000  .word 0xad010000
+0x100024a88:  ad020000  .word 0xad020000
+0x100024a8c:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandlerD2Ev @ 0x100024a90
+0x100024a90:  d100c3ff  sub x31, x31, #0x30
+0x100024a94:  a9014ff4  .word 0xa9014ff4
+0x100024a98:  a9027bfd  .word 0xa9027bfd
+0x100024a9c:  910083fd  add x29, x31, #0x20
+0x100024aa0:  aa0003f3  orr x19, x31, x0
+0x100024aa4:  b0013848  adrp x8, #0x272d000
+0x100024aa8:  91256108  add x8, x8, #0x958
+0x100024aac:  f9000008  str x8, [x0, #0x0]
+0x100024ab0:  f9402400  ldr x0, [x0, #0x48]
+0x100024ab4:  b40000a0  cbz x0, 0x100024ac8
+0x100024ab8:  f9400008  ldr x8, [x0, #0x0]
+0x100024abc:  f9400508  ldr x8, [x8, #0x8]
+0x100024ac0:  d63f0100  .word 0xd63f0100
+0x100024ac4:  f900267f  str x31, [x19, #0x48]
+0x100024ac8:  f0014c68  adrp x8, #0x29b3000
+0x100024acc:  f9478908  ldr x8, [x8, #0xf10]
+0x100024ad0:  3940e908  ldrb w8, [x8, #0x3a]
+0x100024ad4:  37000348  tbz x8, #0, 0x100024b3c
+0x100024ad8:  52800020  movz w0, #0x1
+0x100024adc:  94813287  b 0x1020714f8
+0x100024ae0:  f9400268  ldr x8, [x19, #0x0]
+0x100024ae4:  f9401908  ldr x8, [x8, #0x30]
+0x100024ae8:  aa1303e0  orr x0, x31, x19
+0x100024aec:  d63f0100  .word 0xd63f0100
+0x100024af0:  f9400008  ldr x8, [x0, #0x0]
+0x100024af4:  f9401908  ldr x8, [x8, #0x30]
+0x100024af8:  d63f0100  .word 0xd63f0100
+0x100024afc:  f90003e0  str x0, [x31, #0x0]
+0x100024b00:  f0011f54  adrp x20, #0x240f000
+0x100024b04:  9131ce94  add x20, x20, #0xc73
+0x100024b08:  aa1403e0  orr x0, x31, x20
+0x100024b0c:  946bd054  b 0x101b18c5c
+
+// [other] __ZN4rage15scriptInterface16GetScriptManagerEv @ 0x100024b9c
+0x100024b9c:  f0014c68  adrp x8, #0x29b3000
+0x100024ba0:  f9478900  ldr x0, [x8, #0xf10]
+0x100024ba4:  d65f03c0  ret x30
+0x100024ba8:  d4200020  .word 0xd4200020
+
+// [other] __ZN4rage13scriptHandlerD1Ev @ 0x100024ba8
+0x100024ba8:  d4200020  .word 0xd4200020
+0x100024bac:  d4200020  .word 0xd4200020
+0x100024bb0:  f9402408  ldr x8, [x0, #0x48]
+0x100024bb4:  b5000068  cbnz x8, 0x100024bc0
+
+// [other] __ZN4rage13scriptHandlerD0Ev @ 0x100024bac
+0x100024bac:  d4200020  .word 0xd4200020
+0x100024bb0:  f9402408  ldr x8, [x0, #0x48]
+0x100024bb4:  b5000068  cbnz x8, 0x100024bc0
+0x100024bb8:  f9400c08  ldr x8, [x0, #0x18]
+
+// [other] __ZN4rage13scriptHandler6UpdateEv @ 0x100024bb0
+0x100024bb0:  f9402408  ldr x8, [x0, #0x48]
+0x100024bb4:  b5000068  cbnz x8, 0x100024bc0
+0x100024bb8:  f9400c08  ldr x8, [x0, #0x18]
+0x100024bbc:  b4000068  cbz x8, 0x100024bc8
+0x100024bc0:  52800000  movz w0, #0x0
+0x100024bc4:  d65f03c0  ret x30
+0x100024bc8:  52800020  movz w0, #0x1
+0x100024bcc:  d65f03c0  ret x30
+
+// [online] __ZN4rage13scriptHandler13NetworkUpdateEv @ 0x100024bd0
+0x100024bd0:  f9402400  ldr x0, [x0, #0x48]
+0x100024bd4:  b4000080  cbz x0, 0x100024be4
+0x100024bd8:  f9400008  ldr x8, [x0, #0x0]
+0x100024bdc:  f9400901  ldr x1, [x8, #0x10]
+0x100024be0:  d61f0020  .word 0xd61f0020
+0x100024be4:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler8ShutdownEv @ 0x100024be8
+0x100024be8:  a9bc5ff8  .word 0xa9bc5ff8
+0x100024bec:  a90157f6  .word 0xa90157f6
+0x100024bf0:  a9024ff4  .word 0xa9024ff4
+0x100024bf4:  a9037bfd  .word 0xa9037bfd
+0x100024bf8:  9100c3fd  add x29, x31, #0x30
+0x100024bfc:  aa0003f3  orr x19, x31, x0
+0x100024c00:  f9401014  ldr x20, [x0, #0x20]
+0x100024c04:  b5000174  cbnz x20, 0x100024c30
+0x100024c08:  f9402268  ldr x8, [x19, #0x40]
+0x100024c0c:  b4000a88  cbz x8, 0x100024d5c
+0x100024c10:  9100e275  add x21, x19, #0x38
+0x100024c14:  1400002f  b 0x100024cd0
+0x100024c18:  f9400288  ldr x8, [x20, #0x0]
+0x100024c1c:  f9400508  ldr x8, [x8, #0x8]
+0x100024c20:  aa1403e0  orr x0, x31, x20
+0x100024c24:  d63f0100  .word 0xd63f0100
+0x100024c28:  aa1703f4  orr x20, x31, x23
+0x100024c2c:  b4fffef7  cbz x23, 0x100024c08
+0x100024c30:  aa1403e8  orr x8, x31, x20
+0x100024c34:  f8410d17  .word 0xf8410d17
+0x100024c38:  f9401269  ldr x9, [x19, #0x20]
+0x100024c3c:  eb14013f  subs w31, w9, #0x500
+0x100024c40:  54000041  b.ne 0x100024c48
+0x100024c44:  f9001277  str x23, [x19, #0x20]
+0x100024c48:  f940166a  ldr x10, [x19, #0x28]
+0x100024c4c:  f9400e89  ldr x9, [x20, #0x18]
+0x100024c50:  eb14015f  subs w31, w10, #0x500
+0x100024c54:  54000320  b.eq 0x100024cb8
+0x100024c58:  f940010a  ldr x10, [x8, #0x0]
+0x100024c5c:  b400004a  cbz x10, 0x100024c64
+0x100024c60:  f9000d49  str x9, [x10, #0x18]
+0x100024c64:  b4000069  cbz x9, 0x100024c70
+
+// [online] __ZN4rage13scriptHandler23DestroyNetworkComponentEv @ 0x100024d98
+0x100024d98:  a9be4ff4  .word 0xa9be4ff4
+0x100024d9c:  a9017bfd  .word 0xa9017bfd
+0x100024da0:  910043fd  add x29, x31, #0x10
+0x100024da4:  aa0003f3  orr x19, x31, x0
+0x100024da8:  f9402400  ldr x0, [x0, #0x48]
+0x100024dac:  b40000a0  cbz x0, 0x100024dc0
+0x100024db0:  f9400008  ldr x8, [x0, #0x0]
+0x100024db4:  f9400508  ldr x8, [x8, #0x8]
+0x100024db8:  d63f0100  .word 0xd63f0100
+0x100024dbc:  f900267f  str x31, [x19, #0x48]
+0x100024dc0:  a9417bfd  .word 0xa9417bfd
+0x100024dc4:  a8c24ff4  .word 0xa8c24ff4
+0x100024dc8:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler9TerminateEv @ 0x100024dcc
+0x100024dcc:  a9be4ff4  .word 0xa9be4ff4
+0x100024dd0:  a9017bfd  .word 0xa9017bfd
+0x100024dd4:  910043fd  add x29, x31, #0x10
+0x100024dd8:  f9000c1f  str x31, [x0, #0x18]
+0x100024ddc:  f9402413  ldr x19, [x0, #0x48]
+0x100024de0:  b40000d3  cbz x19, 0x100024df8
+0x100024de4:  b9401268  ldr w8, [x19, #0x10]
+0x100024de8:  7100311f  cmp w8, #0xc
+0x100024dec:  54000060  b.eq 0x100024df8
+0x100024df0:  79432668  .word 0x79432668
+0x100024df4:  360000a8  tbz x8, #0, 0x100024e08
+0x100024df8:  52800020  movz w0, #0x1
+0x100024dfc:  a9417bfd  .word 0xa9417bfd
+0x100024e00:  a8c24ff4  .word 0xa8c24ff4
+0x100024e04:  d65f03c0  ret x30
+0x100024e08:  f9400660  ldr x0, [x19, #0x8]
+0x100024e0c:  f9400008  ldr x8, [x0, #0x0]
+0x100024e10:  f9401508  ldr x8, [x8, #0x28]
+0x100024e14:  d63f0100  .word 0xd63f0100
+0x100024e18:  aa1303e0  orr x0, x31, x19
+0x100024e1c:  940015c5  b 0x10002a530
+0x100024e20:  52800000  movz w0, #0x0
+0x100024e24:  79432668  .word 0x79432668
+0x100024e28:  32000108  .word 0x32000108
+0x100024e2c:  79032668  .word 0x79032668
+0x100024e30:  17fffff3  b 0x100024dfc
+
+// [other] __ZN4rage13scriptHandler23RegisterNewScriptObjectERNS_19scriptHandlerObjectEbb @ 0x100024e34
+0x100024e34:  d10183ff  sub x31, x31, #0x60
+0x100024e38:  a90167fa  .word 0xa90167fa
+0x100024e3c:  a9025ff8  .word 0xa9025ff8
+0x100024e40:  a90357f6  .word 0xa90357f6
+0x100024e44:  a9044ff4  .word 0xa9044ff4
+0x100024e48:  a9057bfd  .word 0xa9057bfd
+0x100024e4c:  910143fd  add x29, x31, #0x50
+0x100024e50:  aa0303f7  orr x23, x31, x3
+0x100024e54:  aa0203f6  orr x22, x31, x2
+0x100024e58:  aa0103f4  orr x20, x31, x1
+0x100024e5c:  aa0003f3  orr x19, x31, x0
+0x100024e60:  f9400028  ldr x8, [x1, #0x0]
+0x100024e64:  f9401508  ldr x8, [x8, #0x28]
+0x100024e68:  aa0103e0  orr x0, x31, x1
+0x100024e6c:  d63f0100  .word 0xd63f0100
+0x100024e70:  b50000c0  cbnz x0, 0x100024e88
+0x100024e74:  f9400288  ldr x8, [x20, #0x0]
+0x100024e78:  f9402108  ldr x8, [x8, #0x40]
+0x100024e7c:  aa1403e0  orr x0, x31, x20
+0x100024e80:  d63f0100  .word 0xd63f0100
+0x100024e84:  b4000120  cbz x0, 0x100024ea8
+0x100024e88:  52800000  movz w0, #0x0
+0x100024e8c:  a9457bfd  .word 0xa9457bfd
+0x100024e90:  a9444ff4  .word 0xa9444ff4
+0x100024e94:  a94357f6  .word 0xa94357f6
+0x100024e98:  a9425ff8  .word 0xa9425ff8
+0x100024e9c:  a94167fa  .word 0xa94167fa
+0x100024ea0:  910183ff  add x31, x31, #0x60
+0x100024ea4:  d65f03c0  ret x30
+0x100024ea8:  f0014c75  adrp x21, #0x29b3000
+0x100024eac:  f94526a0  ldr x0, [x21, #0xa48]
+0x100024eb0:  b9401008  ldr w8, [x0, #0x10]
+
+// [other] __ZNK4rage25scriptHandlerNetComponent8GetStateEv @ 0x1000250f0
+0x1000250f0:  79432408  .word 0x79432408
+0x1000250f4:  36000068  tbz x8, #0, 0x100025100
+0x1000250f8:  52800060  movz w0, #0x3
+0x1000250fc:  d65f03c0  ret x30
+0x100025100:  b9401008  ldr w8, [x0, #0x10]
+0x100025104:  7100211f  cmp w8, #0x8
+0x100025108:  54000080  b.eq 0x100025118
+0x10002510c:  350000a8  cbnz x8, 0x100025120
+0x100025110:  52800000  movz w0, #0x0
+0x100025114:  d65f03c0  ret x30
+0x100025118:  52800040  movz w0, #0x2
+0x10002511c:  d65f03c0  ret x30
+0x100025120:  39463808  ldrb w8, [x0, #0x18e]
+0x100025124:  51000508  sub w8, w8, #0x1
+0x100025128:  52800029  movz w9, #0x1
+0x10002512c:  7100091f  cmp w8, #0x2
+0x100025130:  321e0108  .word 0x321e0108
+0x100025134:  12001d08  .word 0x12001d08
+0x100025138:  1a888120  csel w0, w9, w8, hi
+0x10002513c:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler15GetScriptObjectEj @ 0x100025140
+0x100025140:  a9be4ff4  .word 0xa9be4ff4
+0x100025144:  a9017bfd  .word 0xa9017bfd
+0x100025148:  910043fd  add x29, x31, #0x10
+0x10002514c:  f9401014  ldr x20, [x0, #0x20]
+0x100025150:  b40001f4  cbz x20, 0x10002518c
+0x100025154:  aa0103f3  orr x19, x31, x1
+0x100025158:  14000003  b 0x100025164
+0x10002515c:  f9400a94  ldr x20, [x20, #0x10]
+0x100025160:  b4000174  cbz x20, 0x10002518c
+0x100025164:  f9400680  ldr x0, [x20, #0x8]
+0x100025168:  f9400008  ldr x8, [x0, #0x0]
+0x10002516c:  f9401508  ldr x8, [x8, #0x28]
+0x100025170:  d63f0100  .word 0xd63f0100
+0x100025174:  b4ffff40  cbz x0, 0x10002515c
+0x100025178:  b9400808  ldr w8, [x0, #0x8]
+0x10002517c:  6b13011f  subs w31, w8, #0x4c0
+0x100025180:  54fffee1  b.ne 0x10002515c
+0x100025184:  f9400680  ldr x0, [x20, #0x8]
+0x100025188:  14000002  b 0x100025190
+0x10002518c:  d2800000  mov x0, #0x0
+0x100025190:  a9417bfd  .word 0xa9417bfd
+0x100025194:  a8c24ff4  .word 0xa8c24ff4
+0x100025198:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler23AllocateNewHostObjectIdEv @ 0x10002519c
+0x10002519c:  a9bc5ff8  .word 0xa9bc5ff8
+0x1000251a0:  a90157f6  .word 0xa90157f6
+0x1000251a4:  a9024ff4  .word 0xa9024ff4
+0x1000251a8:  a9037bfd  .word 0xa9037bfd
+0x1000251ac:  9100c3fd  add x29, x31, #0x30
+0x1000251b0:  b9405008  ldr w8, [x0, #0x50]
+0x1000251b4:  11000509  add w9, w8, #0x1
+0x1000251b8:  7140413f  cmp w9, #0x100
+0x1000251bc:  1a8807f6  csel w22, w31, w8, eq
+0x1000251c0:  b9005016  str w22, [x0, #0x50]
+0x1000251c4:  f9402417  ldr x23, [x0, #0x48]
+0x1000251c8:  b4000377  cbz x23, 0x100025234
+0x1000251cc:  39463ee8  ldrb w8, [x23, #0x18f]
+0x1000251d0:  34000328  cbz x8, 0x100025234
+0x1000251d4:  aa0003f3  orr x19, x31, x0
+0x1000251d8:  52800014  movz w20, #0x0
+0x1000251dc:  14000006  b 0x1000251f4
+0x1000251e0:  11000694  add w20, w20, #0x1
+0x1000251e4:  f9402677  ldr x23, [x19, #0x48]
+0x1000251e8:  39463ee8  ldrb w8, [x23, #0x18f]
+0x1000251ec:  6b08029f  subs w31, w20, #0x200
+0x1000251f0:  54000222  b.cs 0x100025234
+0x1000251f4:  948132c4  b 0x102071d04
+0x1000251f8:  aa0003f5  orr x21, x31, x0
+0x1000251fc:  f94006e0  ldr x0, [x23, #0x8]
+0x100025200:  f9400008  ldr x8, [x0, #0x0]
+0x100025204:  f9401508  ldr x8, [x8, #0x28]
+0x100025208:  d63f0100  .word 0xd63f0100
+0x10002520c:  aa0003e1  orr x1, x31, x0
+0x100025210:  f94002a8  ldr x8, [x21, #0x0]
+0x100025214:  f9402508  ldr x8, [x8, #0x48]
+0x100025218:  aa1503e0  orr x0, x31, x21
+
+// [other] __ZNK4rage25scriptHandlerNetComponent25GetSlotParticipantIsUsingERKNS_9netPlayerE @ 0x10002524c
+0x10002524c:  a9be4ff4  .word 0xa9be4ff4
+0x100025250:  a9017bfd  .word 0xa9017bfd
+0x100025254:  910043fd  add x29, x31, #0x10
+0x100025258:  aa0103f3  orr x19, x31, x1
+0x10002525c:  aa0003f4  orr x20, x31, x0
+0x100025260:  aa0103e0  orr x0, x31, x1
+0x100025264:  94813946  b 0x10207377c
+0x100025268:  34000060  cbz x0, 0x100025274
+0x10002526c:  79c07280  .word 0x79c07280
+0x100025270:  14000018  b 0x1000252d0
+0x100025274:  3945d288  ldrb w8, [x20, #0x174]
+0x100025278:  340002a8  cbz x8, 0x1000252cc
+0x10002527c:  51000509  sub w9, w8, #0x1
+0x100025280:  b9416a88  ldr w8, [x20, #0x168]
+0x100025284:  6b29211f  subs w31, w8, #0xa48
+0x100025288:  540002a9  b.ls 0x1000252dc
+0x10002528c:  92403d28  .word 0x92403d28
+0x100025290:  91000508  add x8, x8, #0x1
+0x100025294:  8b292e89  .word 0x8b292e89
+0x100025298:  9101a129  add x9, x9, #0x68
+0x10002529c:  14000005  b 0x1000252b0
+0x1000252a0:  d1000508  sub x8, x8, #0x1
+0x1000252a4:  d1002129  sub x9, x9, #0x8
+0x1000252a8:  f100051f  cmp w8, #0x1
+0x1000252ac:  5400010b  b.lt 0x1000252cc
+0x1000252b0:  f940012a  ldr x10, [x9, #0x0]
+0x1000252b4:  b4ffff6a  cbz x10, 0x1000252a0
+0x1000252b8:  f940094b  ldr x11, [x10, #0x10]
+0x1000252bc:  eb13017f  subs w31, w11, #0x4c0
+0x1000252c0:  54ffff01  b.ne 0x1000252a0
+0x1000252c4:  79c03540  .word 0x79c03540
+0x1000252c8:  14000002  b 0x1000252d0
+
+// [other] __ZN4rage13scriptHandler28RegisterExistingScriptObjectERNS_19scriptHandlerObjectE @ 0x1000252e0
+0x1000252e0:  a9be4ff4  .word 0xa9be4ff4
+0x1000252e4:  a9017bfd  .word 0xa9017bfd
+0x1000252e8:  910043fd  add x29, x31, #0x10
+0x1000252ec:  aa0103f3  orr x19, x31, x1
+0x1000252f0:  aa0003f4  orr x20, x31, x0
+0x1000252f4:  f9400028  ldr x8, [x1, #0x0]
+0x1000252f8:  f9401908  ldr x8, [x8, #0x30]
+0x1000252fc:  aa0103e0  orr x0, x31, x1
+0x100025300:  d63f0100  .word 0xd63f0100
+0x100025304:  79401408  .word 0x79401408
+0x100025308:  53103d08  .word 0x53103d08
+0x10002530c:  717f811f  cmp w8, #0xfe00
+0x100025310:  54000101  b.ne 0x100025330
+0x100025314:  f9400288  ldr x8, [x20, #0x0]
+0x100025318:  f9404502  ldr x2, [x8, #0x88]
+0x10002531c:  aa1403e0  orr x0, x31, x20
+0x100025320:  aa1303e1  orr x1, x31, x19
+0x100025324:  a9417bfd  .word 0xa9417bfd
+0x100025328:  a8c24ff4  .word 0xa8c24ff4
+0x10002532c:  d61f0040  .word 0xd61f0040
+0x100025330:  f9402688  ldr x8, [x20, #0x48]
+0x100025334:  b40000c8  cbz x8, 0x10002534c
+0x100025338:  79432509  .word 0x79432509
+0x10002533c:  37000089  tbz x9, #0, 0x10002534c
+0x100025340:  b9401108  ldr w8, [x8, #0x10]
+0x100025344:  7100211f  cmp w8, #0x8
+0x100025348:  54fffe60  b.eq 0x100025314
+0x10002534c:  a9417bfd  .word 0xa9417bfd
+0x100025350:  a8c24ff4  .word 0xa8c24ff4
+0x100025354:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler22UnregisterScriptObjectERNS_19scriptHandlerObjectE @ 0x100025358
+0x100025358:  a9bd57f6  .word 0xa9bd57f6
+0x10002535c:  a9014ff4  .word 0xa9014ff4
+0x100025360:  a9027bfd  .word 0xa9027bfd
+0x100025364:  910083fd  add x29, x31, #0x20
+0x100025368:  aa0103f3  orr x19, x31, x1
+0x10002536c:  aa0003f4  orr x20, x31, x0
+0x100025370:  f9400028  ldr x8, [x1, #0x0]
+0x100025374:  f9401508  ldr x8, [x8, #0x28]
+0x100025378:  aa0103e0  orr x0, x31, x1
+0x10002537c:  d63f0100  .word 0xd63f0100
+0x100025380:  f9400008  ldr x8, [x0, #0x0]
+0x100025384:  f9400908  ldr x8, [x8, #0x10]
+0x100025388:  d63f0100  .word 0xd63f0100
+0x10002538c:  aa0003f5  orr x21, x31, x0
+0x100025390:  f9400288  ldr x8, [x20, #0x0]
+0x100025394:  f9401508  ldr x8, [x8, #0x28]
+0x100025398:  aa1403e0  orr x0, x31, x20
+0x10002539c:  d63f0100  .word 0xd63f0100
+0x1000253a0:  aa0003e1  orr x1, x31, x0
+0x1000253a4:  f94002a8  ldr x8, [x21, #0x0]
+0x1000253a8:  f9403508  ldr x8, [x8, #0x68]
+0x1000253ac:  aa1503e0  orr x0, x31, x21
+0x1000253b0:  d63f0100  .word 0xd63f0100
+0x1000253b4:  f9400268  ldr x8, [x19, #0x0]
+0x1000253b8:  f9402d08  ldr x8, [x8, #0x58]
+0x1000253bc:  aa1303e0  orr x0, x31, x19
+0x1000253c0:  d63f0100  .word 0xd63f0100
+0x1000253c4:  f9401288  ldr x8, [x20, #0x20]
+0x1000253c8:  b40000e8  cbz x8, 0x1000253e4
+0x1000253cc:  aa0803f5  orr x21, x31, x8
+0x1000253d0:  f94006a9  ldr x9, [x21, #0x8]
+0x1000253d4:  eb13013f  subs w31, w9, #0x4c0
+
+// [other] __ZN4rage13scriptHandler22RegisterScriptResourceERNS_14scriptResourceEPb @ 0x100025490
+0x100025490:  a9bd57f6  .word 0xa9bd57f6
+0x100025494:  a9014ff4  .word 0xa9014ff4
+0x100025498:  a9027bfd  .word 0xa9027bfd
+0x10002549c:  910083fd  add x29, x31, #0x20
+0x1000254a0:  aa0203f3  orr x19, x31, x2
+0x1000254a4:  aa0103f5  orr x21, x31, x1
+0x1000254a8:  aa0003f4  orr x20, x31, x0
+0x1000254ac:  b4000042  cbz x2, 0x1000254b4
+0x1000254b0:  3900027f  strb w31, [x19, #0x0]
+0x1000254b4:  f94002a8  ldr x8, [x21, #0x0]
+0x1000254b8:  f9401508  ldr x8, [x8, #0x28]
+0x1000254bc:  aa1503e0  orr x0, x31, x21
+0x1000254c0:  d63f0100  .word 0xd63f0100
+0x1000254c4:  340002a0  cbz x0, 0x100025518
+0x1000254c8:  b94012b6  ldr w22, [x21, #0x10]
+0x1000254cc:  f9401a88  ldr x8, [x20, #0x30]
+0x1000254d0:  b4000188  cbz x8, 0x100025500
+0x1000254d4:  794012a9  .word 0x794012a9
+0x1000254d8:  14000003  b 0x1000254e4
+0x1000254dc:  f9400d08  ldr x8, [x8, #0x18]
+0x1000254e0:  b4000108  cbz x8, 0x100025500
+0x1000254e4:  7940110a  .word 0x7940110a
+0x1000254e8:  6b09015f  subs w31, w10, #0x240
+0x1000254ec:  54ffff81  b.ne 0x1000254dc
+0x1000254f0:  b940110a  ldr w10, [x8, #0x10]
+0x1000254f4:  6b16015f  subs w31, w10, #0x580
+0x1000254f8:  54ffff21  b.ne 0x1000254dc
+0x1000254fc:  14000007  b 0x100025518
+0x100025500:  f94002a8  ldr x8, [x21, #0x0]
+0x100025504:  f9400d08  ldr x8, [x8, #0x18]
+0x100025508:  aa1503e0  orr x0, x31, x21
+0x10002550c:  d63f0100  .word 0xd63f0100
+
+// [other] __ZN4rage13scriptHandler17GetScriptResourceEti @ 0x1000255ac
+0x1000255ac:  f9401800  ldr x0, [x0, #0x30]
+0x1000255b0:  b5000080  cbnz x0, 0x1000255c0
+0x1000255b4:  14000009  b 0x1000255d8
+0x1000255b8:  f9400c00  ldr x0, [x0, #0x18]
+0x1000255bc:  b40000e0  cbz x0, 0x1000255d8
+0x1000255c0:  79401008  .word 0x79401008
+0x1000255c4:  6b01011f  subs w31, w8, #0x40
+0x1000255c8:  54ffff81  b.ne 0x1000255b8
+0x1000255cc:  b9401008  ldr w8, [x0, #0x10]
+0x1000255d0:  6b02011f  subs w31, w8, #0x80
+0x1000255d4:  54ffff21  b.ne 0x1000255b8
+0x1000255d8:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler30RegisterExistingScriptResourceEPNS_14scriptResourceE @ 0x1000255dc
+0x1000255dc:  f9401c08  ldr x8, [x0, #0x38]
+0x1000255e0:  b4000108  cbz x8, 0x100025600
+0x1000255e4:  f9000d01  str x1, [x8, #0x18]
+0x1000255e8:  f9401c08  ldr x8, [x0, #0x38]
+0x1000255ec:  f9001028  str x8, [x1, #0x20]
+0x1000255f0:  f9001c01  str x1, [x0, #0x38]
+0x1000255f4:  f9401808  ldr x8, [x0, #0x30]
+0x1000255f8:  b5000088  cbnz x8, 0x100025608
+0x1000255fc:  14000002  b 0x100025604
+0x100025600:  f9001c01  str x1, [x0, #0x38]
+0x100025604:  f9001801  str x1, [x0, #0x30]
+0x100025608:  f9402008  ldr x8, [x0, #0x40]
+0x10002560c:  91000508  add x8, x8, #0x1
+0x100025610:  f9002008  str x8, [x0, #0x40]
+0x100025614:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler24UnregisterScriptResourceEPNS_14scriptResourceE @ 0x100025618
+0x100025618:  f9401808  ldr x8, [x0, #0x30]
+0x10002561c:  eb01011f  subs w31, w8, #0x40
+0x100025620:  54000140  b.eq 0x100025648
+0x100025624:  f9401c08  ldr x8, [x0, #0x38]
+0x100025628:  eb01011f  subs w31, w8, #0x40
+0x10002562c:  540001c0  b.eq 0x100025664
+0x100025630:  a941a428  .word 0xa941a428
+0x100025634:  f9000d28  str x8, [x9, #0x18]
+0x100025638:  f9401029  ldr x9, [x1, #0x20]
+0x10002563c:  f9001109  str x9, [x8, #0x20]
+0x100025640:  a901fc3f  .word 0xa901fc3f
+0x100025644:  14000010  b 0x100025684
+0x100025648:  f9400d08  ldr x8, [x8, #0x18]
+0x10002564c:  f9001808  str x8, [x0, #0x30]
+0x100025650:  f9000c3f  str x31, [x1, #0x18]
+0x100025654:  f9401808  ldr x8, [x0, #0x30]
+0x100025658:  b4000148  cbz x8, 0x100025680
+0x10002565c:  f900111f  str x31, [x8, #0x20]
+0x100025660:  14000009  b 0x100025684
+0x100025664:  f9401108  ldr x8, [x8, #0x20]
+0x100025668:  f9001c08  str x8, [x0, #0x38]
+0x10002566c:  f900103f  str x31, [x1, #0x20]
+0x100025670:  f9401c08  ldr x8, [x0, #0x38]
+0x100025674:  b4000088  cbz x8, 0x100025684
+0x100025678:  f9000d1f  str x31, [x8, #0x18]
+0x10002567c:  14000002  b 0x100025684
+0x100025680:  f9001c1f  str x31, [x0, #0x38]
+0x100025684:  f9402008  ldr x8, [x0, #0x40]
+0x100025688:  d1000508  sub x8, x8, #0x1
+0x10002568c:  f9002008  str x8, [x0, #0x40]
+0x100025690:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler20RemoveScriptResourceEtibb @ 0x100025694
+0x100025694:  f9401808  ldr x8, [x0, #0x30]
+0x100025698:  b4000368  cbz x8, 0x100025704
+0x10002569c:  a9be4ff4  .word 0xa9be4ff4
+0x1000256a0:  a9017bfd  .word 0xa9017bfd
+0x1000256a4:  910043fd  add x29, x31, #0x10
+0x1000256a8:  aa0803f3  orr x19, x31, x8
+0x1000256ac:  14000003  b 0x1000256b8
+0x1000256b0:  f9400e73  ldr x19, [x19, #0x18]
+0x1000256b4:  b4000253  cbz x19, 0x1000256fc
+0x1000256b8:  79401269  .word 0x79401269
+0x1000256bc:  6b01013f  subs w31, w9, #0x40
+0x1000256c0:  54ffff81  b.ne 0x1000256b0
+0x1000256c4:  b9401269  ldr w9, [x19, #0x10]
+0x1000256c8:  6b02013f  subs w31, w9, #0x80
+0x1000256cc:  54ffff21  b.ne 0x1000256b0
+0x1000256d0:  eb13011f  subs w31, w8, #0x4c0
+0x1000256d4:  540001c0  b.eq 0x10002570c
+0x1000256d8:  f9401c08  ldr x8, [x0, #0x38]
+0x1000256dc:  eb13011f  subs w31, w8, #0x4c0
+0x1000256e0:  54000240  b.eq 0x100025728
+0x1000256e4:  a941a668  .word 0xa941a668
+0x1000256e8:  f9000d28  str x8, [x9, #0x18]
+0x1000256ec:  f9401269  ldr x9, [x19, #0x20]
+0x1000256f0:  f9001109  str x9, [x8, #0x20]
+0x1000256f4:  a901fe7f  .word 0xa901fe7f
+0x1000256f8:  14000014  b 0x100025748
+0x1000256fc:  52800000  movz w0, #0x0
+0x100025700:  14000024  b 0x100025790
+0x100025704:  52800000  movz w0, #0x0
+0x100025708:  d65f03c0  ret x30
+0x10002570c:  f9400d08  ldr x8, [x8, #0x18]
+0x100025710:  f9001808  str x8, [x0, #0x30]
+
+// [other] __ZN4rage13scriptHandler20RemoveScriptResourceEjbbt @ 0x10002579c
+0x10002579c:  f9401808  ldr x8, [x0, #0x30]
+0x1000257a0:  b4000188  cbz x8, 0x1000257d0
+0x1000257a4:  a9be4ff4  .word 0xa9be4ff4
+0x1000257a8:  a9017bfd  .word 0xa9017bfd
+0x1000257ac:  910043fd  add x29, x31, #0x10
+0x1000257b0:  aa0803f3  orr x19, x31, x8
+0x1000257b4:  b9400e69  ldr w9, [x19, #0xc]
+0x1000257b8:  6b01013f  subs w31, w9, #0x40
+0x1000257bc:  540000e0  b.eq 0x1000257d8
+0x1000257c0:  f9400e73  ldr x19, [x19, #0x18]
+0x1000257c4:  b5ffff93  cbnz x19, 0x1000257b4
+0x1000257c8:  52800000  movz w0, #0x0
+0x1000257cc:  1400002f  b 0x100025888
+0x1000257d0:  52800000  movz w0, #0x0
+0x1000257d4:  d65f03c0  ret x30
+0x1000257d8:  eb13011f  subs w31, w8, #0x4c0
+0x1000257dc:  54000140  b.eq 0x100025804
+0x1000257e0:  f9401c08  ldr x8, [x0, #0x38]
+0x1000257e4:  eb13011f  subs w31, w8, #0x4c0
+0x1000257e8:  540001c0  b.eq 0x100025820
+0x1000257ec:  a941a668  .word 0xa941a668
+0x1000257f0:  f9000d28  str x8, [x9, #0x18]
+0x1000257f4:  f9401269  ldr x9, [x19, #0x20]
+0x1000257f8:  f9001109  str x9, [x8, #0x20]
+0x1000257fc:  a901fe7f  .word 0xa901fe7f
+0x100025800:  14000010  b 0x100025840
+0x100025804:  f9400d08  ldr x8, [x8, #0x18]
+0x100025808:  f9001808  str x8, [x0, #0x30]
+0x10002580c:  f9000e7f  str x31, [x19, #0x18]
+0x100025810:  f9401808  ldr x8, [x0, #0x30]
+0x100025814:  b4000148  cbz x8, 0x10002583c
+0x100025818:  f900111f  str x31, [x8, #0x20]
+
+// [other] __ZN4rage13scriptHandler17GetScriptResourceEj @ 0x100025894
+0x100025894:  f9401800  ldr x0, [x0, #0x30]
+0x100025898:  b40000c0  cbz x0, 0x1000258b0
+0x10002589c:  b9400c08  ldr w8, [x0, #0xc]
+0x1000258a0:  6b01011f  subs w31, w8, #0x40
+0x1000258a4:  54000060  b.eq 0x1000258b0
+0x1000258a8:  f9400c00  ldr x0, [x0, #0x18]
+0x1000258ac:  b5ffff80  cbnz x0, 0x10002589c
+0x1000258b0:  d65f03c0  ret x30
+
+// [other] __ZN4rage13scriptHandler30RemoveAllScriptResourcesOfTypeEt @ 0x1000258b4
+0x1000258b4:  a9bd57f6  .word 0xa9bd57f6
+0x1000258b8:  a9014ff4  .word 0xa9014ff4
+0x1000258bc:  a9027bfd  .word 0xa9027bfd
+0x1000258c0:  910083fd  add x29, x31, #0x20
+0x1000258c4:  aa0003f6  orr x22, x31, x0
+0x1000258c8:  f8430ed5  .word 0xf8430ed5
+0x1000258cc:  b4000695  cbz x21, 0x10002599c
+0x1000258d0:  aa0103f3  orr x19, x31, x1
+0x1000258d4:  aa0003f4  orr x20, x31, x0
+0x1000258d8:  14000004  b 0x1000258e8
+0x1000258dc:  910062a8  add x8, x21, #0x18
+0x1000258e0:  f9400115  ldr x21, [x8, #0x0]
+0x1000258e4:  b40005d5  cbz x21, 0x10002599c
+0x1000258e8:  794012a8  .word 0x794012a8
+0x1000258ec:  6b13011f  subs w31, w8, #0x4c0
+0x1000258f0:  54ffff61  b.ne 0x1000258dc
+0x1000258f4:  f94002c8  ldr x8, [x22, #0x0]
+0x1000258f8:  eb15011f  subs w31, w8, #0x540
+0x1000258fc:  54000140  b.eq 0x100025924
+0x100025900:  f9401e88  ldr x8, [x20, #0x38]
+0x100025904:  eb15011f  subs w31, w8, #0x540
+0x100025908:  540001c0  b.eq 0x100025940
+0x10002590c:  a941a6a8  .word 0xa941a6a8
+0x100025910:  f9000d28  str x8, [x9, #0x18]
+0x100025914:  f94012a9  ldr x9, [x21, #0x20]
+0x100025918:  f9001109  str x9, [x8, #0x20]
+0x10002591c:  a901febf  .word 0xa901febf
+0x100025920:  14000010  b 0x100025960
+0x100025924:  f9400d08  ldr x8, [x8, #0x18]
+0x100025928:  f90002c8  str x8, [x22, #0x0]
+0x10002592c:  f9000ebf  str x31, [x21, #0x18]
+0x100025930:  f94002c8  ldr x8, [x22, #0x0]
+
+// [other] __ZN4rage13scriptHandler26GetResourceReferenceFromIdEj @ 0x1000259ac
+0x1000259ac:  f9401808  ldr x8, [x0, #0x30]
+0x1000259b0:  b40000c8  cbz x8, 0x1000259c8
+0x1000259b4:  b9400d09  ldr w9, [x8, #0xc]
+0x1000259b8:  6b01013f  subs w31, w9, #0x40
+0x1000259bc:  540000a0  b.eq 0x1000259d0
+0x1000259c0:  f9400d08  ldr x8, [x8, #0x18]
+0x1000259c4:  b5ffff88  cbnz x8, 0x1000259b4
+0x1000259c8:  12800000  .word 0x12800000
+0x1000259cc:  d65f03c0  ret x30
+0x1000259d0:  b9401100  ldr w0, [x8, #0x10]
+0x1000259d4:  d65f03c0  ret x30
+
+// [other] __ZNK4rage13scriptHandler27GetNumScriptResourcesOfTypeEt @ 0x1000259d8
+0x1000259d8:  f9401808  ldr x8, [x0, #0x30]
+0x1000259dc:  b4000108  cbz x8, 0x1000259fc
+0x1000259e0:  52800000  movz w0, #0x0
+0x1000259e4:  79401109  .word 0x79401109
+0x1000259e8:  6b01013f  subs w31, w9, #0x40
+0x1000259ec:  1a801400  csel w0, w0, w0, ne
+0x1000259f0:  f9400d08  ldr x8, [x8, #0x18]
+0x1000259f4:  b5ffff88  cbnz x8, 0x1000259e4
+0x1000259f8:  d65f03c0  ret x30
+0x1000259fc:  52800000  movz w0, #0x0
+0x100025a00:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponent27GetHostBroadcastDataHandlerEj @ 0x100025a04
+0x100025a04:  39463c08  ldrb w8, [x0, #0x18f]
+0x100025a08:  6b01011f  subs w31, w8, #0x40
+0x100025a0c:  540002c9  b.ls 0x100025a64
+0x100025a10:  a9bd57f6  .word 0xa9bd57f6
+0x100025a14:  a9014ff4  .word 0xa9014ff4
+0x100025a18:  a9027bfd  .word 0xa9027bfd
+0x100025a1c:  910083fd  add x29, x31, #0x20
+0x100025a20:  aa0103f3  orr x19, x31, x1
+0x100025a24:  aa0003f4  orr x20, x31, x0
+0x100025a28:  948130b7  b 0x102071d04
+0x100025a2c:  aa0003f5  orr x21, x31, x0
+0x100025a30:  f9400680  ldr x0, [x20, #0x8]
+0x100025a34:  f9400008  ldr x8, [x0, #0x0]
+0x100025a38:  f9401508  ldr x8, [x8, #0x28]
+0x100025a3c:  d63f0100  .word 0xd63f0100
+0x100025a40:  aa0003e1  orr x1, x31, x0
+0x100025a44:  f94002a8  ldr x8, [x21, #0x0]
+0x100025a48:  f9402503  ldr x3, [x8, #0x48]
+0x100025a4c:  aa1503e0  orr x0, x31, x21
+0x100025a50:  aa1303e2  orr x2, x31, x19
+0x100025a54:  a9427bfd  .word 0xa9427bfd
+0x100025a58:  a9414ff4  .word 0xa9414ff4
+0x100025a5c:  a8c357f6  .word 0xa8c357f6
+0x100025a60:  d61f0060  .word 0xd61f0060
+0x100025a64:  d2800000  mov x0, #0x0
+0x100025a68:  d65f03c0  ret x30
+
+// [other] __ZNK4rage13scriptHandler39AreAllParticipantsUpToDateWithHostStateEb @ 0x100025a6c
+0x100025a6c:  a9bc5ff8  .word 0xa9bc5ff8
+0x100025a70:  a90157f6  .word 0xa90157f6
+0x100025a74:  a9024ff4  .word 0xa9024ff4
+0x100025a78:  a9037bfd  .word 0xa9037bfd
+0x100025a7c:  9100c3fd  add x29, x31, #0x30
+0x100025a80:  f9402408  ldr x8, [x0, #0x48]
+0x100025a84:  b4000628  cbz x8, 0x100025b48
+0x100025a88:  aa0003f3  orr x19, x31, x0
+0x100025a8c:  9481309e  b 0x102071d04
+0x100025a90:  aa0003f4  orr x20, x31, x0
+0x100025a94:  f9400268  ldr x8, [x19, #0x0]
+0x100025a98:  f9401908  ldr x8, [x8, #0x30]
+0x100025a9c:  aa1303e0  orr x0, x31, x19
+0x100025aa0:  d63f0100  .word 0xd63f0100
+0x100025aa4:  aa0003e1  orr x1, x31, x0
+0x100025aa8:  aa1403e0  orr x0, x31, x20
+0x100025aac:  94814323  b 0x102076738
+0x100025ab0:  34000480  cbz x0, 0x100025b40
+0x100025ab4:  f9401277  ldr x23, [x19, #0x20]
+0x100025ab8:  52800034  movz w20, #0x1
+0x100025abc:  b5000097  cbnz x23, 0x100025acc
+0x100025ac0:  14000023  b 0x100025b4c
+0x100025ac4:  f9400af7  ldr x23, [x23, #0x10]
+0x100025ac8:  b4000417  cbz x23, 0x100025b48
+0x100025acc:  f94006f6  ldr x22, [x23, #0x8]
+0x100025ad0:  f94002c8  ldr x8, [x22, #0x0]
+0x100025ad4:  f9403908  ldr x8, [x8, #0x70]
+0x100025ad8:  aa1603e0  orr x0, x31, x22
+0x100025adc:  d63f0100  .word 0xd63f0100
+0x100025ae0:  aa0003f5  orr x21, x31, x0
+0x100025ae4:  f94002c8  ldr x8, [x22, #0x0]
+0x100025ae8:  f9401908  ldr x8, [x8, #0x30]
+
+// [other] __ZN4rage13scriptHandler36RegisterExistingScriptObjectInternalERNS_19scriptHandlerObjectE @ 0x100025b64
+0x100025b64:  d10103ff  sub x31, x31, #0x40
+0x100025b68:  a90157f6  .word 0xa90157f6
+0x100025b6c:  a9024ff4  .word 0xa9024ff4
+0x100025b70:  a9037bfd  .word 0xa9037bfd
+0x100025b74:  9100c3fd  add x29, x31, #0x30
+0x100025b78:  aa0103f4  orr x20, x31, x1
+0x100025b7c:  aa0003f3  orr x19, x31, x0
+0x100025b80:  f9400028  ldr x8, [x1, #0x0]
+0x100025b84:  f9401508  ldr x8, [x8, #0x28]
+0x100025b88:  aa0103e0  orr x0, x31, x1
+0x100025b8c:  d63f0100  .word 0xd63f0100
+0x100025b90:  b4000a60  cbz x0, 0x100025cdc
+0x100025b94:  f9400288  ldr x8, [x20, #0x0]
+0x100025b98:  f9402108  ldr x8, [x8, #0x40]
+0x100025b9c:  aa1403e0  orr x0, x31, x20
+0x100025ba0:  d63f0100  .word 0xd63f0100
+0x100025ba4:  b50009c0  cbnz x0, 0x100025cdc
+0x100025ba8:  d0014c75  adrp x21, #0x29b3000
+0x100025bac:  f94526a0  ldr x0, [x21, #0xa48]
+0x100025bb0:  b9401008  ldr w8, [x0, #0x10]
+0x100025bb4:  b9402009  ldr w9, [x0, #0x20]
+0x100025bb8:  531e7529  .word 0x531e7529
+0x100025bbc:  6b89091f  .word 0x6b89091f
+0x100025bc0:  54000221  b.ne 0x100025c04
+0x100025bc4:  52800020  movz w0, #0x1
+0x100025bc8:  94812e4c  b 0x1020714f8
+0x100025bcc:  f94526a8  ldr x8, [x21, #0xa48]
+0x100025bd0:  b9401108  ldr w8, [x8, #0x10]
+0x100025bd4:  f90003e8  str x8, [x31, #0x0]
+0x100025bd8:  d0011f53  adrp x19, #0x240f000
+0x100025bdc:  91326673  add x19, x19, #0xc99
+0x100025be0:  aa1303e0  orr x0, x31, x19
+
+// [other] __ZN4rage13scriptHandler19CleanupScriptObjectERNS_19scriptHandlerObjectE @ 0x100025cf0
+0x100025cf0:  aa0103e0  orr x0, x31, x1
+0x100025cf4:  f9400028  ldr x8, [x1, #0x0]
+0x100025cf8:  f9403501  ldr x1, [x8, #0x68]
+0x100025cfc:  d61f0020  .word 0xd61f0020
+
+// [other] __ZN4rage13scriptHandler21DestroyScriptResourceERNS_14scriptResourceE @ 0x100025d00
+0x100025d00:  a9be4ff4  .word 0xa9be4ff4
+0x100025d04:  a9017bfd  .word 0xa9017bfd
+0x100025d08:  910043fd  add x29, x31, #0x10
+0x100025d0c:  aa0103f3  orr x19, x31, x1
+0x100025d10:  aa0003f4  orr x20, x31, x0
+0x100025d14:  f9400028  ldr x8, [x1, #0x0]
+0x100025d18:  f9402508  ldr x8, [x8, #0x48]
+0x100025d1c:  aa0103e0  orr x0, x31, x1
+0x100025d20:  d63f0100  .word 0xd63f0100
+0x100025d24:  340001c0  cbz x0, 0x100025d5c
+0x100025d28:  d0014c68  adrp x8, #0x29b3000
+0x100025d2c:  f947890c  ldr x12, [x8, #0xf10]
+0x100025d30:  7940c188  .word 0x7940c188
+0x100025d34:  34000148  cbz x8, 0x100025d5c
+0x100025d38:  d2800009  mov x9, #0x0
+0x100025d3c:  7940126a  .word 0x7940126a
+0x100025d40:  b940126b  ldr w11, [x19, #0x10]
+0x100025d44:  f9402d8c  ldr x12, [x12, #0x58]
+0x100025d48:  f869798d  .word 0xf869798d
+0x100025d4c:  b50001ad  cbnz x13, 0x100025d80
+0x100025d50:  91000529  add x9, x9, #0x1
+0x100025d54:  eb09011f  subs w31, w8, #0x240
+0x100025d58:  54ffff81  b.ne 0x100025d48
+0x100025d5c:  f9400268  ldr x8, [x19, #0x0]
+0x100025d60:  f9401908  ldr x8, [x8, #0x30]
+0x100025d64:  aa1303e0  orr x0, x31, x19
+0x100025d68:  d63f0100  .word 0xd63f0100
+0x100025d6c:  52800020  movz w0, #0x1
+0x100025d70:  a9417bfd  .word 0xa9417bfd
+0x100025d74:  a8c24ff4  .word 0xa8c24ff4
+0x100025d78:  d65f03c0  ret x30
+0x100025d7c:  b4ffff0d  cbz x13, 0x100025d5c
+
+// [other] __ZN4rage16scriptHandlerMgr17GetScriptResourceEtiPNS_13scriptHandlerE @ 0x100025df8
+0x100025df8:  7940c009  .word 0x7940c009
+0x100025dfc:  34000109  cbz x9, 0x100025e1c
+0x100025e00:  d280000a  mov x10, #0x0
+0x100025e04:  f9402c08  ldr x8, [x0, #0x58]
+0x100025e08:  f86a790b  .word 0xf86a790b
+0x100025e0c:  b500010b  cbnz x11, 0x100025e2c
+0x100025e10:  9100054a  add x10, x10, #0x1
+0x100025e14:  eb0a013f  subs w31, w9, #0x280
+0x100025e18:  54ffff81  b.ne 0x100025e08
+0x100025e1c:  d2800008  mov x8, #0x0
+0x100025e20:  aa0803e0  orr x0, x31, x8
+0x100025e24:  d65f03c0  ret x30
+0x100025e28:  b4ffffab  cbz x11, 0x100025e1c
+0x100025e2c:  f9400568  ldr x8, [x11, #0x8]
+0x100025e30:  eb03011f  subs w31, w8, #0xc0
+0x100025e34:  54000060  b.eq 0x100025e40
+0x100025e38:  f9401908  ldr x8, [x8, #0x30]
+0x100025e3c:  b5000268  cbnz x8, 0x100025e88
+0x100025e40:  f940096b  ldr x11, [x11, #0x10]
+0x100025e44:  11000548  add w8, w10, #0x1
+0x100025e48:  f100017f  cmp w11, #0x0
+0x100025e4c:  7a490100  .word 0x7a490100
+0x100025e50:  54fffeca  b.ge 0x100025e28
+0x100025e54:  f9402c0b  ldr x11, [x0, #0x58]
+0x100025e58:  93407d0c  .word 0x93407d0c
+0x100025e5c:  8b28cd68  .word 0x8b28cd68
+0x100025e60:  9100058c  add x12, x12, #0x1
+0x100025e64:  f840850b  .word 0xf840850b
+0x100025e68:  1100054a  add w10, w10, #0x1
+0x100025e6c:  f100017f  cmp w11, #0x0
+0x100025e70:  fa490180  .word 0xfa490180
+0x100025e74:  9100058c  add x12, x12, #0x1
+
+// [other] __ZN4rage13scriptHandler21RemoveOldScriptObjectERNS_19scriptHandlerObjectE @ 0x100025ea8
+0x100025ea8:  f9400008  ldr x8, [x0, #0x0]
+0x100025eac:  f9403102  ldr x2, [x8, #0x60]
+0x100025eb0:  d61f0040  .word 0xd61f0040
+0x100025eb4:  a9be4ff4  .word 0xa9be4ff4
+
+// [online] __ZN4rage13msgScriptJoin12AutoIdDesc__D1Ev @ 0x100025eb4
+0x100025eb4:  a9be4ff4  .word 0xa9be4ff4
+0x100025eb8:  a9017bfd  .word 0xa9017bfd
+0x100025ebc:  910043fd  add x29, x31, #0x10
+0x100025ec0:  aa0003f3  orr x19, x31, x0
+0x100025ec4:  b0013848  adrp x8, #0x272e000
+0x100025ec8:  91152108  add x8, x8, #0x548
+0x100025ecc:  f9000008  str x8, [x0, #0x0]
+0x100025ed0:  d0014b68  adrp x8, #0x2993000
+0x100025ed4:  91044108  add x8, x8, #0x110
+0x100025ed8:  08dffd08  .word 0x08dffd08
+0x100025edc:  36000128  tbz x8, #0, 0x100025f00
+0x100025ee0:  900144e0  adrp x0, #0x28c1000
+0x100025ee4:  91100000  add x0, x0, #0x400
+0x100025ee8:  aa1303e1  orr x1, x31, x19
+0x100025eec:  97ff94b1  b 0x10000b1b0
+0x100025ef0:  aa1303e0  orr x0, x31, x19
+0x100025ef4:  a9417bfd  .word 0xa9417bfd
+0x100025ef8:  a8c24ff4  .word 0xa8c24ff4
+0x100025efc:  d65f03c0  ret x30
+0x100025f00:  948e85af  b 0x1023c75bc
+0x100025f04:  17fffff7  b 0x100025ee0
+
+// [online] __ZN4rage16msgScriptJoinAck12AutoIdDesc__D1Ev @ 0x100025f08
+0x100025f08:  a9be4ff4  .word 0xa9be4ff4
+0x100025f0c:  a9017bfd  .word 0xa9017bfd
+0x100025f10:  910043fd  add x29, x31, #0x10
+0x100025f14:  aa0003f3  orr x19, x31, x0
+0x100025f18:  b0013848  adrp x8, #0x272e000
+0x100025f1c:  91152108  add x8, x8, #0x548
+0x100025f20:  f9000008  str x8, [x0, #0x0]
+0x100025f24:  d0014b68  adrp x8, #0x2993000
+0x100025f28:  91044108  add x8, x8, #0x110
+0x100025f2c:  08dffd08  .word 0x08dffd08
+0x100025f30:  36000128  tbz x8, #0, 0x100025f54
+0x100025f34:  900144e0  adrp x0, #0x28c1000
+0x100025f38:  91100000  add x0, x0, #0x400
+0x100025f3c:  aa1303e1  orr x1, x31, x19
+0x100025f40:  97ff949c  b 0x10000b1b0
+0x100025f44:  aa1303e0  orr x0, x31, x19
+0x100025f48:  a9417bfd  .word 0xa9417bfd
+0x100025f4c:  a8c24ff4  .word 0xa8c24ff4
+0x100025f50:  d65f03c0  ret x30
+0x100025f54:  948e85af  b 0x1023c7610
+0x100025f58:  17fffff7  b 0x100025f34
+
+// [online] __ZN4rage20msgScriptJoinHostAck12AutoIdDesc__D1Ev @ 0x100025f5c
+0x100025f5c:  a9be4ff4  .word 0xa9be4ff4
+0x100025f60:  a9017bfd  .word 0xa9017bfd
+0x100025f64:  910043fd  add x29, x31, #0x10
+0x100025f68:  aa0003f3  orr x19, x31, x0
+0x100025f6c:  b0013848  adrp x8, #0x272e000
+0x100025f70:  91152108  add x8, x8, #0x548
+0x100025f74:  f9000008  str x8, [x0, #0x0]
+0x100025f78:  d0014b68  adrp x8, #0x2993000
+0x100025f7c:  91044108  add x8, x8, #0x110
+0x100025f80:  08dffd08  .word 0x08dffd08
+0x100025f84:  36000128  tbz x8, #0, 0x100025fa8
+0x100025f88:  900144e0  adrp x0, #0x28c1000
+0x100025f8c:  91100000  add x0, x0, #0x400
+0x100025f90:  aa1303e1  orr x1, x31, x19
+0x100025f94:  97ff9487  b 0x10000b1b0
+0x100025f98:  aa1303e0  orr x0, x31, x19
+0x100025f9c:  a9417bfd  .word 0xa9417bfd
+0x100025fa0:  a8c24ff4  .word 0xa8c24ff4
+0x100025fa4:  d65f03c0  ret x30
+0x100025fa8:  948e85af  b 0x1023c7664
+0x100025fac:  17fffff7  b 0x100025f88
+
+// [other] __ZN4rage18msgScriptHandshake12AutoIdDesc__D1Ev @ 0x100025fb0
+0x100025fb0:  a9be4ff4  .word 0xa9be4ff4
+0x100025fb4:  a9017bfd  .word 0xa9017bfd
+0x100025fb8:  910043fd  add x29, x31, #0x10
+0x100025fbc:  aa0003f3  orr x19, x31, x0
+0x100025fc0:  b0013848  adrp x8, #0x272e000
+0x100025fc4:  91152108  add x8, x8, #0x548
+0x100025fc8:  f9000008  str x8, [x0, #0x0]
+0x100025fcc:  d0014b68  adrp x8, #0x2993000
+0x100025fd0:  91044108  add x8, x8, #0x110
+0x100025fd4:  08dffd08  .word 0x08dffd08
+0x100025fd8:  36000128  tbz x8, #0, 0x100025ffc
+0x100025fdc:  900144e0  adrp x0, #0x28c1000
+0x100025fe0:  91100000  add x0, x0, #0x400
+0x100025fe4:  aa1303e1  orr x1, x31, x19
+0x100025fe8:  97ff9472  b 0x10000b1b0
+0x100025fec:  aa1303e0  orr x0, x31, x19
+0x100025ff0:  a9417bfd  .word 0xa9417bfd
+0x100025ff4:  a8c24ff4  .word 0xa8c24ff4
+0x100025ff8:  d65f03c0  ret x30
+0x100025ffc:  948e85af  b 0x1023c76b8
+0x100026000:  17fffff7  b 0x100025fdc
+
+// [other] __ZN4rage21msgScriptHandshakeAck12AutoIdDesc__D1Ev @ 0x100026004
+0x100026004:  a9be4ff4  .word 0xa9be4ff4
+0x100026008:  a9017bfd  .word 0xa9017bfd
+0x10002600c:  910043fd  add x29, x31, #0x10
+0x100026010:  aa0003f3  orr x19, x31, x0
+0x100026014:  90013848  adrp x8, #0x272e000
+0x100026018:  91152108  add x8, x8, #0x548
+0x10002601c:  f9000008  str x8, [x0, #0x0]
+0x100026020:  b0014b68  adrp x8, #0x2993000
+0x100026024:  91044108  add x8, x8, #0x110
+0x100026028:  08dffd08  .word 0x08dffd08
+0x10002602c:  36000128  tbz x8, #0, 0x100026050
+0x100026030:  f00144c0  adrp x0, #0x28c1000
+0x100026034:  91100000  add x0, x0, #0x400
+0x100026038:  aa1303e1  orr x1, x31, x19
+0x10002603c:  97ff945d  b 0x10000b1b0
+0x100026040:  aa1303e0  orr x0, x31, x19
+0x100026044:  a9417bfd  .word 0xa9417bfd
+0x100026048:  a8c24ff4  .word 0xa8c24ff4
+0x10002604c:  d65f03c0  ret x30
+0x100026050:  948e85af  b 0x1023c770c
+0x100026054:  17fffff7  b 0x100026030
+
+// [other] __ZN4rage14msgScriptLeave12AutoIdDesc__D1Ev @ 0x100026058
+0x100026058:  a9be4ff4  .word 0xa9be4ff4
+0x10002605c:  a9017bfd  .word 0xa9017bfd
+0x100026060:  910043fd  add x29, x31, #0x10
+0x100026064:  aa0003f3  orr x19, x31, x0
+0x100026068:  90013848  adrp x8, #0x272e000
+0x10002606c:  91152108  add x8, x8, #0x548
+0x100026070:  f9000008  str x8, [x0, #0x0]
+0x100026074:  b0014b68  adrp x8, #0x2993000
+0x100026078:  91044108  add x8, x8, #0x110
+0x10002607c:  08dffd08  .word 0x08dffd08
+0x100026080:  36000128  tbz x8, #0, 0x1000260a4
+0x100026084:  f00144c0  adrp x0, #0x28c1000
+0x100026088:  91100000  add x0, x0, #0x400
+0x10002608c:  aa1303e1  orr x1, x31, x19
+0x100026090:  97ff9448  b 0x10000b1b0
+0x100026094:  aa1303e0  orr x0, x31, x19
+0x100026098:  a9417bfd  .word 0xa9417bfd
+0x10002609c:  a8c24ff4  .word 0xa8c24ff4
+0x1000260a0:  d65f03c0  ret x30
+0x1000260a4:  948e85af  b 0x1023c7760
+0x1000260a8:  17fffff7  b 0x100026084
+
+// [other] __ZN4rage17msgScriptLeaveAck12AutoIdDesc__D1Ev @ 0x1000260ac
+0x1000260ac:  a9be4ff4  .word 0xa9be4ff4
+0x1000260b0:  a9017bfd  .word 0xa9017bfd
+0x1000260b4:  910043fd  add x29, x31, #0x10
+0x1000260b8:  aa0003f3  orr x19, x31, x0
+0x1000260bc:  90013848  adrp x8, #0x272e000
+0x1000260c0:  91152108  add x8, x8, #0x548
+0x1000260c4:  f9000008  str x8, [x0, #0x0]
+0x1000260c8:  b0014b68  adrp x8, #0x2993000
+0x1000260cc:  91044108  add x8, x8, #0x110
+0x1000260d0:  08dffd08  .word 0x08dffd08
+0x1000260d4:  36000128  tbz x8, #0, 0x1000260f8
+0x1000260d8:  f00144c0  adrp x0, #0x28c1000
+0x1000260dc:  91100000  add x0, x0, #0x400
+0x1000260e0:  aa1303e1  orr x1, x31, x19
+0x1000260e4:  97ff9433  b 0x10000b1b0
+0x1000260e8:  aa1303e0  orr x0, x31, x19
+0x1000260ec:  a9417bfd  .word 0xa9417bfd
+0x1000260f0:  a8c24ff4  .word 0xa8c24ff4
+0x1000260f4:  d65f03c0  ret x30
+0x1000260f8:  948e85af  b 0x1023c77b4
+0x1000260fc:  17fffff7  b 0x1000260d8
+
+// [online] __ZN4rage16msgScriptBotJoin12AutoIdDesc__D1Ev @ 0x100026100
+0x100026100:  a9be4ff4  .word 0xa9be4ff4
+0x100026104:  a9017bfd  .word 0xa9017bfd
+0x100026108:  910043fd  add x29, x31, #0x10
+0x10002610c:  aa0003f3  orr x19, x31, x0
+0x100026110:  90013848  adrp x8, #0x272e000
+0x100026114:  91152108  add x8, x8, #0x548
+0x100026118:  f9000008  str x8, [x0, #0x0]
+0x10002611c:  b0014b68  adrp x8, #0x2993000
+0x100026120:  91044108  add x8, x8, #0x110
+0x100026124:  08dffd08  .word 0x08dffd08
+0x100026128:  36000128  tbz x8, #0, 0x10002614c
+0x10002612c:  f00144c0  adrp x0, #0x28c1000
+0x100026130:  91100000  add x0, x0, #0x400
+0x100026134:  aa1303e1  orr x1, x31, x19
+0x100026138:  97ff941e  b 0x10000b1b0
+0x10002613c:  aa1303e0  orr x0, x31, x19
+0x100026140:  a9417bfd  .word 0xa9417bfd
+0x100026144:  a8c24ff4  .word 0xa8c24ff4
+0x100026148:  d65f03c0  ret x30
+0x10002614c:  948e85af  b 0x1023c7808
+0x100026150:  17fffff7  b 0x10002612c
+
+// [online] __ZN4rage19msgScriptBotJoinAck12AutoIdDesc__D1Ev @ 0x100026154
+0x100026154:  a9be4ff4  .word 0xa9be4ff4
+0x100026158:  a9017bfd  .word 0xa9017bfd
+0x10002615c:  910043fd  add x29, x31, #0x10
+0x100026160:  aa0003f3  orr x19, x31, x0
+0x100026164:  90013848  adrp x8, #0x272e000
+0x100026168:  91152108  add x8, x8, #0x548
+0x10002616c:  f9000008  str x8, [x0, #0x0]
+0x100026170:  b0014b68  adrp x8, #0x2993000
+0x100026174:  91044108  add x8, x8, #0x110
+0x100026178:  08dffd08  .word 0x08dffd08
+0x10002617c:  36000128  tbz x8, #0, 0x1000261a0
+0x100026180:  f00144c0  adrp x0, #0x28c1000
+0x100026184:  91100000  add x0, x0, #0x400
+0x100026188:  aa1303e1  orr x1, x31, x19
+0x10002618c:  97ff9409  b 0x10000b1b0
+0x100026190:  aa1303e0  orr x0, x31, x19
+0x100026194:  a9417bfd  .word 0xa9417bfd
+0x100026198:  a8c24ff4  .word 0xa8c24ff4
+0x10002619c:  d65f03c0  ret x30
+0x1000261a0:  948e85af  b 0x1023c785c
+0x1000261a4:  17fffff7  b 0x100026180
+
+// [other] __ZN4rage21msgScriptBotHandshake12AutoIdDesc__D1Ev @ 0x1000261a8
+0x1000261a8:  a9be4ff4  .word 0xa9be4ff4
+0x1000261ac:  a9017bfd  .word 0xa9017bfd
+0x1000261b0:  910043fd  add x29, x31, #0x10
+0x1000261b4:  aa0003f3  orr x19, x31, x0
+0x1000261b8:  90013848  adrp x8, #0x272e000
+0x1000261bc:  91152108  add x8, x8, #0x548
+0x1000261c0:  f9000008  str x8, [x0, #0x0]
+0x1000261c4:  b0014b68  adrp x8, #0x2993000
+0x1000261c8:  91044108  add x8, x8, #0x110
+0x1000261cc:  08dffd08  .word 0x08dffd08
+0x1000261d0:  36000128  tbz x8, #0, 0x1000261f4
+0x1000261d4:  f00144c0  adrp x0, #0x28c1000
+0x1000261d8:  91100000  add x0, x0, #0x400
+0x1000261dc:  aa1303e1  orr x1, x31, x19
+0x1000261e0:  97ff93f4  b 0x10000b1b0
+0x1000261e4:  aa1303e0  orr x0, x31, x19
+0x1000261e8:  a9417bfd  .word 0xa9417bfd
+0x1000261ec:  a8c24ff4  .word 0xa8c24ff4
+0x1000261f0:  d65f03c0  ret x30
+0x1000261f4:  948e85af  b 0x1023c78b0
+0x1000261f8:  17fffff7  b 0x1000261d4
+
+// [other] __ZN4rage24msgScriptBotHandshakeAck12AutoIdDesc__D1Ev @ 0x1000261fc
+0x1000261fc:  a9be4ff4  .word 0xa9be4ff4
+0x100026200:  a9017bfd  .word 0xa9017bfd
+0x100026204:  910043fd  add x29, x31, #0x10
+0x100026208:  aa0003f3  orr x19, x31, x0
+0x10002620c:  90013848  adrp x8, #0x272e000
+0x100026210:  91152108  add x8, x8, #0x548
+0x100026214:  f9000008  str x8, [x0, #0x0]
+0x100026218:  b0014b68  adrp x8, #0x2993000
+0x10002621c:  91044108  add x8, x8, #0x110
+0x100026220:  08dffd08  .word 0x08dffd08
+0x100026224:  36000128  tbz x8, #0, 0x100026248
+0x100026228:  f00144c0  adrp x0, #0x28c1000
+0x10002622c:  91100000  add x0, x0, #0x400
+0x100026230:  aa1303e1  orr x1, x31, x19
+0x100026234:  97ff93df  b 0x10000b1b0
+0x100026238:  aa1303e0  orr x0, x31, x19
+0x10002623c:  a9417bfd  .word 0xa9417bfd
+0x100026240:  a8c24ff4  .word 0xa8c24ff4
+0x100026244:  d65f03c0  ret x30
+0x100026248:  948e85af  b 0x1023c7904
+0x10002624c:  17fffff7  b 0x100026228
+
+// [other] __ZN4rage17msgScriptBotLeave12AutoIdDesc__D1Ev @ 0x100026250
+0x100026250:  a9be4ff4  .word 0xa9be4ff4
+0x100026254:  a9017bfd  .word 0xa9017bfd
+0x100026258:  910043fd  add x29, x31, #0x10
+0x10002625c:  aa0003f3  orr x19, x31, x0
+0x100026260:  90013848  adrp x8, #0x272e000
+0x100026264:  91152108  add x8, x8, #0x548
+0x100026268:  f9000008  str x8, [x0, #0x0]
+0x10002626c:  b0014b68  adrp x8, #0x2993000
+0x100026270:  91044108  add x8, x8, #0x110
+0x100026274:  08dffd08  .word 0x08dffd08
+0x100026278:  36000128  tbz x8, #0, 0x10002629c
+0x10002627c:  f00144c0  adrp x0, #0x28c1000
+0x100026280:  91100000  add x0, x0, #0x400
+0x100026284:  aa1303e1  orr x1, x31, x19
+0x100026288:  97ff93ca  b 0x10000b1b0
+0x10002628c:  aa1303e0  orr x0, x31, x19
+0x100026290:  a9417bfd  .word 0xa9417bfd
+0x100026294:  a8c24ff4  .word 0xa8c24ff4
+0x100026298:  d65f03c0  ret x30
+0x10002629c:  948e85af  b 0x1023c7958
+0x1000262a0:  17fffff7  b 0x10002627c
+
+// [other] __ZN4rage20msgScriptMigrateHost12AutoIdDesc__D1Ev @ 0x1000262a4
+0x1000262a4:  a9be4ff4  .word 0xa9be4ff4
+0x1000262a8:  a9017bfd  .word 0xa9017bfd
+0x1000262ac:  910043fd  add x29, x31, #0x10
+0x1000262b0:  aa0003f3  orr x19, x31, x0
+0x1000262b4:  90013848  adrp x8, #0x272e000
+0x1000262b8:  91152108  add x8, x8, #0x548
+0x1000262bc:  f9000008  str x8, [x0, #0x0]
+0x1000262c0:  b0014b68  adrp x8, #0x2993000
+0x1000262c4:  91044108  add x8, x8, #0x110
+0x1000262c8:  08dffd08  .word 0x08dffd08
+0x1000262cc:  36000128  tbz x8, #0, 0x1000262f0
+0x1000262d0:  f00144c0  adrp x0, #0x28c1000
+0x1000262d4:  91100000  add x0, x0, #0x400
+0x1000262d8:  aa1303e1  orr x1, x31, x19
+0x1000262dc:  97ff93b5  b 0x10000b1b0
+0x1000262e0:  aa1303e0  orr x0, x31, x19
+0x1000262e4:  a9417bfd  .word 0xa9417bfd
+0x1000262e8:  a8c24ff4  .word 0xa8c24ff4
+0x1000262ec:  d65f03c0  ret x30
+0x1000262f0:  948e85af  b 0x1023c79ac
+0x1000262f4:  17fffff7  b 0x1000262d0
+
+// [other] __ZN4rage27msgScriptMigrateHostFailAck12AutoIdDesc__D1Ev @ 0x1000262f8
+0x1000262f8:  a9be4ff4  .word 0xa9be4ff4
+0x1000262fc:  a9017bfd  .word 0xa9017bfd
+0x100026300:  910043fd  add x29, x31, #0x10
+0x100026304:  aa0003f3  orr x19, x31, x0
+0x100026308:  90013848  adrp x8, #0x272e000
+0x10002630c:  91152108  add x8, x8, #0x548
+0x100026310:  f9000008  str x8, [x0, #0x0]
+0x100026314:  b0014b68  adrp x8, #0x2993000
+0x100026318:  91044108  add x8, x8, #0x110
+0x10002631c:  08dffd08  .word 0x08dffd08
+0x100026320:  36000128  tbz x8, #0, 0x100026344
+0x100026324:  f00144c0  adrp x0, #0x28c1000
+0x100026328:  91100000  add x0, x0, #0x400
+0x10002632c:  aa1303e1  orr x1, x31, x19
+0x100026330:  97ff93a0  b 0x10000b1b0
+0x100026334:  aa1303e0  orr x0, x31, x19
+0x100026338:  a9417bfd  .word 0xa9417bfd
+0x10002633c:  a8c24ff4  .word 0xa8c24ff4
+0x100026340:  d65f03c0  ret x30
+0x100026344:  948e85af  b 0x1023c7a00
+0x100026348:  17fffff7  b 0x100026324
+
+// [other] __ZN4rage20msgScriptHostRequest12AutoIdDesc__D1Ev @ 0x10002634c
+0x10002634c:  a9be4ff4  .word 0xa9be4ff4
+0x100026350:  a9017bfd  .word 0xa9017bfd
+0x100026354:  910043fd  add x29, x31, #0x10
+0x100026358:  aa0003f3  orr x19, x31, x0
+0x10002635c:  90013848  adrp x8, #0x272e000
+0x100026360:  91152108  add x8, x8, #0x548
+0x100026364:  f9000008  str x8, [x0, #0x0]
+0x100026368:  b0014b68  adrp x8, #0x2993000
+0x10002636c:  91044108  add x8, x8, #0x110
+0x100026370:  08dffd08  .word 0x08dffd08
+0x100026374:  36000128  tbz x8, #0, 0x100026398
+0x100026378:  f00144c0  adrp x0, #0x28c1000
+0x10002637c:  91100000  add x0, x0, #0x400
+0x100026380:  aa1303e1  orr x1, x31, x19
+0x100026384:  97ff938b  b 0x10000b1b0
+0x100026388:  aa1303e0  orr x0, x31, x19
+0x10002638c:  a9417bfd  .word 0xa9417bfd
+0x100026390:  a8c24ff4  .word 0xa8c24ff4
+0x100026394:  d65f03c0  ret x30
+0x100026398:  948e85af  b 0x1023c7a54
+0x10002639c:  17fffff7  b 0x100026378
+
+// [other] __ZN4rage16msgScriptNewHost12AutoIdDesc__D1Ev @ 0x1000263a0
+0x1000263a0:  a9be4ff4  .word 0xa9be4ff4
+0x1000263a4:  a9017bfd  .word 0xa9017bfd
+0x1000263a8:  910043fd  add x29, x31, #0x10
+0x1000263ac:  aa0003f3  orr x19, x31, x0
+0x1000263b0:  90013848  adrp x8, #0x272e000
+0x1000263b4:  91152108  add x8, x8, #0x548
+0x1000263b8:  f9000008  str x8, [x0, #0x0]
+0x1000263bc:  b0014b68  adrp x8, #0x2993000
+0x1000263c0:  91044108  add x8, x8, #0x110
+0x1000263c4:  08dffd08  .word 0x08dffd08
+0x1000263c8:  36000128  tbz x8, #0, 0x1000263ec
+0x1000263cc:  f00144c0  adrp x0, #0x28c1000
+0x1000263d0:  91100000  add x0, x0, #0x400
+0x1000263d4:  aa1303e1  orr x1, x31, x19
+0x1000263d8:  97ff9376  b 0x10000b1b0
+0x1000263dc:  aa1303e0  orr x0, x31, x19
+0x1000263e0:  a9417bfd  .word 0xa9417bfd
+0x1000263e4:  a8c24ff4  .word 0xa8c24ff4
+0x1000263e8:  d65f03c0  ret x30
+0x1000263ec:  948e85af  b 0x1023c7aa8
+0x1000263f0:  17fffff7  b 0x1000263cc
+
+// [other] __ZN4rage19msgScriptVerifyHost12AutoIdDesc__D1Ev @ 0x1000263f4
+0x1000263f4:  a9be4ff4  .word 0xa9be4ff4
+0x1000263f8:  a9017bfd  .word 0xa9017bfd
+0x1000263fc:  910043fd  add x29, x31, #0x10
+0x100026400:  aa0003f3  orr x19, x31, x0
+0x100026404:  90013848  adrp x8, #0x272e000
+0x100026408:  91152108  add x8, x8, #0x548
+0x10002640c:  f9000008  str x8, [x0, #0x0]
+0x100026410:  b0014b68  adrp x8, #0x2993000
+0x100026414:  91044108  add x8, x8, #0x110
+0x100026418:  08dffd08  .word 0x08dffd08
+0x10002641c:  36000128  tbz x8, #0, 0x100026440
+0x100026420:  f00144c0  adrp x0, #0x28c1000
+0x100026424:  91100000  add x0, x0, #0x400
+0x100026428:  aa1303e1  orr x1, x31, x19
+0x10002642c:  97ff9361  b 0x10000b1b0
+0x100026430:  aa1303e0  orr x0, x31, x19
+0x100026434:  a9417bfd  .word 0xa9417bfd
+0x100026438:  a8c24ff4  .word 0xa8c24ff4
+0x10002643c:  d65f03c0  ret x30
+0x100026440:  948e85af  b 0x1023c7afc
+0x100026444:  17fffff7  b 0x100026420
+
+// [other] __ZN4rage22msgScriptVerifyHostAck12AutoIdDesc__D1Ev @ 0x100026448
+0x100026448:  a9be4ff4  .word 0xa9be4ff4
+0x10002644c:  a9017bfd  .word 0xa9017bfd
+0x100026450:  910043fd  add x29, x31, #0x10
+0x100026454:  aa0003f3  orr x19, x31, x0
+0x100026458:  90013848  adrp x8, #0x272e000
+0x10002645c:  91152108  add x8, x8, #0x548
+0x100026460:  f9000008  str x8, [x0, #0x0]
+0x100026464:  b0014b68  adrp x8, #0x2993000
+0x100026468:  91044108  add x8, x8, #0x110
+0x10002646c:  08dffd08  .word 0x08dffd08
+0x100026470:  36000128  tbz x8, #0, 0x100026494
+0x100026474:  f00144c0  adrp x0, #0x28c1000
+0x100026478:  91100000  add x0, x0, #0x400
+0x10002647c:  aa1303e1  orr x1, x31, x19
+0x100026480:  97ff934c  b 0x10000b1b0
+0x100026484:  aa1303e0  orr x0, x31, x19
+0x100026488:  a9417bfd  .word 0xa9417bfd
+0x10002648c:  a8c24ff4  .word 0xa8c24ff4
+0x100026490:  d65f03c0  ret x30
+0x100026494:  948e85af  b 0x1023c7b50
+0x100026498:  17fffff7  b 0x100026474
+
+// [online] __ZNK4rage20msgScriptJoinHostAck3LogERNS_19netLoggingInterfaceE @ 0x10002649c
+0x10002649c:  d10103ff  sub x31, x31, #0x40
+0x1000264a0:  a90157f6  .word 0xa90157f6
+0x1000264a4:  a9024ff4  .word 0xa9024ff4
+0x1000264a8:  a9037bfd  .word 0xa9037bfd
+0x1000264ac:  9100c3fd  add x29, x31, #0x30
+0x1000264b0:  aa0103f3  orr x19, x31, x1
+0x1000264b4:  39402008  ldrb w8, [x0, #0x8]
+0x1000264b8:  7100051f  cmp w8, #0x1
+0x1000264bc:  540006c1  b.ne 0x100026594
+0x1000264c0:  79802008  .word 0x79802008
+0x1000264c4:  f9400269  ldr x9, [x19, #0x0]
+0x1000264c8:  f9401929  ldr x9, [x9, #0x30]
+0x1000264cc:  b0011f41  adrp x1, #0x240f000
+0x1000264d0:  91378821  add x1, x1, #0xde2
+0x1000264d4:  f90003e8  str x8, [x31, #0x0]
+0x1000264d8:  b0011f54  adrp x20, #0x240f000
+0x1000264dc:  911baa94  add x20, x20, #0x6ea
+0x1000264e0:  aa0003f5  orr x21, x31, x0
+0x1000264e4:  aa1303e0  orr x0, x31, x19
+0x1000264e8:  aa1403e2  orr x2, x31, x20
+0x1000264ec:  d63f0120  .word 0xd63f0120
+0x1000264f0:  798026a8  .word 0x798026a8
+0x1000264f4:  f9400269  ldr x9, [x19, #0x0]
+0x1000264f8:  f9401929  ldr x9, [x9, #0x30]
+0x1000264fc:  f90003e8  str x8, [x31, #0x0]
+0x100026500:  b0011f41  adrp x1, #0x240f000
+0x100026504:  9137d821  add x1, x1, #0xdf6
+0x100026508:  aa1303e0  orr x0, x31, x19
+0x10002650c:  aa1403e2  orr x2, x31, x20
+0x100026510:  d63f0120  .word 0xd63f0120
+0x100026514:  79802aa8  .word 0x79802aa8
+0x100026518:  f9400269  ldr x9, [x19, #0x0]
+
+// [runtime] __ZNK4rage21msgScriptHandshakeAck3LogERNS_19netLoggingInterfaceE @ 0x100026640
+0x100026640:  d10103ff  sub x31, x31, #0x40
+0x100026644:  a90157f6  .word 0xa90157f6
+0x100026648:  a9024ff4  .word 0xa9024ff4
+0x10002664c:  a9037bfd  .word 0xa9037bfd
+0x100026650:  9100c3fd  add x29, x31, #0x30
+0x100026654:  aa0103f3  orr x19, x31, x1
+0x100026658:  b9400808  ldr w8, [x0, #0x8]
+0x10002665c:  7100051f  cmp w8, #0x1
+0x100026660:  540005ec  b.gt 0x10002671c
+0x100026664:  340007c8  cbz x8, 0x10002675c
+0x100026668:  7100051f  cmp w8, #0x1
+0x10002666c:  540006e1  b.ne 0x100026748
+0x100026670:  79801808  .word 0x79801808
+0x100026674:  f9400269  ldr x9, [x19, #0x0]
+0x100026678:  f9401929  ldr x9, [x9, #0x30]
+0x10002667c:  b0011f41  adrp x1, #0x240f000
+0x100026680:  9136a821  add x1, x1, #0xdaa
+0x100026684:  f90003e8  str x8, [x31, #0x0]
+0x100026688:  b0011f54  adrp x20, #0x240f000
+0x10002668c:  911baa94  add x20, x20, #0x6ea
+0x100026690:  aa0003f5  orr x21, x31, x0
+0x100026694:  aa1303e0  orr x0, x31, x19
+0x100026698:  aa1403e2  orr x2, x31, x20
+0x10002669c:  d63f0120  .word 0xd63f0120
+0x1000266a0:  79801ea8  .word 0x79801ea8
+0x1000266a4:  f9400269  ldr x9, [x19, #0x0]
+0x1000266a8:  f9401929  ldr x9, [x9, #0x30]
+0x1000266ac:  f90003e8  str x8, [x31, #0x0]
+0x1000266b0:  b0011f41  adrp x1, #0x240f000
+0x1000266b4:  9136e421  add x1, x1, #0xdb9
+0x1000266b8:  aa1303e0  orr x0, x31, x19
+0x1000266bc:  aa1403e2  orr x2, x31, x20
+
+// [other] __ZN4rage16scriptHandlerMgrC2EPNS_15netBandwidthMgrE @ 0x1000267a8
+0x1000267a8:  a902fc1f  .word 0xa902fc1f
+0x1000267ac:  b803701f  .word 0xb803701f
+0x1000267b0:  f0013828  adrp x8, #0x272d000
+0x1000267b4:  91284108  add x8, x8, #0xa10
+0x1000267b8:  39019c1f  strb w31, [x0, #0x67]
+0x1000267bc:  b900681f  str w31, [x0, #0x68]
+0x1000267c0:  a9047c01  .word 0xa9047c01
+0x1000267c4:  a9057c1f  .word 0xa9057c1f
+0x1000267c8:  b900601f  str w31, [x0, #0x60]
+0x1000267cc:  90000009  adrp x9, #0x26000
+0x1000267d0:  911f9129  add x9, x9, #0x7e4
+0x1000267d4:  a901fc1f  .word 0xa901fc1f
+0x1000267d8:  a900a400  .word 0xa900a400
+0x1000267dc:  f9000008  str x8, [x0, #0x0]
+0x1000267e0:  d65f03c0  ret x30
+
+// [other] __ZN4rage16scriptHandlerMgr17OnMessageReceivedERKNS_19ReceivedMessageDataE @ 0x1000267e4
+0x1000267e4:  d10183ff  sub x31, x31, #0x60
+0x1000267e8:  a90357f6  .word 0xa90357f6
+0x1000267ec:  a9044ff4  .word 0xa9044ff4
+0x1000267f0:  a9057bfd  .word 0xa9057bfd
+0x1000267f4:  910143fd  add x29, x31, #0x50
+0x1000267f8:  b9000fff  str w31, [x31, #0xc]
+0x1000267fc:  f9400035  ldr x21, [x1, #0x0]
+0x100026800:  a9412428  .word 0xa9412428
+0x100026804:  f10002bf  cmp w21, #0x0
+0x100026808:  fa401904  .word 0xfa401904
+0x10002680c:  fa401924  .word 0xfa401924
+0x100026810:  540014c0  b.eq 0x100026aa8
+0x100026814:  aa0003f3  orr x19, x31, x0
+0x100026818:  aa0103f4  orr x20, x31, x1
+0x10002681c:  b9400836  ldr w22, [x1, #0x8]
+0x100026820:  910043e0  add x0, x31, #0x10
+0x100026824:  97ff9836  b 0x10000c8fc
+0x100026828:  910043e0  add x0, x31, #0x10
+0x10002682c:  aa1503e1  orr x1, x31, x21
+0x100026830:  aa1603e2  orr x2, x31, x22
+0x100026834:  97ff9853  b 0x10000c980
+0x100026838:  910033e0  add x0, x31, #0xc
+0x10002683c:  910043e1  add x1, x31, #0x10
+0x100026840:  94004170  b 0x100036e00
+0x100026844:  34001320  cbz x0, 0x100026aa8
+0x100026848:  910043e0  add x0, x31, #0x10
+0x10002684c:  97ff9886  b 0x10000ca64
+0x100026850:  340012c0  cbz x0, 0x100026aa8
+0x100026854:  aa1403e1  orr x1, x31, x20
+0x100026858:  b9400fe8  ldr w8, [x31, #0xc]
+0x10002685c:  b0014c69  adrp x9, #0x29b3000
+0x100026860:  b94a5d29  ldr w9, [x9, #0xa5c]
+
+// [other] __ZN4rage16scriptHandlerMgr4InitEv @ 0x100026abc
+0x100026abc:  3940e008  ldrb w8, [x0, #0x38]
+0x100026ac0:  37000188  tbz x8, #0, 0x100026af0
+0x100026ac4:  a9be4ff4  .word 0xa9be4ff4
+0x100026ac8:  a9017bfd  .word 0xa9017bfd
+0x100026acc:  910043fd  add x29, x31, #0x10
+0x100026ad0:  aa0003f3  orr x19, x31, x0
+0x100026ad4:  52800140  movz w0, #0xa
+0x100026ad8:  52800001  movz w1, #0x0
+0x100026adc:  97fff79f  b 0x100024958
+0x100026ae0:  52800028  movz w8, #0x1
+0x100026ae4:  3900e268  strb w8, [x19, #0x38]
+0x100026ae8:  a9417bfd  .word 0xa9417bfd
+0x100026aec:  a8c24ff4  .word 0xa8c24ff4
+0x100026af0:  d65f03c0  ret x30
+
+// [online] __ZN4rage16scriptHandlerMgr11NetworkInitEv @ 0x100026af4
+0x100026af4:  d104c3ff  sub x31, x31, #0x130
+0x100026af8:  a90e6ffc  .word 0xa90e6ffc
+0x100026afc:  a90f5ff8  .word 0xa90f5ff8
+0x100026b00:  a91057f6  .word 0xa91057f6
+0x100026b04:  a9114ff4  .word 0xa9114ff4
+0x100026b08:  a9127bfd  .word 0xa9127bfd
+0x100026b0c:  910483fd  add x29, x31, #0x120
+0x100026b10:  d0013828  adrp x8, #0x272c000
+0x100026b14:  f9474908  ldr x8, [x8, #0xe90]
+0x100026b18:  f9400108  ldr x8, [x8, #0x0]
+0x100026b1c:  f81b83a8  .word 0xf81b83a8
+0x100026b20:  3940e408  ldrb w8, [x0, #0x39]
+0x100026b24:  37000c48  tbz x8, #0, 0x100026cac
+0x100026b28:  aa0003f3  orr x19, x31, x0
+0x100026b2c:  91002000  add x0, x0, #0x8
+0x100026b30:  94812d4d  b 0x102072064
+0x100026b34:  52800100  movz w0, #0x8
+0x100026b38:  97ff7545  b 0x10000404c
+0x100026b3c:  aa0003f4  orr x20, x31, x0
+0x100026b40:  94812ce2  b 0x102071ec8
+0x100026b44:  94812ce6  b 0x102071edc
+0x100026b48:  90013855  adrp x21, #0x272e000
+0x100026b4c:  912482b5  add x21, x21, #0x920
+0x100026b50:  f9000295  str x21, [x20, #0x0]
+0x100026b54:  f9002674  str x20, [x19, #0x48]
+0x100026b58:  b0014c68  adrp x8, #0x29b3000
+0x100026b5c:  f9477108  ldr x8, [x8, #0xee0]
+0x100026b60:  b4000108  cbz x8, 0x100026b80
+0x100026b64:  52800100  movz w0, #0x8
+0x100026b68:  97ff7539  b 0x10000404c
+0x100026b6c:  aa0003f4  orr x20, x31, x0
+0x100026b70:  94812cd6  b 0x102071ec8
+
+// [runtime] __ZN4rage25scriptHandlerNetComponent15participantData8InitPoolENS_15MemoryBucketIdsEi @ 0x100026ce4
+0x100026ce4:  a9bc5ff8  .word 0xa9bc5ff8
+0x100026ce8:  a90157f6  .word 0xa90157f6
+0x100026cec:  a9024ff4  .word 0xa9024ff4
+0x100026cf0:  a9037bfd  .word 0xa9037bfd
+0x100026cf4:  9100c3fd  add x29, x31, #0x30
+0x100026cf8:  aa0003e8  orr x8, x31, x0
+0x100026cfc:  d0014c40  adrp x0, #0x29b0000
+0x100026d00:  91396000  add x0, x0, #0xe58
+0x100026d04:  f9400009  ldr x9, [x0, #0x0]
+0x100026d08:  d63f0120  .word 0xd63f0120
+0x100026d0c:  aa0003f3  orr x19, x31, x0
+0x100026d10:  b9400017  ldr w23, [x0, #0x0]
+0x100026d14:  3100051f  .word 0x3100051f
+0x100026d18:  54000040  b.eq 0x100026d20
+0x100026d1c:  b9000268  str w8, [x19, #0x0]
+0x100026d20:  52800a00  movz w0, #0x50
+0x100026d24:  97ff74ca  b 0x10000404c
+0x100026d28:  aa0003f4  orr x20, x31, x0
+0x100026d2c:  d0014c68  adrp x8, #0x29b4000
+0x100026d30:  f9408115  ldr x21, [x8, #0x100]
+0x100026d34:  b0011f56  adrp x22, #0x240f000
+0x100026d38:  913e4ad6  add x22, x22, #0xf92
+0x100026d3c:  52800000  movz w0, #0x0
+0x100026d40:  52908621  movz w1, #0x8431
+0x100026d44:  72a6ab41  movk w1, #0x355a, lsl #16
+0x100026d48:  aa1603e2  orr x2, x31, x22
+0x100026d4c:  97ff887a  b 0x100008f34
+0x100026d50:  aa1503e0  orr x0, x31, x21
+0x100026d54:  52908621  movz w1, #0x8431
+0x100026d58:  72a6ab41  movk w1, #0x355a, lsl #16
+0x100026d5c:  5280c802  movz w2, #0x640
+0x100026d60:  97fff526  b 0x1000241f8
+
+// [other] __ZN4rage16scriptHandlerMgr21DeleteHandlerWithHashENS_11atHashValueE @ 0x100026dfc
+0x100026dfc:  a9be4ff4  .word 0xa9be4ff4
+0x100026e00:  a9017bfd  .word 0xa9017bfd
+0x100026e04:  910043fd  add x29, x31, #0x10
+0x100026e08:  aa0003f3  orr x19, x31, x0
+0x100026e0c:  52800028  movz w8, #0x1
+0x100026e10:  3900e808  strb w8, [x0, #0x3a]
+0x100026e14:  7940c009  .word 0x7940c009
+0x100026e18:  34000229  cbz x9, 0x100026e5c
+0x100026e1c:  f9402e6a  ldr x10, [x19, #0x58]
+0x100026e20:  b9400028  ldr w8, [x1, #0x0]
+0x100026e24:  1ac9090b  csel w11, w8, w9, eq
+0x100026e28:  1b09a169  csel w9, w11, w9, ge
+0x100026e2c:  8b294d49  .word 0x8b294d49
+0x100026e30:  f9400120  ldr x0, [x9, #0x0]
+0x100026e34:  b4000140  cbz x0, 0x100026e5c
+0x100026e38:  aa0003ea  orr x10, x31, x0
+0x100026e3c:  b940014b  ldr w11, [x10, #0x0]
+0x100026e40:  6b0b011f  subs w31, w8, #0x2c0
+0x100026e44:  54000140  b.eq 0x100026e6c
+0x100026e48:  f940094a  ldr x10, [x10, #0x10]
+0x100026e4c:  b5ffff8a  cbnz x10, 0x100026e3c
+0x100026e50:  f9400154  ldr x20, [x10, #0x0]
+0x100026e54:  b5000134  cbnz x20, 0x100026e78
+0x100026e58:  14000021  b 0x100026edc
+0x100026e5c:  d2800008  mov x8, #0x0
+0x100026e60:  f9400114  ldr x20, [x8, #0x0]
+0x100026e64:  b50002d4  cbnz x20, 0x100026ebc
+0x100026e68:  1400001d  b 0x100026edc
+0x100026e6c:  9100214a  add x10, x10, #0x8
+0x100026e70:  f9400154  ldr x20, [x10, #0x0]
+0x100026e74:  b4000354  cbz x20, 0x100026edc
+0x100026e78:  b4000220  cbz x0, 0x100026ebc
+
+// [other] __ZN4rage16scriptHandlerMgr6UpdateEv @ 0x100026eec
+0x100026eec:  d10483ff  sub x31, x31, #0x120
+0x100026ef0:  a90e5ff8  .word 0xa90e5ff8
+0x100026ef4:  a90f57f6  .word 0xa90f57f6
+0x100026ef8:  a9104ff4  .word 0xa9104ff4
+0x100026efc:  a9117bfd  .word 0xa9117bfd
+0x100026f00:  910443fd  add x29, x31, #0x110
+0x100026f04:  d0013828  adrp x8, #0x272c000
+0x100026f08:  f9474908  ldr x8, [x8, #0xe90]
+0x100026f0c:  f9400108  ldr x8, [x8, #0x0]
+0x100026f10:  f81c83a8  .word 0xf81c83a8
+0x100026f14:  910043e8  add x8, x31, #0x10
+0x100026f18:  f900611f  str x31, [x8, #0xc0]
+0x100026f1c:  4f00e400  .word 0x4f00e400
+0x100026f20:  ad050100  .word 0xad050100
+0x100026f24:  ad040100  .word 0xad040100
+0x100026f28:  ad0383e0  .word 0xad0383e0
+0x100026f2c:  ad0283e0  .word 0xad0283e0
+0x100026f30:  ad0183e0  .word 0xad0183e0
+0x100026f34:  ad0083e0  .word 0xad0083e0
+0x100026f38:  7940c008  .word 0x7940c008
+0x100026f3c:  b4000668  cbz x8, 0x100027008
+0x100026f40:  aa0003f3  orr x19, x31, x0
+0x100026f44:  d2800015  mov x21, #0x0
+0x100026f48:  f9402c09  ldr x9, [x0, #0x58]
+0x100026f4c:  f8757937  .word 0xf8757937
+0x100026f50:  b50000b7  cbnz x23, 0x100026f64
+0x100026f54:  910006b5  add x21, x21, #0x1
+0x100026f58:  eb15011f  subs w31, w8, #0x540
+0x100026f5c:  54ffff81  b.ne 0x100026f4c
+0x100026f60:  1400002a  b 0x100027008
+0x100026f64:  d2800014  mov x20, #0x0
+0x100026f68:  910043f6  add x22, x31, #0x10
+
+// [online] __ZN4rage16scriptHandlerMgr13NetworkUpdateEv @ 0x10002703c
+0x10002703c:  d10483ff  sub x31, x31, #0x120
+0x100027040:  a90e5ff8  .word 0xa90e5ff8
+0x100027044:  a90f57f6  .word 0xa90f57f6
+0x100027048:  a9104ff4  .word 0xa9104ff4
+0x10002704c:  a9117bfd  .word 0xa9117bfd
+0x100027050:  910443fd  add x29, x31, #0x110
+0x100027054:  aa0003f3  orr x19, x31, x0
+0x100027058:  b0013828  adrp x8, #0x272c000
+0x10002705c:  f9474908  ldr x8, [x8, #0xe90]
+0x100027060:  f9400108  ldr x8, [x8, #0x0]
+0x100027064:  f81c83a8  .word 0xf81c83a8
+0x100027068:  910043e8  add x8, x31, #0x10
+0x10002706c:  f900611f  str x31, [x8, #0xc0]
+0x100027070:  4f00e400  .word 0x4f00e400
+0x100027074:  ad050100  .word 0xad050100
+0x100027078:  ad040100  .word 0xad040100
+0x10002707c:  ad0383e0  .word 0xad0383e0
+0x100027080:  ad0283e0  .word 0xad0283e0
+0x100027084:  ad0183e0  .word 0xad0183e0
+0x100027088:  ad0083e0  .word 0xad0083e0
+0x10002708c:  7940c008  .word 0x7940c008
+0x100027090:  b4000648  cbz x8, 0x100027158
+0x100027094:  d2800015  mov x21, #0x0
+0x100027098:  f9402e69  ldr x9, [x19, #0x58]
+0x10002709c:  f8757937  .word 0xf8757937
+0x1000270a0:  b50000b7  cbnz x23, 0x1000270b4
+0x1000270a4:  910006b5  add x21, x21, #0x1
+0x1000270a8:  eb15011f  subs w31, w8, #0x540
+0x1000270ac:  54ffff81  b.ne 0x10002709c
+0x1000270b0:  1400002a  b 0x100027158
+0x1000270b4:  d2800014  mov x20, #0x0
+0x1000270b8:  910043f6  add x22, x31, #0x10
+
+// [other] __ZN4rage16scriptHandlerMgr19ManageHostMigrationEv @ 0x100027190
+0x100027190:  6db923e9  .word 0x6db923e9
+0x100027194:  a9016ffc  .word 0xa9016ffc
+0x100027198:  a90267fa  .word 0xa90267fa
+0x10002719c:  a9035ff8  .word 0xa9035ff8
+0x1000271a0:  a90457f6  .word 0xa90457f6
+0x1000271a4:  a9054ff4  .word 0xa9054ff4
+0x1000271a8:  a9067bfd  .word 0xa9067bfd
+0x1000271ac:  910183fd  add x29, x31, #0x60
+0x1000271b0:  d10a83ff  sub x31, x31, #0x2a0
+0x1000271b4:  aa0003f3  orr x19, x31, x0
+0x1000271b8:  b0013828  adrp x8, #0x272c000
+0x1000271bc:  f9474908  ldr x8, [x8, #0xe90]
+0x1000271c0:  f9400108  ldr x8, [x8, #0x0]
+0x1000271c4:  f81903a8  .word 0xf81903a8
+0x1000271c8:  94812892  b 0x102071410
+0x1000271cc:  b4001500  cbz x0, 0x10002746c
+0x1000271d0:  aa0003f5  orr x21, x31, x0
+0x1000271d4:  948128f7  b 0x1020715b0
+0x1000271d8:  7100081f  cmp w0, #0x2
+0x1000271dc:  54001483  b.cc 0x10002746c
+0x1000271e0:  b0014c68  adrp x8, #0x29b4000
+0x1000271e4:  b9452908  ldr w8, [x8, #0x528]
+0x1000271e8:  b9406a69  ldr w9, [x19, #0x68]
+0x1000271ec:  0b080128  .word 0x0b080128
+0x1000271f0:  b9006a68  str w8, [x19, #0x68]
+0x1000271f4:  711f451f  cmp w8, #0x7d1
+0x1000271f8:  540013ab  b.lt 0x10002746c
+0x1000271fc:  b9006a7f  str w31, [x19, #0x68]
+0x100027200:  948128f6  b 0x1020715d8
+0x100027204:  aa0003f6  orr x22, x31, x0
+0x100027208:  9481290e  b 0x102071640
+0x10002720c:  b9408eb7  ldr w23, [x21, #0x8c]
+
+// [online] __ZN4rage16scriptHandlerMgr15NetworkShutdownEv @ 0x1000274ac
+0x1000274ac:  d104c3ff  sub x31, x31, #0x130
+0x1000274b0:  a90e6ffc  .word 0xa90e6ffc
+0x1000274b4:  a90f5ff8  .word 0xa90f5ff8
+0x1000274b8:  a91057f6  .word 0xa91057f6
+0x1000274bc:  a9114ff4  .word 0xa9114ff4
+0x1000274c0:  a9127bfd  .word 0xa9127bfd
+0x1000274c4:  910483fd  add x29, x31, #0x120
+0x1000274c8:  b0013828  adrp x8, #0x272c000
+0x1000274cc:  f9474908  ldr x8, [x8, #0xe90]
+0x1000274d0:  f9400108  ldr x8, [x8, #0x0]
+0x1000274d4:  f81b83a8  .word 0xf81b83a8
+0x1000274d8:  3940e408  ldrb w8, [x0, #0x39]
+0x1000274dc:  7100051f  cmp w8, #0x1
+0x1000274e0:  54000b41  b.ne 0x100027648
+0x1000274e4:  aa0003f3  orr x19, x31, x0
+0x1000274e8:  910043e8  add x8, x31, #0x10
+0x1000274ec:  f900611f  str x31, [x8, #0xc0]
+0x1000274f0:  4f00e400  .word 0x4f00e400
+0x1000274f4:  ad050100  .word 0xad050100
+0x1000274f8:  ad040100  .word 0xad040100
+0x1000274fc:  ad0383e0  .word 0xad0383e0
+0x100027500:  ad0283e0  .word 0xad0283e0
+0x100027504:  ad0183e0  .word 0xad0183e0
+0x100027508:  ad0083e0  .word 0xad0083e0
+0x10002750c:  7940c008  .word 0x7940c008
+0x100027510:  b4000728  cbz x8, 0x1000275f4
+0x100027514:  d2800016  mov x22, #0x0
+0x100027518:  f9402e69  ldr x9, [x19, #0x58]
+0x10002751c:  f8767938  .word 0xf8767938
+0x100027520:  b50000b8  cbnz x24, 0x100027534
+0x100027524:  910006d6  add x22, x22, #0x1
+0x100027528:  eb16011f  subs w31, w8, #0x580
+
+// [other] __ZN4rage16scriptHandlerMgr8ShutdownEv @ 0x100027680
+0x100027680:  3940e008  ldrb w8, [x0, #0x38]
+0x100027684:  7100051f  cmp w8, #0x1
+0x100027688:  54000ac1  b.ne 0x1000277e0
+0x10002768c:  a9bd57f6  .word 0xa9bd57f6
+0x100027690:  a9014ff4  .word 0xa9014ff4
+0x100027694:  a9027bfd  .word 0xa9027bfd
+0x100027698:  910083fd  add x29, x31, #0x20
+0x10002769c:  aa0003f3  orr x19, x31, x0
+0x1000276a0:  3940e408  ldrb w8, [x0, #0x39]
+0x1000276a4:  7100051f  cmp w8, #0x1
+0x1000276a8:  540000a1  b.ne 0x1000276bc
+0x1000276ac:  f9400268  ldr x8, [x19, #0x0]
+0x1000276b0:  f9401d08  ldr x8, [x8, #0x38]
+0x1000276b4:  aa1303e0  orr x0, x31, x19
+0x1000276b8:  d63f0100  .word 0xd63f0100
+0x1000276bc:  52800028  movz w8, #0x1
+0x1000276c0:  3900ea68  strb w8, [x19, #0x3a]
+0x1000276c4:  7940c268  .word 0x7940c268
+0x1000276c8:  34000688  cbz x8, 0x100027798
+0x1000276cc:  d2800015  mov x21, #0x0
+0x1000276d0:  f9402e69  ldr x9, [x19, #0x58]
+0x1000276d4:  f8757936  .word 0xf8757936
+0x1000276d8:  b5000296  cbnz x22, 0x100027728
+0x1000276dc:  910006b5  add x21, x21, #0x1
+0x1000276e0:  eb15011f  subs w31, w8, #0x540
+0x1000276e4:  54ffff81  b.ne 0x1000276d4
+0x1000276e8:  34000588  cbz x8, 0x100027798
+0x1000276ec:  d2800014  mov x20, #0x0
+0x1000276f0:  2a0803f5  orr w21, w31, w8
+0x1000276f4:  14000004  b 0x100027704
+0x1000276f8:  91000694  add x20, x20, #0x1
+0x1000276fc:  eb15029f  subs w31, w20, #0x540
+
+// [runtime] __ZN4rage16scriptHandlerMgr14RegisterScriptERNS_9scrThreadE @ 0x1000277e4
+0x1000277e4:  d10583ff  sub x31, x31, #0x160
+0x1000277e8:  a9116ffc  .word 0xa9116ffc
+0x1000277ec:  a9125ff8  .word 0xa9125ff8
+0x1000277f0:  a91357f6  .word 0xa91357f6
+0x1000277f4:  a9144ff4  .word 0xa9144ff4
+0x1000277f8:  a9157bfd  .word 0xa9157bfd
+0x1000277fc:  910543fd  add x29, x31, #0x150
+0x100027800:  aa0103f5  orr x21, x31, x1
+0x100027804:  aa0003f3  orr x19, x31, x0
+0x100027808:  b0013828  adrp x8, #0x272c000
+0x10002780c:  f9474908  ldr x8, [x8, #0xe90]
+0x100027810:  f9400108  ldr x8, [x8, #0x0]
+0x100027814:  f81b83a8  .word 0xf81b83a8
+0x100027818:  f9400008  ldr x8, [x0, #0x0]
+0x10002781c:  f9402108  ldr x8, [x8, #0x40]
+0x100027820:  d63f0100  .word 0xd63f0100
+0x100027824:  aa0003f4  orr x20, x31, x0
+0x100027828:  f9400268  ldr x8, [x19, #0x0]
+0x10002782c:  f9402908  ldr x8, [x8, #0x50]
+0x100027830:  aa1303e0  orr x0, x31, x19
+0x100027834:  aa1403e1  orr x1, x31, x20
+0x100027838:  d63f0100  .word 0xd63f0100
+0x10002783c:  b5000b00  cbnz x0, 0x10002799c
+0x100027840:  f9400268  ldr x8, [x19, #0x0]
+0x100027844:  f9402908  ldr x8, [x8, #0x50]
+0x100027848:  aa1303e0  orr x0, x31, x19
+0x10002784c:  aa1403e1  orr x1, x31, x20
+0x100027850:  d63f0100  .word 0xd63f0100
+0x100027854:  b5000a40  cbnz x0, 0x10002799c
+0x100027858:  f9400268  ldr x8, [x19, #0x0]
+0x10002785c:  f9402508  ldr x8, [x8, #0x48]
+0x100027860:  aa1303e0  orr x0, x31, x19
+
+// [runtime] __ZN4rage5atMapINS_11atHashValueEPNS_13scriptHandlerENS_11atMapHashFnIS1_EENS_11atMapEqualsIS1_EENS_11atMapMemoryIS1_S3_EEE6InsertIS1_EERKNS_10atMapEntryIS1_S3_EERKT_RKS3_ @ 0x1000279d4
+0x1000279d4:  a9bc5ff8  .word 0xa9bc5ff8
+0x1000279d8:  a90157f6  .word 0xa90157f6
+0x1000279dc:  a9024ff4  .word 0xa9024ff4
+0x1000279e0:  a9037bfd  .word 0xa9037bfd
+0x1000279e4:  9100c3fd  add x29, x31, #0x30
+0x1000279e8:  aa0203f4  orr x20, x31, x2
+0x1000279ec:  aa0103f5  orr x21, x31, x1
+0x1000279f0:  aa0003f3  orr x19, x31, x0
+0x1000279f4:  79401008  .word 0x79401008
+0x1000279f8:  350005c8  cbnz x8, 0x100027ab0
+0x1000279fc:  b0014c40  adrp x0, #0x29b0000
+0x100027a00:  91336000  add x0, x0, #0xcd8
+0x100027a04:  f9400008  ldr x8, [x0, #0x0]
+0x100027a08:  d63f0100  .word 0xd63f0100
+0x100027a0c:  aa0003f6  orr x22, x31, x0
+0x100027a10:  b9400008  ldr w8, [x0, #0x0]
+0x100027a14:  11000508  add w8, w8, #0x1
+0x100027a18:  b9000008  str w8, [x0, #0x0]
+0x100027a1c:  d0019378  adrp x24, #0x3295000
+0x100027a20:  9103c318  add x24, x24, #0xf0
+0x100027a24:  f9400300  ldr x0, [x24, #0x0]
+0x100027a28:  b40000c0  cbz x0, 0x100027a40
+0x100027a2c:  f9400008  ldr x8, [x0, #0x0]
+0x100027a30:  f9400908  ldr x8, [x8, #0x10]
+0x100027a34:  90011f41  adrp x1, #0x240f000
+0x100027a38:  912d9c21  add x1, x1, #0xb67
+0x100027a3c:  d63f0100  .word 0xd63f0100
+0x100027a40:  52800140  movz w0, #0xa
+0x100027a44:  97ff7b8a  b 0x10000686c
+0x100027a48:  aa0003f7  orr x23, x31, x0
+0x100027a4c:  79001260  .word 0x79001260
+0x100027a50:  d37d7ee0  .word 0xd37d7ee0
+
+// [runtime] __ZN4rage16scriptHandlerMgr16UnregisterScriptERNS_9scrThreadE @ 0x100027b18
+0x100027b18:  d100c3ff  sub x31, x31, #0x30
+0x100027b1c:  a9014ff4  .word 0xa9014ff4
+0x100027b20:  a9027bfd  .word 0xa9027bfd
+0x100027b24:  910083fd  add x29, x31, #0x20
+0x100027b28:  aa0003f3  orr x19, x31, x0
+0x100027b2c:  f9400008  ldr x8, [x0, #0x0]
+0x100027b30:  f9402108  ldr x8, [x8, #0x40]
+0x100027b34:  d63f0100  .word 0xd63f0100
+0x100027b38:  aa0003e1  orr x1, x31, x0
+0x100027b3c:  f9400268  ldr x8, [x19, #0x0]
+0x100027b40:  f9402908  ldr x8, [x8, #0x50]
+0x100027b44:  aa1303e0  orr x0, x31, x19
+0x100027b48:  d63f0100  .word 0xd63f0100
+0x100027b4c:  b4000220  cbz x0, 0x100027b90
+0x100027b50:  aa0003f4  orr x20, x31, x0
+0x100027b54:  f9400008  ldr x8, [x0, #0x0]
+0x100027b58:  f9402908  ldr x8, [x8, #0x50]
+0x100027b5c:  d63f0100  .word 0xd63f0100
+0x100027b60:  34000180  cbz x0, 0x100027b90
+0x100027b64:  f9400288  ldr x8, [x20, #0x0]
+0x100027b68:  f9401508  ldr x8, [x8, #0x28]
+0x100027b6c:  aa1403e0  orr x0, x31, x20
+0x100027b70:  d63f0100  .word 0xd63f0100
+0x100027b74:  f9400008  ldr x8, [x0, #0x0]
+0x100027b78:  f9401509  ldr x9, [x8, #0x28]
+0x100027b7c:  910033e8  add x8, x31, #0xc
+0x100027b80:  d63f0120  .word 0xd63f0120
+0x100027b84:  910033e1  add x1, x31, #0xc
+0x100027b88:  aa1303e0  orr x0, x31, x19
+0x100027b8c:  97fffc9c  b 0x100026dfc
+0x100027b90:  a9427bfd  .word 0xa9427bfd
+0x100027b94:  a9414ff4  .word 0xa9414ff4
+
+// [online] __ZN4rage16scriptHandlerMgr19HandleScriptJoinMsgERKNS_19ReceivedMessageDataE @ 0x100027ba0
+0x100027ba0:  d10143ff  sub x31, x31, #0x50
+0x100027ba4:  a90257f6  .word 0xa90257f6
+0x100027ba8:  a9034ff4  .word 0xa9034ff4
+0x100027bac:  a9047bfd  .word 0xa9047bfd
+0x100027bb0:  910103fd  add x29, x31, #0x40
+0x100027bb4:  aa0103f3  orr x19, x31, x1
+0x100027bb8:  aa0003f4  orr x20, x31, x0
+0x100027bbc:  a9410035  .word 0xa9410035
+0x100027bc0:  94813066  b 0x102073d58
+0x100027bc4:  37000080  tbz x0, #0, 0x100027bd4
+0x100027bc8:  aa1503e0  orr x0, x31, x21
+0x100027bcc:  94813063  b 0x102073d58
+0x100027bd0:  360000e0  tbz x0, #0, 0x100027bec
+0x100027bd4:  d2800000  mov x0, #0x0
+0x100027bd8:  a9447bfd  .word 0xa9447bfd
+0x100027bdc:  a9434ff4  .word 0xa9434ff4
+0x100027be0:  a94257f6  .word 0xa94257f6
+0x100027be4:  910143ff  add x31, x31, #0x50
+0x100027be8:  d65f03c0  ret x30
+0x100027bec:  f9400288  ldr x8, [x20, #0x0]
+0x100027bf0:  f9404108  ldr x8, [x8, #0x80]
+0x100027bf4:  aa1403e0  orr x0, x31, x20
+0x100027bf8:  d63f0100  .word 0xd63f0100
+0x100027bfc:  f9000be0  str x0, [x31, #0x10]
+0x100027c00:  12800008  .word 0x12800008
+0x100027c04:  b9001be8  str w8, [x31, #0x18]
+0x100027c08:  390073ff  strb w31, [x31, #0x1c]
+0x100027c0c:  f9400261  ldr x1, [x19, #0x0]
+0x100027c10:  b9400a62  ldr w2, [x19, #0x8]
+0x100027c14:  910043e0  add x0, x31, #0x10
+0x100027c18:  d2800003  mov x3, #0x0
+0x100027c1c:  94000602  b 0x100029424
+
+// [online] __ZN4rage16scriptHandlerMgr22HandleScriptJoinAckMsgERKNS_19ReceivedMessageDataE @ 0x100027cb4
+0x100027cb4:  d101c3ff  sub x31, x31, #0x70
+0x100027cb8:  a90457f6  .word 0xa90457f6
+0x100027cbc:  a9054ff4  .word 0xa9054ff4
+0x100027cc0:  a9067bfd  .word 0xa9067bfd
+0x100027cc4:  910183fd  add x29, x31, #0x60
+0x100027cc8:  aa0103f3  orr x19, x31, x1
+0x100027ccc:  aa0003f4  orr x20, x31, x0
+0x100027cd0:  a9410035  .word 0xa9410035
+0x100027cd4:  94813021  b 0x102073d58
+0x100027cd8:  370008c0  tbz x0, #0, 0x100027df0
+0x100027cdc:  aa1503e0  orr x0, x31, x21
+0x100027ce0:  9481301e  b 0x102073d58
+0x100027ce4:  37000860  tbz x0, #0, 0x100027df0
+0x100027ce8:  f9400288  ldr x8, [x20, #0x0]
+0x100027cec:  f9404108  ldr x8, [x8, #0x80]
+0x100027cf0:  aa1403e0  orr x0, x31, x20
+0x100027cf4:  d63f0100  .word 0xd63f0100
+0x100027cf8:  b2607fe8  .word 0xb2607fe8
+0x100027cfc:  a900a3e0  .word 0xa900a3e0
+0x100027d00:  f9400276  ldr x22, [x19, #0x0]
+0x100027d04:  b9400a75  ldr w21, [x19, #0x8]
+0x100027d08:  910063e0  add x0, x31, #0x18
+0x100027d0c:  97ff92f5  b 0x10000c8e0
+0x100027d10:  910063e0  add x0, x31, #0x18
+0x100027d14:  aa1603e1  orr x1, x31, x22
+0x100027d18:  aa1503e2  orr x2, x31, x21
+0x100027d1c:  97ff9319  b 0x10000c980
+0x100027d20:  b81dc3bf  .word 0xb81dc3bf
+0x100027d24:  d10093a0  sub x0, x29, #0x24
+0x100027d28:  910063e1  add x1, x31, #0x18
+0x100027d2c:  94003ca6  b 0x100036fc4
+0x100027d30:  34000600  cbz x0, 0x100027df0
+
+// [online] __ZN4rage16scriptHandlerMgr26HandleScriptJoinHostAckMsgERKNS_19ReceivedMessageDataE @ 0x100027eb0
+0x100027eb0:  d101c3ff  sub x31, x31, #0x70
+0x100027eb4:  a90457f6  .word 0xa90457f6
+0x100027eb8:  a9054ff4  .word 0xa9054ff4
+0x100027ebc:  a9067bfd  .word 0xa9067bfd
+0x100027ec0:  910183fd  add x29, x31, #0x60
+0x100027ec4:  aa0103f3  orr x19, x31, x1
+0x100027ec8:  aa0003f4  orr x20, x31, x0
+0x100027ecc:  a9410035  .word 0xa9410035
+0x100027ed0:  94812fa2  b 0x102073d58
+0x100027ed4:  37000800  tbz x0, #0, 0x100027fd4
+0x100027ed8:  aa1503e0  orr x0, x31, x21
+0x100027edc:  94812f9f  b 0x102073d58
+0x100027ee0:  370007a0  tbz x0, #0, 0x100027fd4
+0x100027ee4:  f9400288  ldr x8, [x20, #0x0]
+0x100027ee8:  f9404108  ldr x8, [x8, #0x80]
+0x100027eec:  aa1403e0  orr x0, x31, x20
+0x100027ef0:  d63f0100  .word 0xd63f0100
+0x100027ef4:  f90003e0  str x0, [x31, #0x0]
+0x100027ef8:  390023ff  strb w31, [x31, #0x8]
+0x100027efc:  92800008  .word 0x92800008
+0x100027f00:  f800c3e8  .word 0xf800c3e8
+0x100027f04:  b90017e8  str w8, [x31, #0x14]
+0x100027f08:  f9400276  ldr x22, [x19, #0x0]
+0x100027f0c:  b9400a75  ldr w21, [x19, #0x8]
+0x100027f10:  910063e0  add x0, x31, #0x18
+0x100027f14:  97ff9273  b 0x10000c8e0
+0x100027f18:  910063e0  add x0, x31, #0x18
+0x100027f1c:  aa1603e1  orr x1, x31, x22
+0x100027f20:  aa1503e2  orr x2, x31, x21
+0x100027f24:  97ff9297  b 0x10000c980
+0x100027f28:  b81dc3bf  .word 0xb81dc3bf
+0x100027f2c:  d10093a0  sub x0, x29, #0x24
+
+// [other] __ZN4rage16scriptHandlerMgr24HandleScriptHandshakeMsgERKNS_19ReceivedMessageDataE @ 0x100027fec
+0x100027fec:  d101c3ff  sub x31, x31, #0x70
+0x100027ff0:  a90457f6  .word 0xa90457f6
+0x100027ff4:  a9054ff4  .word 0xa9054ff4
+0x100027ff8:  a9067bfd  .word 0xa9067bfd
+0x100027ffc:  910183fd  add x29, x31, #0x60
+0x100028000:  aa0103f3  orr x19, x31, x1
+0x100028004:  aa0003f4  orr x20, x31, x0
+0x100028008:  a9410035  .word 0xa9410035
+0x10002800c:  94812f53  b 0x102073d58
+0x100028010:  37000a20  tbz x0, #0, 0x100028154
+0x100028014:  aa1503e0  orr x0, x31, x21
+0x100028018:  94812f50  b 0x102073d58
+0x10002801c:  370009c0  tbz x0, #0, 0x100028154
+0x100028020:  f9400288  ldr x8, [x20, #0x0]
+0x100028024:  f9404108  ldr x8, [x8, #0x80]
+0x100028028:  aa1403e0  orr x0, x31, x20
+0x10002802c:  d63f0100  .word 0xd63f0100
+0x100028030:  f90007e0  str x0, [x31, #0x8]
+0x100028034:  12800008  .word 0x12800008
+0x100028038:  b90013e8  str w8, [x31, #0x10]
+0x10002803c:  f9400276  ldr x22, [x19, #0x0]
+0x100028040:  b9400a75  ldr w21, [x19, #0x8]
+0x100028044:  910063e0  add x0, x31, #0x18
+0x100028048:  97ff9226  b 0x10000c8e0
+0x10002804c:  910063e0  add x0, x31, #0x18
+0x100028050:  aa1603e1  orr x1, x31, x22
+0x100028054:  aa1503e2  orr x2, x31, x21
+0x100028058:  97ff924a  b 0x10000c980
+0x10002805c:  b81dc3bf  .word 0xb81dc3bf
+0x100028060:  d10093a0  sub x0, x29, #0x24
+0x100028064:  910063e1  add x1, x31, #0x18
+0x100028068:  94003bd7  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr27HandleScriptHandshakeAckMsgERKNS_19ReceivedMessageDataE @ 0x1000281a0
+0x1000281a0:  d101c3ff  sub x31, x31, #0x70
+0x1000281a4:  a90457f6  .word 0xa90457f6
+0x1000281a8:  a9054ff4  .word 0xa9054ff4
+0x1000281ac:  a9067bfd  .word 0xa9067bfd
+0x1000281b0:  910183fd  add x29, x31, #0x60
+0x1000281b4:  aa0103f3  orr x19, x31, x1
+0x1000281b8:  aa0003f4  orr x20, x31, x0
+0x1000281bc:  a9410035  .word 0xa9410035
+0x1000281c0:  94812ee6  b 0x102073d58
+0x1000281c4:  37000820  tbz x0, #0, 0x1000282c8
+0x1000281c8:  aa1503e0  orr x0, x31, x21
+0x1000281cc:  94812ee3  b 0x102073d58
+0x1000281d0:  370007c0  tbz x0, #0, 0x1000282c8
+0x1000281d4:  f9400288  ldr x8, [x20, #0x0]
+0x1000281d8:  f9404108  ldr x8, [x8, #0x80]
+0x1000281dc:  aa1403e0  orr x0, x31, x20
+0x1000281e0:  d63f0100  .word 0xd63f0100
+0x1000281e4:  929fff68  .word 0x929fff68
+0x1000281e8:  f2a00008  .word 0xf2a00008
+0x1000281ec:  a90023e0  .word 0xa90023e0
+0x1000281f0:  790023ff  .word 0x790023ff
+0x1000281f4:  39004bff  strb w31, [x31, #0x12]
+0x1000281f8:  f9400276  ldr x22, [x19, #0x0]
+0x1000281fc:  b9400a75  ldr w21, [x19, #0x8]
+0x100028200:  910063e0  add x0, x31, #0x18
+0x100028204:  97ff91b7  b 0x10000c8e0
+0x100028208:  910063e0  add x0, x31, #0x18
+0x10002820c:  aa1603e1  orr x1, x31, x22
+0x100028210:  aa1503e2  orr x2, x31, x21
+0x100028214:  97ff91db  b 0x10000c980
+0x100028218:  b81dc3bf  .word 0xb81dc3bf
+0x10002821c:  d10093a0  sub x0, x29, #0x24
+
+// [other] __ZN4rage16scriptHandlerMgr20HandleScriptLeaveMsgERKNS_19ReceivedMessageDataE @ 0x1000282e0
+0x1000282e0:  d101c3ff  sub x31, x31, #0x70
+0x1000282e4:  a9035ff8  .word 0xa9035ff8
+0x1000282e8:  a90457f6  .word 0xa90457f6
+0x1000282ec:  a9054ff4  .word 0xa9054ff4
+0x1000282f0:  a9067bfd  .word 0xa9067bfd
+0x1000282f4:  910183fd  add x29, x31, #0x60
+0x1000282f8:  aa0103f3  orr x19, x31, x1
+0x1000282fc:  aa0003f4  orr x20, x31, x0
+0x100028300:  a9410035  .word 0xa9410035
+0x100028304:  94812e95  b 0x102073d58
+0x100028308:  37000780  tbz x0, #0, 0x1000283f8
+0x10002830c:  aa1503e0  orr x0, x31, x21
+0x100028310:  94812e92  b 0x102073d58
+0x100028314:  37000720  tbz x0, #0, 0x1000283f8
+0x100028318:  f9400288  ldr x8, [x20, #0x0]
+0x10002831c:  f9404108  ldr x8, [x8, #0x80]
+0x100028320:  aa1403e0  orr x0, x31, x20
+0x100028324:  d63f0100  .word 0xd63f0100
+0x100028328:  aa0003f5  orr x21, x31, x0
+0x10002832c:  f90003e0  str x0, [x31, #0x0]
+0x100028330:  f9400277  ldr x23, [x19, #0x0]
+0x100028334:  b9400a76  ldr w22, [x19, #0x8]
+0x100028338:  910023e0  add x0, x31, #0x8
+0x10002833c:  97ff9169  b 0x10000c8e0
+0x100028340:  910023e0  add x0, x31, #0x8
+0x100028344:  aa1703e1  orr x1, x31, x23
+0x100028348:  aa1603e2  orr x2, x31, x22
+0x10002834c:  97ff918d  b 0x10000c980
+0x100028350:  b9002fff  str w31, [x31, #0x2c]
+0x100028354:  9100b3e0  add x0, x31, #0x2c
+0x100028358:  910023e1  add x1, x31, #0x8
+0x10002835c:  94003b1a  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr23HandleScriptLeaveAckMsgERKNS_19ReceivedMessageDataE @ 0x100028438
+0x100028438:  d101c3ff  sub x31, x31, #0x70
+0x10002843c:  a9035ff8  .word 0xa9035ff8
+0x100028440:  a90457f6  .word 0xa90457f6
+0x100028444:  a9054ff4  .word 0xa9054ff4
+0x100028448:  a9067bfd  .word 0xa9067bfd
+0x10002844c:  910183fd  add x29, x31, #0x60
+0x100028450:  aa0103f3  orr x19, x31, x1
+0x100028454:  aa0003f4  orr x20, x31, x0
+0x100028458:  a9410035  .word 0xa9410035
+0x10002845c:  94812e3f  b 0x102073d58
+0x100028460:  37000780  tbz x0, #0, 0x100028550
+0x100028464:  aa1503e0  orr x0, x31, x21
+0x100028468:  94812e3c  b 0x102073d58
+0x10002846c:  37000720  tbz x0, #0, 0x100028550
+0x100028470:  f9400288  ldr x8, [x20, #0x0]
+0x100028474:  f9404108  ldr x8, [x8, #0x80]
+0x100028478:  aa1403e0  orr x0, x31, x20
+0x10002847c:  d63f0100  .word 0xd63f0100
+0x100028480:  aa0003f5  orr x21, x31, x0
+0x100028484:  f90003e0  str x0, [x31, #0x0]
+0x100028488:  f9400277  ldr x23, [x19, #0x0]
+0x10002848c:  b9400a76  ldr w22, [x19, #0x8]
+0x100028490:  910023e0  add x0, x31, #0x8
+0x100028494:  97ff9113  b 0x10000c8e0
+0x100028498:  910023e0  add x0, x31, #0x8
+0x10002849c:  aa1703e1  orr x1, x31, x23
+0x1000284a0:  aa1603e2  orr x2, x31, x22
+0x1000284a4:  97ff9137  b 0x10000c980
+0x1000284a8:  b9002fff  str w31, [x31, #0x2c]
+0x1000284ac:  9100b3e0  add x0, x31, #0x2c
+0x1000284b0:  910023e1  add x1, x31, #0x8
+0x1000284b4:  94003ac4  b 0x100036fc4
+
+// [online] __ZN4rage16scriptHandlerMgr22HandleScriptBotJoinMsgERKNS_19ReceivedMessageDataE @ 0x10002856c
+0x10002856c:  d10103ff  sub x31, x31, #0x40
+0x100028570:  a90157f6  .word 0xa90157f6
+0x100028574:  a9024ff4  .word 0xa9024ff4
+0x100028578:  a9037bfd  .word 0xa9037bfd
+0x10002857c:  9100c3fd  add x29, x31, #0x30
+0x100028580:  aa0103f3  orr x19, x31, x1
+0x100028584:  aa0003f4  orr x20, x31, x0
+0x100028588:  a9410035  .word 0xa9410035
+0x10002858c:  94812df3  b 0x102073d58
+0x100028590:  37000500  tbz x0, #0, 0x100028630
+0x100028594:  aa1503e0  orr x0, x31, x21
+0x100028598:  94812df0  b 0x102073d58
+0x10002859c:  340004a0  cbz x0, 0x100028630
+0x1000285a0:  f9400288  ldr x8, [x20, #0x0]
+0x1000285a4:  f9404108  ldr x8, [x8, #0x80]
+0x1000285a8:  aa1403e0  orr x0, x31, x20
+0x1000285ac:  d63f0100  .word 0xd63f0100
+0x1000285b0:  f90003e0  str x0, [x31, #0x0]
+0x1000285b4:  12800008  .word 0x12800008
+0x1000285b8:  b9000be8  str w8, [x31, #0x8]
+0x1000285bc:  f9400261  ldr x1, [x19, #0x0]
+0x1000285c0:  b9400a62  ldr w2, [x19, #0x8]
+0x1000285c4:  910003e0  add x0, x31, #0x0
+0x1000285c8:  d2800003  mov x3, #0x0
+0x1000285cc:  940004a2  b 0x100029854
+0x1000285d0:  34000300  cbz x0, 0x100028630
+0x1000285d4:  f9402688  ldr x8, [x20, #0x48]
+0x1000285d8:  b40000a8  cbz x8, 0x1000285ec
+0x1000285dc:  f94003e0  ldr x0, [x31, #0x0]
+0x1000285e0:  f9400008  ldr x8, [x0, #0x0]
+0x1000285e4:  f9401908  ldr x8, [x8, #0x30]
+0x1000285e8:  d63f0100  .word 0xd63f0100
+
+// [online] __ZN4rage16scriptHandlerMgr25HandleScriptBotJoinAckMsgERKNS_19ReceivedMessageDataE @ 0x100028648
+0x100028648:  d10203ff  sub x31, x31, #0x80
+0x10002864c:  a90557f6  .word 0xa90557f6
+0x100028650:  a9064ff4  .word 0xa9064ff4
+0x100028654:  a9077bfd  .word 0xa9077bfd
+0x100028658:  9101c3fd  add x29, x31, #0x70
+0x10002865c:  aa0103f3  orr x19, x31, x1
+0x100028660:  aa0003f4  orr x20, x31, x0
+0x100028664:  a9410035  .word 0xa9410035
+0x100028668:  94812dbc  b 0x102073d58
+0x10002866c:  34000a20  cbz x0, 0x1000287b0
+0x100028670:  aa1503e0  orr x0, x31, x21
+0x100028674:  94812db9  b 0x102073d58
+0x100028678:  370009c0  tbz x0, #0, 0x1000287b0
+0x10002867c:  f9400288  ldr x8, [x20, #0x0]
+0x100028680:  f9404108  ldr x8, [x8, #0x80]
+0x100028684:  aa1403e0  orr x0, x31, x20
+0x100028688:  d63f0100  .word 0xd63f0100
+0x10002868c:  f9000be0  str x0, [x31, #0x10]
+0x100028690:  390063ff  strb w31, [x31, #0x18]
+0x100028694:  92800008  .word 0x92800008
+0x100028698:  f801c3e8  .word 0xf801c3e8
+0x10002869c:  f9400276  ldr x22, [x19, #0x0]
+0x1000286a0:  b9400a75  ldr w21, [x19, #0x8]
+0x1000286a4:  9100a3e0  add x0, x31, #0x28
+0x1000286a8:  97ff908e  b 0x10000c8e0
+0x1000286ac:  9100a3e0  add x0, x31, #0x28
+0x1000286b0:  aa1603e1  orr x1, x31, x22
+0x1000286b4:  aa1503e2  orr x2, x31, x21
+0x1000286b8:  97ff90b2  b 0x10000c980
+0x1000286bc:  b81dc3bf  .word 0xb81dc3bf
+0x1000286c0:  d10093a0  sub x0, x29, #0x24
+0x1000286c4:  9100a3e1  add x1, x31, #0x28
+
+// [other] __ZN4rage16scriptHandlerMgr27HandleScriptBotHandshakeMsgERKNS_19ReceivedMessageDataE @ 0x1000287c8
+0x1000287c8:  d101c3ff  sub x31, x31, #0x70
+0x1000287cc:  a90457f6  .word 0xa90457f6
+0x1000287d0:  a9054ff4  .word 0xa9054ff4
+0x1000287d4:  a9067bfd  .word 0xa9067bfd
+0x1000287d8:  910183fd  add x29, x31, #0x60
+0x1000287dc:  aa0103f3  orr x19, x31, x1
+0x1000287e0:  aa0003f4  orr x20, x31, x0
+0x1000287e4:  a9410035  .word 0xa9410035
+0x1000287e8:  94812d5c  b 0x102073d58
+0x1000287ec:  37000a20  tbz x0, #0, 0x100028930
+0x1000287f0:  aa1503e0  orr x0, x31, x21
+0x1000287f4:  94812d59  b 0x102073d58
+0x1000287f8:  340009c0  cbz x0, 0x100028930
+0x1000287fc:  f9400288  ldr x8, [x20, #0x0]
+0x100028800:  f9404108  ldr x8, [x8, #0x80]
+0x100028804:  aa1403e0  orr x0, x31, x20
+0x100028808:  d63f0100  .word 0xd63f0100
+0x10002880c:  f90007e0  str x0, [x31, #0x8]
+0x100028810:  12800008  .word 0x12800008
+0x100028814:  b90013e8  str w8, [x31, #0x10]
+0x100028818:  f9400276  ldr x22, [x19, #0x0]
+0x10002881c:  b9400a75  ldr w21, [x19, #0x8]
+0x100028820:  910063e0  add x0, x31, #0x18
+0x100028824:  97ff902f  b 0x10000c8e0
+0x100028828:  910063e0  add x0, x31, #0x18
+0x10002882c:  aa1603e1  orr x1, x31, x22
+0x100028830:  aa1503e2  orr x2, x31, x21
+0x100028834:  97ff9053  b 0x10000c980
+0x100028838:  b81dc3bf  .word 0xb81dc3bf
+0x10002883c:  d10093a0  sub x0, x29, #0x24
+0x100028840:  910063e1  add x1, x31, #0x18
+0x100028844:  940039e0  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr30HandleScriptBotHandshakeAckMsgERKNS_19ReceivedMessageDataE @ 0x100028948
+0x100028948:  d101c3ff  sub x31, x31, #0x70
+0x10002894c:  a9035ff8  .word 0xa9035ff8
+0x100028950:  a90457f6  .word 0xa90457f6
+0x100028954:  a9054ff4  .word 0xa9054ff4
+0x100028958:  a9067bfd  .word 0xa9067bfd
+0x10002895c:  910183fd  add x29, x31, #0x60
+0x100028960:  aa0103f3  orr x19, x31, x1
+0x100028964:  aa0003f4  orr x20, x31, x0
+0x100028968:  a9410035  .word 0xa9410035
+0x10002896c:  94812cfb  b 0x102073d58
+0x100028970:  34000760  cbz x0, 0x100028a5c
+0x100028974:  aa1503e0  orr x0, x31, x21
+0x100028978:  94812cf8  b 0x102073d58
+0x10002897c:  37000700  tbz x0, #0, 0x100028a5c
+0x100028980:  f9400288  ldr x8, [x20, #0x0]
+0x100028984:  f9404108  ldr x8, [x8, #0x80]
+0x100028988:  aa1403e0  orr x0, x31, x20
+0x10002898c:  d63f0100  .word 0xd63f0100
+0x100028990:  aa0003f5  orr x21, x31, x0
+0x100028994:  f90003e0  str x0, [x31, #0x0]
+0x100028998:  f9400277  ldr x23, [x19, #0x0]
+0x10002899c:  b9400a76  ldr w22, [x19, #0x8]
+0x1000289a0:  910023e0  add x0, x31, #0x8
+0x1000289a4:  97ff8fcf  b 0x10000c8e0
+0x1000289a8:  910023e0  add x0, x31, #0x8
+0x1000289ac:  aa1703e1  orr x1, x31, x23
+0x1000289b0:  aa1603e2  orr x2, x31, x22
+0x1000289b4:  97ff8ff3  b 0x10000c980
+0x1000289b8:  b9002fff  str w31, [x31, #0x2c]
+0x1000289bc:  9100b3e0  add x0, x31, #0x2c
+0x1000289c0:  910023e1  add x1, x31, #0x8
+0x1000289c4:  94003980  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr23HandleScriptBotLeaveMsgERKNS_19ReceivedMessageDataE @ 0x100028a78
+0x100028a78:  d101c3ff  sub x31, x31, #0x70
+0x100028a7c:  a9035ff8  .word 0xa9035ff8
+0x100028a80:  a90457f6  .word 0xa90457f6
+0x100028a84:  a9054ff4  .word 0xa9054ff4
+0x100028a88:  a9067bfd  .word 0xa9067bfd
+0x100028a8c:  910183fd  add x29, x31, #0x60
+0x100028a90:  aa0103f3  orr x19, x31, x1
+0x100028a94:  aa0003f4  orr x20, x31, x0
+0x100028a98:  a9410035  .word 0xa9410035
+0x100028a9c:  94812caf  b 0x102073d58
+0x100028aa0:  37000760  tbz x0, #0, 0x100028b8c
+0x100028aa4:  aa1503e0  orr x0, x31, x21
+0x100028aa8:  94812cac  b 0x102073d58
+0x100028aac:  34000700  cbz x0, 0x100028b8c
+0x100028ab0:  f9400288  ldr x8, [x20, #0x0]
+0x100028ab4:  f9404108  ldr x8, [x8, #0x80]
+0x100028ab8:  aa1403e0  orr x0, x31, x20
+0x100028abc:  d63f0100  .word 0xd63f0100
+0x100028ac0:  aa0003f5  orr x21, x31, x0
+0x100028ac4:  f90003e0  str x0, [x31, #0x0]
+0x100028ac8:  f9400277  ldr x23, [x19, #0x0]
+0x100028acc:  b9400a76  ldr w22, [x19, #0x8]
+0x100028ad0:  910023e0  add x0, x31, #0x8
+0x100028ad4:  97ff8f83  b 0x10000c8e0
+0x100028ad8:  910023e0  add x0, x31, #0x8
+0x100028adc:  aa1703e1  orr x1, x31, x23
+0x100028ae0:  aa1603e2  orr x2, x31, x22
+0x100028ae4:  97ff8fa7  b 0x10000c980
+0x100028ae8:  b9002fff  str w31, [x31, #0x2c]
+0x100028aec:  9100b3e0  add x0, x31, #0x2c
+0x100028af0:  910023e1  add x1, x31, #0x8
+0x100028af4:  94003934  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr26HandleScriptMigrateHostMsgERKNS_19ReceivedMessageDataE @ 0x100028ba8
+0x100028ba8:  d101c3ff  sub x31, x31, #0x70
+0x100028bac:  a90457f6  .word 0xa90457f6
+0x100028bb0:  a9054ff4  .word 0xa9054ff4
+0x100028bb4:  a9067bfd  .word 0xa9067bfd
+0x100028bb8:  910183fd  add x29, x31, #0x60
+0x100028bbc:  aa0103f3  orr x19, x31, x1
+0x100028bc0:  aa0003f4  orr x20, x31, x0
+0x100028bc4:  a9410035  .word 0xa9410035
+0x100028bc8:  94812c64  b 0x102073d58
+0x100028bcc:  37000a20  tbz x0, #0, 0x100028d10
+0x100028bd0:  aa1503e0  orr x0, x31, x21
+0x100028bd4:  94812c61  b 0x102073d58
+0x100028bd8:  370009c0  tbz x0, #0, 0x100028d10
+0x100028bdc:  f9400288  ldr x8, [x20, #0x0]
+0x100028be0:  f9404108  ldr x8, [x8, #0x80]
+0x100028be4:  aa1403e0  orr x0, x31, x20
+0x100028be8:  d63f0100  .word 0xd63f0100
+0x100028bec:  f90007e0  str x0, [x31, #0x8]
+0x100028bf0:  790023ff  .word 0x790023ff
+0x100028bf4:  b90017ff  str w31, [x31, #0x14]
+0x100028bf8:  f9400276  ldr x22, [x19, #0x0]
+0x100028bfc:  b9400a75  ldr w21, [x19, #0x8]
+0x100028c00:  910063e0  add x0, x31, #0x18
+0x100028c04:  97ff8f37  b 0x10000c8e0
+0x100028c08:  910063e0  add x0, x31, #0x18
+0x100028c0c:  aa1603e1  orr x1, x31, x22
+0x100028c10:  aa1503e2  orr x2, x31, x21
+0x100028c14:  97ff8f5b  b 0x10000c980
+0x100028c18:  b81dc3bf  .word 0xb81dc3bf
+0x100028c1c:  d10093a0  sub x0, x29, #0x24
+0x100028c20:  910063e1  add x1, x31, #0x18
+0x100028c24:  940038e8  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr33HandleScriptMigrateHostFailAckMsgERKNS_19ReceivedMessageDataE @ 0x100028d50
+0x100028d50:  d101c3ff  sub x31, x31, #0x70
+0x100028d54:  a9035ff8  .word 0xa9035ff8
+0x100028d58:  a90457f6  .word 0xa90457f6
+0x100028d5c:  a9054ff4  .word 0xa9054ff4
+0x100028d60:  a9067bfd  .word 0xa9067bfd
+0x100028d64:  910183fd  add x29, x31, #0x60
+0x100028d68:  aa0103f3  orr x19, x31, x1
+0x100028d6c:  aa0003f4  orr x20, x31, x0
+0x100028d70:  a9410035  .word 0xa9410035
+0x100028d74:  94812bf9  b 0x102073d58
+0x100028d78:  37000780  tbz x0, #0, 0x100028e68
+0x100028d7c:  aa1503e0  orr x0, x31, x21
+0x100028d80:  94812bf6  b 0x102073d58
+0x100028d84:  37000720  tbz x0, #0, 0x100028e68
+0x100028d88:  f9400288  ldr x8, [x20, #0x0]
+0x100028d8c:  f9404108  ldr x8, [x8, #0x80]
+0x100028d90:  aa1403e0  orr x0, x31, x20
+0x100028d94:  d63f0100  .word 0xd63f0100
+0x100028d98:  aa0003f5  orr x21, x31, x0
+0x100028d9c:  f90003e0  str x0, [x31, #0x0]
+0x100028da0:  f9400277  ldr x23, [x19, #0x0]
+0x100028da4:  b9400a76  ldr w22, [x19, #0x8]
+0x100028da8:  910023e0  add x0, x31, #0x8
+0x100028dac:  97ff8ecd  b 0x10000c8e0
+0x100028db0:  910023e0  add x0, x31, #0x8
+0x100028db4:  aa1703e1  orr x1, x31, x23
+0x100028db8:  aa1603e2  orr x2, x31, x22
+0x100028dbc:  97ff8ef1  b 0x10000c980
+0x100028dc0:  b9002fff  str w31, [x31, #0x2c]
+0x100028dc4:  9100b3e0  add x0, x31, #0x2c
+0x100028dc8:  910023e1  add x1, x31, #0x8
+0x100028dcc:  9400387e  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr26HandleScriptHostRequestMsgERKNS_19ReceivedMessageDataE @ 0x100028e84
+0x100028e84:  d101c3ff  sub x31, x31, #0x70
+0x100028e88:  a9035ff8  .word 0xa9035ff8
+0x100028e8c:  a90457f6  .word 0xa90457f6
+0x100028e90:  a9054ff4  .word 0xa9054ff4
+0x100028e94:  a9067bfd  .word 0xa9067bfd
+0x100028e98:  910183fd  add x29, x31, #0x60
+0x100028e9c:  aa0103f3  orr x19, x31, x1
+0x100028ea0:  aa0003f4  orr x20, x31, x0
+0x100028ea4:  a9410035  .word 0xa9410035
+0x100028ea8:  94812bac  b 0x102073d58
+0x100028eac:  37000780  tbz x0, #0, 0x100028f9c
+0x100028eb0:  aa1503e0  orr x0, x31, x21
+0x100028eb4:  94812ba9  b 0x102073d58
+0x100028eb8:  37000720  tbz x0, #0, 0x100028f9c
+0x100028ebc:  f9400288  ldr x8, [x20, #0x0]
+0x100028ec0:  f9404108  ldr x8, [x8, #0x80]
+0x100028ec4:  aa1403e0  orr x0, x31, x20
+0x100028ec8:  d63f0100  .word 0xd63f0100
+0x100028ecc:  aa0003f5  orr x21, x31, x0
+0x100028ed0:  f90003e0  str x0, [x31, #0x0]
+0x100028ed4:  f9400277  ldr x23, [x19, #0x0]
+0x100028ed8:  b9400a76  ldr w22, [x19, #0x8]
+0x100028edc:  910023e0  add x0, x31, #0x8
+0x100028ee0:  97ff8e80  b 0x10000c8e0
+0x100028ee4:  910023e0  add x0, x31, #0x8
+0x100028ee8:  aa1703e1  orr x1, x31, x23
+0x100028eec:  aa1603e2  orr x2, x31, x22
+0x100028ef0:  97ff8ea4  b 0x10000c980
+0x100028ef4:  b9002fff  str w31, [x31, #0x2c]
+0x100028ef8:  9100b3e0  add x0, x31, #0x2c
+0x100028efc:  910023e1  add x1, x31, #0x8
+0x100028f00:  94003831  b 0x100036fc4
+
+// [other] __ZN4rage16scriptHandlerMgr22HandleScriptNewHostMsgERKNS_19ReceivedMessageDataE @ 0x100028fb8
+0x100028fb8:  d101c3ff  sub x31, x31, #0x70
+0x100028fbc:  a90457f6  .word 0xa90457f6
+0x100028fc0:  a9054ff4  .word 0xa9054ff4
+0x100028fc4:  a9067bfd  .word 0xa9067bfd
+0x100028fc8:  910183fd  add x29, x31, #0x60
+0x100028fcc:  aa0103f3  orr x19, x31, x1
+0x100028fd0:  aa0003f4  orr x20, x31, x0
+0x100028fd4:  a9410035  .word 0xa9410035
+0x100028fd8:  94812b60  b 0x102073d58
+0x100028fdc:  37000760  tbz x0, #0, 0x1000290c8
+0x100028fe0:  aa1503e0  orr x0, x31, x21
+0x100028fe4:  94812b5d  b 0x102073d58
+0x100028fe8:  37000700  tbz x0, #0, 0x1000290c8
+0x100028fec:  f9400288  ldr x8, [x20, #0x0]
+0x100028ff0:  f9404108  ldr x8, [x8, #0x80]
+0x100028ff4:  aa1403e0  orr x0, x31, x20
+0x100028ff8:  d63f0100  .word 0xd63f0100
+0x100028ffc:  f9000be0  str x0, [x31, #0x10]
+0x100029000:  790033ff  .word 0x790033ff
+0x100029004:  f9400276  ldr x22, [x19, #0x0]
+0x100029008:  b9400a75  ldr w21, [x19, #0x8]
+0x10002900c:  910083e0  add x0, x31, #0x20
+0x100029010:  97ff8e34  b 0x10000c8e0
+0x100029014:  910083e0  add x0, x31, #0x20
+0x100029018:  aa1603e1  orr x1, x31, x22
+0x10002901c:  aa1503e2  orr x2, x31, x21
+0x100029020:  97ff8e58  b 0x10000c980
+0x100029024:  910043e0  add x0, x31, #0x10
+0x100029028:  910083e1  add x1, x31, #0x20
+0x10002902c:  94003b61  b 0x100037db0
+0x100029030:  360004c0  tbz x0, #0, 0x1000290c8
+0x100029034:  910083e0  add x0, x31, #0x20
+
+// [other] __ZN4rage16scriptHandlerMgr25HandleScriptVerifyHostMsgERKNS_19ReceivedMessageDataE @ 0x1000290e0
+0x1000290e0:  d10203ff  sub x31, x31, #0x80
+0x1000290e4:  a9045ff8  .word 0xa9045ff8
+0x1000290e8:  a90557f6  .word 0xa90557f6
+0x1000290ec:  a9064ff4  .word 0xa9064ff4
+0x1000290f0:  a9077bfd  .word 0xa9077bfd
+0x1000290f4:  9101c3fd  add x29, x31, #0x70
+0x1000290f8:  aa0103f5  orr x21, x31, x1
+0x1000290fc:  aa0003f3  orr x19, x31, x0
+0x100029100:  a9410034  .word 0xa9410034
+0x100029104:  94812b15  b 0x102073d58
+0x100029108:  37000760  tbz x0, #0, 0x1000291f4
+0x10002910c:  aa1403e0  orr x0, x31, x20
+0x100029110:  94812b12  b 0x102073d58
+0x100029114:  37000700  tbz x0, #0, 0x1000291f4
+0x100029118:  f9400268  ldr x8, [x19, #0x0]
+0x10002911c:  f9404108  ldr x8, [x8, #0x80]
+0x100029120:  aa1303e0  orr x0, x31, x19
+0x100029124:  d63f0100  .word 0xd63f0100
+0x100029128:  f9000be0  str x0, [x31, #0x10]
+0x10002912c:  790033ff  .word 0x790033ff
+0x100029130:  f94002b7  ldr x23, [x21, #0x0]
+0x100029134:  b9400ab6  ldr w22, [x21, #0x8]
+0x100029138:  910083e0  add x0, x31, #0x20
+0x10002913c:  97ff8de9  b 0x10000c8e0
+0x100029140:  910083e0  add x0, x31, #0x20
+0x100029144:  aa1703e1  orr x1, x31, x23
+0x100029148:  aa1603e2  orr x2, x31, x22
+0x10002914c:  97ff8e0d  b 0x10000c980
+0x100029150:  910043e0  add x0, x31, #0x10
+0x100029154:  910083e1  add x1, x31, #0x20
+0x100029158:  94003b49  b 0x100037e7c
+0x10002915c:  360004c0  tbz x0, #0, 0x1000291f4
+
+// [other] __ZN4rage16scriptHandlerMgr28HandleScriptVerifyHostAckMsgERKNS_19ReceivedMessageDataE @ 0x100029244
+0x100029244:  d10203ff  sub x31, x31, #0x80
+0x100029248:  a9045ff8  .word 0xa9045ff8
+0x10002924c:  a90557f6  .word 0xa90557f6
+0x100029250:  a9064ff4  .word 0xa9064ff4
+0x100029254:  a9077bfd  .word 0xa9077bfd
+0x100029258:  9101c3fd  add x29, x31, #0x70
+0x10002925c:  aa0103f3  orr x19, x31, x1
+0x100029260:  aa0003f4  orr x20, x31, x0
+0x100029264:  a9410035  .word 0xa9410035
+0x100029268:  94812abc  b 0x102073d58
+0x10002926c:  37000ce0  tbz x0, #0, 0x100029408
+0x100029270:  aa1503e0  orr x0, x31, x21
+0x100029274:  94812ab9  b 0x102073d58
+0x100029278:  37000c80  tbz x0, #0, 0x100029408
+0x10002927c:  f9400288  ldr x8, [x20, #0x0]
+0x100029280:  f9404108  ldr x8, [x8, #0x80]
+0x100029284:  aa1403e0  orr x0, x31, x20
+0x100029288:  d63f0100  .word 0xd63f0100
+0x10002928c:  f90007e0  str x0, [x31, #0x8]
+0x100029290:  390043ff  strb w31, [x31, #0x10]
+0x100029294:  790027ff  .word 0x790027ff
+0x100029298:  390053ff  strb w31, [x31, #0x14]
+0x10002929c:  f9400276  ldr x22, [x19, #0x0]
+0x1000292a0:  b9400a75  ldr w21, [x19, #0x8]
+0x1000292a4:  910063e0  add x0, x31, #0x18
+0x1000292a8:  97ff8d8e  b 0x10000c8e0
+0x1000292ac:  910063e0  add x0, x31, #0x18
+0x1000292b0:  aa1603e1  orr x1, x31, x22
+0x1000292b4:  aa1503e2  orr x2, x31, x21
+0x1000292b8:  97ff8db2  b 0x10000c980
+0x1000292bc:  b81cc3bf  .word 0xb81cc3bf
+0x1000292c0:  d100d3a0  sub x0, x29, #0x34
+
+// [online] __ZN4rage13msgScriptJoin6ImportEPKvjPj @ 0x100029424
+0x100029424:  d10183ff  sub x31, x31, #0x60
+0x100029428:  a90357f6  .word 0xa90357f6
+0x10002942c:  a9044ff4  .word 0xa9044ff4
+0x100029430:  a9057bfd  .word 0xa9057bfd
+0x100029434:  910143fd  add x29, x31, #0x50
+0x100029438:  aa0303f4  orr x20, x31, x3
+0x10002943c:  aa0203f3  orr x19, x31, x2
+0x100029440:  aa0103f6  orr x22, x31, x1
+0x100029444:  aa0003f5  orr x21, x31, x0
+0x100029448:  910023e0  add x0, x31, #0x8
+0x10002944c:  97ff8d25  b 0x10000c8e0
+0x100029450:  910023e0  add x0, x31, #0x8
+0x100029454:  aa1603e1  orr x1, x31, x22
+0x100029458:  aa1303e2  orr x2, x31, x19
+0x10002945c:  97ff8d49  b 0x10000c980
+0x100029460:  b81dc3bf  .word 0xb81dc3bf
+0x100029464:  d10093a0  sub x0, x29, #0x24
+0x100029468:  910023e1  add x1, x31, #0x8
+0x10002946c:  940036d6  b 0x100036fc4
+0x100029470:  34000380  cbz x0, 0x1000294e0
+0x100029474:  d0014c48  adrp x8, #0x29b3000
+0x100029478:  b94a5d08  ldr w8, [x8, #0xa5c]
+0x10002947c:  b85dc3a9  .word 0xb85dc3a9
+0x100029480:  6b09011f  subs w31, w8, #0x240
+0x100029484:  540002e1  b.ne 0x1000294e0
+0x100029488:  aa1503f6  orr x22, x31, x21
+0x10002948c:  f840c6c0  .word 0xf840c6c0
+0x100029490:  f9400008  ldr x8, [x0, #0x0]
+0x100029494:  f9401d08  ldr x8, [x8, #0x38]
+0x100029498:  910023e1  add x1, x31, #0x8
+0x10002949c:  d63f0100  .word 0xd63f0100
+0x1000294a0:  910023e0  add x0, x31, #0x8
+
+// [online] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_16msgScriptJoinAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x100029524
+0x100029524:  a9bd57f6  .word 0xa9bd57f6
+0x100029528:  a9014ff4  .word 0xa9014ff4
+0x10002952c:  a9027bfd  .word 0xa9027bfd
+0x100029530:  910083fd  add x29, x31, #0x20
+0x100029534:  d10f43ff  sub x31, x31, #0x3d0
+0x100029538:  aa0303f4  orr x20, x31, x3
+0x10002953c:  aa0203f5  orr x21, x31, x2
+0x100029540:  aa0103f3  orr x19, x31, x1
+0x100029544:  f0013808  adrp x8, #0x272c000
+0x100029548:  f9474908  ldr x8, [x8, #0xe90]
+0x10002954c:  f9400108  ldr x8, [x8, #0x0]
+0x100029550:  f81d83a8  .word 0xf81d83a8
+0x100029554:  910043e0  add x0, x31, #0x10
+0x100029558:  97ff8ce2  b 0x10000c8e0
+0x10002955c:  910043e0  add x0, x31, #0x10
+0x100029560:  9100d3e1  add x1, x31, #0x34
+0x100029564:  52807282  movz w2, #0x394
+0x100029568:  97ff8d10  b 0x10000c9a8
+0x10002956c:  d0014c48  adrp x8, #0x29b3000
+0x100029570:  b94a9d00  ldr w0, [x8, #0xa9c]
+0x100029574:  910043e1  add x1, x31, #0x10
+0x100029578:  94003d1d  b 0x1000389ec
+0x10002957c:  34000400  cbz x0, 0x1000295fc
+0x100029580:  910043e0  add x0, x31, #0x10
+0x100029584:  aa1503e1  orr x1, x31, x21
+0x100029588:  94003d73  b 0x100038b54
+0x10002958c:  36000380  tbz x0, #0, 0x1000295fc
+0x100029590:  910043e0  add x0, x31, #0x10
+0x100029594:  97ff8d15  b 0x10000c9e8
+0x100029598:  aa0003f5  orr x21, x31, x0
+0x10002959c:  948121d1  b 0x102071ce0
+0x1000295a0:  9100d3e2  add x2, x31, #0x34
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_21msgScriptHandshakeAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x100029630
+0x100029630:  a9bd57f6  .word 0xa9bd57f6
+0x100029634:  a9014ff4  .word 0xa9014ff4
+0x100029638:  a9027bfd  .word 0xa9027bfd
+0x10002963c:  910083fd  add x29, x31, #0x20
+0x100029640:  d10f43ff  sub x31, x31, #0x3d0
+0x100029644:  aa0303f4  orr x20, x31, x3
+0x100029648:  aa0203f5  orr x21, x31, x2
+0x10002964c:  aa0103f3  orr x19, x31, x1
+0x100029650:  f0013808  adrp x8, #0x272c000
+0x100029654:  f9474908  ldr x8, [x8, #0xe90]
+0x100029658:  f9400108  ldr x8, [x8, #0x0]
+0x10002965c:  f81d83a8  .word 0xf81d83a8
+0x100029660:  910043e0  add x0, x31, #0x10
+0x100029664:  97ff8c9f  b 0x10000c8e0
+0x100029668:  910043e0  add x0, x31, #0x10
+0x10002966c:  9100d3e1  add x1, x31, #0x34
+0x100029670:  52807282  movz w2, #0x394
+0x100029674:  97ff8ccd  b 0x10000c9a8
+0x100029678:  d0014c48  adrp x8, #0x29b3000
+0x10002967c:  b94b5d00  ldr w0, [x8, #0xb5c]
+0x100029680:  910043e1  add x1, x31, #0x10
+0x100029684:  94003cda  b 0x1000389ec
+0x100029688:  34000400  cbz x0, 0x100029708
+0x10002968c:  910043e0  add x0, x31, #0x10
+0x100029690:  aa1503e1  orr x1, x31, x21
+0x100029694:  94003d84  b 0x100038ca4
+0x100029698:  36000380  tbz x0, #0, 0x100029708
+0x10002969c:  910043e0  add x0, x31, #0x10
+0x1000296a0:  97ff8cd2  b 0x10000c9e8
+0x1000296a4:  aa0003f5  orr x21, x31, x0
+0x1000296a8:  9481218e  b 0x102071ce0
+0x1000296ac:  9100d3e2  add x2, x31, #0x34
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_17msgScriptLeaveAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002973c
+0x10002973c:  a9bc6ffc  .word 0xa9bc6ffc
+0x100029740:  a90157f6  .word 0xa90157f6
+0x100029744:  a9024ff4  .word 0xa9024ff4
+0x100029748:  a9037bfd  .word 0xa9037bfd
+0x10002974c:  9100c3fd  add x29, x31, #0x30
+0x100029750:  d10f43ff  sub x31, x31, #0x3d0
+0x100029754:  aa0303f4  orr x20, x31, x3
+0x100029758:  aa0203f5  orr x21, x31, x2
+0x10002975c:  aa0103f3  orr x19, x31, x1
+0x100029760:  f0013808  adrp x8, #0x272c000
+0x100029764:  f9474908  ldr x8, [x8, #0xe90]
+0x100029768:  f9400108  ldr x8, [x8, #0x0]
+0x10002976c:  f81c83a8  .word 0xf81c83a8
+0x100029770:  910043e0  add x0, x31, #0x10
+0x100029774:  97ff8c5b  b 0x10000c8e0
+0x100029778:  910043e0  add x0, x31, #0x10
+0x10002977c:  9100d3e1  add x1, x31, #0x34
+0x100029780:  52807282  movz w2, #0x394
+0x100029784:  97ff8c89  b 0x10000c9a8
+0x100029788:  d0014c48  adrp x8, #0x29b3000
+0x10002978c:  b94bdd00  ldr w0, [x8, #0xbdc]
+0x100029790:  910043e1  add x1, x31, #0x10
+0x100029794:  94003c96  b 0x1000389ec
+0x100029798:  36000400  tbz x0, #0, 0x100029818
+0x10002979c:  f94002a0  ldr x0, [x21, #0x0]
+0x1000297a0:  f9400008  ldr x8, [x0, #0x0]
+0x1000297a4:  f9402108  ldr x8, [x8, #0x40]
+0x1000297a8:  910043e1  add x1, x31, #0x10
+0x1000297ac:  d63f0100  .word 0xd63f0100
+0x1000297b0:  910043e0  add x0, x31, #0x10
+0x1000297b4:  97ff8c8d  b 0x10000c9e8
+0x1000297b8:  aa0003f6  orr x22, x31, x0
+
+// [online] __ZN4rage16msgScriptBotJoin6ImportEPKvjPj @ 0x100029854
+0x100029854:  d10183ff  sub x31, x31, #0x60
+0x100029858:  a90357f6  .word 0xa90357f6
+0x10002985c:  a9044ff4  .word 0xa9044ff4
+0x100029860:  a9057bfd  .word 0xa9057bfd
+0x100029864:  910143fd  add x29, x31, #0x50
+0x100029868:  aa0303f4  orr x20, x31, x3
+0x10002986c:  aa0203f3  orr x19, x31, x2
+0x100029870:  aa0103f6  orr x22, x31, x1
+0x100029874:  aa0003f5  orr x21, x31, x0
+0x100029878:  910023e0  add x0, x31, #0x8
+0x10002987c:  97ff8c19  b 0x10000c8e0
+0x100029880:  910023e0  add x0, x31, #0x8
+0x100029884:  aa1603e1  orr x1, x31, x22
+0x100029888:  aa1303e2  orr x2, x31, x19
+0x10002988c:  97ff8c3d  b 0x10000c980
+0x100029890:  b81dc3bf  .word 0xb81dc3bf
+0x100029894:  d10093a0  sub x0, x29, #0x24
+0x100029898:  910023e1  add x1, x31, #0x8
+0x10002989c:  940035ca  b 0x100036fc4
+0x1000298a0:  340002e0  cbz x0, 0x1000298fc
+0x1000298a4:  d0014c48  adrp x8, #0x29b3000
+0x1000298a8:  b94c1d08  ldr w8, [x8, #0xc1c]
+0x1000298ac:  b85dc3a9  .word 0xb85dc3a9
+0x1000298b0:  6b09011f  subs w31, w8, #0x240
+0x1000298b4:  54000241  b.ne 0x1000298fc
+0x1000298b8:  f84086a0  .word 0xf84086a0
+0x1000298bc:  f9400008  ldr x8, [x0, #0x0]
+0x1000298c0:  f9401d08  ldr x8, [x8, #0x38]
+0x1000298c4:  910023e1  add x1, x31, #0x8
+0x1000298c8:  d63f0100  .word 0xd63f0100
+0x1000298cc:  910023e0  add x0, x31, #0x8
+0x1000298d0:  aa1503e1  orr x1, x31, x21
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_27msgScriptMigrateHostFailAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x100029940
+0x100029940:  a9bc6ffc  .word 0xa9bc6ffc
+0x100029944:  a90157f6  .word 0xa90157f6
+0x100029948:  a9024ff4  .word 0xa9024ff4
+0x10002994c:  a9037bfd  .word 0xa9037bfd
+0x100029950:  9100c3fd  add x29, x31, #0x30
+0x100029954:  d10f43ff  sub x31, x31, #0x3d0
+0x100029958:  aa0303f4  orr x20, x31, x3
+0x10002995c:  aa0203f5  orr x21, x31, x2
+0x100029960:  aa0103f3  orr x19, x31, x1
+0x100029964:  f0013808  adrp x8, #0x272c000
+0x100029968:  f9474908  ldr x8, [x8, #0xe90]
+0x10002996c:  f9400108  ldr x8, [x8, #0x0]
+0x100029970:  f81c83a8  .word 0xf81c83a8
+0x100029974:  910043e0  add x0, x31, #0x10
+0x100029978:  97ff8bda  b 0x10000c8e0
+0x10002997c:  910043e0  add x0, x31, #0x10
+0x100029980:  9100d3e1  add x1, x31, #0x34
+0x100029984:  52807282  movz w2, #0x394
+0x100029988:  97ff8c08  b 0x10000c9a8
+0x10002998c:  d0014c48  adrp x8, #0x29b3000
+0x100029990:  b94d9d00  ldr w0, [x8, #0xd9c]
+0x100029994:  910043e1  add x1, x31, #0x10
+0x100029998:  94003c15  b 0x1000389ec
+0x10002999c:  36000400  tbz x0, #0, 0x100029a1c
+0x1000299a0:  f94002a0  ldr x0, [x21, #0x0]
+0x1000299a4:  f9400008  ldr x8, [x0, #0x0]
+0x1000299a8:  f9402108  ldr x8, [x8, #0x40]
+0x1000299ac:  910043e1  add x1, x31, #0x10
+0x1000299b0:  d63f0100  .word 0xd63f0100
+0x1000299b4:  910043e0  add x0, x31, #0x10
+0x1000299b8:  97ff8c0c  b 0x10000c9e8
+0x1000299bc:  aa0003f6  orr x22, x31, x0
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_22msgScriptVerifyHostAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x100029a58
+0x100029a58:  a9bd57f6  .word 0xa9bd57f6
+0x100029a5c:  a9014ff4  .word 0xa9014ff4
+0x100029a60:  a9027bfd  .word 0xa9027bfd
+0x100029a64:  910083fd  add x29, x31, #0x20
+0x100029a68:  d10f43ff  sub x31, x31, #0x3d0
+0x100029a6c:  aa0303f4  orr x20, x31, x3
+0x100029a70:  aa0203f5  orr x21, x31, x2
+0x100029a74:  aa0103f3  orr x19, x31, x1
+0x100029a78:  f0013808  adrp x8, #0x272c000
+0x100029a7c:  f9474908  ldr x8, [x8, #0xe90]
+0x100029a80:  f9400108  ldr x8, [x8, #0x0]
+0x100029a84:  f81d83a8  .word 0xf81d83a8
+0x100029a88:  910043e0  add x0, x31, #0x10
+0x100029a8c:  97ff8b95  b 0x10000c8e0
+0x100029a90:  910043e0  add x0, x31, #0x10
+0x100029a94:  9100d3e1  add x1, x31, #0x34
+0x100029a98:  52807282  movz w2, #0x394
+0x100029a9c:  97ff8bc3  b 0x10000c9a8
+0x100029aa0:  d0014c48  adrp x8, #0x29b3000
+0x100029aa4:  b94e9d00  ldr w0, [x8, #0xe9c]
+0x100029aa8:  910043e1  add x1, x31, #0x10
+0x100029aac:  94003bd0  b 0x1000389ec
+0x100029ab0:  34000400  cbz x0, 0x100029b30
+0x100029ab4:  910043e0  add x0, x31, #0x10
+0x100029ab8:  aa1503e1  orr x1, x31, x21
+0x100029abc:  94003cdc  b 0x100038e2c
+0x100029ac0:  36000380  tbz x0, #0, 0x100029b30
+0x100029ac4:  910043e0  add x0, x31, #0x10
+0x100029ac8:  97ff8bc8  b 0x10000c9e8
+0x100029acc:  aa0003f5  orr x21, x31, x0
+0x100029ad0:  94812084  b 0x102071ce0
+0x100029ad4:  9100d3e2  add x2, x31, #0x34
+
+// [runtime] __ZN4rage16scriptHandlerMgr17WriteScriptHeaderEPNS_19netLoggingInterfaceERKNS_12scriptIdBaseEPKcz @ 0x100029b64
+0x100029b64:  d65f03c0  ret x30
+0x100029b68:  a9bd57f6  .word 0xa9bd57f6
+0x100029b6c:  a9014ff4  .word 0xa9014ff4
+0x100029b70:  a9027bfd  .word 0xa9027bfd
+
+// [online] __ZN4rage16scriptHandlerMgr15PlayerHasJoinedERKNS_9netPlayerE @ 0x100029b68
+0x100029b68:  a9bd57f6  .word 0xa9bd57f6
+0x100029b6c:  a9014ff4  .word 0xa9014ff4
+0x100029b70:  a9027bfd  .word 0xa9027bfd
+0x100029b74:  910083fd  add x29, x31, #0x20
+0x100029b78:  aa0103f3  orr x19, x31, x1
+0x100029b7c:  aa0003f4  orr x20, x31, x0
+0x100029b80:  f9402408  ldr x8, [x0, #0x48]
+0x100029b84:  b40000a8  cbz x8, 0x100029b98
+0x100029b88:  f9400268  ldr x8, [x19, #0x0]
+0x100029b8c:  f9401108  ldr x8, [x8, #0x20]
+0x100029b90:  aa1303e0  orr x0, x31, x19
+0x100029b94:  d63f0100  .word 0xd63f0100
+0x100029b98:  7940c288  .word 0x7940c288
+0x100029b9c:  b4000108  cbz x8, 0x100029bbc
+0x100029ba0:  d2800015  mov x21, #0x0
+0x100029ba4:  f9402e89  ldr x9, [x20, #0x58]
+0x100029ba8:  f8757936  .word 0xf8757936
+0x100029bac:  b5000136  cbnz x22, 0x100029bd0
+0x100029bb0:  910006b5  add x21, x21, #0x1
+0x100029bb4:  eb15011f  subs w31, w8, #0x540
+0x100029bb8:  54ffff81  b.ne 0x100029ba8
+0x100029bbc:  a9427bfd  .word 0xa9427bfd
+0x100029bc0:  a9414ff4  .word 0xa9414ff4
+0x100029bc4:  a8c357f6  .word 0xa8c357f6
+0x100029bc8:  d65f03c0  ret x30
+0x100029bcc:  b4ffff96  cbz x22, 0x100029bbc
+0x100029bd0:  f94006c9  ldr x9, [x22, #0x8]
+0x100029bd4:  b4000109  cbz x9, 0x100029bf4
+0x100029bd8:  f9402520  ldr x0, [x9, #0x48]
+0x100029bdc:  b40000c0  cbz x0, 0x100029bf4
+0x100029be0:  f9400008  ldr x8, [x0, #0x0]
+0x100029be4:  f9400d08  ldr x8, [x8, #0x18]
+
+// [other] __ZN4rage16scriptHandlerMgr13PlayerHasLeftERKNS_9netPlayerE @ 0x100029c38
+0x100029c38:  a9bd57f6  .word 0xa9bd57f6
+0x100029c3c:  a9014ff4  .word 0xa9014ff4
+0x100029c40:  a9027bfd  .word 0xa9027bfd
+0x100029c44:  910083fd  add x29, x31, #0x20
+0x100029c48:  aa0103f3  orr x19, x31, x1
+0x100029c4c:  aa0003f4  orr x20, x31, x0
+0x100029c50:  f9402408  ldr x8, [x0, #0x48]
+0x100029c54:  b40000a8  cbz x8, 0x100029c68
+0x100029c58:  f9400268  ldr x8, [x19, #0x0]
+0x100029c5c:  f9401108  ldr x8, [x8, #0x20]
+0x100029c60:  aa1303e0  orr x0, x31, x19
+0x100029c64:  d63f0100  .word 0xd63f0100
+0x100029c68:  7940c288  .word 0x7940c288
+0x100029c6c:  b4000108  cbz x8, 0x100029c8c
+0x100029c70:  d2800015  mov x21, #0x0
+0x100029c74:  f9402e89  ldr x9, [x20, #0x58]
+0x100029c78:  f8757936  .word 0xf8757936
+0x100029c7c:  b5000136  cbnz x22, 0x100029ca0
+0x100029c80:  910006b5  add x21, x21, #0x1
+0x100029c84:  eb15011f  subs w31, w8, #0x540
+0x100029c88:  54ffff81  b.ne 0x100029c78
+0x100029c8c:  a9427bfd  .word 0xa9427bfd
+0x100029c90:  a9414ff4  .word 0xa9414ff4
+0x100029c94:  a8c357f6  .word 0xa8c357f6
+0x100029c98:  d65f03c0  ret x30
+0x100029c9c:  b4ffff96  cbz x22, 0x100029c8c
+0x100029ca0:  f94006c9  ldr x9, [x22, #0x8]
+0x100029ca4:  b4000109  cbz x9, 0x100029cc4
+0x100029ca8:  f9402520  ldr x0, [x9, #0x48]
+0x100029cac:  b40000c0  cbz x0, 0x100029cc4
+0x100029cb0:  f9400008  ldr x8, [x0, #0x0]
+0x100029cb4:  f9401108  ldr x8, [x8, #0x20]
+
+// [runtime] __ZN4rage16scriptHandlerMgr23RegisterExistingThreadsEv @ 0x100029d08
+0x100029d08:  7940c008  .word 0x7940c008
+0x100029d0c:  b4000208  cbz x8, 0x100029d4c
+0x100029d10:  a9bd57f6  .word 0xa9bd57f6
+0x100029d14:  a9014ff4  .word 0xa9014ff4
+0x100029d18:  a9027bfd  .word 0xa9027bfd
+0x100029d1c:  910083fd  add x29, x31, #0x20
+0x100029d20:  aa0003f3  orr x19, x31, x0
+0x100029d24:  d2800015  mov x21, #0x0
+0x100029d28:  f9402c09  ldr x9, [x0, #0x58]
+0x100029d2c:  f8757936  .word 0xf8757936
+0x100029d30:  b5000136  cbnz x22, 0x100029d54
+0x100029d34:  910006b5  add x21, x21, #0x1
+0x100029d38:  eb15011f  subs w31, w8, #0x540
+0x100029d3c:  54ffff81  b.ne 0x100029d2c
+0x100029d40:  a9427bfd  .word 0xa9427bfd
+0x100029d44:  a9414ff4  .word 0xa9414ff4
+0x100029d48:  a8c357f6  .word 0xa8c357f6
+0x100029d4c:  d65f03c0  ret x30
+0x100029d50:  b4ffff96  cbz x22, 0x100029d40
+0x100029d54:  f94006d4  ldr x20, [x22, #0x8]
+0x100029d58:  f9400e88  ldr x8, [x20, #0x18]
+0x100029d5c:  b4000188  cbz x8, 0x100029d8c
+0x100029d60:  f9400288  ldr x8, [x20, #0x0]
+0x100029d64:  f9401d08  ldr x8, [x8, #0x38]
+0x100029d68:  aa1403e0  orr x0, x31, x20
+0x100029d6c:  d63f0100  .word 0xd63f0100
+0x100029d70:  340000e0  cbz x0, 0x100029d8c
+0x100029d74:  f9402688  ldr x8, [x20, #0x48]
+0x100029d78:  b50000a8  cbnz x8, 0x100029d8c
+0x100029d7c:  f9400288  ldr x8, [x20, #0x0]
+0x100029d80:  f9402108  ldr x8, [x8, #0x40]
+0x100029d84:  aa1403e0  orr x0, x31, x20
+
+// [other] __ZN4rage16scriptHandlerMgr20RemoveScriptResourceEti @ 0x100029dd0
+0x100029dd0:  7940c008  .word 0x7940c008
+0x100029dd4:  b4000288  cbz x8, 0x100029e24
+0x100029dd8:  a9bc5ff8  .word 0xa9bc5ff8
+0x100029ddc:  a90157f6  .word 0xa90157f6
+0x100029de0:  a9024ff4  .word 0xa9024ff4
+0x100029de4:  a9037bfd  .word 0xa9037bfd
+0x100029de8:  9100c3fd  add x29, x31, #0x30
+0x100029dec:  aa0203f3  orr x19, x31, x2
+0x100029df0:  aa0103f4  orr x20, x31, x1
+0x100029df4:  aa0003f5  orr x21, x31, x0
+0x100029df8:  d2800016  mov x22, #0x0
+0x100029dfc:  f9402c09  ldr x9, [x0, #0x58]
+0x100029e00:  f8767937  .word 0xf8767937
+0x100029e04:  b5000157  cbnz x23, 0x100029e2c
+0x100029e08:  910006d6  add x22, x22, #0x1
+0x100029e0c:  eb16011f  subs w31, w8, #0x580
+0x100029e10:  54ffff81  b.ne 0x100029e00
+0x100029e14:  a9437bfd  .word 0xa9437bfd
+0x100029e18:  a9424ff4  .word 0xa9424ff4
+0x100029e1c:  a94157f6  .word 0xa94157f6
+0x100029e20:  a8c45ff8  .word 0xa8c45ff8
+0x100029e24:  d65f03c0  ret x30
+0x100029e28:  b4ffff77  cbz x23, 0x100029e14
+0x100029e2c:  f94006e0  ldr x0, [x23, #0x8]
+0x100029e30:  b4000120  cbz x0, 0x100029e54
+0x100029e34:  f9400008  ldr x8, [x0, #0x0]
+0x100029e38:  f9403d08  ldr x8, [x8, #0x78]
+0x100029e3c:  aa1403e1  orr x1, x31, x20
+0x100029e40:  aa1303e2  orr x2, x31, x19
+0x100029e44:  52800003  movz w3, #0x0
+0x100029e48:  52800024  movz w4, #0x1
+0x100029e4c:  d63f0100  .word 0xd63f0100
+
+// [other] __ZN4rage16scriptHandlerMgr30RemoveAllScriptResourcesOfTypeEt @ 0x100029e98
+0x100029e98:  7940c008  .word 0x7940c008
+0x100029e9c:  b40002a8  cbz x8, 0x100029ef0
+0x100029ea0:  a9bb67fa  .word 0xa9bb67fa
+0x100029ea4:  a9015ff8  .word 0xa9015ff8
+0x100029ea8:  a90257f6  .word 0xa90257f6
+0x100029eac:  a9034ff4  .word 0xa9034ff4
+0x100029eb0:  a9047bfd  .word 0xa9047bfd
+0x100029eb4:  910103fd  add x29, x31, #0x40
+0x100029eb8:  aa0103f3  orr x19, x31, x1
+0x100029ebc:  aa0003f4  orr x20, x31, x0
+0x100029ec0:  d2800017  mov x23, #0x0
+0x100029ec4:  f9402c09  ldr x9, [x0, #0x58]
+0x100029ec8:  f8777938  .word 0xf8777938
+0x100029ecc:  b5000178  cbnz x24, 0x100029ef8
+0x100029ed0:  910006f7  add x23, x23, #0x1
+0x100029ed4:  eb17011f  subs w31, w8, #0x5c0
+0x100029ed8:  54ffff81  b.ne 0x100029ec8
+0x100029edc:  a9447bfd  .word 0xa9447bfd
+0x100029ee0:  a9434ff4  .word 0xa9434ff4
+0x100029ee4:  a94257f6  .word 0xa94257f6
+0x100029ee8:  a9415ff8  .word 0xa9415ff8
+0x100029eec:  a8c567fa  .word 0xa8c567fa
+0x100029ef0:  d65f03c0  ret x30
+0x100029ef4:  b4ffff58  cbz x24, 0x100029edc
+0x100029ef8:  f9400715  ldr x21, [x24, #0x8]
+0x100029efc:  b40006d5  cbz x21, 0x100029fd4
+0x100029f00:  aa1503f9  orr x25, x31, x21
+0x100029f04:  f8430f36  .word 0xf8430f36
+0x100029f08:  b50000b6  cbnz x22, 0x100029f1c
+0x100029f0c:  14000032  b 0x100029fd4
+0x100029f10:  910062c8  add x8, x22, #0x18
+0x100029f14:  f9400116  ldr x22, [x8, #0x0]
+
+// [other] __ZN4rage16scriptHandlerMgr27GetScriptHandlerForResourceEtiPNS_13scriptHandlerE @ 0x10002a018
+0x10002a018:  7940c009  .word 0x7940c009
+0x10002a01c:  34000109  cbz x9, 0x10002a03c
+0x10002a020:  d280000a  mov x10, #0x0
+0x10002a024:  f9402c08  ldr x8, [x0, #0x58]
+0x10002a028:  f86a790b  .word 0xf86a790b
+0x10002a02c:  b500010b  cbnz x11, 0x10002a04c
+0x10002a030:  9100054a  add x10, x10, #0x1
+0x10002a034:  eb0a013f  subs w31, w9, #0x280
+0x10002a038:  54ffff81  b.ne 0x10002a028
+0x10002a03c:  d2800008  mov x8, #0x0
+0x10002a040:  aa0803e0  orr x0, x31, x8
+0x10002a044:  d65f03c0  ret x30
+0x10002a048:  b4ffffab  cbz x11, 0x10002a03c
+0x10002a04c:  f9400568  ldr x8, [x11, #0x8]
+0x10002a050:  eb03011f  subs w31, w8, #0xc0
+0x10002a054:  54000060  b.eq 0x10002a060
+0x10002a058:  f940190c  ldr x12, [x8, #0x30]
+0x10002a05c:  b500026c  cbnz x12, 0x10002a0a8
+0x10002a060:  f940096b  ldr x11, [x11, #0x10]
+0x10002a064:  11000548  add w8, w10, #0x1
+0x10002a068:  f100017f  cmp w11, #0x0
+0x10002a06c:  7a490100  .word 0x7a490100
+0x10002a070:  54fffeca  b.ge 0x10002a048
+0x10002a074:  f9402c0b  ldr x11, [x0, #0x58]
+0x10002a078:  93407d0c  .word 0x93407d0c
+0x10002a07c:  8b28cd68  .word 0x8b28cd68
+0x10002a080:  9100058c  add x12, x12, #0x1
+0x10002a084:  f840850b  .word 0xf840850b
+0x10002a088:  1100054a  add w10, w10, #0x1
+0x10002a08c:  f100017f  cmp w11, #0x0
+0x10002a090:  fa490180  .word 0xfa490180
+0x10002a094:  9100058c  add x12, x12, #0x1
+
+// [other] __ZNK4rage25scriptHandlerNetComponent20IsPlayerAParticipantEh @ 0x10002a110
+0x10002a110:  b9404008  ldr w8, [x0, #0x40]
+0x10002a114:  1ac12508  csel w8, w8, w1, cs
+0x10002a118:  12000100  .word 0x12000100
+0x10002a11c:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponentC2ERNS_13scriptHandlerE @ 0x10002a120
+0x10002a120:  d2800008  mov x8, #0x0
+0x10002a124:  f0013809  adrp x9, #0x272d000
+0x10002a128:  912aa129  add x9, x9, #0xaa8
+0x10002a12c:  a9000409  .word 0xa9000409
+0x10002a130:  4f00e400  .word 0x4f00e400
+0x10002a134:  ad008000  .word 0xad008000
+0x10002a138:  f900181f  str x31, [x0, #0x30]
+0x10002a13c:  529fffe9  movz w9, #0xffff
+0x10002a140:  79007009  .word 0x79007009
+0x10002a144:  2907fc1f  .word 0x2907fc1f
+0x10002a148:  7900881f  .word 0x7900881f
+0x10002a14c:  a9057c1f  .word 0xa9057c1f
+0x10002a150:  f900241f  str x31, [x0, #0x48]
+0x10002a154:  b900601f  str w31, [x0, #0x60]
+0x10002a158:  52800409  movz w9, #0x20
+0x10002a15c:  b9016809  str w9, [x0, #0x168]
+0x10002a160:  b901701f  str w31, [x0, #0x170]
+0x10002a164:  7902e81f  .word 0x7902e81f
+0x10002a168:  52800209  movz w9, #0x10
+0x10002a16c:  b9018809  str w9, [x0, #0x188]
+0x10002a170:  2f02e480  .word 0x2f02e480
+0x10002a174:  bd018c00  .word 0xbd018c00
+0x10002a178:  7903201f  .word 0x7903201f
+0x10002a17c:  79432409  .word 0x79432409
+0x10002a180:  12171929  .word 0x12171929
+0x10002a184:  321f0129  .word 0x321f0129
+0x10002a188:  79032409  .word 0x79032409
+0x10002a18c:  a917fc1f  .word 0xa917fc1f
+0x10002a190:  b9416809  ldr w9, [x0, #0x168]
+0x10002a194:  eb09011f  subs w31, w8, #0x240
+0x10002a198:  540000e2  b.cs 0x10002a1b4
+0x10002a19c:  8b080c09  .word 0x8b080c09
+
+// [other] __ZN4rage25scriptHandlerNetComponentD2Ev @ 0x10002a1b8
+0x10002a1b8:  a9bd57f6  .word 0xa9bd57f6
+0x10002a1bc:  a9014ff4  .word 0xa9014ff4
+0x10002a1c0:  a9027bfd  .word 0xa9027bfd
+0x10002a1c4:  910083fd  add x29, x31, #0x20
+0x10002a1c8:  aa0003f3  orr x19, x31, x0
+0x10002a1cc:  f0013808  adrp x8, #0x272d000
+0x10002a1d0:  912aa108  add x8, x8, #0xaa8
+0x10002a1d4:  f9000008  str x8, [x0, #0x0]
+0x10002a1d8:  39463408  ldrb w8, [x0, #0x18d]
+0x10002a1dc:  34000528  cbz x8, 0x10002a280
+0x10002a1e0:  f9400e74  ldr x20, [x19, #0x18]
+0x10002a1e4:  b40004d4  cbz x20, 0x10002a27c
+0x10002a1e8:  b0014c55  adrp x21, #0x29b3000
+0x10002a1ec:  1400000c  b 0x10002a21c
+0x10002a1f0:  f9400428  ldr x8, [x1, #0x8]
+0x10002a1f4:  f9000114  str x20, [x8, #0x0]
+0x10002a1f8:  f9400428  ldr x8, [x1, #0x8]
+0x10002a1fc:  f9000688  str x8, [x20, #0x8]
+0x10002a200:  a9007c3f  .word 0xa9007c3f
+0x10002a204:  f9401668  ldr x8, [x19, #0x28]
+0x10002a208:  d1000508  sub x8, x8, #0x1
+0x10002a20c:  f9001668  str x8, [x19, #0x28]
+0x10002a210:  f94782a0  ldr x0, [x21, #0xf00]
+0x10002a214:  94002d7d  b 0x100035808
+0x10002a218:  b4000334  cbz x20, 0x10002a27c
+0x10002a21c:  aa1403e1  orr x1, x31, x20
+0x10002a220:  f9400294  ldr x20, [x20, #0x0]
+0x10002a224:  f9400e68  ldr x8, [x19, #0x18]
+0x10002a228:  eb01011f  subs w31, w8, #0x40
+0x10002a22c:  54000160  b.eq 0x10002a258
+0x10002a230:  f9401268  ldr x8, [x19, #0x20]
+0x10002a234:  eb01011f  subs w31, w8, #0x40
+
+// [other] __ZN4rage25scriptHandlerNetComponent19RemoveAllCandidatesEb @ 0x10002a37c
+0x10002a37c:  39463408  ldrb w8, [x0, #0x18d]
+0x10002a380:  340006c8  cbz x8, 0x10002a458
+0x10002a384:  a9bd57f6  .word 0xa9bd57f6
+0x10002a388:  a9014ff4  .word 0xa9014ff4
+0x10002a38c:  a9027bfd  .word 0xa9027bfd
+0x10002a390:  910083fd  add x29, x31, #0x20
+0x10002a394:  aa0003f3  orr x19, x31, x0
+0x10002a398:  340000a1  cbz x1, 0x10002a3ac
+0x10002a39c:  f9400660  ldr x0, [x19, #0x8]
+0x10002a3a0:  f9400008  ldr x8, [x0, #0x0]
+0x10002a3a4:  f9401508  ldr x8, [x8, #0x28]
+0x10002a3a8:  d63f0100  .word 0xd63f0100
+0x10002a3ac:  f9400e74  ldr x20, [x19, #0x18]
+0x10002a3b0:  b40004d4  cbz x20, 0x10002a448
+0x10002a3b4:  b0014c55  adrp x21, #0x29b3000
+0x10002a3b8:  1400000c  b 0x10002a3e8
+0x10002a3bc:  f9400428  ldr x8, [x1, #0x8]
+0x10002a3c0:  f9000114  str x20, [x8, #0x0]
+0x10002a3c4:  f9400428  ldr x8, [x1, #0x8]
+0x10002a3c8:  f9000688  str x8, [x20, #0x8]
+0x10002a3cc:  a9007c3f  .word 0xa9007c3f
+0x10002a3d0:  f9401668  ldr x8, [x19, #0x28]
+0x10002a3d4:  d1000508  sub x8, x8, #0x1
+0x10002a3d8:  f9001668  str x8, [x19, #0x28]
+0x10002a3dc:  f94782a0  ldr x0, [x21, #0xf00]
+0x10002a3e0:  94002d0a  b 0x100035808
+0x10002a3e4:  b4000334  cbz x20, 0x10002a448
+0x10002a3e8:  aa1403e1  orr x1, x31, x20
+0x10002a3ec:  f9400294  ldr x20, [x20, #0x0]
+0x10002a3f0:  f9400e68  ldr x8, [x19, #0x18]
+0x10002a3f4:  eb01011f  subs w31, w8, #0x40
+0x10002a3f8:  54000160  b.eq 0x10002a424
+
+// [other] __ZN4rage25scriptHandlerNetComponentD1Ev @ 0x10002a45c
+0x10002a45c:  17ffff57  b 0x10002a1b8
+0x10002a460:  a9bf7bfd  .word 0xa9bf7bfd
+0x10002a464:  910003fd  add x29, x31, #0x0
+0x10002a468:  97ffff54  b 0x10002a1b8
+
+// [other] __ZN4rage25scriptHandlerNetComponentD0Ev @ 0x10002a460
+0x10002a460:  a9bf7bfd  .word 0xa9bf7bfd
+0x10002a464:  910003fd  add x29, x31, #0x0
+0x10002a468:  97ffff54  b 0x10002a1b8
+0x10002a46c:  a8c17bfd  .word 0xa8c17bfd
+0x10002a470:  17ff67d5  b 0x1000043c4
+
+// [other] __ZN4rage25scriptHandlerNetComponent21SetMaxNumParticipantsEj @ 0x10002a474
+0x10002a474:  3905d001  strb w1, [x0, #0x174]
+0x10002a478:  f9400400  ldr x0, [x0, #0x8]
+0x10002a47c:  f9400008  ldr x8, [x0, #0x0]
+0x10002a480:  f9401501  ldr x1, [x8, #0x28]
+0x10002a484:  d61f0020  .word 0xd61f0020
+
+// [other] __ZNK4rage25scriptHandlerNetComponent11IsHostLocalEv @ 0x10002a488
+0x10002a488:  f9401808  ldr x8, [x0, #0x30]
+0x10002a48c:  b4000088  cbz x8, 0x10002a49c
+0x10002a490:  f9400900  ldr x0, [x8, #0x10]
+0x10002a494:  b4000040  cbz x0, 0x10002a49c
+0x10002a498:  14813caa  b 0x102079740
+0x10002a49c:  52800000  movz w0, #0x0
+0x10002a4a0:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponent19SetTeamReservationsEjPj @ 0x10002a4a4
+0x10002a4a4:  a9bd57f6  .word 0xa9bd57f6
+0x10002a4a8:  a9014ff4  .word 0xa9014ff4
+0x10002a4ac:  a9027bfd  .word 0xa9027bfd
+0x10002a4b0:  910083fd  add x29, x31, #0x20
+0x10002a4b4:  7100403f  cmp w1, #0x10
+0x10002a4b8:  54000321  b.ne 0x10002a51c
+0x10002a4bc:  aa0003f4  orr x20, x31, x0
+0x10002a4c0:  3945d008  ldrb w8, [x0, #0x174]
+0x10002a4c4:  340002c8  cbz x8, 0x10002a51c
+0x10002a4c8:  aa0203f3  orr x19, x31, x2
+0x10002a4cc:  d2800015  mov x21, #0x0
+0x10002a4d0:  9105e296  add x22, x20, #0x178
+0x10002a4d4:  b9418a88  ldr w8, [x20, #0x188]
+0x10002a4d8:  eb0802bf  subs w31, w21, #0x200
+0x10002a4dc:  54000282  b.cs 0x10002a52c
+0x10002a4e0:  b8757a68  .word 0xb8757a68
+0x10002a4e4:  38356ac8  .word 0x38356ac8
+0x10002a4e8:  b9418a88  ldr w8, [x20, #0x188]
+0x10002a4ec:  eb0802bf  subs w31, w21, #0x200
+0x10002a4f0:  540001e2  b.cs 0x10002a52c
+0x10002a4f4:  f9400680  ldr x0, [x20, #0x8]
+0x10002a4f8:  f9400008  ldr x8, [x0, #0x0]
+0x10002a4fc:  f9401508  ldr x8, [x8, #0x28]
+0x10002a500:  d63f0100  .word 0xd63f0100
+0x10002a504:  b9418a88  ldr w8, [x20, #0x188]
+0x10002a508:  eb0802bf  subs w31, w21, #0x200
+0x10002a50c:  54000102  b.cs 0x10002a52c
+0x10002a510:  910006b5  add x21, x21, #0x1
+0x10002a514:  f10042bf  cmp w21, #0x10
+0x10002a518:  54fffe01  b.ne 0x10002a4d8
+0x10002a51c:  a9427bfd  .word 0xa9427bfd
+0x10002a520:  a9414ff4  .word 0xa9414ff4
+
+// [other] __ZN4rage25scriptHandlerNetComponent22FinishBroadcastingDataEv @ 0x10002a530
+0x10002a530:  a9bc5ff8  .word 0xa9bc5ff8
+0x10002a534:  a90157f6  .word 0xa90157f6
+0x10002a538:  a9024ff4  .word 0xa9024ff4
+0x10002a53c:  a9037bfd  .word 0xa9037bfd
+0x10002a540:  9100c3fd  add x29, x31, #0x30
+0x10002a544:  aa0003f3  orr x19, x31, x0
+0x10002a548:  39463c08  ldrb w8, [x0, #0x18f]
+0x10002a54c:  34000468  cbz x8, 0x10002a5d8
+0x10002a550:  52800014  movz w20, #0x0
+0x10002a554:  52800036  movz w22, #0x1
+0x10002a558:  14000006  b 0x10002a570
+0x10002a55c:  390482b6  strb w22, [x21, #0x120]
+0x10002a560:  11000694  add w20, w20, #0x1
+0x10002a564:  39463e68  ldrb w8, [x19, #0x18f]
+0x10002a568:  6b08029f  subs w31, w20, #0x200
+0x10002a56c:  54000362  b.cs 0x10002a5d8
+0x10002a570:  94811de5  b 0x102071d04
+0x10002a574:  aa0003f5  orr x21, x31, x0
+0x10002a578:  f9400660  ldr x0, [x19, #0x8]
+0x10002a57c:  f9400008  ldr x8, [x0, #0x0]
+0x10002a580:  f9401508  ldr x8, [x8, #0x28]
+0x10002a584:  d63f0100  .word 0xd63f0100
+0x10002a588:  aa0003e1  orr x1, x31, x0
+0x10002a58c:  f94002a8  ldr x8, [x21, #0x0]
+0x10002a590:  f9402508  ldr x8, [x8, #0x48]
+0x10002a594:  aa1503e0  orr x0, x31, x21
+0x10002a598:  aa1403e2  orr x2, x31, x20
+0x10002a59c:  d63f0100  .word 0xd63f0100
+0x10002a5a0:  b4fffe00  cbz x0, 0x10002a560
+0x10002a5a4:  aa0003f5  orr x21, x31, x0
+0x10002a5a8:  39448008  ldrb w8, [x0, #0x120]
+0x10002a5ac:  3707fd88  tbz x8, #0, 0x10002a55c
+
+// [online] __ZN4rage25scriptHandlerNetComponent15PlayerHasJoinedERKNS_9netPlayerE @ 0x10002a6ac
+0x10002a6ac:  d10103ff  sub x31, x31, #0x40
+0x10002a6b0:  a90157f6  .word 0xa90157f6
+0x10002a6b4:  a9024ff4  .word 0xa9024ff4
+0x10002a6b8:  a9037bfd  .word 0xa9037bfd
+0x10002a6bc:  9100c3fd  add x29, x31, #0x30
+0x10002a6c0:  b9401008  ldr w8, [x0, #0x10]
+0x10002a6c4:  7100311f  cmp w8, #0xc
+0x10002a6c8:  54000700  b.eq 0x10002a7a8
+0x10002a6cc:  aa0103f3  orr x19, x31, x1
+0x10002a6d0:  aa0003f4  orr x20, x31, x0
+0x10002a6d4:  aa0103e0  orr x0, x31, x1
+0x10002a6d8:  948125a0  b 0x102073d58
+0x10002a6dc:  37000660  tbz x0, #0, 0x10002a7a8
+0x10002a6e0:  b9401288  ldr w8, [x20, #0x10]
+0x10002a6e4:  7100091f  cmp w8, #0x2
+0x10002a6e8:  540000a1  b.ne 0x10002a6fc
+0x10002a6ec:  79432688  .word 0x79432688
+0x10002a6f0:  321d0108  .word 0x321d0108
+0x10002a6f4:  79032688  .word 0x79032688
+0x10002a6f8:  1400002c  b 0x10002a7a8
+0x10002a6fc:  7100211f  cmp w8, #0x8
+0x10002a700:  5400054c  b.gt 0x10002a7a8
+0x10002a704:  94811b43  b 0x102071410
+0x10002a708:  39408408  ldrb w8, [x0, #0x21]
+0x10002a70c:  7103fd1f  cmp w8, #0xff
+0x10002a710:  540004c0  b.eq 0x10002a7a8
+0x10002a714:  b9404289  ldr w9, [x20, #0x40]
+0x10002a718:  1ac82528  csel w8, w9, w8, cs
+0x10002a71c:  36000468  tbz x8, #0, 0x10002a7a8
+0x10002a720:  94811b3c  b 0x102071410
+0x10002a724:  3945d288  ldrb w8, [x20, #0x174]
+0x10002a728:  34000408  cbz x8, 0x10002a7a8
+
+// [other] __ZNK4rage25scriptHandlerNetComponent20IsPlayerAParticipantERKNS_9netPlayerE @ 0x10002a7c0
+0x10002a7c0:  39408428  ldrb w8, [x1, #0x21]
+0x10002a7c4:  7103fd1f  cmp w8, #0xff
+0x10002a7c8:  540000a0  b.eq 0x10002a7dc
+0x10002a7cc:  b9404009  ldr w9, [x0, #0x40]
+0x10002a7d0:  1ac82528  csel w8, w9, w8, cs
+0x10002a7d4:  12000100  .word 0x12000100
+0x10002a7d8:  d65f03c0  ret x30
+0x10002a7dc:  52800000  movz w0, #0x0
+0x10002a7e0:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponent19GetParticipantsDataERKNS_9netPlayerE @ 0x10002a7e4
+0x10002a7e4:  3945d008  ldrb w8, [x0, #0x174]
+0x10002a7e8:  34000288  cbz x8, 0x10002a838
+0x10002a7ec:  5100050b  sub w11, w8, #0x1
+0x10002a7f0:  b9416808  ldr w8, [x0, #0x168]
+0x10002a7f4:  92403d6a  .word 0x92403d6a
+0x10002a7f8:  12003d69  .word 0x12003d69
+0x10002a7fc:  9100054a  add x10, x10, #0x1
+0x10002a800:  8b2b2c0b  .word 0x8b2b2c0b
+0x10002a804:  9101a16b  add x11, x11, #0x68
+0x10002a808:  14000004  b 0x10002a818
+0x10002a80c:  d100216b  sub x11, x11, #0x8
+0x10002a810:  f100054a  cmp w10, #0x1
+0x10002a814:  5400012d  b.le 0x10002a838
+0x10002a818:  6b09011f  subs w31, w8, #0x240
+0x10002a81c:  54000129  b.ls 0x10002a840
+0x10002a820:  f9400160  ldr x0, [x11, #0x0]
+0x10002a824:  b4ffff40  cbz x0, 0x10002a80c
+0x10002a828:  f940080c  ldr x12, [x0, #0x10]
+0x10002a82c:  eb01019f  subs w31, w12, #0x40
+0x10002a830:  54fffee1  b.ne 0x10002a80c
+0x10002a834:  d65f03c0  ret x30
+0x10002a838:  d2800000  mov x0, #0x0
+0x10002a83c:  d65f03c0  ret x30
+0x10002a840:  d4200020  .word 0xd4200020
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_18msgScriptHandshakeEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002a844
+0x10002a844:  a9bd57f6  .word 0xa9bd57f6
+0x10002a848:  a9014ff4  .word 0xa9014ff4
+0x10002a84c:  a9027bfd  .word 0xa9027bfd
+0x10002a850:  910083fd  add x29, x31, #0x20
+0x10002a854:  d10f43ff  sub x31, x31, #0x3d0
+0x10002a858:  aa0303f4  orr x20, x31, x3
+0x10002a85c:  aa0203f5  orr x21, x31, x2
+0x10002a860:  aa0103f3  orr x19, x31, x1
+0x10002a864:  d0013808  adrp x8, #0x272c000
+0x10002a868:  f9474908  ldr x8, [x8, #0xe90]
+0x10002a86c:  f9400108  ldr x8, [x8, #0x0]
+0x10002a870:  f81d83a8  .word 0xf81d83a8
+0x10002a874:  910043e0  add x0, x31, #0x10
+0x10002a878:  97ff881a  b 0x10000c8e0
+0x10002a87c:  910043e0  add x0, x31, #0x10
+0x10002a880:  9100d3e1  add x1, x31, #0x34
+0x10002a884:  52807282  movz w2, #0x394
+0x10002a888:  97ff8848  b 0x10000c9a8
+0x10002a88c:  b0014c48  adrp x8, #0x29b3000
+0x10002a890:  b94b1d00  ldr w0, [x8, #0xb1c]
+0x10002a894:  910043e1  add x1, x31, #0x10
+0x10002a898:  94003855  b 0x1000389ec
+0x10002a89c:  34000400  cbz x0, 0x10002a91c
+0x10002a8a0:  910043e0  add x0, x31, #0x10
+0x10002a8a4:  aa1503e1  orr x1, x31, x21
+0x10002a8a8:  94003988  b 0x100038ec8
+0x10002a8ac:  36000380  tbz x0, #0, 0x10002a91c
+0x10002a8b0:  910043e0  add x0, x31, #0x10
+0x10002a8b4:  97ff884d  b 0x10000c9e8
+0x10002a8b8:  aa0003f5  orr x21, x31, x0
+0x10002a8bc:  94811d09  b 0x102071ce0
+0x10002a8c0:  9100d3e2  add x2, x31, #0x34
+
+// [other] __ZN4rage25scriptHandlerNetComponent19HandleLeavingPlayerERKNS_9netPlayerEb @ 0x10002a950
+0x10002a950:  a9bd57f6  .word 0xa9bd57f6
+0x10002a954:  a9014ff4  .word 0xa9014ff4
+0x10002a958:  a9027bfd  .word 0xa9027bfd
+0x10002a95c:  910083fd  add x29, x31, #0x20
+0x10002a960:  b9401008  ldr w8, [x0, #0x10]
+0x10002a964:  7100311f  cmp w8, #0xc
+0x10002a968:  540006e0  b.eq 0x10002aa44
+0x10002a96c:  37000082  tbz x2, #0, 0x10002a97c
+0x10002a970:  7100291f  cmp w8, #0xa
+0x10002a974:  7a431904  .word 0x7a431904
+0x10002a978:  540000e1  b.ne 0x10002a994
+0x10002a97c:  39408428  ldrb w8, [x1, #0x21]
+0x10002a980:  52800029  movz w9, #0x1
+0x10002a984:  1ac82128  csel w8, w9, w8, cs
+0x10002a988:  b9401409  ldr w9, [x0, #0x14]
+0x10002a98c:  0a280128  .word 0x0a280128
+0x10002a990:  b9001408  str w8, [x0, #0x14]
+0x10002a994:  f9400c08  ldr x8, [x0, #0x18]
+0x10002a998:  b40000c8  cbz x8, 0x10002a9b0
+0x10002a99c:  f9400909  ldr x9, [x8, #0x10]
+0x10002a9a0:  eb01013f  subs w31, w9, #0x40
+0x10002a9a4:  54000580  b.eq 0x10002aa54
+0x10002a9a8:  f9400108  ldr x8, [x8, #0x0]
+0x10002a9ac:  b5ffff88  cbnz x8, 0x10002a99c
+0x10002a9b0:  39408428  ldrb w8, [x1, #0x21]
+0x10002a9b4:  7103fd1f  cmp w8, #0xff
+0x10002a9b8:  54000460  b.eq 0x10002aa44
+0x10002a9bc:  b9404009  ldr w9, [x0, #0x40]
+0x10002a9c0:  1ac82528  csel w8, w9, w8, cs
+0x10002a9c4:  36000408  tbz x8, #0, 0x10002aa44
+0x10002a9c8:  f9400408  ldr x8, [x0, #0x8]
+0x10002a9cc:  f9400109  ldr x9, [x8, #0x0]
+
+// [other] __ZN4rage25scriptHandlerNetComponent18ClearWaitingForAckERKNS_9netPlayerE @ 0x10002ab14
+0x10002ab14:  39408428  ldrb w8, [x1, #0x21]
+0x10002ab18:  52800029  movz w9, #0x1
+0x10002ab1c:  1ac82128  csel w8, w9, w8, cs
+0x10002ab20:  b9401409  ldr w9, [x0, #0x14]
+0x10002ab24:  0a280128  .word 0x0a280128
+0x10002ab28:  b9001408  str w8, [x0, #0x14]
+0x10002ab2c:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponent23RemovePlayerAsCandidateERKNS_9netPlayerE @ 0x10002ab30
+0x10002ab30:  a9be4ff4  .word 0xa9be4ff4
+0x10002ab34:  a9017bfd  .word 0xa9017bfd
+0x10002ab38:  910043fd  add x29, x31, #0x10
+0x10002ab3c:  f9400c08  ldr x8, [x0, #0x18]
+0x10002ab40:  b4000108  cbz x8, 0x10002ab60
+0x10002ab44:  aa0103f3  orr x19, x31, x1
+0x10002ab48:  aa0803e1  orr x1, x31, x8
+0x10002ab4c:  f9400829  ldr x9, [x1, #0x10]
+0x10002ab50:  eb13013f  subs w31, w9, #0x4c0
+0x10002ab54:  540000c0  b.eq 0x10002ab6c
+0x10002ab58:  f9400021  ldr x1, [x1, #0x0]
+0x10002ab5c:  b5ffff81  cbnz x1, 0x10002ab4c
+0x10002ab60:  a9417bfd  .word 0xa9417bfd
+0x10002ab64:  a8c24ff4  .word 0xa8c24ff4
+0x10002ab68:  d65f03c0  ret x30
+0x10002ab6c:  eb01011f  subs w31, w8, #0x40
+0x10002ab70:  54000140  b.eq 0x10002ab98
+0x10002ab74:  f9401008  ldr x8, [x0, #0x20]
+0x10002ab78:  eb01011f  subs w31, w8, #0x40
+0x10002ab7c:  540001c0  b.eq 0x10002abb4
+0x10002ab80:  a9402428  .word 0xa9402428
+0x10002ab84:  f9000128  str x8, [x9, #0x0]
+0x10002ab88:  f9400429  ldr x9, [x1, #0x8]
+0x10002ab8c:  f9000509  str x9, [x8, #0x8]
+0x10002ab90:  a9007c3f  .word 0xa9007c3f
+0x10002ab94:  14000010  b 0x10002abd4
+0x10002ab98:  f9400108  ldr x8, [x8, #0x0]
+0x10002ab9c:  f9000c08  str x8, [x0, #0x18]
+0x10002aba0:  f900003f  str x31, [x1, #0x0]
+0x10002aba4:  f9400c08  ldr x8, [x0, #0x18]
+0x10002aba8:  b4000148  cbz x8, 0x10002abd0
+0x10002abac:  f900051f  str x31, [x8, #0x8]
+
+// [other] __ZN4rage25scriptHandlerNetComponent20AddPlayerAsCandidateERKNS_9netPlayerE @ 0x10002ac3c
+0x10002ac3c:  a9be4ff4  .word 0xa9be4ff4
+0x10002ac40:  a9017bfd  .word 0xa9017bfd
+0x10002ac44:  910043fd  add x29, x31, #0x10
+0x10002ac48:  aa0103f3  orr x19, x31, x1
+0x10002ac4c:  aa0003f4  orr x20, x31, x0
+0x10002ac50:  39408428  ldrb w8, [x1, #0x21]
+0x10002ac54:  7103fd1f  cmp w8, #0xff
+0x10002ac58:  54000120  b.eq 0x10002ac7c
+0x10002ac5c:  b9404289  ldr w9, [x20, #0x40]
+0x10002ac60:  1ac82528  csel w8, w9, w8, cs
+0x10002ac64:  360000c8  tbz x8, #0, 0x10002ac7c
+0x10002ac68:  f9400288  ldr x8, [x20, #0x0]
+0x10002ac6c:  f9407908  ldr x8, [x8, #0xf0]
+0x10002ac70:  aa1403e0  orr x0, x31, x20
+0x10002ac74:  aa1303e1  orr x1, x31, x19
+0x10002ac78:  d63f0100  .word 0xd63f0100
+0x10002ac7c:  f9400e88  ldr x8, [x20, #0x18]
+0x10002ac80:  b40000c8  cbz x8, 0x10002ac98
+0x10002ac84:  f9400909  ldr x9, [x8, #0x10]
+0x10002ac88:  eb13013f  subs w31, w9, #0x4c0
+0x10002ac8c:  540002c0  b.eq 0x10002ace4
+0x10002ac90:  f9400108  ldr x8, [x8, #0x0]
+0x10002ac94:  b5ffff88  cbnz x8, 0x10002ac84
+0x10002ac98:  aa1303e0  orr x0, x31, x19
+0x10002ac9c:  9481242f  b 0x102073d58
+0x10002aca0:  37000220  tbz x0, #0, 0x10002ace4
+0x10002aca4:  b0014c48  adrp x8, #0x29b3000
+0x10002aca8:  f9478100  ldr x0, [x8, #0xf00]
+0x10002acac:  94002a2d  b 0x100035560
+0x10002acb0:  a9007c1f  .word 0xa9007c1f
+0x10002acb4:  12800008  .word 0x12800008
+0x10002acb8:  a9012013  .word 0xa9012013
+
+// [other] __ZN4rage25scriptHandlerNetComponent6UpdateEv @ 0x10002ad38
+0x10002ad38:  d10183ff  sub x31, x31, #0x60
+0x10002ad3c:  a90167fa  .word 0xa90167fa
+0x10002ad40:  a9025ff8  .word 0xa9025ff8
+0x10002ad44:  a90357f6  .word 0xa90357f6
+0x10002ad48:  a9044ff4  .word 0xa9044ff4
+0x10002ad4c:  a9057bfd  .word 0xa9057bfd
+0x10002ad50:  910143fd  add x29, x31, #0x50
+0x10002ad54:  b9401008  ldr w8, [x0, #0x10]
+0x10002ad58:  7100311f  cmp w8, #0xc
+0x10002ad5c:  540035c8  b.hi 0x10002b414
+0x10002ad60:  aa0003f3  orr x19, x31, x0
+0x10002ad64:  52800020  movz w0, #0x1
+0x10002ad68:  f0013169  adrp x9, #0x2659000
+0x10002ad6c:  911cb129  add x9, x9, #0x72c
+0x10002ad70:  1000008a  adr x10, #0x10002ad80
+0x10002ad74:  7868792b  .word 0x7868792b
+0x10002ad78:  8b0b094a  .word 0x8b0b094a
+0x10002ad7c:  d61f0140  .word 0xd61f0140
+0x10002ad80:  79432668  .word 0x79432668
+0x10002ad84:  370009e8  tbz x8, #0, 0x10002aec0
+0x10002ad88:  f9400268  ldr x8, [x19, #0x0]
+0x10002ad8c:  f9406908  ldr x8, [x8, #0xd0]
+0x10002ad90:  aa1303e0  orr x0, x31, x19
+0x10002ad94:  d63f0100  .word 0xd63f0100
+0x10002ad98:  340033e0  cbz x0, 0x10002b414
+0x10002ad9c:  52800028  movz w8, #0x1
+0x10002ada0:  14000198  b 0x10002b400
+0x10002ada4:  b9401668  ldr w8, [x19, #0x14]
+0x10002ada8:  35003368  cbnz x8, 0x10002b414
+0x10002adac:  52800168  movz w8, #0xb
+0x10002adb0:  14000194  b 0x10002b400
+0x10002adb4:  b900167f  str w31, [x19, #0x14]
+
+// [other] __ZNK4rage25scriptHandlerNetComponent27DetermineHostFromCandidatesEv @ 0x10002b4fc
+0x10002b4fc:  a9bd57f6  .word 0xa9bd57f6
+0x10002b500:  a9014ff4  .word 0xa9014ff4
+0x10002b504:  a9027bfd  .word 0xa9027bfd
+0x10002b508:  910083fd  add x29, x31, #0x20
+0x10002b50c:  f9400c15  ldr x21, [x0, #0x18]
+0x10002b510:  b4000235  cbz x21, 0x10002b554
+0x10002b514:  d2800013  mov x19, #0x0
+0x10002b518:  14000004  b 0x10002b528
+0x10002b51c:  f9400ab3  ldr x19, [x21, #0x10]
+0x10002b520:  f94002b5  ldr x21, [x21, #0x0]
+0x10002b524:  b40001b5  cbz x21, 0x10002b558
+0x10002b528:  b4ffffb3  cbz x19, 0x10002b51c
+0x10002b52c:  f9400aa0  ldr x0, [x21, #0x10]
+0x10002b530:  9481b1aa  b 0x102097bd8
+0x10002b534:  aa0003f4  orr x20, x31, x0
+0x10002b538:  aa1303e0  orr x0, x31, x19
+0x10002b53c:  9481b1a7  b 0x102097bd8
+0x10002b540:  aa0003e1  orr x1, x31, x0
+0x10002b544:  aa1403e0  orr x0, x31, x20
+0x10002b548:  94768d72  b 0x101dceb10
+0x10002b54c:  35fffe80  cbnz x0, 0x10002b51c
+0x10002b550:  17fffff4  b 0x10002b520
+0x10002b554:  d2800013  mov x19, #0x0
+0x10002b558:  aa1303e0  orr x0, x31, x19
+0x10002b55c:  a9427bfd  .word 0xa9427bfd
+0x10002b560:  a9414ff4  .word 0xa9414ff4
+0x10002b564:  a8c357f6  .word 0xa8c357f6
+0x10002b568:  d65f03c0  ret x30
+
+// [other] __ZN4rage16scriptHandlerMgr28SendMessageToAllParticipantsINS_18msgScriptHandshakeEEEvRNS_25scriptHandlerNetComponentERKT_bb @ 0x10002b56c
+0x10002b56c:  a9ba6ffc  .word 0xa9ba6ffc
+0x10002b570:  a90167fa  .word 0xa90167fa
+0x10002b574:  a9025ff8  .word 0xa9025ff8
+0x10002b578:  a90357f6  .word 0xa90357f6
+0x10002b57c:  a9044ff4  .word 0xa9044ff4
+0x10002b580:  a9057bfd  .word 0xa9057bfd
+0x10002b584:  910143fd  add x29, x31, #0x50
+0x10002b588:  aa0403f3  orr x19, x31, x4
+0x10002b58c:  aa0303f4  orr x20, x31, x3
+0x10002b590:  aa0203f5  orr x21, x31, x2
+0x10002b594:  aa0103f6  orr x22, x31, x1
+0x10002b598:  aa0003f7  orr x23, x31, x0
+0x10002b59c:  9481180f  b 0x1020715d8
+0x10002b5a0:  aa0003f9  orr x25, x31, x0
+0x10002b5a4:  94811827  b 0x102071640
+0x10002b5a8:  340004b9  cbz x25, 0x10002b63c
+0x10002b5ac:  aa0003f8  orr x24, x31, x0
+0x10002b5b0:  2a1903fa  orr w26, w31, w25
+0x10002b5b4:  5280003b  movz w27, #0x1
+0x10002b5b8:  14000004  b 0x10002b5c8
+0x10002b5bc:  91002318  add x24, x24, #0x8
+0x10002b5c0:  f100075a  cmp w26, #0x1
+0x10002b5c4:  540003c0  b.eq 0x10002b63c
+0x10002b5c8:  f9400319  ldr x25, [x24, #0x0]
+0x10002b5cc:  39408728  ldrb w8, [x25, #0x21]
+0x10002b5d0:  7103fd1f  cmp w8, #0xff
+0x10002b5d4:  54ffff40  b.eq 0x10002b5bc
+0x10002b5d8:  b94042c9  ldr w9, [x22, #0x40]
+0x10002b5dc:  1ac82528  csel w8, w9, w8, cs
+0x10002b5e0:  3607fee8  tbz x8, #0, 0x10002b5bc
+0x10002b5e4:  aa1903e0  orr x0, x31, x25
+0x10002b5e8:  948121dc  b 0x102073d58
+
+// [other] __ZN4rage16scriptHandlerMgr26SendMessageToAllCandidatesINS_18msgScriptHandshakeEEEvRNS_25scriptHandlerNetComponentERKT_ @ 0x10002b658
+0x10002b658:  a9bb67fa  .word 0xa9bb67fa
+0x10002b65c:  a9015ff8  .word 0xa9015ff8
+0x10002b660:  a90257f6  .word 0xa90257f6
+0x10002b664:  a9034ff4  .word 0xa9034ff4
+0x10002b668:  a9047bfd  .word 0xa9047bfd
+0x10002b66c:  910103fd  add x29, x31, #0x40
+0x10002b670:  aa0203f3  orr x19, x31, x2
+0x10002b674:  aa0103f4  orr x20, x31, x1
+0x10002b678:  aa0003f5  orr x21, x31, x0
+0x10002b67c:  948117d7  b 0x1020715d8
+0x10002b680:  aa0003f7  orr x23, x31, x0
+0x10002b684:  948117ef  b 0x102071640
+0x10002b688:  340003d7  cbz x23, 0x10002b700
+0x10002b68c:  aa0003f6  orr x22, x31, x0
+0x10002b690:  d2800018  mov x24, #0x0
+0x10002b694:  2a1703f9  orr w25, w31, w23
+0x10002b698:  5280003a  movz w26, #0x1
+0x10002b69c:  14000004  b 0x10002b6ac
+0x10002b6a0:  91000718  add x24, x24, #0x1
+0x10002b6a4:  eb19031f  subs w31, w24, #0x640
+0x10002b6a8:  540002c0  b.eq 0x10002b700
+0x10002b6ac:  f9400e88  ldr x8, [x20, #0x18]
+0x10002b6b0:  b4ffff88  cbz x8, 0x10002b6a0
+0x10002b6b4:  f8787ad7  .word 0xf8787ad7
+0x10002b6b8:  f9400909  ldr x9, [x8, #0x10]
+0x10002b6bc:  eb17013f  subs w31, w9, #0x5c0
+0x10002b6c0:  54000080  b.eq 0x10002b6d0
+0x10002b6c4:  f9400108  ldr x8, [x8, #0x0]
+0x10002b6c8:  b5ffff88  cbnz x8, 0x10002b6b8
+0x10002b6cc:  17fffff5  b 0x10002b6a0
+0x10002b6d0:  aa1503e0  orr x0, x31, x21
+0x10002b6d4:  aa1703e1  orr x1, x31, x23
+
+// [other] __ZNK4rage25scriptHandlerNetComponent29DetermineHostFromParticipantsEv @ 0x10002b718
+0x10002b718:  a9bc5ff8  .word 0xa9bc5ff8
+0x10002b71c:  a90157f6  .word 0xa90157f6
+0x10002b720:  a9024ff4  .word 0xa9024ff4
+0x10002b724:  a9037bfd  .word 0xa9037bfd
+0x10002b728:  9100c3fd  add x29, x31, #0x30
+0x10002b72c:  aa0003f3  orr x19, x31, x0
+0x10002b730:  3945d008  ldrb w8, [x0, #0x174]
+0x10002b734:  340003e8  cbz x8, 0x10002b7b0
+0x10002b738:  52800008  movz w8, #0x0
+0x10002b73c:  52800015  movz w21, #0x0
+0x10002b740:  d2800014  mov x20, #0x0
+0x10002b744:  9101a276  add x22, x19, #0x68
+0x10002b748:  14000007  b 0x10002b764
+0x10002b74c:  aa1703f4  orr x20, x31, x23
+0x10002b750:  110006b5  add w21, w21, #0x1
+0x10002b754:  13003ea8  .word 0x13003ea8
+0x10002b758:  3945d269  ldrb w9, [x19, #0x174]
+0x10002b75c:  6b09011f  subs w31, w8, #0x240
+0x10002b760:  540002aa  b.ge 0x10002b7b4
+0x10002b764:  b9416a69  ldr w9, [x19, #0x168]
+0x10002b768:  6b08013f  subs w31, w9, #0x200
+0x10002b76c:  54000489  b.ls 0x10002b7fc
+0x10002b770:  93403ea8  .word 0x93403ea8
+0x10002b774:  f8687ad7  .word 0xf8687ad7
+0x10002b778:  b4fffed7  cbz x23, 0x10002b750
+0x10002b77c:  f9400ae0  ldr x0, [x23, #0x10]
+0x10002b780:  b4000060  cbz x0, 0x10002b78c
+0x10002b784:  94812175  b 0x102073d58
+0x10002b788:  3707fe40  tbz x0, #0, 0x10002b750
+0x10002b78c:  f9401a68  ldr x8, [x19, #0x30]
+0x10002b790:  eb0802ff  subs w31, w23, #0x200
+0x10002b794:  54fffde0  b.eq 0x10002b750
+
+// [other] __ZN4rage25scriptHandlerNetComponent15VerifyLocalHostEv @ 0x10002b800
+0x10002b800:  d10143ff  sub x31, x31, #0x50
+0x10002b804:  a9015ff8  .word 0xa9015ff8
+0x10002b808:  a90257f6  .word 0xa90257f6
+0x10002b80c:  a9034ff4  .word 0xa9034ff4
+0x10002b810:  a9047bfd  .word 0xa9047bfd
+0x10002b814:  910103fd  add x29, x31, #0x40
+0x10002b818:  aa0003f3  orr x19, x31, x0
+0x10002b81c:  90014c54  adrp x20, #0x29b3000
+0x10002b820:  f9478a88  ldr x8, [x20, #0xf10]
+0x10002b824:  f9402508  ldr x8, [x8, #0x48]
+0x10002b828:  b4000108  cbz x8, 0x10002b848
+0x10002b82c:  f9400660  ldr x0, [x19, #0x8]
+0x10002b830:  f9400008  ldr x8, [x0, #0x0]
+0x10002b834:  f9401508  ldr x8, [x8, #0x28]
+0x10002b838:  d63f0100  .word 0xd63f0100
+0x10002b83c:  f9400008  ldr x8, [x0, #0x0]
+0x10002b840:  f9401908  ldr x8, [x8, #0x30]
+0x10002b844:  d63f0100  .word 0xd63f0100
+0x10002b848:  948116f2  b 0x102071410
+0x10002b84c:  f9002a60  str x0, [x19, #0x50]
+0x10002b850:  52800068  movz w8, #0x3
+0x10002b854:  39064668  strb w8, [x19, #0x191]
+0x10002b858:  79432668  .word 0x79432668
+0x10002b85c:  12197908  .word 0x12197908
+0x10002b860:  79032668  .word 0x79032668
+0x10002b864:  52807d08  movz w8, #0x3e8
+0x10002b868:  b9017268  str w8, [x19, #0x170]
+0x10002b86c:  f9400660  ldr x0, [x19, #0x8]
+0x10002b870:  f9400008  ldr x8, [x0, #0x0]
+0x10002b874:  f9401508  ldr x8, [x8, #0x28]
+0x10002b878:  d63f0100  .word 0xd63f0100
+0x10002b87c:  79408a68  .word 0x79408a68
+
+// [other] __ZN4rage25scriptHandlerNetComponent19HandleHostMigrationEv @ 0x10002b928
+0x10002b928:  d100c3ff  sub x31, x31, #0x30
+0x10002b92c:  a9014ff4  .word 0xa9014ff4
+0x10002b930:  a9027bfd  .word 0xa9027bfd
+0x10002b934:  910083fd  add x29, x31, #0x20
+0x10002b938:  aa0003f3  orr x19, x31, x0
+0x10002b93c:  b9417008  ldr w8, [x0, #0x170]
+0x10002b940:  7100051f  cmp w8, #0x1
+0x10002b944:  540000cb  b.lt 0x10002b95c
+0x10002b948:  b0014c49  adrp x9, #0x29b4000
+0x10002b94c:  b9452929  ldr w9, [x9, #0x528]
+0x10002b950:  4b090108  .word 0x4b090108
+0x10002b954:  0aa87d08  .word 0x0aa87d08
+0x10002b958:  b9017268  str w8, [x19, #0x170]
+0x10002b95c:  f9402a60  ldr x0, [x19, #0x50]
+0x10002b960:  b4000280  cbz x0, 0x10002b9b0
+0x10002b964:  94813777  b 0x102079740
+0x10002b968:  34000240  cbz x0, 0x10002b9b0
+0x10002b96c:  b9401668  ldr w8, [x19, #0x14]
+0x10002b970:  35000868  cbnz x8, 0x10002ba7c
+0x10002b974:  79432668  .word 0x79432668
+0x10002b978:  373004e8  tbz x8, #6, 0x10002ba14
+0x10002b97c:  37000808  tbz x8, #0, 0x10002ba7c
+0x10002b980:  f9402a61  ldr x1, [x19, #0x50]
+0x10002b984:  79408a68  .word 0x79408a68
+0x10002b988:  11000508  add w8, w8, #0x1
+0x10002b98c:  f9400269  ldr x9, [x19, #0x0]
+0x10002b990:  f9408124  ldr x4, [x9, #0x100]
+0x10002b994:  12003d02  .word 0x12003d02
+0x10002b998:  aa1303e0  orr x0, x31, x19
+0x10002b99c:  52800023  movz w3, #0x1
+0x10002b9a0:  a9427bfd  .word 0xa9427bfd
+0x10002b9a4:  a9414ff4  .word 0xa9414ff4
+
+// [other] __ZN4rage25scriptHandlerNetComponent17MigrateScriptHostERKNS_9netPlayerE @ 0x10002ba8c
+0x10002ba8c:  d10103ff  sub x31, x31, #0x40
+0x10002ba90:  a90157f6  .word 0xa90157f6
+0x10002ba94:  a9024ff4  .word 0xa9024ff4
+0x10002ba98:  a9037bfd  .word 0xa9037bfd
+0x10002ba9c:  9100c3fd  add x29, x31, #0x30
+0x10002baa0:  aa0103f3  orr x19, x31, x1
+0x10002baa4:  aa0003f4  orr x20, x31, x0
+0x10002baa8:  f9400400  ldr x0, [x0, #0x8]
+0x10002baac:  f9400008  ldr x8, [x0, #0x0]
+0x10002bab0:  f9401508  ldr x8, [x8, #0x28]
+0x10002bab4:  d63f0100  .word 0xd63f0100
+0x10002bab8:  aa0003f5  orr x21, x31, x0
+0x10002babc:  79408a96  .word 0x79408a96
+0x10002bac0:  94811654  b 0x102071410
+0x10002bac4:  b9408c08  ldr w8, [x0, #0x8c]
+0x10002bac8:  f90003f5  str x21, [x31, #0x0]
+0x10002bacc:  790013f6  .word 0x790013f6
+0x10002bad0:  b9000fe8  str w8, [x31, #0xc]
+0x10002bad4:  90014c48  adrp x8, #0x29b3000
+0x10002bad8:  f9478900  ldr x0, [x8, #0xf10]
+0x10002badc:  910003e2  add x2, x31, #0x0
+0x10002bae0:  aa1303e1  orr x1, x31, x19
+0x10002bae4:  d2800003  mov x3, #0x0
+0x10002bae8:  94000012  b 0x10002bb30
+0x10002baec:  f9002a93  str x19, [x20, #0x50]
+0x10002baf0:  52800048  movz w8, #0x2
+0x10002baf4:  39064688  strb w8, [x20, #0x191]
+0x10002baf8:  5284e208  movz w8, #0x2710
+0x10002bafc:  b9017288  str w8, [x20, #0x170]
+0x10002bb00:  f9400288  ldr x8, [x20, #0x0]
+0x10002bb04:  f9408108  ldr x8, [x8, #0x100]
+0x10002bb08:  aa1403e0  orr x0, x31, x20
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_20msgScriptMigrateHostEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002bb30
+0x10002bb30:  a9bd57f6  .word 0xa9bd57f6
+0x10002bb34:  a9014ff4  .word 0xa9014ff4
+0x10002bb38:  a9027bfd  .word 0xa9027bfd
+0x10002bb3c:  910083fd  add x29, x31, #0x20
+0x10002bb40:  d10f43ff  sub x31, x31, #0x3d0
+0x10002bb44:  aa0303f4  orr x20, x31, x3
+0x10002bb48:  aa0203f5  orr x21, x31, x2
+0x10002bb4c:  aa0103f3  orr x19, x31, x1
+0x10002bb50:  b0013808  adrp x8, #0x272c000
+0x10002bb54:  f9474908  ldr x8, [x8, #0xe90]
+0x10002bb58:  f9400108  ldr x8, [x8, #0x0]
+0x10002bb5c:  f81d83a8  .word 0xf81d83a8
+0x10002bb60:  910043e0  add x0, x31, #0x10
+0x10002bb64:  97ff835f  b 0x10000c8e0
+0x10002bb68:  910043e0  add x0, x31, #0x10
+0x10002bb6c:  9100d3e1  add x1, x31, #0x34
+0x10002bb70:  52807282  movz w2, #0x394
+0x10002bb74:  97ff838d  b 0x10000c9a8
+0x10002bb78:  90014c48  adrp x8, #0x29b3000
+0x10002bb7c:  b94d5d00  ldr w0, [x8, #0xd5c]
+0x10002bb80:  910043e1  add x1, x31, #0x10
+0x10002bb84:  9400339a  b 0x1000389ec
+0x10002bb88:  34000400  cbz x0, 0x10002bc08
+0x10002bb8c:  910043e0  add x0, x31, #0x10
+0x10002bb90:  aa1503e1  orr x1, x31, x21
+0x10002bb94:  94003543  b 0x1000390a0
+0x10002bb98:  36000380  tbz x0, #0, 0x10002bc08
+0x10002bb9c:  910043e0  add x0, x31, #0x10
+0x10002bba0:  97ff8392  b 0x10000c9e8
+0x10002bba4:  aa0003f5  orr x21, x31, x0
+0x10002bba8:  9481184e  b 0x102071ce0
+0x10002bbac:  9100d3e2  add x2, x31, #0x34
+
+// [other] __ZNK4rage25scriptHandlerNetComponent19IsParticipantActiveEi @ 0x10002bc3c
+0x10002bc3c:  b9403c08  ldr w8, [x0, #0x3c]
+0x10002bc40:  1ac12508  csel w8, w8, w1, cs
+0x10002bc44:  12000100  .word 0x12000100
+0x10002bc48:  d65f03c0  ret x30
+
+// [other] __ZNK4rage25scriptHandlerNetComponent23GetParticipantUsingSlotEi @ 0x10002bc4c
+0x10002bc4c:  a9bf7bfd  .word 0xa9bf7bfd
+0x10002bc50:  910003fd  add x29, x31, #0x0
+0x10002bc54:  79c07008  .word 0x79c07008
+0x10002bc58:  6b01011f  subs w31, w8, #0x40
+0x10002bc5c:  540000c1  b.ne 0x10002bc74
+0x10002bc60:  94811820  b 0x102071ce0
+0x10002bc64:  91040008  add x8, x0, #0x100
+0x10002bc68:  f9400100  ldr x0, [x8, #0x0]
+0x10002bc6c:  a8c17bfd  .word 0xa8c17bfd
+0x10002bc70:  d65f03c0  ret x30
+0x10002bc74:  37f80181  tbz x1, #31, 0x10002bca4
+0x10002bc78:  3945d008  ldrb w8, [x0, #0x174]
+0x10002bc7c:  6b01011f  subs w31, w8, #0x40
+0x10002bc80:  54000129  b.ls 0x10002bca4
+0x10002bc84:  b9416808  ldr w8, [x0, #0x168]
+0x10002bc88:  6b01011f  subs w31, w8, #0x40
+0x10002bc8c:  54000129  b.ls 0x10002bcb0
+0x10002bc90:  8b214c08  .word 0x8b214c08
+0x10002bc94:  f9403508  ldr x8, [x8, #0x68]
+0x10002bc98:  b4000068  cbz x8, 0x10002bca4
+0x10002bc9c:  91004108  add x8, x8, #0x10
+0x10002bca0:  17fffff2  b 0x10002bc68
+0x10002bca4:  d2800000  mov x0, #0x0
+0x10002bca8:  a8c17bfd  .word 0xa8c17bfd
+0x10002bcac:  d65f03c0  ret x30
+0x10002bcb0:  d4200020  .word 0xd4200020
+
+// [other] __ZNK4rage25scriptHandlerNetComponent32GetTimePlayerHasBeenAParticipantEi @ 0x10002bcb4
+0x10002bcb4:  37f801e1  tbz x1, #31, 0x10002bcf0
+0x10002bcb8:  3945d008  ldrb w8, [x0, #0x174]
+0x10002bcbc:  6b01011f  subs w31, w8, #0x40
+0x10002bcc0:  54000189  b.ls 0x10002bcf0
+0x10002bcc4:  b9416808  ldr w8, [x0, #0x168]
+0x10002bcc8:  6b01011f  subs w31, w8, #0x40
+0x10002bccc:  54000169  b.ls 0x10002bcf8
+0x10002bcd0:  8b214c08  .word 0x8b214c08
+0x10002bcd4:  f9403508  ldr x8, [x8, #0x68]
+0x10002bcd8:  b40000c8  cbz x8, 0x10002bcf0
+0x10002bcdc:  b0014c49  adrp x9, #0x29b4000
+0x10002bce0:  b944d929  ldr w9, [x9, #0x4d8]
+0x10002bce4:  b9401d08  ldr w8, [x8, #0x1c]
+0x10002bce8:  4b080120  .word 0x4b080120
+0x10002bcec:  d65f03c0  ret x30
+0x10002bcf0:  52800000  movz w0, #0x0
+0x10002bcf4:  d65f03c0  ret x30
+0x10002bcf8:  d4200020  .word 0xd4200020
+
+// [online] __ZN4rage25scriptHandlerNetComponent13HandleJoinMsgERKNS_13msgScriptJoinERKNS_19ReceivedMessageDataE @ 0x10002bcfc
+0x10002bcfc:  d10183ff  sub x31, x31, #0x60
+0x10002bd00:  a9025ff8  .word 0xa9025ff8
+0x10002bd04:  a90357f6  .word 0xa90357f6
+0x10002bd08:  a9044ff4  .word 0xa9044ff4
+0x10002bd0c:  a9057bfd  .word 0xa9057bfd
+0x10002bd10:  910143fd  add x29, x31, #0x50
+0x10002bd14:  aa0103f5  orr x21, x31, x1
+0x10002bd18:  aa0003f4  orr x20, x31, x0
+0x10002bd1c:  90014c57  adrp x23, #0x29b3000
+0x10002bd20:  f9478ae8  ldr x8, [x23, #0xf10]
+0x10002bd24:  f9402516  ldr x22, [x8, #0x48]
+0x10002bd28:  f9400853  ldr x19, [x2, #0x10]
+0x10002bd2c:  b9400821  ldr w1, [x1, #0x8]
+0x10002bd30:  aa1303e0  orr x0, x31, x19
+0x10002bd34:  9481afef  b 0x102097cf0
+0x10002bd38:  948115b6  b 0x102071410
+0x10002bd3c:  39408408  ldrb w8, [x0, #0x21]
+0x10002bd40:  7103fd1f  cmp w8, #0xff
+0x10002bd44:  54000360  b.eq 0x10002bdb0
+0x10002bd48:  b9404289  ldr w9, [x20, #0x40]
+0x10002bd4c:  1ac82528  csel w8, w9, w8, cs
+0x10002bd50:  36000308  tbz x8, #0, 0x10002bdb0
+0x10002bd54:  948115af  b 0x102071410
+0x10002bd58:  3945d288  ldrb w8, [x20, #0x174]
+0x10002bd5c:  34000b28  cbz x8, 0x10002bec0
+0x10002bd60:  51000509  sub w9, w8, #0x1
+0x10002bd64:  b9416a88  ldr w8, [x20, #0x168]
+0x10002bd68:  6b29211f  subs w31, w8, #0xa48
+0x10002bd6c:  540014e9  b.ls 0x10002c008
+0x10002bd70:  92403d28  .word 0x92403d28
+0x10002bd74:  91000508  add x8, x8, #0x1
+0x10002bd78:  8b292e89  .word 0x8b292e89
+
+// [online] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_20msgScriptJoinHostAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002c00c
+0x10002c00c:  a9bd57f6  .word 0xa9bd57f6
+0x10002c010:  a9014ff4  .word 0xa9014ff4
+0x10002c014:  a9027bfd  .word 0xa9027bfd
+0x10002c018:  910083fd  add x29, x31, #0x20
+0x10002c01c:  d10f43ff  sub x31, x31, #0x3d0
+0x10002c020:  aa0303f4  orr x20, x31, x3
+0x10002c024:  aa0203f5  orr x21, x31, x2
+0x10002c028:  aa0103f3  orr x19, x31, x1
+0x10002c02c:  90013808  adrp x8, #0x272c000
+0x10002c030:  f9474908  ldr x8, [x8, #0xe90]
+0x10002c034:  f9400108  ldr x8, [x8, #0x0]
+0x10002c038:  f81d83a8  .word 0xf81d83a8
+0x10002c03c:  910043e0  add x0, x31, #0x10
+0x10002c040:  97ff8228  b 0x10000c8e0
+0x10002c044:  910043e0  add x0, x31, #0x10
+0x10002c048:  9100d3e1  add x1, x31, #0x34
+0x10002c04c:  52807282  movz w2, #0x394
+0x10002c050:  97ff8256  b 0x10000c9a8
+0x10002c054:  f0014c28  adrp x8, #0x29b3000
+0x10002c058:  b94add00  ldr w0, [x8, #0xadc]
+0x10002c05c:  910043e1  add x1, x31, #0x10
+0x10002c060:  94003263  b 0x1000389ec
+0x10002c064:  34000400  cbz x0, 0x10002c0e4
+0x10002c068:  910043e0  add x0, x31, #0x10
+0x10002c06c:  aa1503e1  orr x1, x31, x21
+0x10002c070:  9400343a  b 0x100039158
+0x10002c074:  36000380  tbz x0, #0, 0x10002c0e4
+0x10002c078:  910043e0  add x0, x31, #0x10
+0x10002c07c:  97ff825b  b 0x10000c9e8
+0x10002c080:  aa0003f5  orr x21, x31, x0
+0x10002c084:  94811717  b 0x102071ce0
+0x10002c088:  9100d3e2  add x2, x31, #0x34
+
+// [online] __ZN4rage25scriptHandlerNetComponent16HandleJoinAckMsgERKNS_16msgScriptJoinAckERKNS_19ReceivedMessageDataE @ 0x10002c118
+0x10002c118:  d100c3ff  sub x31, x31, #0x30
+0x10002c11c:  a9014ff4  .word 0xa9014ff4
+0x10002c120:  a9027bfd  .word 0xa9027bfd
+0x10002c124:  910083fd  add x29, x31, #0x20
+0x10002c128:  f0014c34  adrp x20, #0x29b3000
+0x10002c12c:  b9401009  ldr w9, [x0, #0x10]
+0x10002c130:  7100053f  cmp w9, #0x1
+0x10002c134:  540001cc  b.gt 0x10002c16c
+0x10002c138:  f9478a88  ldr x8, [x20, #0xf10]
+0x10002c13c:  f9402500  ldr x0, [x8, #0x48]
+0x10002c140:  b4000740  cbz x0, 0x10002c228
+0x10002c144:  f9400008  ldr x8, [x0, #0x0]
+0x10002c148:  90011f21  adrp x1, #0x2410000
+0x10002c14c:  9100f421  add x1, x1, #0x3d
+0x10002c150:  f9401903  ldr x3, [x8, #0x30]
+0x10002c154:  90011f22  adrp x2, #0x2410000
+0x10002c158:  91011442  add x2, x2, #0x45
+0x10002c15c:  a9427bfd  .word 0xa9427bfd
+0x10002c160:  a9414ff4  .word 0xa9414ff4
+0x10002c164:  9100c3ff  add x31, x31, #0x30
+0x10002c168:  d61f0060  .word 0xd61f0060
+0x10002c16c:  aa0103e8  orr x8, x31, x1
+0x10002c170:  f9400841  ldr x1, [x2, #0x10]
+0x10002c174:  b9400909  ldr w9, [x8, #0x8]
+0x10002c178:  7100053f  cmp w9, #0x1
+0x10002c17c:  5400024c  b.gt 0x10002c1c4
+0x10002c180:  34000489  cbz x9, 0x10002c210
+0x10002c184:  7100053f  cmp w9, #0x1
+0x10002c188:  54000501  b.ne 0x10002c228
+0x10002c18c:  39408429  ldrb w9, [x1, #0x21]
+0x10002c190:  5280002a  movz w10, #0x1
+0x10002c194:  1ac92149  csel w9, w10, w9, cs
+
+// [online] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_13msgScriptJoinEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002c260
+0x10002c260:  a9bd57f6  .word 0xa9bd57f6
+0x10002c264:  a9014ff4  .word 0xa9014ff4
+0x10002c268:  a9027bfd  .word 0xa9027bfd
+0x10002c26c:  910083fd  add x29, x31, #0x20
+0x10002c270:  d10f03ff  sub x31, x31, #0x3c0
+0x10002c274:  aa0303f4  orr x20, x31, x3
+0x10002c278:  aa0203e0  orr x0, x31, x2
+0x10002c27c:  aa0103f3  orr x19, x31, x1
+0x10002c280:  90013808  adrp x8, #0x272c000
+0x10002c284:  f9474908  ldr x8, [x8, #0xe90]
+0x10002c288:  f9400108  ldr x8, [x8, #0x0]
+0x10002c28c:  f81d83a8  .word 0xf81d83a8
+0x10002c290:  910093e1  add x1, x31, #0x24
+0x10002c294:  910083e3  add x3, x31, #0x20
+0x10002c298:  52807282  movz w2, #0x394
+0x10002c29c:  94003432  b 0x100039364
+0x10002c2a0:  34000300  cbz x0, 0x10002c300
+0x10002c2a4:  9481168f  b 0x102071ce0
+0x10002c2a8:  b94023e3  ldr w3, [x31, #0x20]
+0x10002c2ac:  52800035  movz w21, #0x1
+0x10002c2b0:  910093e2  add x2, x31, #0x24
+0x10002c2b4:  91007be5  add x5, x31, #0x1e
+0x10002c2b8:  aa1303e1  orr x1, x31, x19
+0x10002c2bc:  52800024  movz w4, #0x1
+0x10002c2c0:  aa1403e6  orr x6, x31, x20
+0x10002c2c4:  94811714  b 0x102071f14
+0x10002c2c8:  370001e0  tbz x0, #0, 0x10002c304
+0x10002c2cc:  f9400268  ldr x8, [x19, #0x0]
+0x10002c2d0:  f9401108  ldr x8, [x8, #0x20]
+0x10002c2d4:  aa1303e0  orr x0, x31, x19
+0x10002c2d8:  d63f0100  .word 0xd63f0100
+0x10002c2dc:  aa0003f4  orr x20, x31, x0
+
+// [online] __ZN4rage25scriptHandlerNetComponent20HandleJoinHostAckMsgERKNS_20msgScriptJoinHostAckERKNS_19ReceivedMessageDataE @ 0x10002c338
+0x10002c338:  a9bd57f6  .word 0xa9bd57f6
+0x10002c33c:  a9014ff4  .word 0xa9014ff4
+0x10002c340:  a9027bfd  .word 0xa9027bfd
+0x10002c344:  910083fd  add x29, x31, #0x20
+0x10002c348:  b9401008  ldr w8, [x0, #0x10]
+0x10002c34c:  7100051f  cmp w8, #0x1
+0x10002c350:  540001ec  b.gt 0x10002c38c
+0x10002c354:  f0014c28  adrp x8, #0x29b3000
+0x10002c358:  f9478908  ldr x8, [x8, #0xf10]
+0x10002c35c:  f9402500  ldr x0, [x8, #0x48]
+0x10002c360:  b40009a0  cbz x0, 0x10002c494
+0x10002c364:  f9400008  ldr x8, [x0, #0x0]
+0x10002c368:  90011f21  adrp x1, #0x2410000
+0x10002c36c:  9100f421  add x1, x1, #0x3d
+0x10002c370:  f9401903  ldr x3, [x8, #0x30]
+0x10002c374:  90011f22  adrp x2, #0x2410000
+0x10002c378:  91011442  add x2, x2, #0x45
+0x10002c37c:  a9427bfd  .word 0xa9427bfd
+0x10002c380:  a9414ff4  .word 0xa9414ff4
+0x10002c384:  a8c357f6  .word 0xa8c357f6
+0x10002c388:  d61f0060  .word 0xd61f0060
+0x10002c38c:  aa0103f4  orr x20, x31, x1
+0x10002c390:  aa0003f3  orr x19, x31, x0
+0x10002c394:  f9400856  ldr x22, [x2, #0x10]
+0x10002c398:  9481141e  b 0x102071410
+0x10002c39c:  394086c8  ldrb w8, [x22, #0x21]
+0x10002c3a0:  52800029  movz w9, #0x1
+0x10002c3a4:  1ac82128  csel w8, w9, w8, cs
+0x10002c3a8:  b9401669  ldr w9, [x19, #0x14]
+0x10002c3ac:  0a280128  .word 0x0a280128
+0x10002c3b0:  b9001668  str w8, [x19, #0x14]
+0x10002c3b4:  79432668  .word 0x79432668
+
+// [other] __ZN4rage25scriptHandlerNetComponent18HandleHandshakeMsgERKNS_18msgScriptHandshakeERKNS_19ReceivedMessageDataE @ 0x10002c4a4
+0x10002c4a4:  d10143ff  sub x31, x31, #0x50
+0x10002c4a8:  a90257f6  .word 0xa90257f6
+0x10002c4ac:  a9034ff4  .word 0xa9034ff4
+0x10002c4b0:  a9047bfd  .word 0xa9047bfd
+0x10002c4b4:  910103fd  add x29, x31, #0x40
+0x10002c4b8:  aa0003f4  orr x20, x31, x0
+0x10002c4bc:  f9400853  ldr x19, [x2, #0x10]
+0x10002c4c0:  39408668  ldrb w8, [x19, #0x21]
+0x10002c4c4:  7103fd1f  cmp w8, #0xff
+0x10002c4c8:  54000400  b.eq 0x10002c548
+0x10002c4cc:  f9400c55  ldr x21, [x2, #0x18]
+0x10002c4d0:  b9404289  ldr w9, [x20, #0x40]
+0x10002c4d4:  1ac82528  csel w8, w9, w8, cs
+0x10002c4d8:  370001a8  tbz x8, #0, 0x10002c50c
+0x10002c4dc:  b9401288  ldr w8, [x20, #0x10]
+0x10002c4e0:  51000908  sub w8, w8, #0x2
+0x10002c4e4:  7100191f  cmp w8, #0x6
+0x10002c4e8:  54000128  b.hi 0x10002c50c
+0x10002c4ec:  79c01022  .word 0x79c01022
+0x10002c4f0:  79c01423  .word 0x79c01423
+0x10002c4f4:  f9400288  ldr x8, [x20, #0x0]
+0x10002c4f8:  f9407508  ldr x8, [x8, #0xe8]
+0x10002c4fc:  aa1403e0  orr x0, x31, x20
+0x10002c500:  aa1303e1  orr x1, x31, x19
+0x10002c504:  d63f0100  .word 0xd63f0100
+0x10002c508:  34000200  cbz x0, 0x10002c548
+0x10002c50c:  948113c1  b 0x102071410
+0x10002c510:  39408408  ldrb w8, [x0, #0x21]
+0x10002c514:  7103fd1f  cmp w8, #0xff
+0x10002c518:  540000e0  b.eq 0x10002c534
+0x10002c51c:  b9404289  ldr w9, [x20, #0x40]
+0x10002c520:  1ac82528  csel w8, w9, w8, cs
+
+// [other] __ZN4rage25scriptHandlerNetComponent21HandleHandshakeAckMsgERKNS_21msgScriptHandshakeAckERKNS_19ReceivedMessageDataE @ 0x10002c660
+0x10002c660:  d10103ff  sub x31, x31, #0x40
+0x10002c664:  a90157f6  .word 0xa90157f6
+0x10002c668:  a9024ff4  .word 0xa9024ff4
+0x10002c66c:  a9037bfd  .word 0xa9037bfd
+0x10002c670:  9100c3fd  add x29, x31, #0x30
+0x10002c674:  f9400853  ldr x19, [x2, #0x10]
+0x10002c678:  b9400828  ldr w8, [x1, #0x8]
+0x10002c67c:  7100051f  cmp w8, #0x1
+0x10002c680:  540009cc  b.gt 0x10002c7b8
+0x10002c684:  34000f28  cbz x8, 0x10002c868
+0x10002c688:  7100051f  cmp w8, #0x1
+0x10002c68c:  54001581  b.ne 0x10002c93c
+0x10002c690:  39408668  ldrb w8, [x19, #0x21]
+0x10002c694:  52800029  movz w9, #0x1
+0x10002c698:  1ac82128  csel w8, w9, w8, cs
+0x10002c69c:  b9401409  ldr w9, [x0, #0x14]
+0x10002c6a0:  0a280128  .word 0x0a280128
+0x10002c6a4:  b9001408  str w8, [x0, #0x14]
+0x10002c6a8:  39408668  ldrb w8, [x19, #0x21]
+0x10002c6ac:  7103fd1f  cmp w8, #0xff
+0x10002c6b0:  540004c0  b.eq 0x10002c748
+0x10002c6b4:  b9404009  ldr w9, [x0, #0x40]
+0x10002c6b8:  1ac82528  csel w8, w9, w8, cs
+0x10002c6bc:  36000468  tbz x8, #0, 0x10002c748
+0x10002c6c0:  3945d008  ldrb w8, [x0, #0x174]
+0x10002c6c4:  34000568  cbz x8, 0x10002c770
+0x10002c6c8:  51000508  sub w8, w8, #0x1
+0x10002c6cc:  b9416809  ldr w9, [x0, #0x168]
+0x10002c6d0:  6b28213f  subs w31, w9, #0xa08
+0x10002c6d4:  540013e9  b.ls 0x10002c950
+0x10002c6d8:  92403d08  .word 0x92403d08
+0x10002c6dc:  91003508  add x8, x8, #0xd
+
+// [other] __ZN4rage25scriptHandlerNetComponent14HandleLeaveMsgERKNS_14msgScriptLeaveERKNS_19ReceivedMessageDataE @ 0x10002c954
+0x10002c954:  d100c3ff  sub x31, x31, #0x30
+0x10002c958:  a9014ff4  .word 0xa9014ff4
+0x10002c95c:  a9027bfd  .word 0xa9027bfd
+0x10002c960:  910083fd  add x29, x31, #0x20
+0x10002c964:  aa0003f3  orr x19, x31, x0
+0x10002c968:  f9400854  ldr x20, [x2, #0x10]
+0x10002c96c:  f9400008  ldr x8, [x0, #0x0]
+0x10002c970:  f9407d08  ldr x8, [x8, #0xf8]
+0x10002c974:  aa1403e1  orr x1, x31, x20
+0x10002c978:  52800002  movz w2, #0x0
+0x10002c97c:  d63f0100  .word 0xd63f0100
+0x10002c980:  f9400660  ldr x0, [x19, #0x8]
+0x10002c984:  f9400008  ldr x8, [x0, #0x0]
+0x10002c988:  f9401508  ldr x8, [x8, #0x28]
+0x10002c98c:  d63f0100  .word 0xd63f0100
+0x10002c990:  f90007e0  str x0, [x31, #0x8]
+0x10002c994:  f0014c28  adrp x8, #0x29b3000
+0x10002c998:  f9478900  ldr x0, [x8, #0xf10]
+0x10002c99c:  910023e2  add x2, x31, #0x8
+0x10002c9a0:  aa1403e1  orr x1, x31, x20
+0x10002c9a4:  d2800003  mov x3, #0x0
+0x10002c9a8:  97fff365  b 0x10002973c
+0x10002c9ac:  a9427bfd  .word 0xa9427bfd
+0x10002c9b0:  a9414ff4  .word 0xa9414ff4
+0x10002c9b4:  9100c3ff  add x31, x31, #0x30
+0x10002c9b8:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponent17HandleLeaveAckMsgERKNS_17msgScriptLeaveAckERKNS_19ReceivedMessageDataE @ 0x10002c9bc
+0x10002c9bc:  b9401008  ldr w8, [x0, #0x10]
+0x10002c9c0:  7100291f  cmp w8, #0xa
+0x10002c9c4:  7a441904  .word 0x7a441904
+0x10002c9c8:  54000101  b.ne 0x10002c9e8
+0x10002c9cc:  f9400848  ldr x8, [x2, #0x10]
+0x10002c9d0:  39408508  ldrb w8, [x8, #0x21]
+0x10002c9d4:  52800029  movz w9, #0x1
+0x10002c9d8:  1ac82128  csel w8, w9, w8, cs
+0x10002c9dc:  b9401409  ldr w9, [x0, #0x14]
+0x10002c9e0:  0a280128  .word 0x0a280128
+0x10002c9e4:  b9001408  str w8, [x0, #0x14]
+0x10002c9e8:  d65f03c0  ret x30
+
+// [online] __ZN4rage25scriptHandlerNetComponent16HandleBotJoinMsgERKNS_16msgScriptBotJoinERKNS_19ReceivedMessageDataE @ 0x10002c9ec
+0x10002c9ec:  d10143ff  sub x31, x31, #0x50
+0x10002c9f0:  a90257f6  .word 0xa90257f6
+0x10002c9f4:  a9034ff4  .word 0xa9034ff4
+0x10002c9f8:  a9047bfd  .word 0xa9047bfd
+0x10002c9fc:  910103fd  add x29, x31, #0x40
+0x10002ca00:  f9401808  ldr x8, [x0, #0x30]
+0x10002ca04:  b40009e8  cbz x8, 0x10002cb40
+0x10002ca08:  aa0003f4  orr x20, x31, x0
+0x10002ca0c:  f9400900  ldr x0, [x8, #0x10]
+0x10002ca10:  b4000980  cbz x0, 0x10002cb40
+0x10002ca14:  aa0103f5  orr x21, x31, x1
+0x10002ca18:  f9400853  ldr x19, [x2, #0x10]
+0x10002ca1c:  94813349  b 0x102079740
+0x10002ca20:  34000900  cbz x0, 0x10002cb40
+0x10002ca24:  b9401288  ldr w8, [x20, #0x10]
+0x10002ca28:  7100211f  cmp w8, #0x8
+0x10002ca2c:  540008a1  b.ne 0x10002cb40
+0x10002ca30:  39408668  ldrb w8, [x19, #0x21]
+0x10002ca34:  7103fd1f  cmp w8, #0xff
+0x10002ca38:  54000840  b.eq 0x10002cb40
+0x10002ca3c:  b9400aa1  ldr w1, [x21, #0x8]
+0x10002ca40:  aa1303e0  orr x0, x31, x19
+0x10002ca44:  9481acab  b 0x102097cf0
+0x10002ca48:  94811272  b 0x102071410
+0x10002ca4c:  3945d288  ldrb w8, [x20, #0x174]
+0x10002ca50:  34000788  cbz x8, 0x10002cb40
+0x10002ca54:  51000508  sub w8, w8, #0x1
+0x10002ca58:  b9416a89  ldr w9, [x20, #0x168]
+0x10002ca5c:  6b28213f  subs w31, w9, #0xa08
+0x10002ca60:  540007a9  b.ls 0x10002cb54
+0x10002ca64:  92403d08  .word 0x92403d08
+0x10002ca68:  91003508  add x8, x8, #0xd
+
+// [online] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_19msgScriptBotJoinAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002cb58
+0x10002cb58:  a9bd57f6  .word 0xa9bd57f6
+0x10002cb5c:  a9014ff4  .word 0xa9014ff4
+0x10002cb60:  a9027bfd  .word 0xa9027bfd
+0x10002cb64:  910083fd  add x29, x31, #0x20
+0x10002cb68:  d10f43ff  sub x31, x31, #0x3d0
+0x10002cb6c:  aa0303f4  orr x20, x31, x3
+0x10002cb70:  aa0203f5  orr x21, x31, x2
+0x10002cb74:  aa0103f3  orr x19, x31, x1
+0x10002cb78:  90013808  adrp x8, #0x272c000
+0x10002cb7c:  f9474908  ldr x8, [x8, #0xe90]
+0x10002cb80:  f9400108  ldr x8, [x8, #0x0]
+0x10002cb84:  f81d83a8  .word 0xf81d83a8
+0x10002cb88:  910043e0  add x0, x31, #0x10
+0x10002cb8c:  97ff7f55  b 0x10000c8e0
+0x10002cb90:  910043e0  add x0, x31, #0x10
+0x10002cb94:  9100d3e1  add x1, x31, #0x34
+0x10002cb98:  52807282  movz w2, #0x394
+0x10002cb9c:  97ff7f83  b 0x10000c9a8
+0x10002cba0:  f0014c28  adrp x8, #0x29b3000
+0x10002cba4:  b94c5d00  ldr w0, [x8, #0xc5c]
+0x10002cba8:  910043e1  add x1, x31, #0x10
+0x10002cbac:  94002f90  b 0x1000389ec
+0x10002cbb0:  34000400  cbz x0, 0x10002cc30
+0x10002cbb4:  910043e0  add x0, x31, #0x10
+0x10002cbb8:  aa1503e1  orr x1, x31, x21
+0x10002cbbc:  9400324f  b 0x1000394f8
+0x10002cbc0:  36000380  tbz x0, #0, 0x10002cc30
+0x10002cbc4:  910043e0  add x0, x31, #0x10
+0x10002cbc8:  97ff7f88  b 0x10000c9e8
+0x10002cbcc:  aa0003f5  orr x21, x31, x0
+0x10002cbd0:  94811444  b 0x102071ce0
+0x10002cbd4:  9100d3e2  add x2, x31, #0x34
+
+// [online] __ZN4rage25scriptHandlerNetComponent19HandleBotJoinAckMsgERKNS_19msgScriptBotJoinAckERKNS_19ReceivedMessageDataE @ 0x10002cc64
+0x10002cc64:  d10183ff  sub x31, x31, #0x60
+0x10002cc68:  a90167fa  .word 0xa90167fa
+0x10002cc6c:  a9025ff8  .word 0xa9025ff8
+0x10002cc70:  a90357f6  .word 0xa90357f6
+0x10002cc74:  a9044ff4  .word 0xa9044ff4
+0x10002cc78:  a9057bfd  .word 0xa9057bfd
+0x10002cc7c:  910143fd  add x29, x31, #0x50
+0x10002cc80:  aa0103f5  orr x21, x31, x1
+0x10002cc84:  aa0003f3  orr x19, x31, x0
+0x10002cc88:  f9400848  ldr x8, [x2, #0x10]
+0x10002cc8c:  f9401809  ldr x9, [x0, #0x30]
+0x10002cc90:  b4000049  cbz x9, 0x10002cc98
+0x10002cc94:  f9400929  ldr x9, [x9, #0x10]
+0x10002cc98:  f0014c38  adrp x24, #0x29b3000
+0x10002cc9c:  eb08013f  subs w31, w9, #0x200
+0x10002cca0:  54000220  b.eq 0x10002cce4
+0x10002cca4:  f9478b08  ldr x8, [x24, #0xf10]
+0x10002cca8:  f9402500  ldr x0, [x8, #0x48]
+0x10002ccac:  b4000bc0  cbz x0, 0x10002ce24
+0x10002ccb0:  f9400008  ldr x8, [x0, #0x0]
+0x10002ccb4:  90011f21  adrp x1, #0x2410000
+0x10002ccb8:  91017021  add x1, x1, #0x5c
+0x10002ccbc:  f9401903  ldr x3, [x8, #0x30]
+0x10002ccc0:  90011f22  adrp x2, #0x2410000
+0x10002ccc4:  91018c42  add x2, x2, #0x63
+0x10002ccc8:  a9457bfd  .word 0xa9457bfd
+0x10002cccc:  a9444ff4  .word 0xa9444ff4
+0x10002ccd0:  a94357f6  .word 0xa94357f6
+0x10002ccd4:  a9425ff8  .word 0xa9425ff8
+0x10002ccd8:  a94167fa  .word 0xa94167fa
+0x10002ccdc:  910183ff  add x31, x31, #0x60
+0x10002cce0:  d61f0060  .word 0xd61f0060
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_21msgScriptBotHandshakeEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002ce64
+0x10002ce64:  a9bd57f6  .word 0xa9bd57f6
+0x10002ce68:  a9014ff4  .word 0xa9014ff4
+0x10002ce6c:  a9027bfd  .word 0xa9027bfd
+0x10002ce70:  910083fd  add x29, x31, #0x20
+0x10002ce74:  d10f43ff  sub x31, x31, #0x3d0
+0x10002ce78:  aa0303f4  orr x20, x31, x3
+0x10002ce7c:  aa0203f5  orr x21, x31, x2
+0x10002ce80:  aa0103f3  orr x19, x31, x1
+0x10002ce84:  90013808  adrp x8, #0x272c000
+0x10002ce88:  f9474908  ldr x8, [x8, #0xe90]
+0x10002ce8c:  f9400108  ldr x8, [x8, #0x0]
+0x10002ce90:  f81d83a8  .word 0xf81d83a8
+0x10002ce94:  910043e0  add x0, x31, #0x10
+0x10002ce98:  97ff7e92  b 0x10000c8e0
+0x10002ce9c:  910043e0  add x0, x31, #0x10
+0x10002cea0:  9100d3e1  add x1, x31, #0x34
+0x10002cea4:  52807282  movz w2, #0x394
+0x10002cea8:  97ff7ec0  b 0x10000c9a8
+0x10002ceac:  f0014c28  adrp x8, #0x29b3000
+0x10002ceb0:  b94c9d00  ldr w0, [x8, #0xc9c]
+0x10002ceb4:  910043e1  add x1, x31, #0x10
+0x10002ceb8:  94002ecd  b 0x1000389ec
+0x10002cebc:  34000400  cbz x0, 0x10002cf3c
+0x10002cec0:  910043e0  add x0, x31, #0x10
+0x10002cec4:  aa1503e1  orr x1, x31, x21
+0x10002cec8:  940031db  b 0x100039634
+0x10002cecc:  36000380  tbz x0, #0, 0x10002cf3c
+0x10002ced0:  910043e0  add x0, x31, #0x10
+0x10002ced4:  97ff7ec5  b 0x10000c9e8
+0x10002ced8:  aa0003f5  orr x21, x31, x0
+0x10002cedc:  94811381  b 0x102071ce0
+0x10002cee0:  9100d3e2  add x2, x31, #0x34
+
+// [other] __ZN4rage25scriptHandlerNetComponent12AddPlayerBotERKNS_9netPlayerE @ 0x10002cf70
+0x10002cf70:  d10103ff  sub x31, x31, #0x40
+0x10002cf74:  a90157f6  .word 0xa90157f6
+0x10002cf78:  a9024ff4  .word 0xa9024ff4
+0x10002cf7c:  a9037bfd  .word 0xa9037bfd
+0x10002cf80:  9100c3fd  add x29, x31, #0x30
+0x10002cf84:  aa0103f3  orr x19, x31, x1
+0x10002cf88:  aa0003f4  orr x20, x31, x0
+0x10002cf8c:  aa0103e0  orr x0, x31, x1
+0x10002cf90:  94811b72  b 0x102073d58
+0x10002cf94:  34000540  cbz x0, 0x10002d03c
+0x10002cf98:  aa1303e0  orr x0, x31, x19
+0x10002cf9c:  948131e9  b 0x102079740
+0x10002cfa0:  340004e0  cbz x0, 0x10002d03c
+0x10002cfa4:  b9401288  ldr w8, [x20, #0x10]
+0x10002cfa8:  7100211f  cmp w8, #0x8
+0x10002cfac:  54000481  b.ne 0x10002d03c
+0x10002cfb0:  f9401a88  ldr x8, [x20, #0x30]
+0x10002cfb4:  b4000448  cbz x8, 0x10002d03c
+0x10002cfb8:  f9400908  ldr x8, [x8, #0x10]
+0x10002cfbc:  b4000408  cbz x8, 0x10002d03c
+0x10002cfc0:  94811114  b 0x102071410
+0x10002cfc4:  39408409  ldrb w9, [x0, #0x21]
+0x10002cfc8:  7103fd3f  cmp w9, #0xff
+0x10002cfcc:  54000380  b.eq 0x10002d03c
+0x10002cfd0:  b9404288  ldr w8, [x20, #0x40]
+0x10002cfd4:  1ac92509  csel w9, w8, w9, cs
+0x10002cfd8:  36000329  tbz x9, #0, 0x10002d03c
+0x10002cfdc:  39408669  ldrb w9, [x19, #0x21]
+0x10002cfe0:  7103fd3f  cmp w9, #0xff
+0x10002cfe4:  54000060  b.eq 0x10002cff0
+0x10002cfe8:  1ac92508  csel w8, w8, w9, cs
+0x10002cfec:  37000288  tbz x8, #0, 0x10002d03c
+
+// [other] __ZN4rage25scriptHandlerNetComponent21HandleBotHandshakeMsgERKNS_21msgScriptBotHandshakeERKNS_19ReceivedMessageDataE @ 0x10002d050
+0x10002d050:  d100c3ff  sub x31, x31, #0x30
+0x10002d054:  a9014ff4  .word 0xa9014ff4
+0x10002d058:  a9027bfd  .word 0xa9027bfd
+0x10002d05c:  910083fd  add x29, x31, #0x20
+0x10002d060:  a9415053  .word 0xa9415053
+0x10002d064:  39408668  ldrb w8, [x19, #0x21]
+0x10002d068:  7103fd1f  cmp w8, #0xff
+0x10002d06c:  54000220  b.eq 0x10002d0b0
+0x10002d070:  b9401009  ldr w9, [x0, #0x10]
+0x10002d074:  7100213f  cmp w9, #0x8
+0x10002d078:  540001cb  b.lt 0x10002d0b0
+0x10002d07c:  54000301  b.ne 0x10002d0dc
+0x10002d080:  b9404009  ldr w9, [x0, #0x40]
+0x10002d084:  1ac82528  csel w8, w9, w8, cs
+0x10002d088:  370002a8  tbz x8, #0, 0x10002d0dc
+0x10002d08c:  79c01022  .word 0x79c01022
+0x10002d090:  79c01423  .word 0x79c01423
+0x10002d094:  f9400008  ldr x8, [x0, #0x0]
+0x10002d098:  f9407504  ldr x4, [x8, #0xe8]
+0x10002d09c:  aa1303e1  orr x1, x31, x19
+0x10002d0a0:  a9427bfd  .word 0xa9427bfd
+0x10002d0a4:  a9414ff4  .word 0xa9414ff4
+0x10002d0a8:  9100c3ff  add x31, x31, #0x30
+0x10002d0ac:  d61f0080  .word 0xd61f0080
+0x10002d0b0:  f9400400  ldr x0, [x0, #0x8]
+0x10002d0b4:  f9400008  ldr x8, [x0, #0x0]
+0x10002d0b8:  f9401508  ldr x8, [x8, #0x28]
+0x10002d0bc:  d63f0100  .word 0xd63f0100
+0x10002d0c0:  f90007e0  str x0, [x31, #0x8]
+0x10002d0c4:  d0014c28  adrp x8, #0x29b3000
+0x10002d0c8:  f9478900  ldr x0, [x8, #0xf10]
+0x10002d0cc:  910023e2  add x2, x31, #0x8
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_24msgScriptBotHandshakeAckEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002d0ec
+0x10002d0ec:  a9bc6ffc  .word 0xa9bc6ffc
+0x10002d0f0:  a90157f6  .word 0xa90157f6
+0x10002d0f4:  a9024ff4  .word 0xa9024ff4
+0x10002d0f8:  a9037bfd  .word 0xa9037bfd
+0x10002d0fc:  9100c3fd  add x29, x31, #0x30
+0x10002d100:  d10f43ff  sub x31, x31, #0x3d0
+0x10002d104:  aa0303f4  orr x20, x31, x3
+0x10002d108:  aa0203f5  orr x21, x31, x2
+0x10002d10c:  aa0103f3  orr x19, x31, x1
+0x10002d110:  f00137e8  adrp x8, #0x272c000
+0x10002d114:  f9474908  ldr x8, [x8, #0xe90]
+0x10002d118:  f9400108  ldr x8, [x8, #0x0]
+0x10002d11c:  f81c83a8  .word 0xf81c83a8
+0x10002d120:  910043e0  add x0, x31, #0x10
+0x10002d124:  97ff7def  b 0x10000c8e0
+0x10002d128:  910043e0  add x0, x31, #0x10
+0x10002d12c:  9100d3e1  add x1, x31, #0x34
+0x10002d130:  52807282  movz w2, #0x394
+0x10002d134:  97ff7e1d  b 0x10000c9a8
+0x10002d138:  d0014c28  adrp x8, #0x29b3000
+0x10002d13c:  b94cdd00  ldr w0, [x8, #0xcdc]
+0x10002d140:  910043e1  add x1, x31, #0x10
+0x10002d144:  94002e2a  b 0x1000389ec
+0x10002d148:  36000400  tbz x0, #0, 0x10002d1c8
+0x10002d14c:  f94002a0  ldr x0, [x21, #0x0]
+0x10002d150:  f9400008  ldr x8, [x0, #0x0]
+0x10002d154:  f9402108  ldr x8, [x8, #0x40]
+0x10002d158:  910043e1  add x1, x31, #0x10
+0x10002d15c:  d63f0100  .word 0xd63f0100
+0x10002d160:  910043e0  add x0, x31, #0x10
+0x10002d164:  97ff7e21  b 0x10000c9e8
+0x10002d168:  aa0003f6  orr x22, x31, x0
+
+// [other] __ZN4rage25scriptHandlerNetComponent24HandleBotHandshakeAckMsgERKNS_24msgScriptBotHandshakeAckERKNS_19ReceivedMessageDataE @ 0x10002d204
+0x10002d204:  d10103ff  sub x31, x31, #0x40
+0x10002d208:  a90157f6  .word 0xa90157f6
+0x10002d20c:  a9024ff4  .word 0xa9024ff4
+0x10002d210:  a9037bfd  .word 0xa9037bfd
+0x10002d214:  9100c3fd  add x29, x31, #0x30
+0x10002d218:  b9401008  ldr w8, [x0, #0x10]
+0x10002d21c:  7100211f  cmp w8, #0x8
+0x10002d220:  540005e1  b.ne 0x10002d2dc
+0x10002d224:  f9400853  ldr x19, [x2, #0x10]
+0x10002d228:  39408668  ldrb w8, [x19, #0x21]
+0x10002d22c:  7103fd1f  cmp w8, #0xff
+0x10002d230:  54000560  b.eq 0x10002d2dc
+0x10002d234:  f9400c54  ldr x20, [x2, #0x18]
+0x10002d238:  39408689  ldrb w9, [x20, #0x21]
+0x10002d23c:  7103fd3f  cmp w9, #0xff
+0x10002d240:  540004e0  b.eq 0x10002d2dc
+0x10002d244:  b940400a  ldr w10, [x0, #0x40]
+0x10002d248:  1ac92549  csel w9, w10, w9, cs
+0x10002d24c:  36000489  tbz x9, #0, 0x10002d2dc
+0x10002d250:  1ac82548  csel w8, w10, w8, cs
+0x10002d254:  36000448  tbz x8, #0, 0x10002d2dc
+0x10002d258:  3945d008  ldrb w8, [x0, #0x174]
+0x10002d25c:  34000408  cbz x8, 0x10002d2dc
+0x10002d260:  51000509  sub w9, w8, #0x1
+0x10002d264:  b9416808  ldr w8, [x0, #0x168]
+0x10002d268:  6b29211f  subs w31, w8, #0xa48
+0x10002d26c:  54000429  b.ls 0x10002d2f0
+0x10002d270:  92403d28  .word 0x92403d28
+0x10002d274:  91000508  add x8, x8, #0x1
+0x10002d278:  8b292c09  .word 0x8b292c09
+0x10002d27c:  9101a129  add x9, x9, #0x68
+0x10002d280:  14000005  b 0x10002d294
+
+// [other] __ZN4rage25scriptHandlerNetComponent17HandleBotLeaveMsgERKNS_17msgScriptBotLeaveERKNS_19ReceivedMessageDataE @ 0x10002d2f4
+0x10002d2f4:  f9400841  ldr x1, [x2, #0x10]
+0x10002d2f8:  39408428  ldrb w8, [x1, #0x21]
+0x10002d2fc:  7103fd1f  cmp w8, #0xff
+0x10002d300:  540000e0  b.eq 0x10002d31c
+0x10002d304:  b9404009  ldr w9, [x0, #0x40]
+0x10002d308:  1ac82528  csel w8, w9, w8, cs
+0x10002d30c:  36000088  tbz x8, #0, 0x10002d31c
+0x10002d310:  f9400008  ldr x8, [x0, #0x0]
+0x10002d314:  f9407902  ldr x2, [x8, #0xf0]
+0x10002d318:  d61f0040  .word 0xd61f0040
+0x10002d31c:  d65f03c0  ret x30
+
+// [other] __ZN4rage25scriptHandlerNetComponent20HandleMigrateHostMsgERKNS_20msgScriptMigrateHostERKNS_19ReceivedMessageDataE @ 0x10002d320
+0x10002d320:  d100c3ff  sub x31, x31, #0x30
+0x10002d324:  a9014ff4  .word 0xa9014ff4
+0x10002d328:  a9027bfd  .word 0xa9027bfd
+0x10002d32c:  910083fd  add x29, x31, #0x20
+0x10002d330:  a9414c54  .word 0xa9414c54
+0x10002d334:  79401028  .word 0x79401028
+0x10002d338:  79408809  .word 0x79408809
+0x10002d33c:  6b09011f  subs w31, w8, #0x240
+0x10002d340:  54000163  b.cc 0x10002d36c
+0x10002d344:  b9401008  ldr w8, [x0, #0x10]
+0x10002d348:  7100211f  cmp w8, #0x8
+0x10002d34c:  54000101  b.ne 0x10002d36c
+0x10002d350:  79432408  .word 0x79432408
+0x10002d354:  370000c8  tbz x8, #0, 0x10002d36c
+0x10002d358:  f9401809  ldr x9, [x0, #0x30]
+0x10002d35c:  b4000049  cbz x9, 0x10002d364
+0x10002d360:  f9400929  ldr x9, [x9, #0x10]
+0x10002d364:  eb14013f  subs w31, w9, #0x500
+0x10002d368:  54000200  b.eq 0x10002d3a8
+0x10002d36c:  f9400400  ldr x0, [x0, #0x8]
+0x10002d370:  f9400008  ldr x8, [x0, #0x0]
+0x10002d374:  f9401508  ldr x8, [x8, #0x28]
+0x10002d378:  d63f0100  .word 0xd63f0100
+0x10002d37c:  f90007e0  str x0, [x31, #0x8]
+0x10002d380:  d0014c28  adrp x8, #0x29b3000
+0x10002d384:  f9478900  ldr x0, [x8, #0xf10]
+0x10002d388:  910023e2  add x2, x31, #0x8
+0x10002d38c:  aa1403e1  orr x1, x31, x20
+0x10002d390:  aa1303e3  orr x3, x31, x19
+0x10002d394:  97fff16b  b 0x100029940
+0x10002d398:  a9427bfd  .word 0xa9427bfd
+0x10002d39c:  a9414ff4  .word 0xa9414ff4
+
+// [other] __ZN4rage25scriptHandlerNetComponent27HandleMigrateHostFailAckMsgERKNS_27msgScriptMigrateHostFailAckERKNS_19ReceivedMessageDataE @ 0x10002d400
+0x10002d400:  f9402808  ldr x8, [x0, #0x50]
+0x10002d404:  f9400849  ldr x9, [x2, #0x10]
+0x10002d408:  f100011f  cmp w8, #0x0
+0x10002d40c:  fa491104  .word 0xfa491104
+0x10002d410:  54000161  b.ne 0x10002d43c
+0x10002d414:  39464408  ldrb w8, [x0, #0x191]
+0x10002d418:  7100091f  cmp w8, #0x2
+0x10002d41c:  54000101  b.ne 0x10002d43c
+0x10002d420:  b9401008  ldr w8, [x0, #0x10]
+0x10002d424:  7100211f  cmp w8, #0x8
+0x10002d428:  54000061  b.ne 0x10002d434
+0x10002d42c:  79432408  .word 0x79432408
+0x10002d430:  36000088  tbz x8, #0, 0x10002d440
+0x10002d434:  f900281f  str x31, [x0, #0x50]
+0x10002d438:  3906441f  strb w31, [x0, #0x191]
+0x10002d43c:  d65f03c0  ret x30
+0x10002d440:  a9be4ff4  .word 0xa9be4ff4
+0x10002d444:  a9017bfd  .word 0xa9017bfd
+0x10002d448:  910043fd  add x29, x31, #0x10
+0x10002d44c:  d0014c28  adrp x8, #0x29b3000
+0x10002d450:  f9478908  ldr x8, [x8, #0xf10]
+0x10002d454:  f9402508  ldr x8, [x8, #0x48]
+0x10002d458:  b4000168  cbz x8, 0x10002d484
+0x10002d45c:  f9400408  ldr x8, [x0, #0x8]
+0x10002d460:  f9400109  ldr x9, [x8, #0x0]
+0x10002d464:  f9401529  ldr x9, [x9, #0x28]
+0x10002d468:  aa0003f3  orr x19, x31, x0
+0x10002d46c:  aa0803e0  orr x0, x31, x8
+0x10002d470:  d63f0120  .word 0xd63f0120
+0x10002d474:  f9400008  ldr x8, [x0, #0x0]
+0x10002d478:  f9401908  ldr x8, [x8, #0x30]
+0x10002d47c:  d63f0100  .word 0xd63f0100
+
+// [other] __ZN4rage25scriptHandlerNetComponent20HandleHostRequestMsgERKNS_20msgScriptHostRequestERKNS_19ReceivedMessageDataE @ 0x10002d4e0
+0x10002d4e0:  a9be4ff4  .word 0xa9be4ff4
+0x10002d4e4:  a9017bfd  .word 0xa9017bfd
+0x10002d4e8:  910043fd  add x29, x31, #0x10
+0x10002d4ec:  f9401808  ldr x8, [x0, #0x30]
+0x10002d4f0:  b4000368  cbz x8, 0x10002d55c
+0x10002d4f4:  f9400853  ldr x19, [x2, #0x10]
+0x10002d4f8:  f9400908  ldr x8, [x8, #0x10]
+0x10002d4fc:  eb13011f  subs w31, w8, #0x4c0
+0x10002d500:  fa401904  .word 0xfa401904
+0x10002d504:  540002c0  b.eq 0x10002d55c
+0x10002d508:  aa0003f4  orr x20, x31, x0
+0x10002d50c:  aa0803e0  orr x0, x31, x8
+0x10002d510:  9481308c  b 0x102079740
+0x10002d514:  34000240  cbz x0, 0x10002d55c
+0x10002d518:  aa1403e8  orr x8, x31, x20
+0x10002d51c:  79432689  .word 0x79432689
+0x10002d520:  5280140a  movz w10, #0xa0
+0x10002d524:  6a0a013f  .word 0x6a0a013f
+0x10002d528:  540001a1  b.ne 0x10002d55c
+0x10002d52c:  f9400500  ldr x0, [x8, #0x8]
+0x10002d530:  52800001  movz w1, #0x0
+0x10002d534:  97ffe14e  b 0x100025a6c
+0x10002d538:  34000120  cbz x0, 0x10002d55c
+0x10002d53c:  aa1403e0  orr x0, x31, x20
+0x10002d540:  b901729f  str w31, [x20, #0x170]
+0x10002d544:  f9400288  ldr x8, [x20, #0x0]
+0x10002d548:  f9401502  ldr x2, [x8, #0x28]
+0x10002d54c:  aa1303e1  orr x1, x31, x19
+0x10002d550:  a9417bfd  .word 0xa9417bfd
+0x10002d554:  a8c24ff4  .word 0xa8c24ff4
+0x10002d558:  d61f0040  .word 0xd61f0040
+0x10002d55c:  a9417bfd  .word 0xa9417bfd
+
+// [other] __ZN4rage25scriptHandlerNetComponent16HandleNewHostMsgERKNS_16msgScriptNewHostERKNS_19ReceivedMessageDataE @ 0x10002d568
+0x10002d568:  aa0103e8  orr x8, x31, x1
+0x10002d56c:  f9400841  ldr x1, [x2, #0x10]
+0x10002d570:  f9401809  ldr x9, [x0, #0x30]
+0x10002d574:  b4000049  cbz x9, 0x10002d57c
+0x10002d578:  f9400929  ldr x9, [x9, #0x10]
+0x10002d57c:  79401102  .word 0x79401102
+0x10002d580:  79408808  .word 0x79408808
+0x10002d584:  eb01013f  subs w31, w9, #0x40
+0x10002d588:  54000180  b.eq 0x10002d5b8
+0x10002d58c:  6b08005f  subs w31, w2, #0x200
+0x10002d590:  54000189  b.ls 0x10002d5c0
+0x10002d594:  b9401008  ldr w8, [x0, #0x10]
+0x10002d598:  7100111f  cmp w8, #0x4
+0x10002d59c:  5400018c  b.gt 0x10002d5cc
+0x10002d5a0:  f9402808  ldr x8, [x0, #0x50]
+0x10002d5a4:  eb01011f  subs w31, w8, #0x40
+0x10002d5a8:  540000c0  b.eq 0x10002d5c0
+0x10002d5ac:  f900281f  str x31, [x0, #0x50]
+0x10002d5b0:  3906441f  strb w31, [x0, #0x191]
+0x10002d5b4:  d65f03c0  ret x30
+0x10002d5b8:  6b08005f  subs w31, w2, #0x200
+0x10002d5bc:  54000042  b.cs 0x10002d5c4
+0x10002d5c0:  d65f03c0  ret x30
+0x10002d5c4:  79008802  .word 0x79008802
+0x10002d5c8:  d65f03c0  ret x30
+0x10002d5cc:  f9400008  ldr x8, [x0, #0x0]
+0x10002d5d0:  f9408104  ldr x4, [x8, #0x100]
+0x10002d5d4:  52800023  movz w3, #0x1
+0x10002d5d8:  d61f0080  .word 0xd61f0080
+
+// [other] __ZN4rage25scriptHandlerNetComponent19HandleVerifyHostMsgERKNS_19msgScriptVerifyHostERKNS_19ReceivedMessageDataE @ 0x10002d5dc
+0x10002d5dc:  d10103ff  sub x31, x31, #0x40
+0x10002d5e0:  a90157f6  .word 0xa90157f6
+0x10002d5e4:  a9024ff4  .word 0xa9024ff4
+0x10002d5e8:  a9037bfd  .word 0xa9037bfd
+0x10002d5ec:  9100c3fd  add x29, x31, #0x30
+0x10002d5f0:  aa0103f5  orr x21, x31, x1
+0x10002d5f4:  aa0003f4  orr x20, x31, x0
+0x10002d5f8:  f9400853  ldr x19, [x2, #0x10]
+0x10002d5fc:  f9401808  ldr x8, [x0, #0x30]
+0x10002d600:  b4000108  cbz x8, 0x10002d620
+0x10002d604:  f9400900  ldr x0, [x8, #0x10]
+0x10002d608:  b40000c0  cbz x0, 0x10002d620
+0x10002d60c:  9481304d  b 0x102079740
+0x10002d610:  36000080  tbz x0, #0, 0x10002d620
+0x10002d614:  52800036  movz w22, #0x1
+0x10002d618:  52800035  movz w21, #0x1
+0x10002d61c:  14000032  b 0x10002d6e4
+0x10002d620:  b9401288  ldr w8, [x20, #0x10]
+0x10002d624:  7100111f  cmp w8, #0x4
+0x10002d628:  5400012c  b.gt 0x10002d64c
+0x10002d62c:  f9402a88  ldr x8, [x20, #0x50]
+0x10002d630:  eb13011f  subs w31, w8, #0x4c0
+0x10002d634:  54000540  b.eq 0x10002d6dc
+0x10002d638:  52800016  movz w22, #0x0
+0x10002d63c:  52800015  movz w21, #0x0
+0x10002d640:  f9002a9f  str x31, [x20, #0x50]
+0x10002d644:  3906469f  strb w31, [x20, #0x191]
+0x10002d648:  14000027  b 0x10002d6e4
+0x10002d64c:  7100191f  cmp w8, #0x6
+0x10002d650:  540000c8  b.hi 0x10002d668
+0x10002d654:  52800015  movz w21, #0x0
+0x10002d658:  f9402a88  ldr x8, [x20, #0x50]
+
+// [other] __ZN4rage25scriptHandlerNetComponent22HandleVerifyHostAckMsgERKNS_22msgScriptVerifyHostAckERKNS_19ReceivedMessageDataE @ 0x10002d770
+0x10002d770:  aa0103e8  orr x8, x31, x1
+0x10002d774:  f9400841  ldr x1, [x2, #0x10]
+0x10002d778:  39408429  ldrb w9, [x1, #0x21]
+0x10002d77c:  5280002a  movz w10, #0x1
+0x10002d780:  1ac92149  csel w9, w10, w9, cs
+0x10002d784:  b940140a  ldr w10, [x0, #0x14]
+0x10002d788:  0a290149  .word 0x0a290149
+0x10002d78c:  b9001409  str w9, [x0, #0x14]
+0x10002d790:  39402109  ldrb w9, [x8, #0x8]
+0x10002d794:  7100053f  cmp w9, #0x1
+0x10002d798:  540001e1  b.ne 0x10002d7d4
+0x10002d79c:  39403109  ldrb w9, [x8, #0xc]
+0x10002d7a0:  7100053f  cmp w9, #0x1
+0x10002d7a4:  54000261  b.ne 0x10002d7f0
+0x10002d7a8:  f9401809  ldr x9, [x0, #0x30]
+0x10002d7ac:  b40000a9  cbz x9, 0x10002d7c0
+0x10002d7b0:  f9400929  ldr x9, [x9, #0x10]
+0x10002d7b4:  f100013f  cmp w9, #0x0
+0x10002d7b8:  fa411120  .word 0xfa411120
+0x10002d7bc:  54000180  b.eq 0x10002d7ec
+0x10002d7c0:  79401502  .word 0x79401502
+0x10002d7c4:  f9400008  ldr x8, [x0, #0x0]
+0x10002d7c8:  f9408104  ldr x4, [x8, #0x100]
+0x10002d7cc:  52800023  movz w3, #0x1
+0x10002d7d0:  d61f0080  .word 0xd61f0080
+0x10002d7d4:  79401508  .word 0x79401508
+0x10002d7d8:  79408809  .word 0x79408809
+0x10002d7dc:  6b09011f  subs w31, w8, #0x240
+0x10002d7e0:  54000069  b.ls 0x10002d7ec
+0x10002d7e4:  11000508  add w8, w8, #0x1
+0x10002d7e8:  79008808  .word 0x79008808
+0x10002d7ec:  d65f03c0  ret x30
+
+// [online] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_16msgScriptBotJoinEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002d800
+0x10002d800:  a9bd57f6  .word 0xa9bd57f6
+0x10002d804:  a9014ff4  .word 0xa9014ff4
+0x10002d808:  a9027bfd  .word 0xa9027bfd
+0x10002d80c:  910083fd  add x29, x31, #0x20
+0x10002d810:  d10f43ff  sub x31, x31, #0x3d0
+0x10002d814:  aa0303f4  orr x20, x31, x3
+0x10002d818:  aa0203f5  orr x21, x31, x2
+0x10002d81c:  aa0103f3  orr x19, x31, x1
+0x10002d820:  f00137e8  adrp x8, #0x272c000
+0x10002d824:  f9474908  ldr x8, [x8, #0xe90]
+0x10002d828:  f9400108  ldr x8, [x8, #0x0]
+0x10002d82c:  f81d83a8  .word 0xf81d83a8
+0x10002d830:  910043e0  add x0, x31, #0x10
+0x10002d834:  97ff7c2b  b 0x10000c8e0
+0x10002d838:  910043e0  add x0, x31, #0x10
+0x10002d83c:  9100d3e1  add x1, x31, #0x34
+0x10002d840:  52807282  movz w2, #0x394
+0x10002d844:  97ff7c59  b 0x10000c9a8
+0x10002d848:  d0014c28  adrp x8, #0x29b3000
+0x10002d84c:  b94c1d00  ldr w0, [x8, #0xc1c]
+0x10002d850:  910043e1  add x1, x31, #0x10
+0x10002d854:  94002c66  b 0x1000389ec
+0x10002d858:  340004c0  cbz x0, 0x10002d8f0
+0x10002d85c:  f94002a0  ldr x0, [x21, #0x0]
+0x10002d860:  f9400008  ldr x8, [x0, #0x0]
+0x10002d864:  f9402108  ldr x8, [x8, #0x40]
+0x10002d868:  910043e1  add x1, x31, #0x10
+0x10002d86c:  d63f0100  .word 0xd63f0100
+0x10002d870:  b9400aa1  ldr w1, [x21, #0x8]
+0x10002d874:  910043e0  add x0, x31, #0x10
+0x10002d878:  528000c2  movz w2, #0x6
+0x10002d87c:  94002eec  b 0x10003942c
+
+// [other] __ZN4rage25scriptHandlerNetComponent25RegisterHostBroadcastDataEPjjb @ 0x10002d924
+0x10002d924:  d10143ff  sub x31, x31, #0x50
+0x10002d928:  a9015ff8  .word 0xa9015ff8
+0x10002d92c:  a90257f6  .word 0xa90257f6
+0x10002d930:  a9034ff4  .word 0xa9034ff4
+0x10002d934:  a9047bfd  .word 0xa9047bfd
+0x10002d938:  910103fd  add x29, x31, #0x40
+0x10002d93c:  aa0303f5  orr x21, x31, x3
+0x10002d940:  aa0203f6  orr x22, x31, x2
+0x10002d944:  aa0103f7  orr x23, x31, x1
+0x10002d948:  aa0003f4  orr x20, x31, x0
+0x10002d94c:  d0014c28  adrp x8, #0x29b3000
+0x10002d950:  f9478908  ldr x8, [x8, #0xf10]
+0x10002d954:  f9402513  ldr x19, [x8, #0x48]
+0x10002d958:  b4000113  cbz x19, 0x10002d978
+0x10002d95c:  f9400680  ldr x0, [x20, #0x8]
+0x10002d960:  f9400008  ldr x8, [x0, #0x0]
+0x10002d964:  f9401508  ldr x8, [x8, #0x28]
+0x10002d968:  d63f0100  .word 0xd63f0100
+0x10002d96c:  f9400008  ldr x8, [x0, #0x0]
+0x10002d970:  f9401908  ldr x8, [x8, #0x30]
+0x10002d974:  d63f0100  .word 0xd63f0100
+0x10002d978:  948110e3  b 0x102071d04
+0x10002d97c:  f9400683  ldr x3, [x20, #0x8]
+0x10002d980:  39463e84  ldrb w4, [x20, #0x18f]
+0x10002d984:  11000488  add w8, w4, #0x1
+0x10002d988:  39063e88  strb w8, [x20, #0x18f]
+0x10002d98c:  aa1703e1  orr x1, x31, x23
+0x10002d990:  aa1603e2  orr x2, x31, x22
+0x10002d994:  aa1503e5  orr x5, x31, x21
+0x10002d998:  94812267  b 0x102076334
+0x10002d99c:  b4000760  cbz x0, 0x10002da88
+0x10002d9a0:  aa0003f5  orr x21, x31, x0
+
+// [other] __ZN4rage25scriptHandlerNetComponent27RegisterPlayerBroadcastDataEPjjb @ 0x10002dae8
+0x10002dae8:  d10143ff  sub x31, x31, #0x50
+0x10002daec:  a9015ff8  .word 0xa9015ff8
+0x10002daf0:  a90257f6  .word 0xa90257f6
+0x10002daf4:  a9034ff4  .word 0xa9034ff4
+0x10002daf8:  a9047bfd  .word 0xa9047bfd
+0x10002dafc:  910103fd  add x29, x31, #0x40
+0x10002db00:  aa0303f3  orr x19, x31, x3
+0x10002db04:  aa0203f4  orr x20, x31, x2
+0x10002db08:  aa0103f5  orr x21, x31, x1
+0x10002db0c:  aa0003f6  orr x22, x31, x0
+0x10002db10:  d0014c28  adrp x8, #0x29b3000
+0x10002db14:  f9478908  ldr x8, [x8, #0xf10]
+0x10002db18:  f9402517  ldr x23, [x8, #0x48]
+0x10002db1c:  b4000237  cbz x23, 0x10002db60
+0x10002db20:  f94006c0  ldr x0, [x22, #0x8]
+0x10002db24:  f9400008  ldr x8, [x0, #0x0]
+0x10002db28:  f9401508  ldr x8, [x8, #0x28]
+0x10002db2c:  d63f0100  .word 0xd63f0100
+0x10002db30:  f9400008  ldr x8, [x0, #0x0]
+0x10002db34:  f9401908  ldr x8, [x8, #0x30]
+0x10002db38:  d63f0100  .word 0xd63f0100
+0x10002db3c:  f94002e8  ldr x8, [x23, #0x0]
+0x10002db40:  f9401908  ldr x8, [x8, #0x30]
+0x10002db44:  f0011f01  adrp x1, #0x2410000
+0x10002db48:  9101d021  add x1, x1, #0x74
+0x10002db4c:  f90003f4  str x20, [x31, #0x0]
+0x10002db50:  d0011f02  adrp x2, #0x240f000
+0x10002db54:  911bc442  add x2, x2, #0x6f1
+0x10002db58:  aa1703e0  orr x0, x31, x23
+0x10002db5c:  d63f0100  .word 0xd63f0100
+0x10002db60:  94811069  b 0x102071d04
+0x10002db64:  f94006c3  ldr x3, [x22, #0x8]
+
+// [other] __ZN4rage25scriptHandlerNetComponent30TagForDebugPlayerBroadcastDataEb @ 0x10002db98
+0x10002db98:  39464008  ldrb w8, [x0, #0x190]
+0x10002db9c:  34000748  cbz x8, 0x10002dc84
+0x10002dba0:  a9bc5ff8  .word 0xa9bc5ff8
+0x10002dba4:  a90157f6  .word 0xa90157f6
+0x10002dba8:  a9024ff4  .word 0xa9024ff4
+0x10002dbac:  a9037bfd  .word 0xa9037bfd
+0x10002dbb0:  9100c3fd  add x29, x31, #0x30
+0x10002dbb4:  aa0103f3  orr x19, x31, x1
+0x10002dbb8:  aa0003f4  orr x20, x31, x0
+0x10002dbbc:  52800015  movz w21, #0x0
+0x10002dbc0:  3945d009  ldrb w9, [x0, #0x174]
+0x10002dbc4:  14000005  b 0x10002dbd8
+0x10002dbc8:  39464288  ldrb w8, [x20, #0x190]
+0x10002dbcc:  110006b5  add w21, w21, #0x1
+0x10002dbd0:  6b0802bf  subs w31, w21, #0x200
+0x10002dbd4:  54000502  b.cs 0x10002dc74
+0x10002dbd8:  34ffffa9  cbz x9, 0x10002dbcc
+0x10002dbdc:  52800016  movz w22, #0x0
+0x10002dbe0:  14000009  b 0x10002dc04
+0x10002dbe4:  f94002e9  ldr x9, [x23, #0x0]
+0x10002dbe8:  f8686928  .word 0xf8686928
+0x10002dbec:  aa1703e0  orr x0, x31, x23
+0x10002dbf0:  d63f0100  .word 0xd63f0100
+0x10002dbf4:  110006d6  add w22, w22, #0x1
+0x10002dbf8:  3945d289  ldrb w9, [x20, #0x174]
+0x10002dbfc:  6b0902df  subs w31, w22, #0x240
+0x10002dc00:  54fffe42  b.cs 0x10002dbc8
+0x10002dc04:  39464288  ldrb w8, [x20, #0x190]
+0x10002dc08:  6b0802bf  subs w31, w21, #0x200
+0x10002dc0c:  54ffff42  b.cs 0x10002dbf4
+0x10002dc10:  9481103d  b 0x102071d04
+0x10002dc14:  aa0003f7  orr x23, x31, x0
+
+// [other] __ZN4rage25scriptHandlerNetComponent15RequestToBeHostEv @ 0x10002dc88
+0x10002dc88:  a9be4ff4  .word 0xa9be4ff4
+0x10002dc8c:  a9017bfd  .word 0xa9017bfd
+0x10002dc90:  910043fd  add x29, x31, #0x10
+0x10002dc94:  aa0003f3  orr x19, x31, x0
+0x10002dc98:  f9401808  ldr x8, [x0, #0x30]
+0x10002dc9c:  b40000a8  cbz x8, 0x10002dcb0
+0x10002dca0:  f9400900  ldr x0, [x8, #0x10]
+0x10002dca4:  b4000060  cbz x0, 0x10002dcb0
+0x10002dca8:  94812ea6  b 0x102079740
+0x10002dcac:  370001e0  tbz x0, #0, 0x10002dce8
+0x10002dcb0:  d0014c28  adrp x8, #0x29b3000
+0x10002dcb4:  f9478908  ldr x8, [x8, #0xf10]
+0x10002dcb8:  f9402508  ldr x8, [x8, #0x48]
+0x10002dcbc:  b4000108  cbz x8, 0x10002dcdc
+0x10002dcc0:  f9400660  ldr x0, [x19, #0x8]
+0x10002dcc4:  f9400008  ldr x8, [x0, #0x0]
+0x10002dcc8:  f9401508  ldr x8, [x8, #0x28]
+0x10002dccc:  d63f0100  .word 0xd63f0100
+0x10002dcd0:  f9400008  ldr x8, [x0, #0x0]
+0x10002dcd4:  f9401908  ldr x8, [x8, #0x30]
+0x10002dcd8:  d63f0100  .word 0xd63f0100
+0x10002dcdc:  79432668  .word 0x79432668
+0x10002dce0:  321b0108  .word 0x321b0108
+0x10002dce4:  79032668  .word 0x79032668
+0x10002dce8:  a9417bfd  .word 0xa9417bfd
+0x10002dcec:  a8c24ff4  .word 0xa8c24ff4
+0x10002dcf0:  d65f03c0  ret x30
+
+// [online] __ZN4rage25scriptHandlerNetComponent15CanStartJoiningEv @ 0x10002dcf4
+0x10002dcf4:  a9bd57f6  .word 0xa9bd57f6
+0x10002dcf8:  a9014ff4  .word 0xa9014ff4
+0x10002dcfc:  a9027bfd  .word 0xa9027bfd
+0x10002dd00:  910083fd  add x29, x31, #0x20
+0x10002dd04:  aa0003f3  orr x19, x31, x0
+0x10002dd08:  94810ff6  b 0x102071ce0
+0x10002dd0c:  b942a814  ldr w20, [x0, #0x2a8]
+0x10002dd10:  94810ff4  b 0x102071ce0
+0x10002dd14:  34000114  cbz x20, 0x10002dd34
+0x10002dd18:  910b0015  add x21, x0, #0x2c0
+0x10002dd1c:  f94002a0  ldr x0, [x21, #0x0]
+0x10002dd20:  9481180e  b 0x102073d58
+0x10002dd24:  36000180  tbz x0, #0, 0x10002dd54
+0x10002dd28:  910022b5  add x21, x21, #0x8
+0x10002dd2c:  f1000694  cmp w20, #0x1
+0x10002dd30:  54ffff61  b.ne 0x10002dd1c
+0x10002dd34:  94810feb  b 0x102071ce0
+0x10002dd38:  b942ac14  ldr w20, [x0, #0x2ac]
+0x10002dd3c:  94810fe9  b 0x102071ce0
+0x10002dd40:  b942b408  ldr w8, [x0, #0x2b4]
+0x10002dd44:  6b08029f  subs w31, w20, #0x200
+0x10002dd48:  54000061  b.ne 0x10002dd54
+0x10002dd4c:  52800020  movz w0, #0x1
+0x10002dd50:  14000006  b 0x10002dd68
+0x10002dd54:  f9400660  ldr x0, [x19, #0x8]
+0x10002dd58:  f9400008  ldr x8, [x0, #0x0]
+0x10002dd5c:  f9401508  ldr x8, [x8, #0x28]
+0x10002dd60:  d63f0100  .word 0xd63f0100
+0x10002dd64:  52800000  movz w0, #0x0
+0x10002dd68:  a9427bfd  .word 0xa9427bfd
+0x10002dd6c:  a9414ff4  .word 0xa9414ff4
+0x10002dd70:  a8c357f6  .word 0xa8c357f6
+
+// [other] __ZN4rage25scriptHandlerNetComponent15CanStartHostingEv @ 0x10002dd78
+0x10002dd78:  a9bd57f6  .word 0xa9bd57f6
+0x10002dd7c:  a9014ff4  .word 0xa9014ff4
+0x10002dd80:  a9027bfd  .word 0xa9027bfd
+0x10002dd84:  910083fd  add x29, x31, #0x20
+0x10002dd88:  aa0003f3  orr x19, x31, x0
+0x10002dd8c:  94810fd5  b 0x102071ce0
+0x10002dd90:  b942a814  ldr w20, [x0, #0x2a8]
+0x10002dd94:  94810fd3  b 0x102071ce0
+0x10002dd98:  34000114  cbz x20, 0x10002ddb8
+0x10002dd9c:  910b0015  add x21, x0, #0x2c0
+0x10002dda0:  f94002a0  ldr x0, [x21, #0x0]
+0x10002dda4:  948117ed  b 0x102073d58
+0x10002dda8:  36000180  tbz x0, #0, 0x10002ddd8
+0x10002ddac:  910022b5  add x21, x21, #0x8
+0x10002ddb0:  f1000694  cmp w20, #0x1
+0x10002ddb4:  54ffff61  b.ne 0x10002dda0
+0x10002ddb8:  94810fca  b 0x102071ce0
+0x10002ddbc:  b942ac14  ldr w20, [x0, #0x2ac]
+0x10002ddc0:  94810fc8  b 0x102071ce0
+0x10002ddc4:  b942b408  ldr w8, [x0, #0x2b4]
+0x10002ddc8:  6b08029f  subs w31, w20, #0x200
+0x10002ddcc:  54000061  b.ne 0x10002ddd8
+0x10002ddd0:  52800020  movz w0, #0x1
+0x10002ddd4:  14000006  b 0x10002ddec
+0x10002ddd8:  f9400660  ldr x0, [x19, #0x8]
+0x10002dddc:  f9400008  ldr x8, [x0, #0x0]
+0x10002dde0:  f9401508  ldr x8, [x8, #0x28]
+0x10002dde4:  d63f0100  .word 0xd63f0100
+0x10002dde8:  52800000  movz w0, #0x0
+0x10002ddec:  a9427bfd  .word 0xa9427bfd
+0x10002ddf0:  a9414ff4  .word 0xa9414ff4
+0x10002ddf4:  a8c357f6  .word 0xa8c357f6
+
+// [other] __ZN4rage25scriptHandlerNetComponent26GetNextFreeParticipantSlotERKNS_9netPlayerE @ 0x10002ddfc
+0x10002ddfc:  d10103ff  sub x31, x31, #0x40
+0x10002de00:  a90157f6  .word 0xa90157f6
+0x10002de04:  a9024ff4  .word 0xa9024ff4
+0x10002de08:  a9037bfd  .word 0xa9037bfd
+0x10002de0c:  9100c3fd  add x29, x31, #0x30
+0x10002de10:  3945d008  ldrb w8, [x0, #0x174]
+0x10002de14:  f100811f  cmp w8, #0x20
+0x10002de18:  540000c1  b.ne 0x10002de30
+0x10002de1c:  39408434  ldrb w20, [x1, #0x21]
+0x10002de20:  7103fe9f  cmp w20, #0xff
+0x10002de24:  540001c1  b.ne 0x10002de5c
+0x10002de28:  529ffff4  movz w20, #0xffff
+0x10002de2c:  1400001c  b 0x10002de9c
+0x10002de30:  91018009  add x9, x0, #0x60
+0x10002de34:  f1000514  cmp w8, #0x1
+0x10002de38:  54ffff8b  b.lt 0x10002de28
+0x10002de3c:  5100050a  sub w10, w8, #0x1
+0x10002de40:  b941680b  ldr w11, [x0, #0x168]
+0x10002de44:  6b0a017f  subs w31, w11, #0x280
+0x10002de48:  54000369  b.ls 0x10002deb4
+0x10002de4c:  f868792a  .word 0xf868792a
+0x10002de50:  aa1403e8  orr x8, x31, x20
+0x10002de54:  b5ffff0a  cbnz x10, 0x10002de34
+0x10002de58:  14000011  b 0x10002de9c
+0x10002de5c:  7100829f  cmp w20, #0x20
+0x10002de60:  540001e3  b.cc 0x10002de9c
+0x10002de64:  aa0003f5  orr x21, x31, x0
+0x10002de68:  52800020  movz w0, #0x1
+0x10002de6c:  94810da3  b 0x1020714f8
+0x10002de70:  3945d2a8  ldrb w8, [x21, #0x174]
+0x10002de74:  a90053e8  .word 0xa90053e8
+0x10002de78:  f0011f13  adrp x19, #0x2410000
+
+// [other] __ZN4rage25scriptHandlerNetComponent27TryToAddPlayerAsParticipantERKNS_9netPlayerERsS4_RNS0_16eRejectionReasonE @ 0x10002deb8
+0x10002deb8:  a9ba6ffc  .word 0xa9ba6ffc
+0x10002debc:  a90167fa  .word 0xa90167fa
+0x10002dec0:  a9025ff8  .word 0xa9025ff8
+0x10002dec4:  a90357f6  .word 0xa90357f6
+0x10002dec8:  a9044ff4  .word 0xa9044ff4
+0x10002decc:  a9057bfd  .word 0xa9057bfd
+0x10002ded0:  910143fd  add x29, x31, #0x50
+0x10002ded4:  d0014c28  adrp x8, #0x29b3000
+0x10002ded8:  f9478908  ldr x8, [x8, #0xf10]
+0x10002dedc:  f9402515  ldr x21, [x8, #0x48]
+0x10002dee0:  529fffe8  movz w8, #0xffff
+0x10002dee4:  79000048  .word 0x79000048
+0x10002dee8:  79000068  .word 0x79000068
+0x10002deec:  12800008  .word 0x12800008
+0x10002def0:  b9000088  str w8, [x4, #0x0]
+0x10002def4:  f9401808  ldr x8, [x0, #0x30]
+0x10002def8:  b4001648  cbz x8, 0x10002e1c0
+0x10002defc:  aa0003f3  orr x19, x31, x0
+0x10002df00:  f9400900  ldr x0, [x8, #0x10]
+0x10002df04:  b4001600  cbz x0, 0x10002e1c4
+0x10002df08:  aa0103f4  orr x20, x31, x1
+0x10002df0c:  aa0403f6  orr x22, x31, x4
+0x10002df10:  aa0203f8  orr x24, x31, x2
+0x10002df14:  aa0303f7  orr x23, x31, x3
+0x10002df18:  94812e0a  b 0x102079740
+0x10002df1c:  34001540  cbz x0, 0x10002e1c4
+0x10002df20:  39408688  ldrb w8, [x20, #0x21]
+0x10002df24:  7103fd1f  cmp w8, #0xff
+0x10002df28:  54000560  b.eq 0x10002dfd4
+0x10002df2c:  b9404269  ldr w9, [x19, #0x40]
+0x10002df30:  1ac82528  csel w8, w9, w8, cs
+0x10002df34:  36000508  tbz x8, #0, 0x10002dfd4
+
+// [other] __ZN4rage25scriptHandlerNetComponent22AddPlayerAsParticipantERKNS_9netPlayerEss @ 0x10002e214
+0x10002e214:  d101c3ff  sub x31, x31, #0x70
+0x10002e218:  a90267fa  .word 0xa90267fa
+0x10002e21c:  a9035ff8  .word 0xa9035ff8
+0x10002e220:  a90457f6  .word 0xa90457f6
+0x10002e224:  a9054ff4  .word 0xa9054ff4
+0x10002e228:  a9067bfd  .word 0xa9067bfd
+0x10002e22c:  910183fd  add x29, x31, #0x60
+0x10002e230:  aa0303f5  orr x21, x31, x3
+0x10002e234:  aa0203f7  orr x23, x31, x2
+0x10002e238:  aa0103f3  orr x19, x31, x1
+0x10002e23c:  aa0003f4  orr x20, x31, x0
+0x10002e240:  b0014c39  adrp x25, #0x29b3000
+0x10002e244:  f9478b28  ldr x8, [x25, #0xf10]
+0x10002e248:  f9402516  ldr x22, [x8, #0x48]
+0x10002e24c:  b4000196  cbz x22, 0x10002e27c
+0x10002e250:  f9400680  ldr x0, [x20, #0x8]
+0x10002e254:  f9400008  ldr x8, [x0, #0x0]
+0x10002e258:  f9401508  ldr x8, [x8, #0x28]
+0x10002e25c:  d63f0100  .word 0xd63f0100
+0x10002e260:  f9400008  ldr x8, [x0, #0x0]
+0x10002e264:  f9401908  ldr x8, [x8, #0x30]
+0x10002e268:  d63f0100  .word 0xd63f0100
+0x10002e26c:  f9400268  ldr x8, [x19, #0x0]
+0x10002e270:  f9401108  ldr x8, [x8, #0x20]
+0x10002e274:  aa1303e0  orr x0, x31, x19
+0x10002e278:  d63f0100  .word 0xd63f0100
+0x10002e27c:  37f80195  tbz x21, #31, 0x10002e2ac
+0x10002e280:  3945d288  ldrb w8, [x20, #0x174]
+0x10002e284:  6b0802bf  subs w31, w21, #0x200
+0x10002e288:  5400012a  b.ge 0x10002e2ac
+0x10002e28c:  f9400e88  ldr x8, [x20, #0x18]
+0x10002e290:  b4000188  cbz x8, 0x10002e2c0
+
+// [other] __ZN4rage25scriptHandlerNetComponent41InformBroadcastDataArraysOfNewParticipantERKNS0_15participantDataE @ 0x10002e548
+0x10002e548:  a9bc5ff8  .word 0xa9bc5ff8
+0x10002e54c:  a90157f6  .word 0xa90157f6
+0x10002e550:  a9024ff4  .word 0xa9024ff4
+0x10002e554:  a9037bfd  .word 0xa9037bfd
+0x10002e558:  9100c3fd  add x29, x31, #0x30
+0x10002e55c:  f9400835  ldr x21, [x1, #0x10]
+0x10002e560:  b4000bd5  cbz x21, 0x10002e6d8
+0x10002e564:  aa0103f4  orr x20, x31, x1
+0x10002e568:  aa0003f3  orr x19, x31, x0
+0x10002e56c:  39463c08  ldrb w8, [x0, #0x18f]
+0x10002e570:  34000328  cbz x8, 0x10002e5d4
+0x10002e574:  52800016  movz w22, #0x0
+0x10002e578:  14000005  b 0x10002e58c
+0x10002e57c:  110006d6  add w22, w22, #0x1
+0x10002e580:  39463e68  ldrb w8, [x19, #0x18f]
+0x10002e584:  6b0802df  subs w31, w22, #0x200
+0x10002e588:  54000262  b.cs 0x10002e5d4
+0x10002e58c:  94810dde  b 0x102071d04
+0x10002e590:  aa0003f7  orr x23, x31, x0
+0x10002e594:  f9400660  ldr x0, [x19, #0x8]
+0x10002e598:  f9400008  ldr x8, [x0, #0x0]
+0x10002e59c:  f9401508  ldr x8, [x8, #0x28]
+0x10002e5a0:  d63f0100  .word 0xd63f0100
+0x10002e5a4:  aa0003e1  orr x1, x31, x0
+0x10002e5a8:  f94002e8  ldr x8, [x23, #0x0]
+0x10002e5ac:  f9402508  ldr x8, [x8, #0x48]
+0x10002e5b0:  aa1703e0  orr x0, x31, x23
+0x10002e5b4:  aa1603e2  orr x2, x31, x22
+0x10002e5b8:  d63f0100  .word 0xd63f0100
+0x10002e5bc:  b4fffe00  cbz x0, 0x10002e57c
+0x10002e5c0:  f9400008  ldr x8, [x0, #0x0]
+0x10002e5c4:  f9401908  ldr x8, [x8, #0x30]
+
+// [other] __ZN4rage25scriptHandlerNetComponent25RemovePlayerAsParticipantERKNS_9netPlayerE @ 0x10002e70c
+0x10002e70c:  d10183ff  sub x31, x31, #0x60
+0x10002e710:  a90167fa  .word 0xa90167fa
+0x10002e714:  a9025ff8  .word 0xa9025ff8
+0x10002e718:  a90357f6  .word 0xa90357f6
+0x10002e71c:  a9044ff4  .word 0xa9044ff4
+0x10002e720:  a9057bfd  .word 0xa9057bfd
+0x10002e724:  910143fd  add x29, x31, #0x50
+0x10002e728:  aa0103f4  orr x20, x31, x1
+0x10002e72c:  aa0003f3  orr x19, x31, x0
+0x10002e730:  3945d008  ldrb w8, [x0, #0x174]
+0x10002e734:  34000268  cbz x8, 0x10002e780
+0x10002e738:  51000509  sub w9, w8, #0x1
+0x10002e73c:  b9416a68  ldr w8, [x19, #0x168]
+0x10002e740:  6b29211f  subs w31, w8, #0xa48
+0x10002e744:  54002729  b.ls 0x10002ec28
+0x10002e748:  92403d28  .word 0x92403d28
+0x10002e74c:  91000508  add x8, x8, #0x1
+0x10002e750:  8b292e69  .word 0x8b292e69
+0x10002e754:  9101a129  add x9, x9, #0x68
+0x10002e758:  14000004  b 0x10002e768
+0x10002e75c:  d1002129  sub x9, x9, #0x8
+0x10002e760:  f1000508  cmp w8, #0x1
+0x10002e764:  540000ed  b.le 0x10002e780
+0x10002e768:  f9400136  ldr x22, [x9, #0x0]
+0x10002e76c:  b4ffff96  cbz x22, 0x10002e75c
+0x10002e770:  f9400aca  ldr x10, [x22, #0x10]
+0x10002e774:  eb14015f  subs w31, w10, #0x500
+0x10002e778:  54ffff21  b.ne 0x10002e75c
+0x10002e77c:  14000002  b 0x10002e784
+0x10002e780:  d2800016  mov x22, #0x0
+0x10002e784:  b0014c37  adrp x23, #0x29b3000
+0x10002e788:  f9478ae8  ldr x8, [x23, #0xf10]
+
+// [other] __ZN4rage25scriptHandlerNetComponent45InformBroadcastDataArraysOfLeavingParticipantERKNS0_15participantDataE @ 0x10002ec2c
+0x10002ec2c:  a9bc5ff8  .word 0xa9bc5ff8
+0x10002ec30:  a90157f6  .word 0xa90157f6
+0x10002ec34:  a9024ff4  .word 0xa9024ff4
+0x10002ec38:  a9037bfd  .word 0xa9037bfd
+0x10002ec3c:  9100c3fd  add x29, x31, #0x30
+0x10002ec40:  f9400835  ldr x21, [x1, #0x10]
+0x10002ec44:  b4000bb5  cbz x21, 0x10002edb8
+0x10002ec48:  aa0103f4  orr x20, x31, x1
+0x10002ec4c:  aa0003f3  orr x19, x31, x0
+0x10002ec50:  39463c08  ldrb w8, [x0, #0x18f]
+0x10002ec54:  34000328  cbz x8, 0x10002ecb8
+0x10002ec58:  52800016  movz w22, #0x0
+0x10002ec5c:  14000005  b 0x10002ec70
+0x10002ec60:  110006d6  add w22, w22, #0x1
+0x10002ec64:  39463e68  ldrb w8, [x19, #0x18f]
+0x10002ec68:  6b0802df  subs w31, w22, #0x200
+0x10002ec6c:  54000262  b.cs 0x10002ecb8
+0x10002ec70:  94810c25  b 0x102071d04
+0x10002ec74:  aa0003f7  orr x23, x31, x0
+0x10002ec78:  f9400660  ldr x0, [x19, #0x8]
+0x10002ec7c:  f9400008  ldr x8, [x0, #0x0]
+0x10002ec80:  f9401508  ldr x8, [x8, #0x28]
+0x10002ec84:  d63f0100  .word 0xd63f0100
+0x10002ec88:  aa0003e1  orr x1, x31, x0
+0x10002ec8c:  f94002e8  ldr x8, [x23, #0x0]
+0x10002ec90:  f9402508  ldr x8, [x8, #0x48]
+0x10002ec94:  aa1703e0  orr x0, x31, x23
+0x10002ec98:  aa1603e2  orr x2, x31, x22
+0x10002ec9c:  d63f0100  .word 0xd63f0100
+0x10002eca0:  b4fffe00  cbz x0, 0x10002ec60
+0x10002eca4:  f9400008  ldr x8, [x0, #0x0]
+0x10002eca8:  f9401d08  ldr x8, [x8, #0x38]
+
+// [online] __ZN4rage25scriptHandlerNetComponent21RestartJoiningProcessEv @ 0x10002edec
+0x10002edec:  a9bd57f6  .word 0xa9bd57f6
+0x10002edf0:  a9014ff4  .word 0xa9014ff4
+0x10002edf4:  a9027bfd  .word 0xa9027bfd
+0x10002edf8:  910083fd  add x29, x31, #0x20
+0x10002edfc:  aa0003f3  orr x19, x31, x0
+0x10002ee00:  52800021  movz w1, #0x1
+0x10002ee04:  97ffed5e  b 0x10002a37c
+0x10002ee08:  39463268  ldrb w8, [x19, #0x18c]
+0x10002ee0c:  340003e8  cbz x8, 0x10002ee88
+0x10002ee10:  f9400660  ldr x0, [x19, #0x8]
+0x10002ee14:  f9400008  ldr x8, [x0, #0x0]
+0x10002ee18:  f9401508  ldr x8, [x8, #0x28]
+0x10002ee1c:  d63f0100  .word 0xd63f0100
+0x10002ee20:  3945d268  ldrb w8, [x19, #0x174]
+0x10002ee24:  340002a8  cbz x8, 0x10002ee78
+0x10002ee28:  52800009  movz w9, #0x0
+0x10002ee2c:  52800014  movz w20, #0x0
+0x10002ee30:  9101a275  add x21, x19, #0x68
+0x10002ee34:  b0014c36  adrp x22, #0x29b3000
+0x10002ee38:  14000005  b 0x10002ee4c
+0x10002ee3c:  11000694  add w20, w20, #0x1
+0x10002ee40:  13003e89  .word 0x13003e89
+0x10002ee44:  6b08013f  subs w31, w9, #0x200
+0x10002ee48:  5400018a  b.ge 0x10002ee78
+0x10002ee4c:  b9416a6a  ldr w10, [x19, #0x168]
+0x10002ee50:  6b09015f  subs w31, w10, #0x240
+0x10002ee54:  54000389  b.ls 0x10002eec4
+0x10002ee58:  93403e89  .word 0x93403e89
+0x10002ee5c:  f8697aa1  .word 0xf8697aa1
+0x10002ee60:  b4fffee1  cbz x1, 0x10002ee3c
+0x10002ee64:  f8297abf  .word 0xf8297abf
+0x10002ee68:  f94782c0  ldr x0, [x22, #0xf00]
+
+// [other] __ZN4rage25scriptHandlerNetComponent14DoLeaveCleanupEv @ 0x10002eec8
+0x10002eec8:  a9bd57f6  .word 0xa9bd57f6
+0x10002eecc:  a9014ff4  .word 0xa9014ff4
+0x10002eed0:  a9027bfd  .word 0xa9027bfd
+0x10002eed4:  910083fd  add x29, x31, #0x20
+0x10002eed8:  aa0003f3  orr x19, x31, x0
+0x10002eedc:  f9401808  ldr x8, [x0, #0x30]
+0x10002eee0:  b4000468  cbz x8, 0x10002ef6c
+0x10002eee4:  f9400900  ldr x0, [x8, #0x10]
+0x10002eee8:  b4000420  cbz x0, 0x10002ef6c
+0x10002eeec:  94812a15  b 0x102079740
+0x10002eef0:  340003e0  cbz x0, 0x10002ef6c
+0x10002eef4:  39463e68  ldrb w8, [x19, #0x18f]
+0x10002eef8:  340003a8  cbz x8, 0x10002ef6c
+0x10002eefc:  52800014  movz w20, #0x0
+0x10002ef00:  14000005  b 0x10002ef14
+0x10002ef04:  11000694  add w20, w20, #0x1
+0x10002ef08:  39463e68  ldrb w8, [x19, #0x18f]
+0x10002ef0c:  6b08029f  subs w31, w20, #0x200
+0x10002ef10:  540002e2  b.cs 0x10002ef6c
+0x10002ef14:  94810b7c  b 0x102071d04
+0x10002ef18:  aa0003f5  orr x21, x31, x0
+0x10002ef1c:  f9400660  ldr x0, [x19, #0x8]
+0x10002ef20:  f9400008  ldr x8, [x0, #0x0]
+0x10002ef24:  f9401508  ldr x8, [x8, #0x28]
+0x10002ef28:  d63f0100  .word 0xd63f0100
+0x10002ef2c:  aa0003e1  orr x1, x31, x0
+0x10002ef30:  f94002a8  ldr x8, [x21, #0x0]
+0x10002ef34:  f9402508  ldr x8, [x8, #0x48]
+0x10002ef38:  aa1503e0  orr x0, x31, x21
+0x10002ef3c:  aa1403e2  orr x2, x31, x20
+0x10002ef40:  d63f0100  .word 0xd63f0100
+0x10002ef44:  b4fffe00  cbz x0, 0x10002ef04
+
+// [other] __ZN4rage25scriptHandlerNetComponent20DoTerminationCleanupEv @ 0x10002effc
+0x10002effc:  79432408  .word 0x79432408
+0x10002f000:  12000100  .word 0x12000100
+0x10002f004:  d65f03c0  ret x30
+0x10002f008:  d101c3ff  sub x31, x31, #0x70
+
+// [other] __ZN4rage25scriptHandlerNetComponent16SetNewScriptHostEPKNS_9netPlayerEtb @ 0x10002f008
+0x10002f008:  d101c3ff  sub x31, x31, #0x70
+0x10002f00c:  a90267fa  .word 0xa90267fa
+0x10002f010:  a9035ff8  .word 0xa9035ff8
+0x10002f014:  a90457f6  .word 0xa90457f6
+0x10002f018:  a9054ff4  .word 0xa9054ff4
+0x10002f01c:  a9067bfd  .word 0xa9067bfd
+0x10002f020:  910183fd  add x29, x31, #0x60
+0x10002f024:  aa0303f6  orr x22, x31, x3
+0x10002f028:  aa0203f4  orr x20, x31, x2
+0x10002f02c:  aa0103f5  orr x21, x31, x1
+0x10002f030:  aa0003f3  orr x19, x31, x0
+0x10002f034:  90014c38  adrp x24, #0x29b3000
+0x10002f038:  f9478b08  ldr x8, [x24, #0xf10]
+0x10002f03c:  f9402517  ldr x23, [x8, #0x48]
+0x10002f040:  b40001d7  cbz x23, 0x10002f078
+0x10002f044:  f9400660  ldr x0, [x19, #0x8]
+0x10002f048:  f9400008  ldr x8, [x0, #0x0]
+0x10002f04c:  f9401508  ldr x8, [x8, #0x28]
+0x10002f050:  d63f0100  .word 0xd63f0100
+0x10002f054:  f9400008  ldr x8, [x0, #0x0]
+0x10002f058:  f9401908  ldr x8, [x8, #0x30]
+0x10002f05c:  d63f0100  .word 0xd63f0100
+0x10002f060:  b40002d5  cbz x21, 0x10002f0b8
+0x10002f064:  f94002a8  ldr x8, [x21, #0x0]
+0x10002f068:  f9401108  ldr x8, [x8, #0x20]
+0x10002f06c:  aa1503e0  orr x0, x31, x21
+0x10002f070:  d63f0100  .word 0xd63f0100
+0x10002f074:  14000002  b 0x10002f07c
+0x10002f078:  b4000215  cbz x21, 0x10002f0b8
+0x10002f07c:  aa1503e0  orr x0, x31, x21
+0x10002f080:  948111bf  b 0x10207377c
+0x10002f084:  34000080  cbz x0, 0x10002f094
+
+// [other] __ZN4rage16scriptHandlerMgr19SendMessageToPlayerINS_20msgScriptHostRequestEEEbRKNS_9netPlayerERKT_PS4_ @ 0x10002f494
+0x10002f494:  a9bc6ffc  .word 0xa9bc6ffc
+0x10002f498:  a90157f6  .word 0xa90157f6
+0x10002f49c:  a9024ff4  .word 0xa9024ff4
+0x10002f4a0:  a9037bfd  .word 0xa9037bfd
+0x10002f4a4:  9100c3fd  add x29, x31, #0x30
+0x10002f4a8:  d10f43ff  sub x31, x31, #0x3d0
+0x10002f4ac:  aa0303f4  orr x20, x31, x3
+0x10002f4b0:  aa0203f5  orr x21, x31, x2
+0x10002f4b4:  aa0103f3  orr x19, x31, x1
+0x10002f4b8:  b00137e8  adrp x8, #0x272c000
+0x10002f4bc:  f9474908  ldr x8, [x8, #0xe90]
+0x10002f4c0:  f9400108  ldr x8, [x8, #0x0]
+0x10002f4c4:  f81c83a8  .word 0xf81c83a8
+0x10002f4c8:  910043e0  add x0, x31, #0x10
+0x10002f4cc:  97ff7505  b 0x10000c8e0
+0x10002f4d0:  910043e0  add x0, x31, #0x10
+0x10002f4d4:  9100d3e1  add x1, x31, #0x34
+0x10002f4d8:  52807282  movz w2, #0x394
+0x10002f4dc:  97ff7533  b 0x10000c9a8
+0x10002f4e0:  90014c28  adrp x8, #0x29b3000
+0x10002f4e4:  b94ddd00  ldr w0, [x8, #0xddc]
+0x10002f4e8:  910043e1  add x1, x31, #0x10
+0x10002f4ec:  94002540  b 0x1000389ec
+0x10002f4f0:  36000400  tbz x0, #0, 0x10002f570
+0x10002f4f4:  f94002a0  ldr x0, [x21, #0x0]
+0x10002f4f8:  f9400008  ldr x8, [x0, #0x0]
+0x10002f4fc:  f9402108  ldr x8, [x8, #0x40]
+0x10002f500:  910043e1  add x1, x31, #0x10
+0x10002f504:  d63f0100  .word 0xd63f0100
+0x10002f508:  910043e0  add x0, x31, #0x10
+0x10002f50c:  97ff7537  b 0x10000c9e8
+0x10002f510:  aa0003f6  orr x22, x31, x0
+
+// [other] __ZN4rage8scriptId4ReadERNS_12datBitBufferE @ 0x10002f5ac
+0x10002f5ac:  d10103ff  sub x31, x31, #0x40
+0x10002f5b0:  a90157f6  .word 0xa90157f6
+0x10002f5b4:  a9024ff4  .word 0xa9024ff4
+0x10002f5b8:  a9037bfd  .word 0xa9037bfd
+0x10002f5bc:  9100c3fd  add x29, x31, #0x30
+0x10002f5c0:  39407028  ldrb w8, [x1, #0x1c]
+0x10002f5c4:  37080148  tbz x8, #1, 0x10002f5ec
+0x10002f5c8:  b9401029  ldr w9, [x1, #0x10]
+0x10002f5cc:  1100812a  add w10, w9, #0x20
+0x10002f5d0:  7200011f  .word 0x7200011f
+0x10002f5d4:  52800288  movz w8, #0x14
+0x10002f5d8:  5280018b  movz w11, #0xc
+0x10002f5dc:  9a881168  csel w8, w11, w8, ne
+0x10002f5e0:  b8686828  .word 0xb8686828
+0x10002f5e4:  6b08015f  subs w31, w10, #0x200
+0x10002f5e8:  5400006d  b.le 0x10002f5f4
+0x10002f5ec:  52800014  movz w20, #0x0
+0x10002f5f0:  1400000f  b 0x10002f62c
+0x10002f5f4:  f9400028  ldr x8, [x1, #0x0]
+0x10002f5f8:  b940082a  ldr w10, [x1, #0x8]
+0x10002f5fc:  aa0103f3  orr x19, x31, x1
+0x10002f600:  910033e1  add x1, x31, #0xc
+0x10002f604:  0b090143  .word 0x0b090143
+0x10002f608:  aa0003f5  orr x21, x31, x0
+0x10002f60c:  aa0803e0  orr x0, x31, x8
+0x10002f610:  52800402  movz w2, #0x20
+0x10002f614:  97ff73c6  b 0x10000c52c
+0x10002f618:  b9400ff4  ldr w20, [x31, #0xc]
+0x10002f61c:  aa1303e0  orr x0, x31, x19
+0x10002f620:  52800401  movz w1, #0x20
+0x10002f624:  97ff7562  b 0x10000cbac
+0x10002f628:  aa1503e0  orr x0, x31, x21
+
+// [other] __ZNK4rage8scriptId5WriteERNS_12datBitBufferE @ 0x10002f668
+0x10002f668:  39407028  ldrb w8, [x1, #0x1c]
+0x10002f66c:  370000a8  tbz x8, #0, 0x10002f680
+0x10002f670:  2941a42a  .word 0x2941a42a
+0x10002f674:  1100812b  add w11, w9, #0x20
+0x10002f678:  6b0a017f  subs w31, w11, #0x280
+0x10002f67c:  5400004d  b.le 0x10002f684
+0x10002f680:  d65f03c0  ret x30
+0x10002f684:  370801e8  tbz x8, #1, 0x10002f6c0
+0x10002f688:  a9be4ff4  .word 0xa9be4ff4
+0x10002f68c:  a9017bfd  .word 0xa9017bfd
+0x10002f690:  910043fd  add x29, x31, #0x10
+0x10002f694:  b9400808  ldr w8, [x0, #0x8]
+0x10002f698:  f9400020  ldr x0, [x1, #0x0]
+0x10002f69c:  b940082a  ldr w10, [x1, #0x8]
+0x10002f6a0:  0b090143  .word 0x0b090143
+0x10002f6a4:  aa0103f3  orr x19, x31, x1
+0x10002f6a8:  aa0803e1  orr x1, x31, x8
+0x10002f6ac:  52800402  movz w2, #0x20
+0x10002f6b0:  97ff73cd  b 0x10000c5e4
+0x10002f6b4:  aa1303e1  orr x1, x31, x19
+0x10002f6b8:  a9417bfd  .word 0xa9417bfd
+0x10002f6bc:  a8c24ff4  .word 0xa8c24ff4
+0x10002f6c0:  aa0103e0  orr x0, x31, x1
+0x10002f6c4:  52800401  movz w1, #0x20
+0x10002f6c8:  17ff757e  b 0x10000ccc0
+
+// [runtime] __ZN4rage8scriptId3LogERNS_19netLoggingInterfaceE @ 0x10002f6cc
+0x10002f6cc:  aa0103e8  orr x8, x31, x1
+0x10002f6d0:  f9400029  ldr x9, [x1, #0x0]
+0x10002f6d4:  f9401923  ldr x3, [x9, #0x30]
+0x10002f6d8:  b0011f01  adrp x1, #0x2410000
+0x10002f6dc:  9107f021  add x1, x1, #0x1fc
+0x10002f6e0:  91003002  add x2, x0, #0xc
+0x10002f6e4:  aa0803e0  orr x0, x31, x8
+0x10002f6e8:  d61f0060  .word 0xd61f0060

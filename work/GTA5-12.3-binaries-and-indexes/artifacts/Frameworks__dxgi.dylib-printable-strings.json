@@ -1,0 +1,1290 @@
+[
+  {
+    "offset": 1304,
+    "text": "@rpath/dxgi.dylib"
+  },
+  {
+    "offset": 1640,
+    "text": "@rpath/winemetal.dylib"
+  },
+  {
+    "offset": 1780,
+    "text": "@loader_path"
+  },
+  {
+    "offset": 1812,
+    "text": "@loader_path/../nativemetal"
+  },
+  {
+    "offset": 203376,
+    "text": "N4dxmt14MTLDXGIAdapterE"
+  },
+  {
+    "offset": 203400,
+    "text": "N4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterEE"
+  },
+  {
+    "offset": 203442,
+    "text": "N4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEEE"
+  },
+  {
+    "offset": 203496,
+    "text": "15IMTLDXGIAdapter"
+  },
+  {
+    "offset": 203514,
+    "text": "13IDXGIAdapter4"
+  },
+  {
+    "offset": 203530,
+    "text": "13IDXGIAdapter3"
+  },
+  {
+    "offset": 203546,
+    "text": "13IDXGIAdapter2"
+  },
+  {
+    "offset": 203562,
+    "text": "13IDXGIAdapter1"
+  },
+  {
+    "offset": 203578,
+    "text": "12IDXGIAdapter"
+  },
+  {
+    "offset": 203593,
+    "text": "11IDXGIObject"
+  },
+  {
+    "offset": 203772,
+    "text": "} >EN4dxmt14MTLDXGIFactoryE"
+  },
+  {
+    "offset": 203800,
+    "text": "N4dxmt13MTLDXGIObjectI13IDXGIFactory6EE"
+  },
+  {
+    "offset": 203840,
+    "text": "N4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EEE"
+  },
+  {
+    "offset": 203892,
+    "text": "13IDXGIFactory6"
+  },
+  {
+    "offset": 203908,
+    "text": "13IDXGIFactory5"
+  },
+  {
+    "offset": 203924,
+    "text": "13IDXGIFactory4"
+  },
+  {
+    "offset": 203940,
+    "text": "13IDXGIFactory3"
+  },
+  {
+    "offset": 203956,
+    "text": "13IDXGIFactory2"
+  },
+  {
+    "offset": 203972,
+    "text": "13IDXGIFactory1"
+  },
+  {
+    "offset": 203988,
+    "text": "12IDXGIFactory"
+  },
+  {
+    "offset": 204192,
+    "text": "N4dxmt17MTLDXGIOutputImplE"
+  },
+  {
+    "offset": 204219,
+    "text": "N4dxmt13MTLDXGIOutputE"
+  },
+  {
+    "offset": 204242,
+    "text": "N4dxmt13MTLDXGIObjectI12IDXGIOutput6EE"
+  },
+  {
+    "offset": 204281,
+    "text": "N4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EEE"
+  },
+  {
+    "offset": 204332,
+    "text": "12IDXGIOutput6"
+  },
+  {
+    "offset": 204347,
+    "text": "12IDXGIOutput5"
+  },
+  {
+    "offset": 204362,
+    "text": "12IDXGIOutput4"
+  },
+  {
+    "offset": 204377,
+    "text": "12IDXGIOutput3"
+  },
+  {
+    "offset": 204392,
+    "text": "12IDXGIOutput2"
+  },
+  {
+    "offset": 204407,
+    "text": "12IDXGIOutput1"
+  },
+  {
+    "offset": 204422,
+    "text": "11IDXGIOutput"
+  },
+  {
+    "offset": 206768,
+    "text": "N4dxmt11MTLD3DErrorE"
+  },
+  {
+    "offset": 208080,
+    "text": "Failed to open D3DKMT adapter"
+  },
+  {
+    "offset": 208110,
+    "text": "D3DKMTOpenAdapterFromLuid not implemented."
+  },
+  {
+    "offset": 208166,
+    "text": "DXGIAdapter: Unknown interface query "
+  },
+  {
+    "offset": 208204,
+    "text": "DXGI: CheckInterfaceSupport: Unsupported interface"
+  },
+  {
+    "offset": 208255,
+    "text": "Failed to close D3DKMT adapter"
+  },
+  {
+    "offset": 208286,
+    "text": "D3DKMTCloseAdapter not implemented."
+  },
+  {
+    "offset": 208322,
+    "text": "DXGIFactory::GetParent: Unknown interface query "
+  },
+  {
+    "offset": 208543,
+    "text": "DXGIFactory::EnumWrapAdapter: not implemented"
+  },
+  {
+    "offset": 208589,
+    "text": "DXGIFactory::CheckFeatureSupport: unknown feature "
+  },
+  {
+    "offset": 208640,
+    "text": "DXGIFactory: Unknown interface query "
+  },
+  {
+    "offset": 208716,
+    "text": "DXGIOutput: Unknown interface query "
+  },
+  {
+    "offset": 208878,
+    "text": "DXGI: For mode "
+  },
+  {
+    "offset": 208919,
+    "text": "dxgi.customVendorId"
+  },
+  {
+    "offset": 208939,
+    "text": "dxgi.customDeviceId"
+  },
+  {
+    "offset": 208959,
+    "text": "dxgi.customDeviceDesc"
+  },
+  {
+    "offset": 208981,
+    "text": "dxgi.forceSDR"
+  },
+  {
+    "offset": 208995,
+    "text": "DXGIDeclareAdapterRemovalSupport: stub"
+  },
+  {
+    "offset": 209168,
+    "text": "d3d11.ignoreMapFlagNoWait"
+  },
+  {
+    "offset": 209239,
+    "text": "d3d11.sampleNaNToZero"
+  },
+  {
+    "offset": 209275,
+    "text": "d3d11.defuseFma"
+  },
+  {
+    "offset": 209311,
+    "text": "d3d11.maxFeatureLevel"
+  },
+  {
+    "offset": 209568,
+    "text": "error"
+  },
+  {
+    "offset": 247390,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 247416,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 247532,
+    "text": "__ZNSt3__111regex_errorC1ENS_15regex_constants10error_typeE"
+  },
+  {
+    "offset": 247592,
+    "text": "__ZNSt3__111regex_errorD1Ev"
+  },
+  {
+    "offset": 249003,
+    "text": "__ZNSt3__14__fs10filesystem20__create_directoriesERKNS1_4pathEPNS_10error_codeE"
+  },
+  {
+    "offset": 249520,
+    "text": "__ZTINSt3__111regex_errorE"
+  },
+  {
+    "offset": 250062,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 250483,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 250709,
+    "text": "DxgiOptionsC"
+  },
+  {
+    "offset": 251316,
+    "text": "MTLQueryDXGIFormatEN3WMT6DeviceEjRNS_20MTL_DXGI_FORMAT_DESCE"
+  },
+  {
+    "offset": 251638,
+    "text": "GetMonitorFormatBppE11DXGI_FORMAT"
+  },
+  {
+    "offset": 251703,
+    "text": "2CreateOutputEP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE"
+  },
+  {
+    "offset": 251769,
+    "text": "3CreateAdapterEN3WMT6DeviceEP13IDXGIFactory2RNS_6ConfigE"
+  },
+  {
+    "offset": 251836,
+    "text": "7FilterModesByDescERNSt3__16vectorI15DXGI_MODE_DESC1NS0_9allocatorIS2_EEEERKS2_"
+  },
+  {
+    "offset": 252384,
+    "text": "2logQueryInterfaceErrorERK4GUIDS2_"
+  },
+  {
+    "offset": 252433,
+    "text": "6IsUnorm8RenderTargetFormatE14WMTPixelFormat"
+  },
+  {
+    "offset": 252528,
+    "text": "8g_loggedQueryInterfaceErrorsE"
+  },
+  {
+    "offset": 253973,
+    "text": "2updateFullscreenWindowEP10HMONITOR__P6HWND__b"
+  },
+  {
+    "offset": 254061,
+    "text": "2g_loggedQueryInterfaceErrorMutexE"
+  },
+  {
+    "offset": 256170,
+    "text": "CreateDXGIFactory"
+  },
+  {
+    "offset": 274212,
+    "text": "_CreateDXGIFactory"
+  },
+  {
+    "offset": 274231,
+    "text": "_CreateDXGIFactory1"
+  },
+  {
+    "offset": 274251,
+    "text": "_CreateDXGIFactory2"
+  },
+  {
+    "offset": 274271,
+    "text": "_DXGIDeclareAdapterRemovalSupport"
+  },
+  {
+    "offset": 274305,
+    "text": "_DXGIGetDebugInterface1"
+  },
+  {
+    "offset": 274329,
+    "text": "__ZN4dxmt11DxgiOptionsC1ERKNS_6ConfigE"
+  },
+  {
+    "offset": 274368,
+    "text": "__ZN4dxmt11DxgiOptionsC2ERKNS_6ConfigE"
+  },
+  {
+    "offset": 274629,
+    "text": "__ZN4dxmt12CreateOutputEP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE"
+  },
+  {
+    "offset": 274703,
+    "text": "__ZN4dxmt13CreateAdapterEN3WMT6DeviceEP13IDXGIFactory2RNS_6ConfigE"
+  },
+  {
+    "offset": 275159,
+    "text": "__ZN4dxmt17FilterModesByDescERNSt3__16vectorI15DXGI_MODE_DESC1NS0_9allocatorIS2_EEEERKS2_"
+  },
+  {
+    "offset": 275298,
+    "text": "__ZN4dxmt18MTLQueryDXGIFormatEN3WMT6DeviceEjRNS_20MTL_DXGI_FORMAT_DESCE"
+  },
+  {
+    "offset": 275859,
+    "text": "__ZN4dxmt19GetMonitorFormatBppE11DXGI_FORMAT"
+  },
+  {
+    "offset": 276002,
+    "text": "__ZN4dxmt22logQueryInterfaceErrorERK4GUIDS2_"
+  },
+  {
+    "offset": 276472,
+    "text": "__ZN4dxmt26IsUnorm8RenderTargetFormatE14WMTPixelFormat"
+  },
+  {
+    "offset": 276583,
+    "text": "__ZN4dxmt28g_loggedQueryInterfaceErrorsE"
+  },
+  {
+    "offset": 276624,
+    "text": "__ZN4dxmt32g_loggedQueryInterfaceErrorMutexE"
+  },
+  {
+    "offset": 278305,
+    "text": "__ZN4dxmt3wsi22updateFullscreenWindowEP10HMONITOR__P6HWND__b"
+  },
+  {
+    "offset": 281794,
+    "text": "__ZNSt11logic_errorC2EPKc"
+  },
+  {
+    "offset": 281820,
+    "text": "__ZNSt12length_errorD1Ev"
+  },
+  {
+    "offset": 281936,
+    "text": "__ZNSt3__111regex_errorC1ENS_15regex_constants10error_typeE"
+  },
+  {
+    "offset": 281996,
+    "text": "__ZNSt3__111regex_errorD1Ev"
+  },
+  {
+    "offset": 283407,
+    "text": "__ZNSt3__14__fs10filesystem20__create_directoriesERKNS1_4pathEPNS_10error_codeE"
+  },
+  {
+    "offset": 283924,
+    "text": "__ZTINSt3__111regex_errorE"
+  },
+  {
+    "offset": 283986,
+    "text": "__ZTISt12length_error"
+  },
+  {
+    "offset": 284644,
+    "text": "__ZTVSt12length_error"
+  },
+  {
+    "offset": 285092,
+    "text": "__ZN4dxmt14MTLDXGIAdapterC2EN3WMT6DeviceEP12IDXGIFactoryRNS_6ConfigE"
+  },
+  {
+    "offset": 285298,
+    "text": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED2Ev"
+  },
+  {
+    "offset": 285346,
+    "text": "__ZN4dxmt14MTLDXGIAdapter14QueryInterfaceERK4GUIDPPv"
+  },
+  {
+    "offset": 285399,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE6AddRefEv"
+  },
+  {
+    "offset": 285464,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE7ReleaseEv"
+  },
+  {
+    "offset": 285530,
+    "text": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE14SetPrivateDataERK4GUIDjPKv"
+  },
+  {
+    "offset": 285602,
+    "text": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE23SetPrivateDataInterfaceERK4GUIDPK8IUnknown"
+  },
+  {
+    "offset": 285690,
+    "text": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE14GetPrivateDataERK4GUIDPjPv"
+  },
+  {
+    "offset": 285762,
+    "text": "__ZN4dxmt14MTLDXGIAdapter9GetParentERK4GUIDPPv"
+  },
+  {
+    "offset": 285809,
+    "text": "__ZN4dxmt14MTLDXGIAdapter11EnumOutputsEjPP11IDXGIOutput"
+  },
+  {
+    "offset": 285865,
+    "text": "__ZN4dxmt14MTLDXGIAdapter7GetDescEP17DXGI_ADAPTER_DESC"
+  },
+  {
+    "offset": 285920,
+    "text": "__ZN4dxmt14MTLDXGIAdapter21CheckInterfaceSupportERK4GUIDP13LARGE_INTEGER"
+  },
+  {
+    "offset": 285993,
+    "text": "__ZN4dxmt14MTLDXGIAdapter8GetDesc1EP18DXGI_ADAPTER_DESC1"
+  },
+  {
+    "offset": 286050,
+    "text": "__ZN4dxmt14MTLDXGIAdapter8GetDesc2EP18DXGI_ADAPTER_DESC2"
+  },
+  {
+    "offset": 286107,
+    "text": "__ZN4dxmt14MTLDXGIAdapter52RegisterHardwareContentProtectionTeardownStatusEventEPvPj"
+  },
+  {
+    "offset": 286192,
+    "text": "__ZN4dxmt14MTLDXGIAdapter49UnregisterHardwareContentProtectionTeardownStatusEj"
+  },
+  {
+    "offset": 286271,
+    "text": "__ZN4dxmt14MTLDXGIAdapter20QueryVideoMemoryInfoEj25DXGI_MEMORY_SEGMENT_GROUPP28DXGI_QUERY_VIDEO_MEMORY_INFO"
+  },
+  {
+    "offset": 286379,
+    "text": "__ZN4dxmt14MTLDXGIAdapter25SetVideoMemoryReservationEj25DXGI_MEMORY_SEGMENT_GROUPy"
+  },
+  {
+    "offset": 286462,
+    "text": "__ZN4dxmt14MTLDXGIAdapter48RegisterVideoMemoryBudgetChangeNotificationEventEPvPj"
+  },
+  {
+    "offset": 286543,
+    "text": "__ZN4dxmt14MTLDXGIAdapter45UnregisterVideoMemoryBudgetChangeNotificationEj"
+  },
+  {
+    "offset": 286618,
+    "text": "__ZN4dxmt14MTLDXGIAdapter8GetDesc3EP18DXGI_ADAPTER_DESC3"
+  },
+  {
+    "offset": 286675,
+    "text": "__ZN4dxmt14MTLDXGIAdapter12GetMTLDeviceEv"
+  },
+  {
+    "offset": 286717,
+    "text": "__ZN4dxmt14MTLDXGIAdapter14GetLocalD3DKMTEv"
+  },
+  {
+    "offset": 286761,
+    "text": "__ZN4dxmt14MTLDXGIAdapterD1Ev"
+  },
+  {
+    "offset": 286791,
+    "text": "__ZN4dxmt14MTLDXGIAdapterD0Ev"
+  },
+  {
+    "offset": 286821,
+    "text": "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 286921,
+    "text": "__ZNSt3__120__throw_length_errorB9nqe220106EPKc"
+  },
+  {
+    "offset": 286969,
+    "text": "__ZNSt12length_errorC1B9nqe220106EPKc"
+  },
+  {
+    "offset": 287730,
+    "text": "__ZN4dxmt14MTLDXGIAdapterD2Ev"
+  },
+  {
+    "offset": 287861,
+    "text": "__ZN4dxmt14MTLDXGIFactory14QueryInterfaceERK4GUIDPPv"
+  },
+  {
+    "offset": 287914,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EE6AddRefEv"
+  },
+  {
+    "offset": 287977,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EE7ReleaseEv"
+  },
+  {
+    "offset": 288041,
+    "text": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E14SetPrivateDataERK4GUIDjPKv"
+  },
+  {
+    "offset": 288111,
+    "text": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E23SetPrivateDataInterfaceERK4GUIDPK8IUnknown"
+  },
+  {
+    "offset": 288197,
+    "text": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E14GetPrivateDataERK4GUIDPjPv"
+  },
+  {
+    "offset": 288267,
+    "text": "__ZN4dxmt14MTLDXGIFactory9GetParentERK4GUIDPPv"
+  },
+  {
+    "offset": 288314,
+    "text": "__ZN4dxmt14MTLDXGIFactory12EnumAdaptersEjPP12IDXGIAdapter"
+  },
+  {
+    "offset": 288372,
+    "text": "__ZN4dxmt14MTLDXGIFactory21MakeWindowAssociationEP6HWND__j"
+  },
+  {
+    "offset": 288431,
+    "text": "__ZN4dxmt14MTLDXGIFactory20GetWindowAssociationEPP6HWND__"
+  },
+  {
+    "offset": 288489,
+    "text": "__ZN4dxmt14MTLDXGIFactory15CreateSwapChainEP8IUnknownP20DXGI_SWAP_CHAIN_DESCPP14IDXGISwapChain"
+  },
+  {
+    "offset": 288584,
+    "text": "__ZN4dxmt14MTLDXGIFactory21CreateSoftwareAdapterEP11HINSTANCE__PP12IDXGIAdapter"
+  },
+  {
+    "offset": 288664,
+    "text": "__ZN4dxmt14MTLDXGIFactory13EnumAdapters1EjPP13IDXGIAdapter1"
+  },
+  {
+    "offset": 288724,
+    "text": "__ZN4dxmt14MTLDXGIFactory9IsCurrentEv"
+  },
+  {
+    "offset": 288762,
+    "text": "__ZN4dxmt14MTLDXGIFactory23IsWindowedStereoEnabledEv"
+  },
+  {
+    "offset": 288815,
+    "text": "__ZN4dxmt14MTLDXGIFactory22CreateSwapChainForHwndEP8IUnknownP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCP11IDXGIOutputPP15IDXGISwapChain1"
+  },
+  {
+    "offset": 288977,
+    "text": "__ZN4dxmt14MTLDXGIFactory28CreateSwapChainForCoreWindowEP8IUnknownS2_PK21DXGI_SWAP_CHAIN_DESC1P11IDXGIOutputPP15IDXGISwapChain1"
+  },
+  {
+    "offset": 289105,
+    "text": "__ZN4dxmt14MTLDXGIFactory28GetSharedResourceAdapterLuidEPvP4LUID"
+  },
+  {
+    "offset": 289170,
+    "text": "__ZN4dxmt14MTLDXGIFactory26RegisterStereoStatusWindowEP6HWND__jPj"
+  },
+  {
+    "offset": 289236,
+    "text": "__ZN4dxmt14MTLDXGIFactory25RegisterStereoStatusEventEPvPj"
+  },
+  {
+    "offset": 289294,
+    "text": "__ZN4dxmt14MTLDXGIFactory22UnregisterStereoStatusEj"
+  },
+  {
+    "offset": 289346,
+    "text": "__ZN4dxmt14MTLDXGIFactory29RegisterOcclusionStatusWindowEP6HWND__jPj"
+  },
+  {
+    "offset": 289415,
+    "text": "__ZN4dxmt14MTLDXGIFactory28RegisterOcclusionStatusEventEPvPj"
+  },
+  {
+    "offset": 289476,
+    "text": "__ZN4dxmt14MTLDXGIFactory25UnregisterOcclusionStatusEj"
+  },
+  {
+    "offset": 289531,
+    "text": "__ZN4dxmt14MTLDXGIFactory29CreateSwapChainForCompositionEP8IUnknownPK21DXGI_SWAP_CHAIN_DESC1P11IDXGIOutputPP15IDXGISwapChain1"
+  },
+  {
+    "offset": 289657,
+    "text": "__ZN4dxmt14MTLDXGIFactory16GetCreationFlagsEv"
+  },
+  {
+    "offset": 289703,
+    "text": "__ZN4dxmt14MTLDXGIFactory17EnumAdapterByLuidE4LUIDRK4GUIDPPv"
+  },
+  {
+    "offset": 289764,
+    "text": "__ZN4dxmt14MTLDXGIFactory15EnumWarpAdapterERK4GUIDPPv"
+  },
+  {
+    "offset": 289818,
+    "text": "__ZN4dxmt14MTLDXGIFactory19CheckFeatureSupportE12DXGI_FEATUREPvj"
+  },
+  {
+    "offset": 289883,
+    "text": "__ZN4dxmt14MTLDXGIFactory26EnumAdapterByGpuPreferenceEj19DXGI_GPU_PREFERENCERK4GUIDPPv"
+  },
+  {
+    "offset": 289970,
+    "text": "__ZN4dxmt14MTLDXGIFactoryD1Ev"
+  },
+  {
+    "offset": 290000,
+    "text": "__ZN4dxmt14MTLDXGIFactoryD0Ev"
+  },
+  {
+    "offset": 290789,
+    "text": "__ZN4dxmt3str6formatIJA51_c12DXGI_FEATUREEEENSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEDpRKT_"
+  },
+  {
+    "offset": 290904,
+    "text": "__ZN4dxmt3str6formatIJA38_c11DXGI_FORMATEEENSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEDpRKT_"
+  },
+  {
+    "offset": 291018,
+    "text": "__ZN4dxmt17MTLDXGIOutputImplC2EP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE"
+  },
+  {
+    "offset": 291099,
+    "text": "__ZN4dxmt13MTLDXGIOutputD2Ev"
+  },
+  {
+    "offset": 291128,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl14QueryInterfaceERK4GUIDPPv"
+  },
+  {
+    "offset": 291184,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE6AddRefEv"
+  },
+  {
+    "offset": 291246,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE7ReleaseEv"
+  },
+  {
+    "offset": 291309,
+    "text": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E14SetPrivateDataERK4GUIDjPKv"
+  },
+  {
+    "offset": 291378,
+    "text": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E23SetPrivateDataInterfaceERK4GUIDPK8IUnknown"
+  },
+  {
+    "offset": 291463,
+    "text": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E14GetPrivateDataERK4GUIDPjPv"
+  },
+  {
+    "offset": 291532,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl9GetParentERK4GUIDPPv"
+  },
+  {
+    "offset": 291582,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl7GetDescEP16DXGI_OUTPUT_DESC"
+  },
+  {
+    "offset": 291639,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl18GetDisplayModeListE11DXGI_FORMATjPjP14DXGI_MODE_DESC"
+  },
+  {
+    "offset": 291722,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl23FindClosestMatchingModeEPK14DXGI_MODE_DESCPS1_P8IUnknown"
+  },
+  {
+    "offset": 291809,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl13WaitForVBlankEv"
+  },
+  {
+    "offset": 291855,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl13TakeOwnershipEP8IUnknowni"
+  },
+  {
+    "offset": 291911,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl16ReleaseOwnershipEv"
+  },
+  {
+    "offset": 291960,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl27GetGammaControlCapabilitiesEP31DXGI_GAMMA_CONTROL_CAPABILITIES"
+  },
+  {
+    "offset": 292053,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl15SetGammaControlEPK18DXGI_GAMMA_CONTROL"
+  },
+  {
+    "offset": 292122,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl15GetGammaControlEP18DXGI_GAMMA_CONTROL"
+  },
+  {
+    "offset": 292190,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl17SetDisplaySurfaceEP12IDXGISurface"
+  },
+  {
+    "offset": 292254,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl21GetDisplaySurfaceDataEP12IDXGISurface"
+  },
+  {
+    "offset": 292322,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl18GetFrameStatisticsEP21DXGI_FRAME_STATISTICS"
+  },
+  {
+    "offset": 292396,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1"
+  },
+  {
+    "offset": 292481,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl24FindClosestMatchingMode1EPK15DXGI_MODE_DESC1PS1_P8IUnknown"
+  },
+  {
+    "offset": 292570,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl22GetDisplaySurfaceData1EP13IDXGIResource"
+  },
+  {
+    "offset": 292640,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl15DuplicateOutputEP8IUnknownPP22IDXGIOutputDuplication"
+  },
+  {
+    "offset": 292723,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl16SupportsOverlaysEv"
+  },
+  {
+    "offset": 292772,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl19CheckOverlaySupportE11DXGI_FORMATP8IUnknownPj"
+  },
+  {
+    "offset": 292848,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl29CheckOverlayColorSpaceSupportE11DXGI_FORMAT21DXGI_COLOR_SPACE_TYPEP8IUnknownPj"
+  },
+  {
+    "offset": 292957,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl16DuplicateOutput1EP8IUnknownjjPK11DXGI_FORMATPP22IDXGIOutputDuplication"
+  },
+  {
+    "offset": 293058,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl8GetDesc1EP17DXGI_OUTPUT_DESC1"
+  },
+  {
+    "offset": 293117,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl31CheckHardwareCompositionSupportEPj"
+  },
+  {
+    "offset": 293182,
+    "text": "__ZN4dxmt17MTLDXGIOutputImplD1Ev"
+  },
+  {
+    "offset": 293215,
+    "text": "__ZN4dxmt17MTLDXGIOutputImplD0Ev"
+  },
+  {
+    "offset": 293248,
+    "text": "__ZN4dxmt17MTLDXGIOutputImpl12GetGammaRampEv"
+  },
+  {
+    "offset": 293546,
+    "text": "__ZNSt3__16vectorI15DXGI_MODE_DESC1NS_9allocatorIS1_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 293839,
+    "text": "__ZZNSt3__16vectorI15DXGI_MODE_DESC1NS_9allocatorIS1_EEE12emplace_backIJRKS1_EEERS1_DpOT_ENKUlvE0_clEv"
+  },
+  {
+    "offset": 293942,
+    "text": "__ZNSt3__111__introsortINS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Lb0EEEvT1_SC_T0_NS_15iterator_traitsISC_E15difference_typeEb"
+  },
+  {
+    "offset": 294149,
+    "text": "__ZNSt3__17__sort3B9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Li0EEEbT1_SC_SC_T0_"
+  },
+  {
+    "offset": 294321,
+    "text": "__ZNSt3__17__sort4B9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Li0EEEvT1_SC_SC_SC_T0_"
+  },
+  {
+    "offset": 294496,
+    "text": "__ZNSt3__17__sort5B9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_Li0EEEvT1_SC_SC_SC_SC_T0_"
+  },
+  {
+    "offset": 294674,
+    "text": "__ZNSt3__131__partition_with_equals_on_leftB9nqe220106INS_17_ClassicAlgPolicyEP15DXGI_MODE_DESC1RZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjS3_EUlRKS2_S9_E_EET0_SC_SC_T1_"
+  },
+  {
+    "offset": 294866,
+    "text": "__ZNSt3__132__partition_with_equals_on_rightB9nqe220106INS_17_ClassicAlgPolicyEP15DXGI_MODE_DESC1RZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjS3_EUlRKS2_S9_E_EENS_4pairIT0_bEESD_SD_T1_"
+  },
+  {
+    "offset": 295071,
+    "text": "__ZNSt3__127__insertion_sort_incompleteB9nqe220106INS_17_ClassicAlgPolicyERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_EEbT1_SC_T0_"
+  },
+  {
+    "offset": 295257,
+    "text": "__ZNSt3__111__sift_downB9nqe220106INS_17_ClassicAlgPolicyELb0ERZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_EEvT2_OT1_NS_15iterator_traitsISC_E15difference_typeESH_"
+  },
+  {
+    "offset": 295475,
+    "text": "__ZNSt3__110__pop_heapB9nqe220106INS_17_ClassicAlgPolicyEZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1EUlRKS6_S9_E_S7_EEvT1_SB_RT0_NS_15iterator_traitsISB_E15difference_typeE"
+  },
+  {
+    "offset": 296242,
+    "text": "__GLOBAL__sub_I_dxgi.cpp"
+  },
+  {
+    "offset": 296355,
+    "text": "__ZN4dxmt11MTLD3DErrorD1Ev"
+  },
+  {
+    "offset": 296382,
+    "text": "__ZN4dxmt11MTLD3DErrorD0Ev"
+  },
+  {
+    "offset": 296409,
+    "text": "__ZNK4dxmt11MTLD3DError4whatEv"
+  },
+  {
+    "offset": 297473,
+    "text": "__ZNSt3__16vectorIN4dxmt19ComPrivateDataEntryENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 300203,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE17EEEvv"
+  },
+  {
+    "offset": 300694,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE14EEEvv"
+  },
+  {
+    "offset": 302512,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE6EEEvv"
+  },
+  {
+    "offset": 303499,
+    "text": "__ZNSt3__16vectorINS_9sub_matchIPKcEENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 303753,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE12EEEvv"
+  },
+  {
+    "offset": 303838,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE16EEEvv"
+  },
+  {
+    "offset": 304270,
+    "text": "__ZNSt3__16vectorINS_7__stateIcEENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 304359,
+    "text": "__ZNSt3__16vectorINS_4pairImPKcEENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 304651,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE11EEEvv"
+  },
+  {
+    "offset": 304911,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE3EEEvv"
+  },
+  {
+    "offset": 305299,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE4EEEvv"
+  },
+  {
+    "offset": 307639,
+    "text": "__ZNSt3__16vectorIcNS_9allocatorIcEEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 307793,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE5EEEvv"
+  },
+  {
+    "offset": 308812,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE1EEEvv"
+  },
+  {
+    "offset": 309390,
+    "text": "__ZNSt3__16vectorINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 309513,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE2EEEvv"
+  },
+  {
+    "offset": 309872,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE9EEEvv"
+  },
+  {
+    "offset": 310103,
+    "text": "__ZNSt3__16vectorINS_4pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES7_EENS5_IS8_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 310337,
+    "text": "__ZNSt3__16vectorINS_4pairIccEENS_9allocatorIS2_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 310841,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE8EEEvv"
+  },
+  {
+    "offset": 310925,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE7EEEvv"
+  },
+  {
+    "offset": 311683,
+    "text": "__ZNSt3__119__throw_regex_errorB9nqe220106ILNS_15regex_constants10error_typeE15EEEvv"
+  },
+  {
+    "offset": 315255,
+    "text": "__ZNSt3__16vectorINS_17basic_string_viewIcNS_11char_traitsIcEEEENS_9allocatorIS4_EEE20__throw_length_errorB9nqe220106Ev"
+  },
+  {
+    "offset": 318417,
+    "text": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED1Ev"
+  },
+  {
+    "offset": 318465,
+    "text": "__ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED0Ev"
+  },
+  {
+    "offset": 318513,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE7ReleaseEv.cold.1"
+  },
+  {
+    "offset": 318586,
+    "text": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6ED1Ev"
+  },
+  {
+    "offset": 318632,
+    "text": "__ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6ED0Ev"
+  },
+  {
+    "offset": 318678,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EE7ReleaseEv.cold.1"
+  },
+  {
+    "offset": 318749,
+    "text": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6ED1Ev"
+  },
+  {
+    "offset": 318794,
+    "text": "__ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6ED0Ev"
+  },
+  {
+    "offset": 318839,
+    "text": "__ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE7ReleaseEv.cold.1"
+  },
+  {
+    "offset": 323022,
+    "text": "__ZTSN4dxmt14MTLDXGIAdapterE"
+  },
+  {
+    "offset": 323051,
+    "text": "__ZTSN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterEE"
+  },
+  {
+    "offset": 323098,
+    "text": "__ZTSN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEEE"
+  },
+  {
+    "offset": 323157,
+    "text": "__ZTS15IMTLDXGIAdapter"
+  },
+  {
+    "offset": 323180,
+    "text": "__ZTS13IDXGIAdapter4"
+  },
+  {
+    "offset": 323201,
+    "text": "__ZTS13IDXGIAdapter3"
+  },
+  {
+    "offset": 323222,
+    "text": "__ZTS13IDXGIAdapter2"
+  },
+  {
+    "offset": 323243,
+    "text": "__ZTS13IDXGIAdapter1"
+  },
+  {
+    "offset": 323264,
+    "text": "__ZTS12IDXGIAdapter"
+  },
+  {
+    "offset": 323284,
+    "text": "__ZTS11IDXGIObject"
+  },
+  {
+    "offset": 323318,
+    "text": "__ZN4dxmtL20kWineDXGIAdapterUUIDE"
+  },
+  {
+    "offset": 323352,
+    "text": "__ZTSN4dxmt14MTLDXGIFactoryE"
+  },
+  {
+    "offset": 323381,
+    "text": "__ZTSN4dxmt13MTLDXGIObjectI13IDXGIFactory6EE"
+  },
+  {
+    "offset": 323426,
+    "text": "__ZTSN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EEE"
+  },
+  {
+    "offset": 323483,
+    "text": "__ZTS13IDXGIFactory6"
+  },
+  {
+    "offset": 323504,
+    "text": "__ZTS13IDXGIFactory5"
+  },
+  {
+    "offset": 323525,
+    "text": "__ZTS13IDXGIFactory4"
+  },
+  {
+    "offset": 323546,
+    "text": "__ZTS13IDXGIFactory3"
+  },
+  {
+    "offset": 323567,
+    "text": "__ZTS13IDXGIFactory2"
+  },
+  {
+    "offset": 323588,
+    "text": "__ZTS13IDXGIFactory1"
+  },
+  {
+    "offset": 323609,
+    "text": "__ZTS12IDXGIFactory"
+  },
+  {
+    "offset": 323629,
+    "text": "__ZTSN4dxmt17MTLDXGIOutputImplE"
+  },
+  {
+    "offset": 323661,
+    "text": "__ZTSN4dxmt13MTLDXGIOutputE"
+  },
+  {
+    "offset": 323689,
+    "text": "__ZTSN4dxmt13MTLDXGIObjectI12IDXGIOutput6EE"
+  },
+  {
+    "offset": 323733,
+    "text": "__ZTSN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EEE"
+  },
+  {
+    "offset": 323789,
+    "text": "__ZTS12IDXGIOutput6"
+  },
+  {
+    "offset": 323809,
+    "text": "__ZTS12IDXGIOutput5"
+  },
+  {
+    "offset": 323829,
+    "text": "__ZTS12IDXGIOutput4"
+  },
+  {
+    "offset": 323849,
+    "text": "__ZTS12IDXGIOutput3"
+  },
+  {
+    "offset": 323869,
+    "text": "__ZTS12IDXGIOutput2"
+  },
+  {
+    "offset": 323889,
+    "text": "__ZTS12IDXGIOutput1"
+  },
+  {
+    "offset": 323909,
+    "text": "__ZTS11IDXGIOutput"
+  },
+  {
+    "offset": 323928,
+    "text": "__ZTSN4dxmt11MTLD3DErrorE"
+  },
+  {
+    "offset": 325200,
+    "text": "__ZTVN4dxmt14MTLDXGIAdapterE"
+  },
+  {
+    "offset": 325229,
+    "text": "__ZTIN4dxmt14MTLDXGIAdapterE"
+  },
+  {
+    "offset": 325258,
+    "text": "__ZTIN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterEE"
+  },
+  {
+    "offset": 325305,
+    "text": "__ZTIN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEEE"
+  },
+  {
+    "offset": 325364,
+    "text": "__ZTI15IMTLDXGIAdapter"
+  },
+  {
+    "offset": 325387,
+    "text": "__ZTI13IDXGIAdapter4"
+  },
+  {
+    "offset": 325408,
+    "text": "__ZTI13IDXGIAdapter3"
+  },
+  {
+    "offset": 325429,
+    "text": "__ZTI13IDXGIAdapter2"
+  },
+  {
+    "offset": 325450,
+    "text": "__ZTI13IDXGIAdapter1"
+  },
+  {
+    "offset": 325471,
+    "text": "__ZTI12IDXGIAdapter"
+  },
+  {
+    "offset": 325491,
+    "text": "__ZTI11IDXGIObject"
+  },
+  {
+    "offset": 325525,
+    "text": "__ZTVN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterEE"
+  },
+  {
+    "offset": 325572,
+    "text": "__ZTIN4dxmt11MTLD3DErrorE"
+  },
+  {
+    "offset": 325598,
+    "text": "__ZTVN4dxmt14MTLDXGIFactoryE"
+  },
+  {
+    "offset": 325627,
+    "text": "__ZTIN4dxmt14MTLDXGIFactoryE"
+  },
+  {
+    "offset": 325656,
+    "text": "__ZTIN4dxmt13MTLDXGIObjectI13IDXGIFactory6EE"
+  },
+  {
+    "offset": 325701,
+    "text": "__ZTIN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EEE"
+  },
+  {
+    "offset": 325758,
+    "text": "__ZTI13IDXGIFactory6"
+  },
+  {
+    "offset": 325779,
+    "text": "__ZTI13IDXGIFactory5"
+  },
+  {
+    "offset": 325800,
+    "text": "__ZTI13IDXGIFactory4"
+  },
+  {
+    "offset": 325821,
+    "text": "__ZTI13IDXGIFactory3"
+  },
+  {
+    "offset": 325842,
+    "text": "__ZTI13IDXGIFactory2"
+  },
+  {
+    "offset": 325863,
+    "text": "__ZTI13IDXGIFactory1"
+  },
+  {
+    "offset": 325884,
+    "text": "__ZTI12IDXGIFactory"
+  },
+  {
+    "offset": 325904,
+    "text": "__ZTVN4dxmt13MTLDXGIObjectI13IDXGIFactory6EE"
+  },
+  {
+    "offset": 325949,
+    "text": "__ZTVN4dxmt17MTLDXGIOutputImplE"
+  },
+  {
+    "offset": 325981,
+    "text": "__ZTIN4dxmt17MTLDXGIOutputImplE"
+  },
+  {
+    "offset": 326013,
+    "text": "__ZTIN4dxmt13MTLDXGIOutputE"
+  },
+  {
+    "offset": 326041,
+    "text": "__ZTIN4dxmt13MTLDXGIObjectI12IDXGIOutput6EE"
+  },
+  {
+    "offset": 326085,
+    "text": "__ZTIN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EEE"
+  },
+  {
+    "offset": 326141,
+    "text": "__ZTI12IDXGIOutput6"
+  },
+  {
+    "offset": 326161,
+    "text": "__ZTI12IDXGIOutput5"
+  },
+  {
+    "offset": 326181,
+    "text": "__ZTI12IDXGIOutput4"
+  },
+  {
+    "offset": 326201,
+    "text": "__ZTI12IDXGIOutput3"
+  },
+  {
+    "offset": 326221,
+    "text": "__ZTI12IDXGIOutput2"
+  },
+  {
+    "offset": 326241,
+    "text": "__ZTI12IDXGIOutput1"
+  },
+  {
+    "offset": 326261,
+    "text": "__ZTI11IDXGIOutput"
+  },
+  {
+    "offset": 326280,
+    "text": "__ZTVN4dxmt13MTLDXGIObjectI12IDXGIOutput6EE"
+  },
+  {
+    "offset": 326324,
+    "text": "__ZTVN4dxmt11MTLD3DErrorE"
+  },
+  {
+    "offset": 328971,
+    "text": "__ZZ32DXGIDeclareAdapterRemovalSupportE7enabled"
+  },
+  {
+    "offset": 329196,
+    "text": "dxgi-555549446ec0865791ef36d5ba7648dfafee0961"
+  }
+]

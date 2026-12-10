@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-08T12:52:12.485Z",
+  "files": [
+    {
+      "binary": "GTA5",
+      "count": 160,
+      "assembly": "recovered/targeted/GTA5.S",
+      "map": "recovered/targeted/GTA5.json"
+    },
+    {
+      "binary": "Frameworks__libgtacompat.dylib",
+      "count": 120,
+      "assembly": "recovered/targeted/Frameworks__libgtacompat.dylib.S",
+      "map": "recovered/targeted/Frameworks__libgtacompat.dylib.json"
+    },
+    {
+      "binary": "Frameworks__ScriptHookV.dylib",
+      "count": 41,
+      "assembly": "recovered/targeted/Frameworks__ScriptHookV.dylib.S",
+      "map": "recovered/targeted/Frameworks__ScriptHookV.dylib.json"
+    },
+    {
+      "binary": "Frameworks__Menyoo.shv.dylib",
+      "count": 120,
+      "assembly": "recovered/targeted/Frameworks__Menyoo.shv.dylib.S",
+      "map": "recovered/targeted/Frameworks__Menyoo.shv.dylib.json"
+    },
+    {
+      "binary": "Frameworks__winemetal.dylib",
+      "count": 120,
+      "assembly": "recovered/targeted/Frameworks__winemetal.dylib.S",
+      "map": "recovered/targeted/Frameworks__winemetal.dylib.json"
+    },
+    {
+      "binary": "Frameworks__d3d11.dylib",
+      "count": 120,
+      "assembly": "recovered/targeted/Frameworks__d3d11.dylib.S",
+      "map": "recovered/targeted/Frameworks__d3d11.dylib.json"
+    },
+    {
+      "binary": "Frameworks__dxgi.dylib",
+      "count": 110,
+      "assembly": "recovered/targeted/Frameworks__dxgi.dylib.S",
+      "map": "recovered/targeted/Frameworks__dxgi.dylib.json"
+    },
+    {
+      "binary": "Frameworks__libgtamsl.dylib",
+      "count": 120,
+      "assembly": "recovered/targeted/Frameworks__libgtamsl.dylib.S",
+      "map": "recovered/targeted/Frameworks__libgtamsl.dylib.json"
+    }
+  ]
+}

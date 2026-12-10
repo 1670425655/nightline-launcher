@@ -1,0 +1,726 @@
+{
+  "binary": "Frameworks__libgtamsl.dylib",
+  "count": 120,
+  "targets": [
+    {
+      "name": "__ZN4dxvk15SpirvCodeBufferC1Ev",
+      "address": "0x734c",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBufferD1Ev",
+      "address": "0x7358",
+      "bytes": 52,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBufferC1Ej",
+      "address": "0x749c",
+      "bytes": 76,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBufferC1EjPKj",
+      "address": "0x74e8",
+      "bytes": 108,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer7allocIdEv",
+      "address": "0x7554",
+      "bytes": 40,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer6appendERKS0_",
+      "address": "0x757c",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer7putWordEj",
+      "address": "0x75ec",
+      "bytes": 72,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer6putInsEN3spv2OpEt",
+      "address": "0x7820",
+      "bytes": 76,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer8putInt32Ej",
+      "address": "0x786c",
+      "bytes": 72,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer6putStrEPKc",
+      "address": "0x78b4",
+      "bytes": 184,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer9putHeaderEjj",
+      "address": "0x796c",
+      "bytes": 240,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer5eraseEm",
+      "address": "0x7a5c",
+      "bytes": 80,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk15SpirvCodeBuffer6strLenEPKc",
+      "address": "0x7aac",
+      "bytes": 32,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZNK4dxvk15SpirvCodeBuffer5storeERNSt3__113basic_ostreamIcNS1_11char_traitsIcEEEE",
+      "address": "0x7acc",
+      "bytes": 20,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk21SpirvCompressedBufferC2ERNS_15SpirvCodeBufferE",
+      "address": "0x7b1c",
+      "bytes": 512,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk21SpirvCompressedBufferC1ERNS_15SpirvCodeBufferE",
+      "address": "0x7df0",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk21SpirvCompressedBufferD1Ev",
+      "address": "0x7df4",
+      "bytes": 52,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZNK4dxvk21SpirvCompressedBuffer10decompressEv",
+      "address": "0x7e28",
+      "bytes": 216,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModuleC2Ej",
+      "address": "0x8218",
+      "bytes": 416,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModuleC1Ej",
+      "address": "0x8400",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModuleD2Ev",
+      "address": "0x8404",
+      "bytes": 160,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModuleD1Ev",
+      "address": "0x84a4",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZNK4dxvk11SpirvModule7compileEv",
+      "address": "0x84a8",
+      "bytes": 204,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10allocateIdEv",
+      "address": "0x8574",
+      "bytes": 20,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13hasCapabilityEN3spv10CapabilityE",
+      "address": "0x8588",
+      "bytes": 232,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule16enableCapabilityEN3spv10CapabilityE",
+      "address": "0x8670",
+      "bytes": 280,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule15enableExtensionEPKc",
+      "address": "0x8788",
+      "bytes": 68,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13addEntryPointEjN3spv14ExecutionModelEPKcjPKj",
+      "address": "0x87cc",
+      "bytes": 164,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14setMemoryModelEN3spv15AddressingModelENS1_11MemoryModelE",
+      "address": "0x8870",
+      "bytes": 80,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule16setExecutionModeEjN3spv13ExecutionModeE",
+      "address": "0x88c0",
+      "bytes": 80,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule16setExecutionModeEjN3spv13ExecutionModeEjPKj",
+      "address": "0x8910",
+      "bytes": 132,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14setInvocationsEjj",
+      "address": "0x8994",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12setLocalSizeEjjjj",
+      "address": "0x89f0",
+      "bytes": 132,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule17setOutputVerticesEjj",
+      "address": "0x8a74",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14addDebugStringEPKc",
+      "address": "0x8ad0",
+      "bytes": 108,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14setDebugSourceEN3spv14SourceLanguageEjjPKc",
+      "address": "0x8b3c",
+      "bytes": 172,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12setDebugNameEjPKc",
+      "address": "0x8be8",
+      "bytes": 96,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule18setDebugMemberNameEjjPKc",
+      "address": "0x8c48",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule9constBoolEb",
+      "address": "0x8cb8",
+      "bytes": 76,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule8defConstEN3spv2OpEjjPKj",
+      "address": "0x8d04",
+      "bytes": 512,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11defBoolTypeEv",
+      "address": "0x8f88",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule8consti32Ei",
+      "address": "0x8f98",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10defIntTypeEjj",
+      "address": "0x8ff4",
+      "bytes": 44,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule8constu32Ej",
+      "address": "0x9020",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule8constf32Ef",
+      "address": "0x907c",
+      "bytes": 88,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12defFloatTypeEj",
+      "address": "0x90d4",
+      "bytes": 44,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule8constf64Ed",
+      "address": "0x9100",
+      "bytes": 88,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13defVectorTypeEjj",
+      "address": "0x9158",
+      "bytes": 44,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14constCompositeEjjPKj",
+      "address": "0x9184",
+      "bytes": 20,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12constvec2f32Eff",
+      "address": "0x9198",
+      "bytes": 236,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule15constuReplicantEij",
+      "address": "0x9284",
+      "bytes": 192,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10constUndefEj",
+      "address": "0x9344",
+      "bytes": 20,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11lateConst32Ej",
+      "address": "0x9358",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12setLateConstEjPKj",
+      "address": "0x93e0",
+      "bytes": 296,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13specConstBoolEb",
+      "address": "0x9508",
+      "bytes": 124,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11specConst32Ejj",
+      "address": "0x9584",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule8decorateEjN3spv10DecorationE",
+      "address": "0x95f4",
+      "bytes": 80,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule19decorateArrayStrideEjj",
+      "address": "0x9644",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule15decorateBindingEjj",
+      "address": "0x96a0",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13decorateBlockEj",
+      "address": "0x96fc",
+      "bytes": 68,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule15decorateBuiltInEjN3spv7BuiltInE",
+      "address": "0x9740",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule17decorateComponentEjj",
+      "address": "0x979c",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule21decorateDescriptorSetEjj",
+      "address": "0x97f8",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13decorateIndexEjj",
+      "address": "0x9854",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule16decorateLocationEjj",
+      "address": "0x98b0",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14decorateSpecIdEjj",
+      "address": "0x990c",
+      "bytes": 92,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11decorateXfbEjjjjj",
+      "address": "0x9968",
+      "bytes": 268,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule21memberDecorateBuiltInEjjN3spv7BuiltInE",
+      "address": "0x9a74",
+      "bytes": 108,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule20memberDecorateOffsetEjjj",
+      "address": "0x9ae0",
+      "bytes": 108,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11defVoidTypeEv",
+      "address": "0x9b4c",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule7defTypeEN3spv2OpEjPKj",
+      "address": "0x9b5c",
+      "bytes": 436,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12defArrayTypeEjj",
+      "address": "0x9d10",
+      "bytes": 44,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule18defArrayTypeUniqueEjj",
+      "address": "0x9d3c",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule25defRuntimeArrayTypeUniqueEj",
+      "address": "0x9dac",
+      "bytes": 96,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule15defFunctionTypeEjjPKj",
+      "address": "0x9e0c",
+      "bytes": 264,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule19defStructTypeUniqueEjPKj",
+      "address": "0x9f14",
+      "bytes": 120,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14defPointerTypeEjN3spv12StorageClassE",
+      "address": "0x9f8c",
+      "bytes": 44,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule14defSamplerTypeEv",
+      "address": "0x9fb8",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12defImageTypeEjN3spv3DimEjjjjNS1_11ImageFormatE",
+      "address": "0x9fc8",
+      "bytes": 56,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule19defSampledImageTypeEj",
+      "address": "0xa000",
+      "bytes": 44,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule6newVarEjN3spv12StorageClassE",
+      "address": "0xa02c",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10newVarInitEjN3spv12StorageClassEj",
+      "address": "0xa0b4",
+      "bytes": 152,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13functionBeginEjjjN3spv19FunctionControlMaskE",
+      "address": "0xa14c",
+      "bytes": 120,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule17functionParameterEj",
+      "address": "0xa1c4",
+      "bytes": 96,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11functionEndEv",
+      "address": "0xa224",
+      "bytes": 16,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13opAccessChainEjjjPKj",
+      "address": "0xa234",
+      "bytes": 160,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13opArrayLengthEjjj",
+      "address": "0xa2d4",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule16opAtomicExchangeEjjjjj",
+      "address": "0xa35c",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule23opAtomicCompareExchangeEjjjjjjj",
+      "address": "0xa40c",
+      "bytes": 216,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opAtomicIAddEjjjjj",
+      "address": "0xa4e4",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opAtomicISubEjjjjj",
+      "address": "0xa594",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opAtomicSMinEjjjjj",
+      "address": "0xa644",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opAtomicSMaxEjjjjj",
+      "address": "0xa6f4",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opAtomicUMinEjjjjj",
+      "address": "0xa7a4",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opAtomicUMaxEjjjjj",
+      "address": "0xa854",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11opAtomicAndEjjjjj",
+      "address": "0xa904",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10opAtomicOrEjjjjj",
+      "address": "0xa9b4",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11opAtomicXorEjjjjj",
+      "address": "0xaa64",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule9opBitcastEjj",
+      "address": "0xab14",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10opBitCountEjj",
+      "address": "0xab84",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opBitReverseEjj",
+      "address": "0xabf4",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10opFindILsbEjj",
+      "address": "0xac64",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10opFindUMsbEjj",
+      "address": "0xacec",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule10opFindSMsbEjj",
+      "address": "0xad74",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule16opBitFieldInsertEjjjjj",
+      "address": "0xadfc",
+      "bytes": 176,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule18opBitFieldSExtractEjjjj",
+      "address": "0xaeac",
+      "bytes": 152,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule18opBitFieldUExtractEjjjj",
+      "address": "0xaf44",
+      "bytes": 152,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opBitwiseAndEjjj",
+      "address": "0xafdc",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule11opBitwiseOrEjjj",
+      "address": "0xb064",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule12opBitwiseXorEjjj",
+      "address": "0xb0ec",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule5opNotEjj",
+      "address": "0xb174",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule18opShiftLeftLogicalEjjj",
+      "address": "0xb1e4",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule22opShiftRightArithmeticEjjj",
+      "address": "0xb26c",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule19opShiftRightLogicalEjjj",
+      "address": "0xb2f4",
+      "bytes": 136,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13opConvertFtoSEjj",
+      "address": "0xb37c",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13opConvertFtoUEjj",
+      "address": "0xb3ec",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13opConvertStoFEjj",
+      "address": "0xb45c",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule13opConvertUtoFEjj",
+      "address": "0xb4cc",
+      "bytes": 112,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule20opCompositeConstructEjjPKj",
+      "address": "0xb53c",
+      "bytes": 144,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    },
+    {
+      "name": "__ZN4dxvk11SpirvModule18opCompositeExtractEjjjPKj",
+      "address": "0xb5cc",
+      "bytes": 160,
+      "group": "DxvkShader|DxbcAnalyzer|Spirv|Shader|Pipeline|Resource|Compiler"
+    }
+  ]
+}

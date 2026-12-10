@@ -1,0 +1,2387 @@
+// arm64 关键函数摘录: Frameworks__dxgi.dylib
+// 由 IPA 中的 arm64 Mach-O 生成；每段最多 128 字节，供 Hopper/Ghidra 继续标注。
+
+// [render] __ZN4dxmt13CreateAdapterEN3WMT6DeviceEP13IDXGIFactory2RNS_6ConfigE @ 0x4018
+0x000004018:  a9bc5ff8  .word 0xa9bc5ff8
+0x00000401c:  a90157f6  .word 0xa90157f6
+0x000004020:  a9024ff4  .word 0xa9024ff4
+0x000004024:  a9037bfd  .word 0xa9037bfd
+0x000004028:  9100c3fd  add x29, x31, #0x30
+0x00000402c:  aa0203f5  orr x21, x31, x2
+0x000004030:  aa0103f6  orr x22, x31, x1
+0x000004034:  aa0003f7  orr x23, x31, x0
+0x000004038:  aa0803f3  orr x19, x31, x8
+0x00000403c:  52800f00  movz w0, #0x78
+0x000004040:  9400af76  b 0x2fe18
+0x000004044:  aa0003f4  orr x20, x31, x0
+0x000004048:  aa1703e1  orr x1, x31, x23
+0x00000404c:  aa1603e2  orr x2, x31, x22
+0x000004050:  aa1503e3  orr x3, x31, x21
+0x000004054:  9400000c  b 0x4084
+0x000004058:  f9000274  str x20, [x19, #0x0]
+0x00000405c:  a9437bfd  .word 0xa9437bfd
+0x000004060:  a9424ff4  .word 0xa9424ff4
+0x000004064:  a94157f6  .word 0xa94157f6
+0x000004068:  a8c45ff8  .word 0xa8c45ff8
+0x00000406c:  d65f03c0  ret x30
+0x000004070:  aa0003f3  orr x19, x31, x0
+0x000004074:  aa1403e0  orr x0, x31, x20
+0x000004078:  9400af65  b 0x2fe0c
+0x00000407c:  aa1303e0  orr x0, x31, x19
+0x000004080:  9400aed9  b 0x2fbe4
+
+// [render] __ZN4dxmt14MTLDXGIAdapterC2EN3WMT6DeviceEP12IDXGIFactoryRNS_6ConfigE @ 0x4084
+0x000004084:  d10143ff  sub x31, x31, #0x50
+0x000004088:  a90257f6  .word 0xa90257f6
+0x00000408c:  a9034ff4  .word 0xa9034ff4
+0x000004090:  a9047bfd  .word 0xa9047bfd
+0x000004094:  910103fd  add x29, x31, #0x40
+0x000004098:  aa0303f5  orr x21, x31, x3
+0x00000409c:  aa0203f6  orr x22, x31, x2
+0x0000040a0:  aa0003f3  orr x19, x31, x0
+0x0000040a4:  0f000420  .word 0x0f000420
+0x0000040a8:  fd000400  .word 0xfd000400
+0x0000040ac:  f900101f  str x31, [x0, #0x20]
+0x0000040b0:  90000188  adrp x8, #0x34000
+0x0000040b4:  91000108  add x8, x8, #0x0
+0x0000040b8:  a9017c1f  .word 0xa9017c1f
+0x0000040bc:  91004108  add x8, x8, #0x10
+0x0000040c0:  f9000008  str x8, [x0, #0x0]
+0x0000040c4:  aa0003f4  orr x20, x31, x0
+0x0000040c8:  f8028e81  .word 0xf8028e81
+0x0000040cc:  aa0103e0  orr x0, x31, x1
+0x0000040d0:  9400aea7  b 0x2fb6c
+0x0000040d4:  b900327f  str w31, [x19, #0x30]
+0x0000040d8:  f9001e76  str x22, [x19, #0x38]
+0x0000040dc:  b40000b6  cbz x22, 0x40f0
+0x0000040e0:  f94002c8  ldr x8, [x22, #0x0]
+0x0000040e4:  f9400508  ldr x8, [x8, #0x8]
+0x0000040e8:  aa1603e0  orr x0, x31, x22
+0x0000040ec:  d63f0100  .word 0xd63f0100
+0x0000040f0:  91010260  add x0, x19, #0x40
+0x0000040f4:  aa1503e1  orr x1, x31, x21
+0x0000040f8:  9400214d  b 0xc62c
+0x0000040fc:  a906fe7f  .word 0xa906fe7f
+0x000004100:  f9401660  ldr x0, [x19, #0x28]
+
+// [render] __ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterED2Ev @ 0x4450
+0x000004450:  a9be4ff4  .word 0xa9be4ff4
+0x000004454:  a9017bfd  .word 0xa9017bfd
+0x000004458:  910043fd  add x29, x31, #0x10
+0x00000445c:  aa0003f3  orr x19, x31, x0
+0x000004460:  90000188  adrp x8, #0x34000
+0x000004464:  91072108  add x8, x8, #0x1c8
+0x000004468:  91004108  add x8, x8, #0x10
+0x00000446c:  f9000008  str x8, [x0, #0x0]
+0x000004470:  f9400814  ldr x20, [x0, #0x10]
+0x000004474:  b40001b4  cbz x20, 0x44a8
+0x000004478:  f9400e60  ldr x0, [x19, #0x18]
+0x00000447c:  aa1403e8  orr x8, x31, x20
+0x000004480:  eb00029f  subs w31, w20, #0x0
+0x000004484:  540000c0  b.eq 0x449c
+0x000004488:  d100a000  sub x0, x0, #0x28
+0x00000448c:  940059d3  b 0x1abd8
+0x000004490:  eb14001f  subs w31, w0, #0x500
+0x000004494:  54ffffa1  b.ne 0x4488
+0x000004498:  f9400a68  ldr x8, [x19, #0x10]
+0x00000449c:  f9000e74  str x20, [x19, #0x18]
+0x0000044a0:  aa0803e0  orr x0, x31, x8
+0x0000044a4:  9400ae5a  b 0x2fe0c
+0x0000044a8:  aa1303e0  orr x0, x31, x19
+0x0000044ac:  a9417bfd  .word 0xa9417bfd
+0x0000044b0:  a8c24ff4  .word 0xa8c24ff4
+0x0000044b4:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIAdapter14QueryInterfaceERK4GUIDPPv @ 0x44b8
+0x0000044b8:  d10383ff  sub x31, x31, #0xe0
+0x0000044bc:  a90b57f6  .word 0xa90b57f6
+0x0000044c0:  a90c4ff4  .word 0xa90c4ff4
+0x0000044c4:  a90d7bfd  .word 0xa90d7bfd
+0x0000044c8:  910343fd  add x29, x31, #0xd0
+0x0000044cc:  b0000188  adrp x8, #0x35000
+0x0000044d0:  f941f508  ldr x8, [x8, #0x3e8]
+0x0000044d4:  f9400108  ldr x8, [x8, #0x0]
+0x0000044d8:  f81d83a8  .word 0xf81d83a8
+0x0000044dc:  52880053  movz w19, #0x4002
+0x0000044e0:  72b00013  movk w19, #0x8000, lsl #16
+0x0000044e4:  b4001022  cbz x2, 0x46e8
+0x0000044e8:  aa0203f4  orr x20, x31, x2
+0x0000044ec:  aa0003f5  orr x21, x31, x0
+0x0000044f0:  f900005f  str x31, [x2, #0x0]
+0x0000044f4:  b0000168  adrp x8, #0x31000
+0x0000044f8:  3dc26900  .word 0x3dc26900
+0x0000044fc:  3d800be0  .word 0x3d800be0
+0x000004500:  a9402428  .word 0xa9402428
+0x000004504:  a9422fea  .word 0xa9422fea
+0x000004508:  eb0a011f  subs w31, w8, #0x280
+0x00000450c:  fa4b0120  .word 0xfa4b0120
+0x000004510:  54000c60  b.eq 0x469c
+0x000004514:  b0000168  adrp x8, #0x31000
+0x000004518:  3dc26d00  .word 0x3dc26d00
+0x00000451c:  3d8003e0  .word 0x3d8003e0
+0x000004520:  a9402428  .word 0xa9402428
+0x000004524:  a9402fea  .word 0xa9402fea
+0x000004528:  eb0a011f  subs w31, w8, #0x280
+0x00000452c:  fa4b0120  .word 0xfa4b0120
+0x000004530:  54000b60  b.eq 0x469c
+0x000004534:  b0000168  adrp x8, #0x31000
+
+// [render] __ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE6AddRefEv @ 0x4748
+0x000004748:  91002009  add x9, x0, #0x8
+0x00000474c:  885ffd28  .word 0x885ffd28
+0x000004750:  1100050a  add w10, w8, #0x1
+0x000004754:  880bfd2a  .word 0x880bfd2a
+0x000004758:  35ffffab  cbnz x11, 0x474c
+0x00000475c:  34000068  cbz x8, 0x4768
+0x000004760:  11000500  add w0, w8, #0x1
+0x000004764:  d65f03c0  ret x30
+0x000004768:  91003009  add x9, x0, #0xc
+0x00000476c:  885ffd2a  .word 0x885ffd2a
+0x000004770:  1100054a  add w10, w10, #0x1
+0x000004774:  880bfd2a  .word 0x880bfd2a
+0x000004778:  35ffffab  cbnz x11, 0x476c
+0x00000477c:  17fffff9  b 0x4760
+
+// [render] __ZN4dxmt23ComObjectWithInitialRefIJ15IMTLDXGIAdapterEE7ReleaseEv @ 0x4780
+0x000004780:  a9be4ff4  .word 0xa9be4ff4
+0x000004784:  a9017bfd  .word 0xa9017bfd
+0x000004788:  910043fd  add x29, x31, #0x10
+0x00000478c:  91002008  add x8, x0, #0x8
+0x000004790:  885ffd09  .word 0x885ffd09
+0x000004794:  71000533  cmp w9, #0x1
+0x000004798:  8809fd13  .word 0x8809fd13
+0x00000479c:  35ffffa9  cbnz x9, 0x4790
+0x0000047a0:  540000a0  b.eq 0x47b4
+0x0000047a4:  aa1303e0  orr x0, x31, x19
+0x0000047a8:  a9417bfd  .word 0xa9417bfd
+0x0000047ac:  a8c24ff4  .word 0xa8c24ff4
+0x0000047b0:  d65f03c0  ret x30
+0x0000047b4:  9400abf6  b 0x2f78c
+0x0000047b8:  aa1303e0  orr x0, x31, x19
+0x0000047bc:  a9417bfd  .word 0xa9417bfd
+0x0000047c0:  a8c24ff4  .word 0xa8c24ff4
+0x0000047c4:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE14SetPrivateDataERK4GUIDjPKv @ 0x47c8
+0x0000047c8:  91004000  add x0, x0, #0x10
+0x0000047cc:  1400597d  b 0x1adc0
+0x0000047d0:  91004000  add x0, x0, #0x10
+0x0000047d4:  14005a6d  b 0x1b188
+
+// [render] __ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE23SetPrivateDataInterfaceERK4GUIDPK8IUnknown @ 0x47d0
+0x0000047d0:  91004000  add x0, x0, #0x10
+0x0000047d4:  14005a6d  b 0x1b188
+0x0000047d8:  91004000  add x0, x0, #0x10
+0x0000047dc:  14005a9f  b 0x1b258
+
+// [render] __ZN4dxmt13MTLDXGIObjectI15IMTLDXGIAdapterE14GetPrivateDataERK4GUIDPjPv @ 0x47d8
+0x0000047d8:  91004000  add x0, x0, #0x10
+0x0000047dc:  14005a9f  b 0x1b258
+0x0000047e0:  f9401c00  ldr x0, [x0, #0x38]
+0x0000047e4:  f9400008  ldr x8, [x0, #0x0]
+
+// [render] __ZN4dxmt14MTLDXGIAdapter9GetParentERK4GUIDPPv @ 0x47e0
+0x0000047e0:  f9401c00  ldr x0, [x0, #0x38]
+0x0000047e4:  f9400008  ldr x8, [x0, #0x0]
+0x0000047e8:  f9400103  ldr x3, [x8, #0x0]
+0x0000047ec:  d61f0060  .word 0xd61f0060
+
+// [render] __ZN4dxmt14MTLDXGIAdapter11EnumOutputsEjPP11IDXGIOutput @ 0x47f0
+0x0000047f0:  b40002e2  cbz x2, 0x484c
+0x0000047f4:  d100c3ff  sub x31, x31, #0x30
+0x0000047f8:  a9014ff4  .word 0xa9014ff4
+0x0000047fc:  a9027bfd  .word 0xa9027bfd
+0x000004800:  910083fd  add x29, x31, #0x20
+0x000004804:  aa0203f3  orr x19, x31, x2
+0x000004808:  aa0003f4  orr x20, x31, x0
+0x00000480c:  f900005f  str x31, [x2, #0x0]
+0x000004810:  aa0103e0  orr x0, x31, x1
+0x000004814:  9400a85a  b 0x2e97c
+0x000004818:  b4000200  cbz x0, 0x4858
+0x00000481c:  aa0003e1  orr x1, x31, x0
+0x000004820:  910023e8  add x8, x31, #0x8
+0x000004824:  aa1403e0  orr x0, x31, x20
+0x000004828:  91010282  add x2, x20, #0x40
+0x00000482c:  9400103b  b 0x8918
+0x000004830:  52800000  movz w0, #0x0
+0x000004834:  f94007e8  ldr x8, [x31, #0x8]
+0x000004838:  f9000268  str x8, [x19, #0x0]
+0x00000483c:  a9427bfd  .word 0xa9427bfd
+0x000004840:  a9414ff4  .word 0xa9414ff4
+0x000004844:  9100c3ff  add x31, x31, #0x30
+0x000004848:  d65f03c0  ret x30
+0x00000484c:  52800ae0  movz w0, #0x57
+0x000004850:  72b000e0  movk w0, #0x8007, lsl #16
+0x000004854:  d65f03c0  ret x30
+0x000004858:  52800040  movz w0, #0x2
+0x00000485c:  72b10f40  movk w0, #0x887a, lsl #16
+0x000004860:  a9427bfd  .word 0xa9427bfd
+0x000004864:  a9414ff4  .word 0xa9414ff4
+0x000004868:  9100c3ff  add x31, x31, #0x30
+0x00000486c:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIAdapter7GetDescEP17DXGI_ADAPTER_DESC @ 0x4870
+0x000004870:  b4000421  cbz x1, 0x48f4
+0x000004874:  d10583ff  sub x31, x31, #0x160
+0x000004878:  a9144ff4  .word 0xa9144ff4
+0x00000487c:  a9157bfd  .word 0xa9157bfd
+0x000004880:  910543fd  add x29, x31, #0x150
+0x000004884:  aa0103f3  orr x19, x31, x1
+0x000004888:  910003e1  add x1, x31, #0x0
+0x00000488c:  940000f7  b 0x4c68
+0x000004890:  37f802a0  tbz x0, #31, 0x48e4
+0x000004894:  ad4607e0  .word 0xad4607e0
+0x000004898:  ad060660  .word 0xad060660
+0x00000489c:  ad4707e0  .word 0xad4707e0
+0x0000048a0:  ad070660  .word 0xad070660
+0x0000048a4:  ad4407e0  .word 0xad4407e0
+0x0000048a8:  ad040660  .word 0xad040660
+0x0000048ac:  ad4507e0  .word 0xad4507e0
+0x0000048b0:  ad050660  .word 0xad050660
+0x0000048b4:  ad4207e0  .word 0xad4207e0
+0x0000048b8:  ad020660  .word 0xad020660
+0x0000048bc:  ad4307e0  .word 0xad4307e0
+0x0000048c0:  ad030660  .word 0xad030660
+0x0000048c4:  ad4007e0  .word 0xad4007e0
+0x0000048c8:  ad000660  .word 0xad000660
+0x0000048cc:  ad4107e0  .word 0xad4107e0
+0x0000048d0:  ad010660  .word 0xad010660
+0x0000048d4:  ad4807e0  .word 0xad4807e0
+0x0000048d8:  ad080660  .word 0xad080660
+0x0000048dc:  3dc04be0  .word 0x3dc04be0
+0x0000048e0:  3d804a60  .word 0x3d804a60
+0x0000048e4:  a9557bfd  .word 0xa9557bfd
+0x0000048e8:  a9544ff4  .word 0xa9544ff4
+0x0000048ec:  910583ff  add x31, x31, #0x160
+
+// [render] __ZN4dxmt14MTLDXGIAdapter21CheckInterfaceSupportERK4GUIDP13LARGE_INTEGER @ 0x4900
+0x000004900:  d101c3ff  sub x31, x31, #0x70
+0x000004904:  a9054ff4  .word 0xa9054ff4
+0x000004908:  a9067bfd  .word 0xa9067bfd
+0x00000490c:  910183fd  add x29, x31, #0x60
+0x000004910:  b0000188  adrp x8, #0x35000
+0x000004914:  f941f508  ldr x8, [x8, #0x3e8]
+0x000004918:  f9400108  ldr x8, [x8, #0x0]
+0x00000491c:  f81e83a8  .word 0xf81e83a8
+0x000004920:  b0000168  adrp x8, #0x31000
+0x000004924:  3dc28900  .word 0x3dc28900
+0x000004928:  3d8003e0  .word 0x3d8003e0
+0x00000492c:  a9402428  .word 0xa9402428
+0x000004930:  a9402fea  .word 0xa9402fea
+0x000004934:  eb0a011f  subs w31, w8, #0x280
+0x000004938:  fa4b0120  .word 0xfa4b0120
+0x00000493c:  54000680  b.eq 0x4a0c
+0x000004940:  b0000168  adrp x8, #0x31000
+0x000004944:  3dc28d00  .word 0x3dc28d00
+0x000004948:  3d800fe0  .word 0x3d800fe0
+0x00000494c:  a9402428  .word 0xa9402428
+0x000004950:  a9432fea  .word 0xa9432fea
+0x000004954:  eb0a011f  subs w31, w8, #0x280
+0x000004958:  fa4b0120  .word 0xfa4b0120
+0x00000495c:  54000580  b.eq 0x4a0c
+0x000004960:  b0000168  adrp x8, #0x31000
+0x000004964:  3dc29100  .word 0x3dc29100
+0x000004968:  3d800be0  .word 0x3d800be0
+0x00000496c:  a9402428  .word 0xa9402428
+0x000004970:  a9422fea  .word 0xa9422fea
+0x000004974:  eb0a011f  subs w31, w8, #0x280
+0x000004978:  fa4b0120  .word 0xfa4b0120
+0x00000497c:  54000480  b.eq 0x4a0c
+
+// [render] __ZN4dxmt14MTLDXGIAdapter8GetDesc1EP18DXGI_ADAPTER_DESC1 @ 0x4a6c
+0x000004a6c:  b4000481  cbz x1, 0x4afc
+0x000004a70:  d10583ff  sub x31, x31, #0x160
+0x000004a74:  a9144ff4  .word 0xa9144ff4
+0x000004a78:  a9157bfd  .word 0xa9157bfd
+0x000004a7c:  910543fd  add x29, x31, #0x150
+0x000004a80:  aa0103f3  orr x19, x31, x1
+0x000004a84:  910003e1  add x1, x31, #0x0
+0x000004a88:  94000078  b 0x4c68
+0x000004a8c:  37f80300  tbz x0, #31, 0x4aec
+0x000004a90:  ad4607e0  .word 0xad4607e0
+0x000004a94:  ad060660  .word 0xad060660
+0x000004a98:  ad4707e0  .word 0xad4707e0
+0x000004a9c:  ad070660  .word 0xad070660
+0x000004aa0:  ad4407e0  .word 0xad4407e0
+0x000004aa4:  ad040660  .word 0xad040660
+0x000004aa8:  ad4507e0  .word 0xad4507e0
+0x000004aac:  ad050660  .word 0xad050660
+0x000004ab0:  ad4207e0  .word 0xad4207e0
+0x000004ab4:  ad020660  .word 0xad020660
+0x000004ab8:  ad4307e0  .word 0xad4307e0
+0x000004abc:  ad030660  .word 0xad030660
+0x000004ac0:  ad4007e0  .word 0xad4007e0
+0x000004ac4:  ad000660  .word 0xad000660
+0x000004ac8:  ad4107e0  .word 0xad4107e0
+0x000004acc:  ad010660  .word 0xad010660
+0x000004ad0:  ad4807e0  .word 0xad4807e0
+0x000004ad4:  ad080660  .word 0xad080660
+0x000004ad8:  3dc04be0  .word 0x3dc04be0
+0x000004adc:  3d804a60  .word 0x3d804a60
+0x000004ae0:  b94133e8  ldr w8, [x31, #0x130]
+0x000004ae4:  12000508  .word 0x12000508
+0x000004ae8:  b9013268  str w8, [x19, #0x130]
+
+// [render] __ZN4dxmt14MTLDXGIAdapter8GetDesc2EP18DXGI_ADAPTER_DESC2 @ 0x4b08
+0x000004b08:  b4000501  cbz x1, 0x4ba8
+0x000004b0c:  d10583ff  sub x31, x31, #0x160
+0x000004b10:  a9144ff4  .word 0xa9144ff4
+0x000004b14:  a9157bfd  .word 0xa9157bfd
+0x000004b18:  910543fd  add x29, x31, #0x150
+0x000004b1c:  aa0103f3  orr x19, x31, x1
+0x000004b20:  910003e1  add x1, x31, #0x0
+0x000004b24:  94000051  b 0x4c68
+0x000004b28:  37f80380  tbz x0, #31, 0x4b98
+0x000004b2c:  ad4607e0  .word 0xad4607e0
+0x000004b30:  ad060660  .word 0xad060660
+0x000004b34:  ad4707e0  .word 0xad4707e0
+0x000004b38:  ad070660  .word 0xad070660
+0x000004b3c:  ad4407e0  .word 0xad4407e0
+0x000004b40:  ad040660  .word 0xad040660
+0x000004b44:  ad4507e0  .word 0xad4507e0
+0x000004b48:  ad050660  .word 0xad050660
+0x000004b4c:  ad4207e0  .word 0xad4207e0
+0x000004b50:  ad020660  .word 0xad020660
+0x000004b54:  ad4307e0  .word 0xad4307e0
+0x000004b58:  ad030660  .word 0xad030660
+0x000004b5c:  ad4007e0  .word 0xad4007e0
+0x000004b60:  ad000660  .word 0xad000660
+0x000004b64:  ad4107e0  .word 0xad4107e0
+0x000004b68:  ad010660  .word 0xad010660
+0x000004b6c:  ad4807e0  .word 0xad4807e0
+0x000004b70:  ad080660  .word 0xad080660
+0x000004b74:  3dc04be0  .word 0x3dc04be0
+0x000004b78:  3d804a60  .word 0x3d804a60
+0x000004b7c:  b94133e8  ldr w8, [x31, #0x130]
+0x000004b80:  12000508  .word 0x12000508
+0x000004b84:  b9013268  str w8, [x19, #0x130]
+
+// [render] __ZN4dxmt14MTLDXGIAdapter52RegisterHardwareContentProtectionTeardownStatusEventEPvPj @ 0x4bb4
+0x000004bb4:  d65f03c0  ret x30
+0x000004bb8:  d65f03c0  ret x30
+0x000004bbc:  aa0003e8  orr x8, x31, x0
+0x000004bc0:  52800ae0  movz w0, #0x57
+
+// [render] __ZN4dxmt14MTLDXGIAdapter49UnregisterHardwareContentProtectionTeardownStatusEj @ 0x4bb8
+0x000004bb8:  d65f03c0  ret x30
+0x000004bbc:  aa0003e8  orr x8, x31, x0
+0x000004bc0:  52800ae0  movz w0, #0x57
+0x000004bc4:  72b000e0  movk w0, #0x8007, lsl #16
+
+// [render] __ZN4dxmt14MTLDXGIAdapter20QueryVideoMemoryInfoEj25DXGI_MEMORY_SEGMENT_GROUPP28DXGI_QUERY_VIDEO_MEMORY_INFO @ 0x4bbc
+0x000004bbc:  aa0003e8  orr x8, x31, x0
+0x000004bc0:  52800ae0  movz w0, #0x57
+0x000004bc4:  72b000e0  movk w0, #0x8007, lsl #16
+0x000004bc8:  7100045f  cmp w2, #0x1
+0x000004bcc:  54000308  b.hi 0x4c2c
+0x000004bd0:  350002e1  cbnz x1, 0x4c2c
+0x000004bd4:  a9bd57f6  .word 0xa9bd57f6
+0x000004bd8:  a9014ff4  .word 0xa9014ff4
+0x000004bdc:  a9027bfd  .word 0xa9027bfd
+0x000004be0:  910083fd  add x29, x31, #0x20
+0x000004be4:  aa0303f3  orr x19, x31, x3
+0x000004be8:  b40001c3  cbz x3, 0x4c20
+0x000004bec:  aa0203f4  orr x20, x31, x2
+0x000004bf0:  f9401500  ldr x0, [x8, #0x28]
+0x000004bf4:  aa0803f5  orr x21, x31, x8
+0x000004bf8:  9400abc2  b 0x2fb00
+0x000004bfc:  f9000260  str x0, [x19, #0x0]
+0x000004c00:  f94016a0  ldr x0, [x21, #0x28]
+0x000004c04:  9400abb6  b 0x2fadc
+0x000004c08:  aa0003e8  orr x8, x31, x0
+0x000004c0c:  52800000  movz w0, #0x0
+0x000004c10:  a900fe68  .word 0xa900fe68
+0x000004c14:  8b344ea8  .word 0x8b344ea8
+0x000004c18:  f9403508  ldr x8, [x8, #0x68]
+0x000004c1c:  f9000e68  str x8, [x19, #0x18]
+0x000004c20:  a9427bfd  .word 0xa9427bfd
+0x000004c24:  a9414ff4  .word 0xa9414ff4
+0x000004c28:  a8c357f6  .word 0xa8c357f6
+0x000004c2c:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIAdapter25SetVideoMemoryReservationEj25DXGI_MEMORY_SEGMENT_GROUPy @ 0x4c30
+0x000004c30:  aa0003e8  orr x8, x31, x0
+0x000004c34:  52800ae0  movz w0, #0x57
+0x000004c38:  72b000e0  movk w0, #0x8007, lsl #16
+0x000004c3c:  350000c1  cbnz x1, 0x4c54
+0x000004c40:  7100045f  cmp w2, #0x1
+0x000004c44:  54000088  b.hi 0x4c54
+0x000004c48:  52800000  movz w0, #0x0
+0x000004c4c:  8b224d08  .word 0x8b224d08
+0x000004c50:  f9003503  str x3, [x8, #0x68]
+0x000004c54:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIAdapter48RegisterVideoMemoryBudgetChangeNotificationEventEPvPj @ 0x4c58
+0x000004c58:  b900005f  str w31, [x2, #0x0]
+0x000004c5c:  52800000  movz w0, #0x0
+0x000004c60:  d65f03c0  ret x30
+0x000004c64:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIAdapter45UnregisterVideoMemoryBudgetChangeNotificationEj @ 0x4c64
+0x000004c64:  d65f03c0  ret x30
+0x000004c68:  b40002e1  cbz x1, 0x4cc4
+0x000004c6c:  d10143ff  sub x31, x31, #0x50
+0x000004c70:  a9015ff8  .word 0xa9015ff8
+
+// [render] __ZN4dxmt14MTLDXGIAdapter8GetDesc3EP18DXGI_ADAPTER_DESC3 @ 0x4c68
+0x000004c68:  b40002e1  cbz x1, 0x4cc4
+0x000004c6c:  d10143ff  sub x31, x31, #0x50
+0x000004c70:  a9015ff8  .word 0xa9015ff8
+0x000004c74:  a90257f6  .word 0xa90257f6
+0x000004c78:  a9034ff4  .word 0xa9034ff4
+0x000004c7c:  a9047bfd  .word 0xa9047bfd
+0x000004c80:  910103fd  add x29, x31, #0x40
+0x000004c84:  aa0103f3  orr x19, x31, x1
+0x000004c88:  aa0003f4  orr x20, x31, x0
+0x000004c8c:  4f00e400  .word 0x4f00e400
+0x000004c90:  ad070020  .word 0xad070020
+0x000004c94:  ad060020  .word 0xad060020
+0x000004c98:  ad050020  .word 0xad050020
+0x000004c9c:  ad040020  .word 0xad040020
+0x000004ca0:  ad030020  .word 0xad030020
+0x000004ca4:  ad020020  .word 0xad020020
+0x000004ca8:  ad010020  .word 0xad010020
+0x000004cac:  ad000020  .word 0xad000020
+0x000004cb0:  91012015  add x21, x0, #0x48
+0x000004cb4:  39817c08  .word 0x39817c08
+0x000004cb8:  b7f800c8  tbz x8, #63, 0x4cd0
+0x000004cbc:  35000108  cbnz x8, 0x4cdc
+0x000004cc0:  14000018  b 0x4d20
+0x000004cc4:  52800ae0  movz w0, #0x57
+0x000004cc8:  72b000e0  movk w0, #0x8007, lsl #16
+0x000004ccc:  d65f03c0  ret x30
+0x000004cd0:  f9402a88  ldr x8, [x20, #0x50]
+0x000004cd4:  b4000268  cbz x8, 0x4d20
+0x000004cd8:  f94002b5  ldr x21, [x21, #0x0]
+0x000004cdc:  d2800017  mov x23, #0x0
+0x000004ce0:  8b0802b6  .word 0x8b0802b6
+0x000004ce4:  eb1602bf  subs w31, w21, #0x580
+
+// [render] __ZN4dxmt14MTLDXGIAdapter12GetMTLDeviceEv @ 0x4dd4
+0x000004dd4:  f9401400  ldr x0, [x0, #0x28]
+0x000004dd8:  d65f03c0  ret x30
+0x000004ddc:  b9403000  ldr w0, [x0, #0x30]
+0x000004de0:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIAdapter14GetLocalD3DKMTEv @ 0x4ddc
+0x000004ddc:  b9403000  ldr w0, [x0, #0x30]
+0x000004de0:  d65f03c0  ret x30
+0x000004de4:  1400029c  b 0x5854
+0x000004de8:  a9bf7bfd  .word 0xa9bf7bfd
+
+// [render] __ZN4dxmt14MTLDXGIAdapterD1Ev @ 0x4de4
+0x000004de4:  1400029c  b 0x5854
+0x000004de8:  a9bf7bfd  .word 0xa9bf7bfd
+0x000004dec:  910003fd  add x29, x31, #0x0
+0x000004df0:  94000299  b 0x5854
+
+// [render] __ZN4dxmt14MTLDXGIAdapterD0Ev @ 0x4de8
+0x000004de8:  a9bf7bfd  .word 0xa9bf7bfd
+0x000004dec:  910003fd  add x29, x31, #0x0
+0x000004df0:  94000299  b 0x5854
+0x000004df4:  a8c17bfd  .word 0xa8c17bfd
+0x000004df8:  1400ac05  b 0x2fe0c
+
+// [render] __ZN4dxmt14MTLDXGIAdapterD2Ev @ 0x5854
+0x000005854:  d10103ff  sub x31, x31, #0x40
+0x000005858:  a9024ff4  .word 0xa9024ff4
+0x00000585c:  a9037bfd  .word 0xa9037bfd
+0x000005860:  9100c3fd  add x29, x31, #0x30
+0x000005864:  aa0003f3  orr x19, x31, x0
+0x000005868:  f0000168  adrp x8, #0x34000
+0x00000586c:  91000108  add x8, x8, #0x0
+0x000005870:  91004108  add x8, x8, #0x10
+0x000005874:  f9000008  str x8, [x0, #0x0]
+0x000005878:  b9403008  ldr w8, [x0, #0x30]
+0x00000587c:  340003a8  cbz x8, 0x58f0
+0x000005880:  52800500  movz w0, #0x28
+0x000005884:  9400a965  b 0x2fe18
+0x000005888:  f90007e0  str x0, [x31, #0x8]
+0x00000588c:  90000168  adrp x8, #0x31000
+0x000005890:  3dc29900  .word 0x3dc29900
+0x000005894:  3c8103e0  .word 0x3c8103e0
+0x000005898:  528cae88  movz w8, #0x6574
+0x00000589c:  72a5cc88  movk w8, #0x2e64, lsl #16
+0x0000058a0:  b0000169  adrp x9, #0x32000
+0x0000058a4:  91367929  add x9, x9, #0xd9e
+0x0000058a8:  b801f008  .word 0xb801f008
+0x0000058ac:  ad400520  .word 0xad400520
+0x0000058b0:  ad000400  .word 0xad000400
+0x0000058b4:  39008c1f  strb w31, [x0, #0x23]
+0x0000058b8:  910023e0  add x0, x31, #0x8
+0x0000058bc:  9400a1df  b 0x2e038
+0x0000058c0:  39c07fe8  .word 0x39c07fe8
+0x0000058c4:  36f80068  tbz x8, #31, 0x58d0
+0x0000058c8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000058cc:  9400a950  b 0x2fe0c
+0x0000058d0:  b0000160  adrp x0, #0x32000
+
+// [render] _CreateDXGIFactory2 @ 0x5b78
+0x000005b78:  a9bd57f6  .word 0xa9bd57f6
+0x000005b7c:  a9014ff4  .word 0xa9014ff4
+0x000005b80:  a9027bfd  .word 0xa9027bfd
+0x000005b84:  910083fd  add x29, x31, #0x20
+0x000005b88:  aa0203f4  orr x20, x31, x2
+0x000005b8c:  aa0103f5  orr x21, x31, x1
+0x000005b90:  aa0003f6  orr x22, x31, x0
+0x000005b94:  52800700  movz w0, #0x38
+0x000005b98:  9400a8a0  b 0x2fe18
+0x000005b9c:  aa0003f3  orr x19, x31, x0
+0x000005ba0:  0f000420  .word 0x0f000420
+0x000005ba4:  fd000400  .word 0xfd000400
+0x000005ba8:  a901fc1f  .word 0xa901fc1f
+0x000005bac:  f900081f  str x31, [x0, #0x10]
+0x000005bb0:  f0000168  adrp x8, #0x34000
+0x000005bb4:  910aa108  add x8, x8, #0x2a8
+0x000005bb8:  91004108  add x8, x8, #0x10
+0x000005bbc:  f9000008  str x8, [x0, #0x0]
+0x000005bc0:  b9002816  str w22, [x0, #0x28]
+0x000005bc4:  f900181f  str x31, [x0, #0x30]
+0x000005bc8:  aa1503e1  orr x1, x31, x21
+0x000005bcc:  aa1403e2  orr x2, x31, x20
+0x000005bd0:  9400001f  b 0x5c4c
+0x000005bd4:  aa0003f4  orr x20, x31, x0
+0x000005bd8:  f9400268  ldr x8, [x19, #0x0]
+0x000005bdc:  f9400908  ldr x8, [x8, #0x10]
+0x000005be0:  aa1303e0  orr x0, x31, x19
+0x000005be4:  d63f0100  .word 0xd63f0100
+0x000005be8:  0a947e80  .word 0x0a947e80
+0x000005bec:  a9427bfd  .word 0xa9427bfd
+0x000005bf0:  a9414ff4  .word 0xa9414ff4
+0x000005bf4:  a8c357f6  .word 0xa8c357f6
+
+// [render] __ZN4dxmt14MTLDXGIFactory14QueryInterfaceERK4GUIDPPv @ 0x5c4c
+0x000005c4c:  d10403ff  sub x31, x31, #0x100
+0x000005c50:  a90d57f6  .word 0xa90d57f6
+0x000005c54:  a90e4ff4  .word 0xa90e4ff4
+0x000005c58:  a90f7bfd  .word 0xa90f7bfd
+0x000005c5c:  9103c3fd  add x29, x31, #0xf0
+0x000005c60:  90000188  adrp x8, #0x35000
+0x000005c64:  f941f508  ldr x8, [x8, #0x3e8]
+0x000005c68:  f9400108  ldr x8, [x8, #0x0]
+0x000005c6c:  f81d83a8  .word 0xf81d83a8
+0x000005c70:  52880053  movz w19, #0x4002
+0x000005c74:  72b00013  movk w19, #0x8000, lsl #16
+0x000005c78:  b4001062  cbz x2, 0x5e84
+0x000005c7c:  aa0203f4  orr x20, x31, x2
+0x000005c80:  aa0003f5  orr x21, x31, x0
+0x000005c84:  f900005f  str x31, [x2, #0x0]
+0x000005c88:  90000168  adrp x8, #0x31000
+0x000005c8c:  3dc26900  .word 0x3dc26900
+0x000005c90:  3d800be0  .word 0x3d800be0
+0x000005c94:  a9402428  .word 0xa9402428
+0x000005c98:  a9422fea  .word 0xa9422fea
+0x000005c9c:  eb0a011f  subs w31, w8, #0x280
+0x000005ca0:  fa4b0120  .word 0xfa4b0120
+0x000005ca4:  54000ca0  b.eq 0x5e38
+0x000005ca8:  90000168  adrp x8, #0x31000
+0x000005cac:  3dc26d00  .word 0x3dc26d00
+0x000005cb0:  3d8003e0  .word 0x3d8003e0
+0x000005cb4:  a9402428  .word 0xa9402428
+0x000005cb8:  a9402fea  .word 0xa9402fea
+0x000005cbc:  eb0a011f  subs w31, w8, #0x280
+0x000005cc0:  fa4b0120  .word 0xfa4b0120
+0x000005cc4:  54000ba0  b.eq 0x5e38
+0x000005cc8:  90000168  adrp x8, #0x31000
+
+// [render] _CreateDXGIFactory1 @ 0x5ee4
+0x000005ee4:  aa0103e2  orr x2, x31, x1
+0x000005ee8:  aa0003e1  orr x1, x31, x0
+0x000005eec:  52800000  movz w0, #0x0
+0x000005ef0:  17ffff22  b 0x5b78
+
+// [render] _CreateDXGIFactory @ 0x5ef4
+0x000005ef4:  aa0103e2  orr x2, x31, x1
+0x000005ef8:  aa0003e1  orr x1, x31, x0
+0x000005efc:  52800000  movz w0, #0x0
+0x000005f00:  17ffff1e  b 0x5b78
+
+// [render] __ZN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EE6AddRefEv @ 0x5f04
+0x000005f04:  91002009  add x9, x0, #0x8
+0x000005f08:  885ffd28  .word 0x885ffd28
+0x000005f0c:  1100050a  add w10, w8, #0x1
+0x000005f10:  880bfd2a  .word 0x880bfd2a
+0x000005f14:  35ffffab  cbnz x11, 0x5f08
+0x000005f18:  34000068  cbz x8, 0x5f24
+0x000005f1c:  11000500  add w0, w8, #0x1
+0x000005f20:  d65f03c0  ret x30
+0x000005f24:  91003009  add x9, x0, #0xc
+0x000005f28:  885ffd2a  .word 0x885ffd2a
+0x000005f2c:  1100054a  add w10, w10, #0x1
+0x000005f30:  880bfd2a  .word 0x880bfd2a
+0x000005f34:  35ffffab  cbnz x11, 0x5f28
+0x000005f38:  17fffff9  b 0x5f1c
+
+// [render] __ZN4dxmt23ComObjectWithInitialRefIJ13IDXGIFactory6EE7ReleaseEv @ 0x5f3c
+0x000005f3c:  a9be4ff4  .word 0xa9be4ff4
+0x000005f40:  a9017bfd  .word 0xa9017bfd
+0x000005f44:  910043fd  add x29, x31, #0x10
+0x000005f48:  91002008  add x8, x0, #0x8
+0x000005f4c:  885ffd09  .word 0x885ffd09
+0x000005f50:  71000533  cmp w9, #0x1
+0x000005f54:  8809fd13  .word 0x8809fd13
+0x000005f58:  35ffffa9  cbnz x9, 0x5f4c
+0x000005f5c:  540000a0  b.eq 0x5f70
+0x000005f60:  aa1303e0  orr x0, x31, x19
+0x000005f64:  a9417bfd  .word 0xa9417bfd
+0x000005f68:  a8c24ff4  .word 0xa8c24ff4
+0x000005f6c:  d65f03c0  ret x30
+0x000005f70:  9400a619  b 0x2f7d4
+0x000005f74:  aa1303e0  orr x0, x31, x19
+0x000005f78:  a9417bfd  .word 0xa9417bfd
+0x000005f7c:  a8c24ff4  .word 0xa8c24ff4
+0x000005f80:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E14SetPrivateDataERK4GUIDjPKv @ 0x5f84
+0x000005f84:  91004000  add x0, x0, #0x10
+0x000005f88:  1400538e  b 0x1adc0
+0x000005f8c:  91004000  add x0, x0, #0x10
+0x000005f90:  1400547e  b 0x1b188
+
+// [render] __ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E23SetPrivateDataInterfaceERK4GUIDPK8IUnknown @ 0x5f8c
+0x000005f8c:  91004000  add x0, x0, #0x10
+0x000005f90:  1400547e  b 0x1b188
+0x000005f94:  91004000  add x0, x0, #0x10
+0x000005f98:  140054b0  b 0x1b258
+
+// [render] __ZN4dxmt13MTLDXGIObjectI13IDXGIFactory6E14GetPrivateDataERK4GUIDPjPv @ 0x5f94
+0x000005f94:  91004000  add x0, x0, #0x10
+0x000005f98:  140054b0  b 0x1b258
+0x000005f9c:  d10143ff  sub x31, x31, #0x50
+0x000005fa0:  a9034ff4  .word 0xa9034ff4
+
+// [render] __ZN4dxmt14MTLDXGIFactory9GetParentERK4GUIDPPv @ 0x5f9c
+0x000005f9c:  d10143ff  sub x31, x31, #0x50
+0x000005fa0:  a9034ff4  .word 0xa9034ff4
+0x000005fa4:  a9047bfd  .word 0xa9047bfd
+0x000005fa8:  910103fd  add x29, x31, #0x40
+0x000005fac:  aa0103e0  orr x0, x31, x1
+0x000005fb0:  b4000042  cbz x2, 0x5fb8
+0x000005fb4:  f900005f  str x31, [x2, #0x0]
+0x000005fb8:  910003e8  add x8, x31, #0x0
+0x000005fbc:  97fffdbe  b 0x56b4
+0x000005fc0:  b0000160  adrp x0, #0x32000
+0x000005fc4:  91370800  add x0, x0, #0xdc2
+0x000005fc8:  910063e8  add x8, x31, #0x18
+0x000005fcc:  910003e1  add x1, x31, #0x0
+0x000005fd0:  940003a3  b 0x6e5c
+0x000005fd4:  910063e0  add x0, x31, #0x18
+0x000005fd8:  9400a018  b 0x2e038
+0x000005fdc:  39c0bfe8  .word 0x39c0bfe8
+0x000005fe0:  37f80128  tbz x8, #31, 0x6004
+0x000005fe4:  39c05fe8  .word 0x39c05fe8
+0x000005fe8:  37f80168  tbz x8, #31, 0x6014
+0x000005fec:  52880040  movz w0, #0x4002
+0x000005ff0:  72b00000  movk w0, #0x8000, lsl #16
+0x000005ff4:  a9447bfd  .word 0xa9447bfd
+0x000005ff8:  a9434ff4  .word 0xa9434ff4
+0x000005ffc:  910143ff  add x31, x31, #0x50
+0x000006000:  d65f03c0  ret x30
+0x000006004:  f9400fe0  ldr x0, [x31, #0x18]
+0x000006008:  9400a781  b 0x2fe0c
+0x00000600c:  39c05fe8  .word 0x39c05fe8
+0x000006010:  36fffee8  tbz x8, #31, 0x5fec
+0x000006014:  f94003e0  ldr x0, [x31, #0x0]
+0x000006018:  9400a77d  b 0x2fe0c
+
+// [render] __ZN4dxmt14MTLDXGIFactory12EnumAdaptersEjPP12IDXGIAdapter @ 0x6080
+0x000006080:  b4000202  cbz x2, 0x60c0
+0x000006084:  d100c3ff  sub x31, x31, #0x30
+0x000006088:  a9014ff4  .word 0xa9014ff4
+0x00000608c:  a9027bfd  .word 0xa9027bfd
+0x000006090:  910083fd  add x29, x31, #0x20
+0x000006094:  f900005f  str x31, [x2, #0x0]
+0x000006098:  f90007ff  str x31, [x31, #0x8]
+0x00000609c:  aa0203f3  orr x19, x31, x2
+0x0000060a0:  910023e2  add x2, x31, #0x8
+0x0000060a4:  94000082  b 0x62ac
+0x0000060a8:  f94007e8  ldr x8, [x31, #0x8]
+0x0000060ac:  f9000268  str x8, [x19, #0x0]
+0x0000060b0:  a9427bfd  .word 0xa9427bfd
+0x0000060b4:  a9414ff4  .word 0xa9414ff4
+0x0000060b8:  9100c3ff  add x31, x31, #0x30
+0x0000060bc:  d65f03c0  ret x30
+0x0000060c0:  52800020  movz w0, #0x1
+0x0000060c4:  72b10f40  movk w0, #0x887a, lsl #16
+0x0000060c8:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIFactory21MakeWindowAssociationEP6HWND__j @ 0x60cc
+0x0000060cc:  d10103ff  sub x31, x31, #0x40
+0x0000060d0:  a9024ff4  .word 0xa9024ff4
+0x0000060d4:  a9037bfd  .word 0xa9037bfd
+0x0000060d8:  9100c3fd  add x29, x31, #0x30
+0x0000060dc:  aa0103f3  orr x19, x31, x1
+0x0000060e0:  aa0003f4  orr x20, x31, x0
+0x0000060e4:  b81ec3a2  .word 0xb81ec3a2
+0x0000060e8:  34000142  cbz x2, 0x6110
+0x0000060ec:  90000160  adrp x0, #0x32000
+0x0000060f0:  9137cc00  add x0, x0, #0xdf3
+0x0000060f4:  910003e8  add x8, x31, #0x0
+0x0000060f8:  d10053a1  sub x1, x29, #0x14
+0x0000060fc:  940003cc  b 0x702c
+0x000006100:  910003e0  add x0, x31, #0x0
+0x000006104:  94009fcd  b 0x2e038
+0x000006108:  39c05fe8  .word 0x39c05fe8
+0x00000610c:  37f800e8  tbz x8, #31, 0x6128
+0x000006110:  f9001a93  str x19, [x20, #0x30]
+0x000006114:  52800000  movz w0, #0x0
+0x000006118:  a9437bfd  .word 0xa9437bfd
+0x00000611c:  a9424ff4  .word 0xa9424ff4
+0x000006120:  910103ff  add x31, x31, #0x40
+0x000006124:  d65f03c0  ret x30
+0x000006128:  f94003e0  ldr x0, [x31, #0x0]
+0x00000612c:  9400a738  b 0x2fe0c
+0x000006130:  f9001a93  str x19, [x20, #0x30]
+0x000006134:  52800000  movz w0, #0x0
+0x000006138:  a9437bfd  .word 0xa9437bfd
+0x00000613c:  a9424ff4  .word 0xa9424ff4
+0x000006140:  910103ff  add x31, x31, #0x40
+0x000006144:  d65f03c0  ret x30
+0x000006148:  aa0003f3  orr x19, x31, x0
+
+// [render] __ZN4dxmt14MTLDXGIFactory20GetWindowAssociationEPP6HWND__ @ 0x6164
+0x000006164:  b40000c1  cbz x1, 0x617c
+0x000006168:  aa0003e8  orr x8, x31, x0
+0x00000616c:  52800000  movz w0, #0x0
+0x000006170:  f9401908  ldr x8, [x8, #0x30]
+0x000006174:  f9000028  str x8, [x1, #0x0]
+0x000006178:  d65f03c0  ret x30
+0x00000617c:  52800020  movz w0, #0x1
+0x000006180:  72b10f40  movk w0, #0x887a, lsl #16
+0x000006184:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIFactory15CreateSwapChainEP8IUnknownP20DXGI_SWAP_CHAIN_DESCPP14IDXGISwapChain @ 0x6188
+0x000006188:  52800028  movz w8, #0x1
+0x00000618c:  72b10f48  movk w8, #0x887a, lsl #16
+0x000006190:  b40004c1  cbz x1, 0x6228
+0x000006194:  b40004a2  cbz x2, 0x6228
+0x000006198:  d101c3ff  sub x31, x31, #0x70
+0x00000619c:  a9054ff4  .word 0xa9054ff4
+0x0000061a0:  a9067bfd  .word 0xa9067bfd
+0x0000061a4:  910183fd  add x29, x31, #0x60
+0x0000061a8:  aa0303f3  orr x19, x31, x3
+0x0000061ac:  b4000383  cbz x3, 0x621c
+0x0000061b0:  fd400040  .word 0xfd400040
+0x0000061b4:  fd0013e0  .word 0xfd0013e0
+0x0000061b8:  f841c048  .word 0xf841c048
+0x0000061bc:  f9001be8  str x8, [x31, #0x30]
+0x0000061c0:  29472049  .word 0x29472049
+0x0000061c4:  290823ff  .word 0x290823ff
+0x0000061c8:  52800068  movz w8, #0x3
+0x0000061cc:  b940404a  ldr w10, [x2, #0x40]
+0x0000061d0:  29092be8  .word 0x29092be8
+0x0000061d4:  f9400448  ldr x8, [x2, #0x8]
+0x0000061d8:  a90023ff  .word 0xa90023ff
+0x0000061dc:  b9401048  ldr w8, [x2, #0x10]
+0x0000061e0:  29057fe8  .word 0x29057fe8
+0x0000061e4:  fc424040  .word 0xfc424040
+0x0000061e8:  fd001fe0  .word 0xfd001fe0
+0x0000061ec:  fc414040  .word 0xfc414040
+0x0000061f0:  fd000be0  .word 0xfd000be0
+0x0000061f4:  b9001be9  str w9, [x31, #0x18]
+0x0000061f8:  f9401842  ldr x2, [x2, #0x30]
+0x0000061fc:  910083e3  add x3, x31, #0x20
+0x000006200:  910023e4  add x4, x31, #0x8
+0x000006204:  910003e6  add x6, x31, #0x0
+
+// [render] __ZN4dxmt14MTLDXGIFactory21CreateSoftwareAdapterEP11HINSTANCE__PP12IDXGIAdapter @ 0x6230
+0x000006230:  d10103ff  sub x31, x31, #0x40
+0x000006234:  a9024ff4  .word 0xa9024ff4
+0x000006238:  a9037bfd  .word 0xa9037bfd
+0x00000623c:  9100c3fd  add x29, x31, #0x30
+0x000006240:  52800033  movz w19, #0x1
+0x000006244:  72b10f53  movk w19, #0x887a, lsl #16
+0x000006248:  b40001a2  cbz x2, 0x627c
+0x00000624c:  f900005f  str x31, [x2, #0x0]
+0x000006250:  90000160  adrp x0, #0x32000
+0x000006254:  91386800  add x0, x0, #0xe1a
+0x000006258:  910023e8  add x8, x31, #0x8
+0x00000625c:  940003e3  b 0x71e8
+0x000006260:  910023e0  add x0, x31, #0x8
+0x000006264:  94009f7a  b 0x2e04c
+0x000006268:  39c07fe8  .word 0x39c07fe8
+0x00000626c:  36f80068  tbz x8, #31, 0x6278
+0x000006270:  f94007e0  ldr x0, [x31, #0x8]
+0x000006274:  9400a6e6  b 0x2fe0c
+0x000006278:  11000e73  add w19, w19, #0x3
+0x00000627c:  aa1303e0  orr x0, x31, x19
+0x000006280:  a9437bfd  .word 0xa9437bfd
+0x000006284:  a9424ff4  .word 0xa9424ff4
+0x000006288:  910103ff  add x31, x31, #0x40
+0x00000628c:  d65f03c0  ret x30
+0x000006290:  aa0003f3  orr x19, x31, x0
+0x000006294:  39c07fe8  .word 0x39c07fe8
+0x000006298:  36f80068  tbz x8, #31, 0x62a4
+0x00000629c:  f94007e0  ldr x0, [x31, #0x8]
+0x0000062a0:  9400a6db  b 0x2fe0c
+0x0000062a4:  aa1303e0  orr x0, x31, x19
+0x0000062a8:  9400a64f  b 0x2fbe4
+
+// [render] __ZN4dxmt14MTLDXGIFactory13EnumAdapters1EjPP13IDXGIAdapter1 @ 0x62ac
+0x0000062ac:  d10183ff  sub x31, x31, #0x60
+0x0000062b0:  a90167fa  .word 0xa90167fa
+0x0000062b4:  a9025ff8  .word 0xa9025ff8
+0x0000062b8:  a90357f6  .word 0xa90357f6
+0x0000062bc:  a9044ff4  .word 0xa9044ff4
+0x0000062c0:  a9057bfd  .word 0xa9057bfd
+0x0000062c4:  910143fd  add x29, x31, #0x50
+0x0000062c8:  aa0203f4  orr x20, x31, x2
+0x0000062cc:  aa0103f6  orr x22, x31, x1
+0x0000062d0:  aa0003f5  orr x21, x31, x0
+0x0000062d4:  b4000042  cbz x2, 0x62dc
+0x0000062d8:  f900029f  str x31, [x20, #0x0]
+0x0000062dc:  9400a636  b 0x2fbb4
+0x0000062e0:  aa0003f3  orr x19, x31, x0
+0x0000062e4:  f90007e0  str x0, [x31, #0x8]
+0x0000062e8:  9400a618  b 0x2fb48
+0x0000062ec:  6b0002df  subs w31, w22, #0x0
+0x0000062f0:  54000462  b.cs 0x637c
+0x0000062f4:  7100081f  cmp w0, #0x2
+0x0000062f8:  54000243  b.cc 0x6340
+0x0000062fc:  d2800017  mov x23, #0x0
+0x000006300:  52800018  movz w24, #0x0
+0x000006304:  2a0003f9  orr w25, w31, w0
+0x000006308:  aa1303e0  orr x0, x31, x19
+0x00000630c:  aa1703e1  orr x1, x31, x23
+0x000006310:  9400a611  b 0x2fb54
+0x000006314:  9400a5f5  b 0x2fae8
+0x000006318:  7100001f  cmp w0, #0x0
+0x00000631c:  1a971318  csel w24, w24, w23, ne
+0x000006320:  910006f7  add x23, x23, #0x1
+0x000006324:  eb17033f  subs w31, w25, #0x5c0
+0x000006328:  54ffff01  b.ne 0x6308
+
+// [render] __ZN4dxmt14MTLDXGIFactory9IsCurrentEv @ 0x6404
+0x000006404:  52800020  movz w0, #0x1
+0x000006408:  d65f03c0  ret x30
+0x00000640c:  52800000  movz w0, #0x0
+0x000006410:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIFactory23IsWindowedStereoEnabledEv @ 0x640c
+0x00000640c:  52800000  movz w0, #0x0
+0x000006410:  d65f03c0  ret x30
+0x000006414:  d10283ff  sub x31, x31, #0xa0
+0x000006418:  a9065ff8  .word 0xa9065ff8
+
+// [render] __ZN4dxmt14MTLDXGIFactory22CreateSwapChainForHwndEP8IUnknownP6HWND__PK21DXGI_SWAP_CHAIN_DESC1PK31DXGI_SWAP_CHAIN_FULLSCREEN_DESCP11IDXGIOutputPP15IDXGISwapChain1 @ 0x6414
+0x000006414:  d10283ff  sub x31, x31, #0xa0
+0x000006418:  a9065ff8  .word 0xa9065ff8
+0x00000641c:  a90757f6  .word 0xa90757f6
+0x000006420:  a9084ff4  .word 0xa9084ff4
+0x000006424:  a9097bfd  .word 0xa9097bfd
+0x000006428:  910243fd  add x29, x31, #0x90
+0x00000642c:  aa0603f4  orr x20, x31, x6
+0x000006430:  aa0403f7  orr x23, x31, x4
+0x000006434:  aa0303f8  orr x24, x31, x3
+0x000006438:  aa0203f5  orr x21, x31, x2
+0x00000643c:  aa0003f6  orr x22, x31, x0
+0x000006440:  f0000168  adrp x8, #0x35000
+0x000006444:  f941f508  ldr x8, [x8, #0x3e8]
+0x000006448:  f9400108  ldr x8, [x8, #0x0]
+0x00000644c:  f81c83a8  .word 0xf81c83a8
+0x000006450:  b4000046  cbz x6, 0x6458
+0x000006454:  f900029f  str x31, [x20, #0x0]
+0x000006458:  52800033  movz w19, #0x1
+0x00000645c:  72b10f53  movk w19, #0x887a, lsl #16
+0x000006460:  b4000821  cbz x1, 0x6564
+0x000006464:  b4000815  cbz x21, 0x6564
+0x000006468:  b40007f8  cbz x24, 0x6564
+0x00000646c:  b40007d4  cbz x20, 0x6564
+0x000006470:  f9000fff  str x31, [x31, #0x18]
+0x000006474:  f0000148  adrp x8, #0x31000
+0x000006478:  3dc2fd00  .word 0x3dc2fd00
+0x00000647c:  3d800be0  .word 0x3d800be0
+0x000006480:  f9400028  ldr x8, [x1, #0x0]
+0x000006484:  f9400108  ldr x8, [x8, #0x0]
+0x000006488:  aa0103e0  orr x0, x31, x1
+0x00000648c:  910083e1  add x1, x31, #0x20
+0x000006490:  910063e2  add x2, x31, #0x18
+
+// [render] __ZN4dxmt14MTLDXGIFactory28CreateSwapChainForCoreWindowEP8IUnknownS2_PK21DXGI_SWAP_CHAIN_DESC1P11IDXGIOutputPP15IDXGISwapChain1 @ 0x65f8
+0x0000065f8:  d10103ff  sub x31, x31, #0x40
+0x0000065fc:  a9024ff4  .word 0xa9024ff4
+0x000006600:  a9037bfd  .word 0xa9037bfd
+0x000006604:  9100c3fd  add x29, x31, #0x30
+0x000006608:  b4000045  cbz x5, 0x6610
+0x00000660c:  f90000bf  str x31, [x5, #0x0]
+0x000006610:  90000160  adrp x0, #0x32000
+0x000006614:  91394800  add x0, x0, #0xe52
+0x000006618:  910023e8  add x8, x31, #0x8
+0x00000661c:  940003d6  b 0x7574
+0x000006620:  910023e0  add x0, x31, #0x8
+0x000006624:  94009e8a  b 0x2e04c
+0x000006628:  39c07fe8  .word 0x39c07fe8
+0x00000662c:  37f800e8  tbz x8, #31, 0x6648
+0x000006630:  52880020  movz w0, #0x4001
+0x000006634:  72b00000  movk w0, #0x8000, lsl #16
+0x000006638:  a9437bfd  .word 0xa9437bfd
+0x00000663c:  a9424ff4  .word 0xa9424ff4
+0x000006640:  910103ff  add x31, x31, #0x40
+0x000006644:  d65f03c0  ret x30
+0x000006648:  f94007e0  ldr x0, [x31, #0x8]
+0x00000664c:  9400a5f0  b 0x2fe0c
+0x000006650:  52880020  movz w0, #0x4001
+0x000006654:  72b00000  movk w0, #0x8000, lsl #16
+0x000006658:  a9437bfd  .word 0xa9437bfd
+0x00000665c:  a9424ff4  .word 0xa9424ff4
+0x000006660:  910103ff  add x31, x31, #0x40
+0x000006664:  d65f03c0  ret x30
+0x000006668:  aa0003f3  orr x19, x31, x0
+0x00000666c:  39c07fe8  .word 0x39c07fe8
+0x000006670:  36f80068  tbz x8, #31, 0x667c
+0x000006674:  f94007e0  ldr x0, [x31, #0x8]
+
+// [render] __ZN4dxmt14MTLDXGIFactory28GetSharedResourceAdapterLuidEPvP4LUID @ 0x6684
+0x000006684:  d10103ff  sub x31, x31, #0x40
+0x000006688:  a9024ff4  .word 0xa9024ff4
+0x00000668c:  a9037bfd  .word 0xa9037bfd
+0x000006690:  9100c3fd  add x29, x31, #0x30
+0x000006694:  90000160  adrp x0, #0x32000
+0x000006698:  91394800  add x0, x0, #0xe52
+0x00000669c:  910023e8  add x8, x31, #0x8
+0x0000066a0:  940003b5  b 0x7574
+0x0000066a4:  910023e0  add x0, x31, #0x8
+0x0000066a8:  94009e69  b 0x2e04c
+0x0000066ac:  39c07fe8  .word 0x39c07fe8
+0x0000066b0:  37f800e8  tbz x8, #31, 0x66cc
+0x0000066b4:  52880020  movz w0, #0x4001
+0x0000066b8:  72b00000  movk w0, #0x8000, lsl #16
+0x0000066bc:  a9437bfd  .word 0xa9437bfd
+0x0000066c0:  a9424ff4  .word 0xa9424ff4
+0x0000066c4:  910103ff  add x31, x31, #0x40
+0x0000066c8:  d65f03c0  ret x30
+0x0000066cc:  f94007e0  ldr x0, [x31, #0x8]
+0x0000066d0:  9400a5cf  b 0x2fe0c
+0x0000066d4:  52880020  movz w0, #0x4001
+0x0000066d8:  72b00000  movk w0, #0x8000, lsl #16
+0x0000066dc:  a9437bfd  .word 0xa9437bfd
+0x0000066e0:  a9424ff4  .word 0xa9424ff4
+0x0000066e4:  910103ff  add x31, x31, #0x40
+0x0000066e8:  d65f03c0  ret x30
+0x0000066ec:  aa0003f3  orr x19, x31, x0
+0x0000066f0:  39c07fe8  .word 0x39c07fe8
+0x0000066f4:  36f80068  tbz x8, #31, 0x6700
+0x0000066f8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000066fc:  9400a5c4  b 0x2fe0c
+0x000006700:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt14MTLDXGIFactory26RegisterStereoStatusWindowEP6HWND__jPj @ 0x6708
+0x000006708:  d10103ff  sub x31, x31, #0x40
+0x00000670c:  a9024ff4  .word 0xa9024ff4
+0x000006710:  a9037bfd  .word 0xa9037bfd
+0x000006714:  9100c3fd  add x29, x31, #0x30
+0x000006718:  90000160  adrp x0, #0x32000
+0x00000671c:  91394800  add x0, x0, #0xe52
+0x000006720:  910023e8  add x8, x31, #0x8
+0x000006724:  94000394  b 0x7574
+0x000006728:  910023e0  add x0, x31, #0x8
+0x00000672c:  94009e48  b 0x2e04c
+0x000006730:  39c07fe8  .word 0x39c07fe8
+0x000006734:  37f800e8  tbz x8, #31, 0x6750
+0x000006738:  52880020  movz w0, #0x4001
+0x00000673c:  72b00000  movk w0, #0x8000, lsl #16
+0x000006740:  a9437bfd  .word 0xa9437bfd
+0x000006744:  a9424ff4  .word 0xa9424ff4
+0x000006748:  910103ff  add x31, x31, #0x40
+0x00000674c:  d65f03c0  ret x30
+0x000006750:  f94007e0  ldr x0, [x31, #0x8]
+0x000006754:  9400a5ae  b 0x2fe0c
+0x000006758:  52880020  movz w0, #0x4001
+0x00000675c:  72b00000  movk w0, #0x8000, lsl #16
+0x000006760:  a9437bfd  .word 0xa9437bfd
+0x000006764:  a9424ff4  .word 0xa9424ff4
+0x000006768:  910103ff  add x31, x31, #0x40
+0x00000676c:  d65f03c0  ret x30
+0x000006770:  aa0003f3  orr x19, x31, x0
+0x000006774:  39c07fe8  .word 0x39c07fe8
+0x000006778:  36f80068  tbz x8, #31, 0x6784
+0x00000677c:  f94007e0  ldr x0, [x31, #0x8]
+0x000006780:  9400a5a3  b 0x2fe0c
+0x000006784:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt14MTLDXGIFactory25RegisterStereoStatusEventEPvPj @ 0x678c
+0x00000678c:  d10103ff  sub x31, x31, #0x40
+0x000006790:  a9024ff4  .word 0xa9024ff4
+0x000006794:  a9037bfd  .word 0xa9037bfd
+0x000006798:  9100c3fd  add x29, x31, #0x30
+0x00000679c:  90000160  adrp x0, #0x32000
+0x0000067a0:  91394800  add x0, x0, #0xe52
+0x0000067a4:  910023e8  add x8, x31, #0x8
+0x0000067a8:  94000373  b 0x7574
+0x0000067ac:  910023e0  add x0, x31, #0x8
+0x0000067b0:  94009e27  b 0x2e04c
+0x0000067b4:  39c07fe8  .word 0x39c07fe8
+0x0000067b8:  37f800e8  tbz x8, #31, 0x67d4
+0x0000067bc:  52880020  movz w0, #0x4001
+0x0000067c0:  72b00000  movk w0, #0x8000, lsl #16
+0x0000067c4:  a9437bfd  .word 0xa9437bfd
+0x0000067c8:  a9424ff4  .word 0xa9424ff4
+0x0000067cc:  910103ff  add x31, x31, #0x40
+0x0000067d0:  d65f03c0  ret x30
+0x0000067d4:  f94007e0  ldr x0, [x31, #0x8]
+0x0000067d8:  9400a58d  b 0x2fe0c
+0x0000067dc:  52880020  movz w0, #0x4001
+0x0000067e0:  72b00000  movk w0, #0x8000, lsl #16
+0x0000067e4:  a9437bfd  .word 0xa9437bfd
+0x0000067e8:  a9424ff4  .word 0xa9424ff4
+0x0000067ec:  910103ff  add x31, x31, #0x40
+0x0000067f0:  d65f03c0  ret x30
+0x0000067f4:  aa0003f3  orr x19, x31, x0
+0x0000067f8:  39c07fe8  .word 0x39c07fe8
+0x0000067fc:  36f80068  tbz x8, #31, 0x6808
+0x000006800:  f94007e0  ldr x0, [x31, #0x8]
+0x000006804:  9400a582  b 0x2fe0c
+0x000006808:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt14MTLDXGIFactory22UnregisterStereoStatusEj @ 0x6810
+0x000006810:  d10103ff  sub x31, x31, #0x40
+0x000006814:  a9024ff4  .word 0xa9024ff4
+0x000006818:  a9037bfd  .word 0xa9037bfd
+0x00000681c:  9100c3fd  add x29, x31, #0x30
+0x000006820:  90000160  adrp x0, #0x32000
+0x000006824:  91394800  add x0, x0, #0xe52
+0x000006828:  910023e8  add x8, x31, #0x8
+0x00000682c:  94000352  b 0x7574
+0x000006830:  910023e0  add x0, x31, #0x8
+0x000006834:  94009e06  b 0x2e04c
+0x000006838:  39c07fe8  .word 0x39c07fe8
+0x00000683c:  37f800a8  tbz x8, #31, 0x6850
+0x000006840:  a9437bfd  .word 0xa9437bfd
+0x000006844:  a9424ff4  .word 0xa9424ff4
+0x000006848:  910103ff  add x31, x31, #0x40
+0x00000684c:  d65f03c0  ret x30
+0x000006850:  f94007e0  ldr x0, [x31, #0x8]
+0x000006854:  9400a56e  b 0x2fe0c
+0x000006858:  a9437bfd  .word 0xa9437bfd
+0x00000685c:  a9424ff4  .word 0xa9424ff4
+0x000006860:  910103ff  add x31, x31, #0x40
+0x000006864:  d65f03c0  ret x30
+0x000006868:  aa0003f3  orr x19, x31, x0
+0x00000686c:  39c07fe8  .word 0x39c07fe8
+0x000006870:  36f80068  tbz x8, #31, 0x687c
+0x000006874:  f94007e0  ldr x0, [x31, #0x8]
+0x000006878:  9400a565  b 0x2fe0c
+0x00000687c:  aa1303e0  orr x0, x31, x19
+0x000006880:  9400a4d9  b 0x2fbe4
+
+// [render] __ZN4dxmt14MTLDXGIFactory29RegisterOcclusionStatusWindowEP6HWND__jPj @ 0x6884
+0x000006884:  d10103ff  sub x31, x31, #0x40
+0x000006888:  a9024ff4  .word 0xa9024ff4
+0x00000688c:  a9037bfd  .word 0xa9037bfd
+0x000006890:  9100c3fd  add x29, x31, #0x30
+0x000006894:  90000160  adrp x0, #0x32000
+0x000006898:  91394800  add x0, x0, #0xe52
+0x00000689c:  910023e8  add x8, x31, #0x8
+0x0000068a0:  94000335  b 0x7574
+0x0000068a4:  910023e0  add x0, x31, #0x8
+0x0000068a8:  94009de9  b 0x2e04c
+0x0000068ac:  39c07fe8  .word 0x39c07fe8
+0x0000068b0:  37f800e8  tbz x8, #31, 0x68cc
+0x0000068b4:  52880020  movz w0, #0x4001
+0x0000068b8:  72b00000  movk w0, #0x8000, lsl #16
+0x0000068bc:  a9437bfd  .word 0xa9437bfd
+0x0000068c0:  a9424ff4  .word 0xa9424ff4
+0x0000068c4:  910103ff  add x31, x31, #0x40
+0x0000068c8:  d65f03c0  ret x30
+0x0000068cc:  f94007e0  ldr x0, [x31, #0x8]
+0x0000068d0:  9400a54f  b 0x2fe0c
+0x0000068d4:  52880020  movz w0, #0x4001
+0x0000068d8:  72b00000  movk w0, #0x8000, lsl #16
+0x0000068dc:  a9437bfd  .word 0xa9437bfd
+0x0000068e0:  a9424ff4  .word 0xa9424ff4
+0x0000068e4:  910103ff  add x31, x31, #0x40
+0x0000068e8:  d65f03c0  ret x30
+0x0000068ec:  aa0003f3  orr x19, x31, x0
+0x0000068f0:  39c07fe8  .word 0x39c07fe8
+0x0000068f4:  36f80068  tbz x8, #31, 0x6900
+0x0000068f8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000068fc:  9400a544  b 0x2fe0c
+0x000006900:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt14MTLDXGIFactory28RegisterOcclusionStatusEventEPvPj @ 0x6908
+0x000006908:  d10103ff  sub x31, x31, #0x40
+0x00000690c:  a9024ff4  .word 0xa9024ff4
+0x000006910:  a9037bfd  .word 0xa9037bfd
+0x000006914:  9100c3fd  add x29, x31, #0x30
+0x000006918:  90000160  adrp x0, #0x32000
+0x00000691c:  91394800  add x0, x0, #0xe52
+0x000006920:  910023e8  add x8, x31, #0x8
+0x000006924:  94000314  b 0x7574
+0x000006928:  910023e0  add x0, x31, #0x8
+0x00000692c:  94009dc8  b 0x2e04c
+0x000006930:  39c07fe8  .word 0x39c07fe8
+0x000006934:  37f800e8  tbz x8, #31, 0x6950
+0x000006938:  52880020  movz w0, #0x4001
+0x00000693c:  72b00000  movk w0, #0x8000, lsl #16
+0x000006940:  a9437bfd  .word 0xa9437bfd
+0x000006944:  a9424ff4  .word 0xa9424ff4
+0x000006948:  910103ff  add x31, x31, #0x40
+0x00000694c:  d65f03c0  ret x30
+0x000006950:  f94007e0  ldr x0, [x31, #0x8]
+0x000006954:  9400a52e  b 0x2fe0c
+0x000006958:  52880020  movz w0, #0x4001
+0x00000695c:  72b00000  movk w0, #0x8000, lsl #16
+0x000006960:  a9437bfd  .word 0xa9437bfd
+0x000006964:  a9424ff4  .word 0xa9424ff4
+0x000006968:  910103ff  add x31, x31, #0x40
+0x00000696c:  d65f03c0  ret x30
+0x000006970:  aa0003f3  orr x19, x31, x0
+0x000006974:  39c07fe8  .word 0x39c07fe8
+0x000006978:  36f80068  tbz x8, #31, 0x6984
+0x00000697c:  f94007e0  ldr x0, [x31, #0x8]
+0x000006980:  9400a523  b 0x2fe0c
+0x000006984:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt14MTLDXGIFactory25UnregisterOcclusionStatusEj @ 0x698c
+0x00000698c:  d10103ff  sub x31, x31, #0x40
+0x000006990:  a9024ff4  .word 0xa9024ff4
+0x000006994:  a9037bfd  .word 0xa9037bfd
+0x000006998:  9100c3fd  add x29, x31, #0x30
+0x00000699c:  90000160  adrp x0, #0x32000
+0x0000069a0:  91394800  add x0, x0, #0xe52
+0x0000069a4:  910023e8  add x8, x31, #0x8
+0x0000069a8:  940002f3  b 0x7574
+0x0000069ac:  910023e0  add x0, x31, #0x8
+0x0000069b0:  94009da7  b 0x2e04c
+0x0000069b4:  39c07fe8  .word 0x39c07fe8
+0x0000069b8:  37f800a8  tbz x8, #31, 0x69cc
+0x0000069bc:  a9437bfd  .word 0xa9437bfd
+0x0000069c0:  a9424ff4  .word 0xa9424ff4
+0x0000069c4:  910103ff  add x31, x31, #0x40
+0x0000069c8:  d65f03c0  ret x30
+0x0000069cc:  f94007e0  ldr x0, [x31, #0x8]
+0x0000069d0:  9400a50f  b 0x2fe0c
+0x0000069d4:  a9437bfd  .word 0xa9437bfd
+0x0000069d8:  a9424ff4  .word 0xa9424ff4
+0x0000069dc:  910103ff  add x31, x31, #0x40
+0x0000069e0:  d65f03c0  ret x30
+0x0000069e4:  aa0003f3  orr x19, x31, x0
+0x0000069e8:  39c07fe8  .word 0x39c07fe8
+0x0000069ec:  36f80068  tbz x8, #31, 0x69f8
+0x0000069f0:  f94007e0  ldr x0, [x31, #0x8]
+0x0000069f4:  9400a506  b 0x2fe0c
+0x0000069f8:  aa1303e0  orr x0, x31, x19
+0x0000069fc:  9400a47a  b 0x2fbe4
+
+// [render] __ZN4dxmt14MTLDXGIFactory29CreateSwapChainForCompositionEP8IUnknownPK21DXGI_SWAP_CHAIN_DESC1P11IDXGIOutputPP15IDXGISwapChain1 @ 0x6a00
+0x000006a00:  d10103ff  sub x31, x31, #0x40
+0x000006a04:  a9024ff4  .word 0xa9024ff4
+0x000006a08:  a9037bfd  .word 0xa9037bfd
+0x000006a0c:  9100c3fd  add x29, x31, #0x30
+0x000006a10:  b4000044  cbz x4, 0x6a18
+0x000006a14:  f900009f  str x31, [x4, #0x0]
+0x000006a18:  90000160  adrp x0, #0x32000
+0x000006a1c:  91394800  add x0, x0, #0xe52
+0x000006a20:  910023e8  add x8, x31, #0x8
+0x000006a24:  940002d4  b 0x7574
+0x000006a28:  910023e0  add x0, x31, #0x8
+0x000006a2c:  94009d88  b 0x2e04c
+0x000006a30:  39c07fe8  .word 0x39c07fe8
+0x000006a34:  37f800e8  tbz x8, #31, 0x6a50
+0x000006a38:  52880020  movz w0, #0x4001
+0x000006a3c:  72b00000  movk w0, #0x8000, lsl #16
+0x000006a40:  a9437bfd  .word 0xa9437bfd
+0x000006a44:  a9424ff4  .word 0xa9424ff4
+0x000006a48:  910103ff  add x31, x31, #0x40
+0x000006a4c:  d65f03c0  ret x30
+0x000006a50:  f94007e0  ldr x0, [x31, #0x8]
+0x000006a54:  9400a4ee  b 0x2fe0c
+0x000006a58:  52880020  movz w0, #0x4001
+0x000006a5c:  72b00000  movk w0, #0x8000, lsl #16
+0x000006a60:  a9437bfd  .word 0xa9437bfd
+0x000006a64:  a9424ff4  .word 0xa9424ff4
+0x000006a68:  910103ff  add x31, x31, #0x40
+0x000006a6c:  d65f03c0  ret x30
+0x000006a70:  aa0003f3  orr x19, x31, x0
+0x000006a74:  39c07fe8  .word 0x39c07fe8
+0x000006a78:  36f80068  tbz x8, #31, 0x6a84
+0x000006a7c:  f94007e0  ldr x0, [x31, #0x8]
+
+// [render] __ZN4dxmt14MTLDXGIFactory16GetCreationFlagsEv @ 0x6a8c
+0x000006a8c:  b9402800  ldr w0, [x0, #0x28]
+0x000006a90:  d65f03c0  ret x30
+0x000006a94:  d10603ff  sub x31, x31, #0x180
+0x000006a98:  a91557f6  .word 0xa91557f6
+
+// [render] __ZN4dxmt14MTLDXGIFactory17EnumAdapterByLuidE4LUIDRK4GUIDPPv @ 0x6a94
+0x000006a94:  d10603ff  sub x31, x31, #0x180
+0x000006a98:  a91557f6  .word 0xa91557f6
+0x000006a9c:  a9164ff4  .word 0xa9164ff4
+0x000006aa0:  a9177bfd  .word 0xa9177bfd
+0x000006aa4:  9105c3fd  add x29, x31, #0x170
+0x000006aa8:  aa0303f3  orr x19, x31, x3
+0x000006aac:  aa0203f4  orr x20, x31, x2
+0x000006ab0:  aa0103f5  orr x21, x31, x1
+0x000006ab4:  b4000043  cbz x3, 0x6abc
+0x000006ab8:  f900027f  str x31, [x19, #0x0]
+0x000006abc:  f81d83bf  .word 0xf81d83bf
+0x000006ac0:  d100a3a2  sub x2, x29, #0x28
+0x000006ac4:  52800001  movz w1, #0x0
+0x000006ac8:  97fffdf9  b 0x62ac
+0x000006acc:  37f803a0  tbz x0, #31, 0x6b40
+0x000006ad0:  f85d83a0  .word 0xf85d83a0
+0x000006ad4:  f9400008  ldr x8, [x0, #0x0]
+0x000006ad8:  f9402108  ldr x8, [x8, #0x40]
+0x000006adc:  910063e1  add x1, x31, #0x18
+0x000006ae0:  d63f0100  .word 0xd63f0100
+0x000006ae4:  d360fea8  .word 0xd360fea8
+0x000006ae8:  b94147e9  ldr w9, [x31, #0x144]
+0x000006aec:  6b08013f  subs w31, w9, #0x200
+0x000006af0:  54000081  b.ne 0x6b00
+0x000006af4:  b94143e8  ldr w8, [x31, #0x140]
+0x000006af8:  6b15011f  subs w31, w8, #0x540
+0x000006afc:  54000160  b.eq 0x6b28
+0x000006b00:  90000160  adrp x0, #0x32000
+0x000006b04:  91398800  add x0, x0, #0xe62
+0x000006b08:  910003e8  add x8, x31, #0x0
+0x000006b0c:  94000305  b 0x7720
+0x000006b10:  910003e0  add x0, x31, #0x0
+
+// [render] __ZN4dxmt14MTLDXGIFactory15EnumWarpAdapterERK4GUIDPPv @ 0x6bbc
+0x000006bbc:  d10103ff  sub x31, x31, #0x40
+0x000006bc0:  a9024ff4  .word 0xa9024ff4
+0x000006bc4:  a9037bfd  .word 0xa9037bfd
+0x000006bc8:  9100c3fd  add x29, x31, #0x30
+0x000006bcc:  90000160  adrp x0, #0x32000
+0x000006bd0:  913a7c00  add x0, x0, #0xe9f
+0x000006bd4:  910023e8  add x8, x31, #0x8
+0x000006bd8:  9400033d  b 0x78cc
+0x000006bdc:  910023e0  add x0, x31, #0x8
+0x000006be0:  94009d1b  b 0x2e04c
+0x000006be4:  39c07fe8  .word 0x39c07fe8
+0x000006be8:  37f800e8  tbz x8, #31, 0x6c04
+0x000006bec:  52800040  movz w0, #0x2
+0x000006bf0:  72b10f40  movk w0, #0x887a, lsl #16
+0x000006bf4:  a9437bfd  .word 0xa9437bfd
+0x000006bf8:  a9424ff4  .word 0xa9424ff4
+0x000006bfc:  910103ff  add x31, x31, #0x40
+0x000006c00:  d65f03c0  ret x30
+0x000006c04:  f94007e0  ldr x0, [x31, #0x8]
+0x000006c08:  9400a481  b 0x2fe0c
+0x000006c0c:  52800040  movz w0, #0x2
+0x000006c10:  72b10f40  movk w0, #0x887a, lsl #16
+0x000006c14:  a9437bfd  .word 0xa9437bfd
+0x000006c18:  a9424ff4  .word 0xa9424ff4
+0x000006c1c:  910103ff  add x31, x31, #0x40
+0x000006c20:  d65f03c0  ret x30
+0x000006c24:  aa0003f3  orr x19, x31, x0
+0x000006c28:  39c07fe8  .word 0x39c07fe8
+0x000006c2c:  36f80068  tbz x8, #31, 0x6c38
+0x000006c30:  f94007e0  ldr x0, [x31, #0x8]
+0x000006c34:  9400a476  b 0x2fe0c
+0x000006c38:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt14MTLDXGIFactory19CheckFeatureSupportE12DXGI_FEATUREPvj @ 0x6c40
+0x000006c40:  d10103ff  sub x31, x31, #0x40
+0x000006c44:  a9024ff4  .word 0xa9024ff4
+0x000006c48:  a9037bfd  .word 0xa9037bfd
+0x000006c4c:  9100c3fd  add x29, x31, #0x30
+0x000006c50:  b81ec3a1  .word 0xb81ec3a1
+0x000006c54:  34000201  cbz x1, 0x6c94
+0x000006c58:  90000160  adrp x0, #0x32000
+0x000006c5c:  913b3400  add x0, x0, #0xecd
+0x000006c60:  910003e8  add x8, x31, #0x0
+0x000006c64:  d10053a1  sub x1, x29, #0x14
+0x000006c68:  94000384  b 0x7a78
+0x000006c6c:  910003e0  add x0, x31, #0x0
+0x000006c70:  94009cf7  b 0x2e04c
+0x000006c74:  39c05fe8  .word 0x39c05fe8
+0x000006c78:  37f80208  tbz x8, #31, 0x6cb8
+0x000006c7c:  52800ae0  movz w0, #0x57
+0x000006c80:  72b000e0  movk w0, #0x8007, lsl #16
+0x000006c84:  a9437bfd  .word 0xa9437bfd
+0x000006c88:  a9424ff4  .word 0xa9424ff4
+0x000006c8c:  910103ff  add x31, x31, #0x40
+0x000006c90:  d65f03c0  ret x30
+0x000006c94:  7100107f  cmp w3, #0x4
+0x000006c98:  54ffff21  b.ne 0x6c7c
+0x000006c9c:  52800000  movz w0, #0x0
+0x000006ca0:  52800028  movz w8, #0x1
+0x000006ca4:  b9000048  str w8, [x2, #0x0]
+0x000006ca8:  a9437bfd  .word 0xa9437bfd
+0x000006cac:  a9424ff4  .word 0xa9424ff4
+0x000006cb0:  910103ff  add x31, x31, #0x40
+0x000006cb4:  d65f03c0  ret x30
+0x000006cb8:  f94003e0  ldr x0, [x31, #0x0]
+0x000006cbc:  9400a454  b 0x2fe0c
+
+// [render] __ZN4dxmt14MTLDXGIFactory26EnumAdapterByGpuPreferenceEj19DXGI_GPU_PREFERENCERK4GUIDPPv @ 0x6cf4
+0x000006cf4:  d100c3ff  sub x31, x31, #0x30
+0x000006cf8:  a9014ff4  .word 0xa9014ff4
+0x000006cfc:  a9027bfd  .word 0xa9027bfd
+0x000006d00:  910083fd  add x29, x31, #0x20
+0x000006d04:  aa0403f3  orr x19, x31, x4
+0x000006d08:  aa0303f4  orr x20, x31, x3
+0x000006d0c:  f90007ff  str x31, [x31, #0x8]
+0x000006d10:  910023e2  add x2, x31, #0x8
+0x000006d14:  97fffd66  b 0x62ac
+0x000006d18:  37f800e0  tbz x0, #31, 0x6d34
+0x000006d1c:  f94007e0  ldr x0, [x31, #0x8]
+0x000006d20:  f9400008  ldr x8, [x0, #0x0]
+0x000006d24:  f9400108  ldr x8, [x8, #0x0]
+0x000006d28:  aa1403e1  orr x1, x31, x20
+0x000006d2c:  aa1303e2  orr x2, x31, x19
+0x000006d30:  d63f0100  .word 0xd63f0100
+0x000006d34:  f94007e8  ldr x8, [x31, #0x8]
+0x000006d38:  b40000e8  cbz x8, 0x6d54
+0x000006d3c:  f9400109  ldr x9, [x8, #0x0]
+0x000006d40:  f9400929  ldr x9, [x9, #0x10]
+0x000006d44:  aa0003f3  orr x19, x31, x0
+0x000006d48:  aa0803e0  orr x0, x31, x8
+0x000006d4c:  d63f0120  .word 0xd63f0120
+0x000006d50:  aa1303e0  orr x0, x31, x19
+0x000006d54:  a9427bfd  .word 0xa9427bfd
+0x000006d58:  a9414ff4  .word 0xa9414ff4
+0x000006d5c:  9100c3ff  add x31, x31, #0x30
+0x000006d60:  d65f03c0  ret x30
+0x000006d64:  97fff848  b 0x4e84
+0x000006d68:  aa0003f3  orr x19, x31, x0
+0x000006d6c:  f94007e0  ldr x0, [x31, #0x8]
+0x000006d70:  b4000080  cbz x0, 0x6d80
+
+// [render] __ZN4dxmt14MTLDXGIFactoryD1Ev @ 0x6d8c
+0x000006d8c:  a9be4ff4  .word 0xa9be4ff4
+0x000006d90:  a9017bfd  .word 0xa9017bfd
+0x000006d94:  910043fd  add x29, x31, #0x10
+0x000006d98:  aa0003f3  orr x19, x31, x0
+0x000006d9c:  d0000168  adrp x8, #0x34000
+0x000006da0:  9112a108  add x8, x8, #0x4a8
+0x000006da4:  91004108  add x8, x8, #0x10
+0x000006da8:  f9000008  str x8, [x0, #0x0]
+0x000006dac:  f9400814  ldr x20, [x0, #0x10]
+0x000006db0:  b40001b4  cbz x20, 0x6de4
+0x000006db4:  f9400e60  ldr x0, [x19, #0x18]
+0x000006db8:  aa1403e8  orr x8, x31, x20
+0x000006dbc:  eb00029f  subs w31, w20, #0x0
+0x000006dc0:  540000c0  b.eq 0x6dd8
+0x000006dc4:  d100a000  sub x0, x0, #0x28
+0x000006dc8:  94004f84  b 0x1abd8
+0x000006dcc:  eb14001f  subs w31, w0, #0x500
+0x000006dd0:  54ffffa1  b.ne 0x6dc4
+0x000006dd4:  f9400a68  ldr x8, [x19, #0x10]
+0x000006dd8:  f9000e74  str x20, [x19, #0x18]
+0x000006ddc:  aa0803e0  orr x0, x31, x8
+0x000006de0:  9400a40b  b 0x2fe0c
+0x000006de4:  aa1303e0  orr x0, x31, x19
+0x000006de8:  a9417bfd  .word 0xa9417bfd
+0x000006dec:  a8c24ff4  .word 0xa8c24ff4
+0x000006df0:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt14MTLDXGIFactoryD0Ev @ 0x6df4
+0x000006df4:  a9be4ff4  .word 0xa9be4ff4
+0x000006df8:  a9017bfd  .word 0xa9017bfd
+0x000006dfc:  910043fd  add x29, x31, #0x10
+0x000006e00:  aa0003f3  orr x19, x31, x0
+0x000006e04:  d0000168  adrp x8, #0x34000
+0x000006e08:  9112a108  add x8, x8, #0x4a8
+0x000006e0c:  91004108  add x8, x8, #0x10
+0x000006e10:  f9000008  str x8, [x0, #0x0]
+0x000006e14:  f9400814  ldr x20, [x0, #0x10]
+0x000006e18:  b40001b4  cbz x20, 0x6e4c
+0x000006e1c:  f9400e60  ldr x0, [x19, #0x18]
+0x000006e20:  aa1403e8  orr x8, x31, x20
+0x000006e24:  eb00029f  subs w31, w20, #0x0
+0x000006e28:  540000c0  b.eq 0x6e40
+0x000006e2c:  d100a000  sub x0, x0, #0x28
+0x000006e30:  94004f6a  b 0x1abd8
+0x000006e34:  eb14001f  subs w31, w0, #0x500
+0x000006e38:  54ffffa1  b.ne 0x6e2c
+0x000006e3c:  f9400a68  ldr x8, [x19, #0x10]
+0x000006e40:  f9000e74  str x20, [x19, #0x18]
+0x000006e44:  aa0803e0  orr x0, x31, x8
+0x000006e48:  9400a3f1  b 0x2fe0c
+0x000006e4c:  aa1303e0  orr x0, x31, x19
+0x000006e50:  a9417bfd  .word 0xa9417bfd
+0x000006e54:  a8c24ff4  .word 0xa8c24ff4
+0x000006e58:  1400a3ed  b 0x2fe0c
+
+// [render] __ZN4dxmt3str6formatIJA51_c12DXGI_FEATUREEEENSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEDpRKT_ @ 0x7a78
+0x000007a78:  d10583ff  sub x31, x31, #0x160
+0x000007a7c:  a9126ffc  .word 0xa9126ffc
+0x000007a80:  a91357f6  .word 0xa91357f6
+0x000007a84:  a9144ff4  .word 0xa9144ff4
+0x000007a88:  a9157bfd  .word 0xa9157bfd
+0x000007a8c:  910543fd  add x29, x31, #0x150
+0x000007a90:  aa0103f4  orr x20, x31, x1
+0x000007a94:  aa0003f5  orr x21, x31, x0
+0x000007a98:  aa0803f3  orr x19, x31, x8
+0x000007a9c:  910023f6  add x22, x31, #0x8
+0x000007aa0:  910023e0  add x0, x31, #0x8
+0x000007aa4:  97fff4fc  b 0x4e94
+0x000007aa8:  aa1503e0  orr x0, x31, x21
+0x000007aac:  9400a120  b 0x2ff2c
+0x000007ab0:  aa0003e2  orr x2, x31, x0
+0x000007ab4:  910042c0  add x0, x22, #0x10
+0x000007ab8:  aa1503e1  orr x1, x31, x21
+0x000007abc:  97fff5c5  b 0x51d0
+0x000007ac0:  b9400281  ldr w1, [x20, #0x0]
+0x000007ac4:  910042c0  add x0, x22, #0x10
+0x000007ac8:  9400a08c  b 0x2fcf8
+0x000007acc:  b94083e8  ldr w8, [x31, #0x80]
+0x000007ad0:  372000c8  tbz x8, #4, 0x7ae8
+0x000007ad4:  37180908  tbz x8, #3, 0x7bf4
+0x000007ad8:  d2800001  mov x1, #0x0
+0x000007adc:  d2800014  mov x20, #0x0
+0x000007ae0:  39005e74  strb w20, [x19, #0x17]
+0x000007ae4:  1400001f  b 0x7b60
+0x000007ae8:  f9403fe8  ldr x8, [x31, #0x78]
+0x000007aec:  f9402be9  ldr x9, [x31, #0x50]
+0x000007af0:  eb09011f  subs w31, w8, #0x240
+0x000007af4:  54000062  b.cs 0x7b00
+
+// [render] __ZN4dxmt19GetMonitorFormatBppE11DXGI_FORMAT @ 0x7c34
+0x000007c34:  d10103ff  sub x31, x31, #0x40
+0x000007c38:  a9024ff4  .word 0xa9024ff4
+0x000007c3c:  a9037bfd  .word 0xa9037bfd
+0x000007c40:  9100c3fd  add x29, x31, #0x30
+0x000007c44:  aa0003e8  orr x8, x31, x0
+0x000007c48:  b81ec3a0  .word 0xb81ec3a0
+0x000007c4c:  52800400  movz w0, #0x20
+0x000007c50:  7101591f  cmp w8, #0x56
+0x000007c54:  540001ad  b.le 0x7c88
+0x000007c58:  51015d08  sub w8, w8, #0x57
+0x000007c5c:  7100191f  cmp w8, #0x6
+0x000007c60:  54000228  b.hi 0x7ca4
+0x000007c64:  52800029  movz w9, #0x1
+0x000007c68:  1ac82128  csel w8, w9, w8, cs
+0x000007c6c:  52800ae9  movz w9, #0x57
+0x000007c70:  6a09011f  .word 0x6a09011f
+0x000007c74:  54000180  b.eq 0x7ca4
+0x000007c78:  a9437bfd  .word 0xa9437bfd
+0x000007c7c:  a9424ff4  .word 0xa9424ff4
+0x000007c80:  910103ff  add x31, x31, #0x40
+0x000007c84:  d65f03c0  ret x30
+0x000007c88:  51007109  sub w9, w8, #0x1c
+0x000007c8c:  7100093f  cmp w9, #0x2
+0x000007c90:  54ffff43  b.cc 0x7c78
+0x000007c94:  7100291f  cmp w8, #0xa
+0x000007c98:  54000220  b.eq 0x7cdc
+0x000007c9c:  7100611f  cmp w8, #0x18
+0x000007ca0:  54fffec0  b.eq 0x7c78
+0x000007ca4:  f0000140  adrp x0, #0x32000
+0x000007ca8:  913c9800  add x0, x0, #0xf26
+0x000007cac:  910003e8  add x8, x31, #0x0
+0x000007cb0:  d10053a1  sub x1, x29, #0x14
+
+// [render] __ZN4dxmt3str6formatIJA38_c11DXGI_FORMATEEENSt3__112basic_stringIcNS4_11char_traitsIcEENS4_9allocatorIcEEEEDpRKT_ @ 0x7d28
+0x000007d28:  d10583ff  sub x31, x31, #0x160
+0x000007d2c:  a9126ffc  .word 0xa9126ffc
+0x000007d30:  a91357f6  .word 0xa91357f6
+0x000007d34:  a9144ff4  .word 0xa9144ff4
+0x000007d38:  a9157bfd  .word 0xa9157bfd
+0x000007d3c:  910543fd  add x29, x31, #0x150
+0x000007d40:  aa0103f4  orr x20, x31, x1
+0x000007d44:  aa0003f5  orr x21, x31, x0
+0x000007d48:  aa0803f3  orr x19, x31, x8
+0x000007d4c:  910023f6  add x22, x31, #0x8
+0x000007d50:  910023e0  add x0, x31, #0x8
+0x000007d54:  97fff450  b 0x4e94
+0x000007d58:  aa1503e0  orr x0, x31, x21
+0x000007d5c:  9400a074  b 0x2ff2c
+0x000007d60:  aa0003e2  orr x2, x31, x0
+0x000007d64:  910042c0  add x0, x22, #0x10
+0x000007d68:  aa1503e1  orr x1, x31, x21
+0x000007d6c:  97fff519  b 0x51d0
+0x000007d70:  b9400281  ldr w1, [x20, #0x0]
+0x000007d74:  910042c0  add x0, x22, #0x10
+0x000007d78:  94009fe3  b 0x2fd04
+0x000007d7c:  b94083e8  ldr w8, [x31, #0x80]
+0x000007d80:  372000c8  tbz x8, #4, 0x7d98
+0x000007d84:  37180908  tbz x8, #3, 0x7ea4
+0x000007d88:  d2800001  mov x1, #0x0
+0x000007d8c:  d2800014  mov x20, #0x0
+0x000007d90:  39005e74  strb w20, [x19, #0x17]
+0x000007d94:  1400001f  b 0x7e10
+0x000007d98:  f9403fe8  ldr x8, [x31, #0x78]
+0x000007d9c:  f9402be9  ldr x9, [x31, #0x50]
+0x000007da0:  eb09011f  subs w31, w8, #0x240
+0x000007da4:  54000062  b.cs 0x7db0
+
+// [render] __ZN4dxmt17FilterModesByDescERNSt3__16vectorI15DXGI_MODE_DESC1NS0_9allocatorIS2_EEEERKS2_ @ 0x7f0c
+0x000007f0c:  a9bb67fa  .word 0xa9bb67fa
+0x000007f10:  a9015ff8  .word 0xa9015ff8
+0x000007f14:  a90257f6  .word 0xa90257f6
+0x000007f18:  a9034ff4  .word 0xa9034ff4
+0x000007f1c:  a9047bfd  .word 0xa9047bfd
+0x000007f20:  910103fd  add x29, x31, #0x40
+0x000007f24:  aa0103f3  orr x19, x31, x1
+0x000007f28:  aa0003f4  orr x20, x31, x0
+0x000007f2c:  a9405815  .word 0xa9405815
+0x000007f30:  eb1602bf  subs w31, w21, #0x580
+0x000007f34:  540038a0  b.eq 0x8648
+0x000007f38:  2942a269  .word 0x2942a269
+0x000007f3c:  b940126a  ldr w10, [x19, #0x10]
+0x000007f40:  cb1502cb  .word 0xcb1502cb
+0x000007f44:  d100816c  sub x12, x11, #0x20
+0x000007f48:  f103fd9f  cmp w12, #0xff
+0x000007f4c:  540000c8  b.hi 0x7f64
+0x000007f50:  52800019  movz w25, #0x0
+0x000007f54:  52800018  movz w24, #0x0
+0x000007f58:  52800017  movz w23, #0x0
+0x000007f5c:  aa1503ed  orr x13, x31, x21
+0x000007f60:  14000185  b 0x8574
+0x000007f64:  d345fd8b  .word 0xd345fd8b
+0x000007f68:  4e040d20  .word 0x4e040d20
+0x000007f6c:  9100056d  add x13, x11, #0x1
+0x000007f70:  4e040d01  .word 0x4e040d01
+0x000007f74:  4e040d42  .word 0x4e040d42
+0x000007f78:  f110019f  cmp w12, #0x400
+0x000007f7c:  540000c2  b.cs 0x7f94
+0x000007f80:  d280000c  mov x12, #0x0
+0x000007f84:  52800019  movz w25, #0x0
+0x000007f88:  52800018  movz w24, #0x0
+
+// [render] __ZN4dxmt12CreateOutputEP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE @ 0x8918
+0x000008918:  a9bc5ff8  .word 0xa9bc5ff8
+0x00000891c:  a90157f6  .word 0xa90157f6
+0x000008920:  a9024ff4  .word 0xa9024ff4
+0x000008924:  a9037bfd  .word 0xa9037bfd
+0x000008928:  9100c3fd  add x29, x31, #0x30
+0x00000892c:  aa0203f5  orr x21, x31, x2
+0x000008930:  aa0103f6  orr x22, x31, x1
+0x000008934:  aa0003f7  orr x23, x31, x0
+0x000008938:  aa0803f3  orr x19, x31, x8
+0x00000893c:  52860f00  movz w0, #0x3078
+0x000008940:  94009d36  b 0x2fe18
+0x000008944:  aa0003f4  orr x20, x31, x0
+0x000008948:  aa1703e1  orr x1, x31, x23
+0x00000894c:  aa1603e2  orr x2, x31, x22
+0x000008950:  aa1503e3  orr x3, x31, x21
+0x000008954:  9400000c  b 0x8984
+0x000008958:  f9000274  str x20, [x19, #0x0]
+0x00000895c:  a9437bfd  .word 0xa9437bfd
+0x000008960:  a9424ff4  .word 0xa9424ff4
+0x000008964:  a94157f6  .word 0xa94157f6
+0x000008968:  a8c45ff8  .word 0xa8c45ff8
+0x00000896c:  d65f03c0  ret x30
+0x000008970:  aa0003f3  orr x19, x31, x0
+0x000008974:  aa1403e0  orr x0, x31, x20
+0x000008978:  94009d25  b 0x2fe0c
+0x00000897c:  aa1303e0  orr x0, x31, x19
+0x000008980:  94009c99  b 0x2fbe4
+
+// [render] __ZN4dxmt17MTLDXGIOutputImplC2EP15IMTLDXGIAdapterP10HMONITOR__RNS_11DxgiOptionsE @ 0x8984
+0x000008984:  a9bd57f6  .word 0xa9bd57f6
+0x000008988:  a9014ff4  .word 0xa9014ff4
+0x00000898c:  a9027bfd  .word 0xa9027bfd
+0x000008990:  910083fd  add x29, x31, #0x20
+0x000008994:  aa0303f5  orr x21, x31, x3
+0x000008998:  aa0203f4  orr x20, x31, x2
+0x00000899c:  aa0003f3  orr x19, x31, x0
+0x0000089a0:  0f000420  .word 0x0f000420
+0x0000089a4:  fd000400  .word 0xfd000400
+0x0000089a8:  a9017c1f  .word 0xa9017c1f
+0x0000089ac:  90000168  adrp x8, #0x34000
+0x0000089b0:  9116e108  add x8, x8, #0x5b8
+0x0000089b4:  91004108  add x8, x8, #0x10
+0x0000089b8:  f9000008  str x8, [x0, #0x0]
+0x0000089bc:  a902041f  .word 0xa902041f
+0x0000089c0:  b40000a1  cbz x1, 0x89d4
+0x0000089c4:  f9400028  ldr x8, [x1, #0x0]
+0x0000089c8:  f9400508  ldr x8, [x8, #0x8]
+0x0000089cc:  aa0103e0  orr x0, x31, x1
+0x0000089d0:  d63f0100  .word 0xd63f0100
+0x0000089d4:  f9001a74  str x20, [x19, #0x30]
+0x0000089d8:  f9003675  str x21, [x19, #0x68]
+0x0000089dc:  940097e5  b 0x2e970
+0x0000089e0:  eb00029f  subs w31, w20, #0x0
+0x0000089e4:  54000060  b.eq 0x89f0
+0x0000089e8:  94009c7c  b 0x2fbd8
+0x0000089ec:  14000002  b 0x89f4
+0x0000089f0:  94009c77  b 0x2fbcc
+0x0000089f4:  9100e261  add x1, x19, #0x38
+0x0000089f8:  94009c72  b 0x2fbc0
+0x0000089fc:  d2800008  mov x8, #0x0
+0x000008a00:  b0000149  adrp x9, #0x31000
+
+// [render] __ZN4dxmt13MTLDXGIOutputD2Ev @ 0x8ab0
+0x000008ab0:  a9be4ff4  .word 0xa9be4ff4
+0x000008ab4:  a9017bfd  .word 0xa9017bfd
+0x000008ab8:  910043fd  add x29, x31, #0x10
+0x000008abc:  aa0003f3  orr x19, x31, x0
+0x000008ac0:  90000168  adrp x8, #0x34000
+0x000008ac4:  911f4108  add x8, x8, #0x7d0
+0x000008ac8:  91004108  add x8, x8, #0x10
+0x000008acc:  f9000008  str x8, [x0, #0x0]
+0x000008ad0:  f9400814  ldr x20, [x0, #0x10]
+0x000008ad4:  b40001b4  cbz x20, 0x8b08
+0x000008ad8:  f9400e60  ldr x0, [x19, #0x18]
+0x000008adc:  aa1403e8  orr x8, x31, x20
+0x000008ae0:  eb00029f  subs w31, w20, #0x0
+0x000008ae4:  540000c0  b.eq 0x8afc
+0x000008ae8:  d100a000  sub x0, x0, #0x28
+0x000008aec:  9400483b  b 0x1abd8
+0x000008af0:  eb14001f  subs w31, w0, #0x500
+0x000008af4:  54ffffa1  b.ne 0x8ae8
+0x000008af8:  f9400a68  ldr x8, [x19, #0x10]
+0x000008afc:  f9000e74  str x20, [x19, #0x18]
+0x000008b00:  aa0803e0  orr x0, x31, x8
+0x000008b04:  94009cc2  b 0x2fe0c
+0x000008b08:  aa1303e0  orr x0, x31, x19
+0x000008b0c:  a9417bfd  .word 0xa9417bfd
+0x000008b10:  a8c24ff4  .word 0xa8c24ff4
+0x000008b14:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl14QueryInterfaceERK4GUIDPPv @ 0x8b18
+0x000008b18:  d103c3ff  sub x31, x31, #0xf0
+0x000008b1c:  a90c57f6  .word 0xa90c57f6
+0x000008b20:  a90d4ff4  .word 0xa90d4ff4
+0x000008b24:  a90e7bfd  .word 0xa90e7bfd
+0x000008b28:  910383fd  add x29, x31, #0xe0
+0x000008b2c:  b0000168  adrp x8, #0x35000
+0x000008b30:  f941f508  ldr x8, [x8, #0x3e8]
+0x000008b34:  f9400108  ldr x8, [x8, #0x0]
+0x000008b38:  f81d83a8  .word 0xf81d83a8
+0x000008b3c:  52880053  movz w19, #0x4002
+0x000008b40:  72b00013  movk w19, #0x8000, lsl #16
+0x000008b44:  b4000fa2  cbz x2, 0x8d38
+0x000008b48:  aa0203f4  orr x20, x31, x2
+0x000008b4c:  aa0003f5  orr x21, x31, x0
+0x000008b50:  f900005f  str x31, [x2, #0x0]
+0x000008b54:  b0000148  adrp x8, #0x31000
+0x000008b58:  3dc26900  .word 0x3dc26900
+0x000008b5c:  3d800be0  .word 0x3d800be0
+0x000008b60:  a9402428  .word 0xa9402428
+0x000008b64:  a9422fea  .word 0xa9422fea
+0x000008b68:  eb0a011f  subs w31, w8, #0x280
+0x000008b6c:  fa4b0120  .word 0xfa4b0120
+0x000008b70:  54000be0  b.eq 0x8cec
+0x000008b74:  b0000148  adrp x8, #0x31000
+0x000008b78:  3dc26d00  .word 0x3dc26d00
+0x000008b7c:  3d8003e0  .word 0x3d8003e0
+0x000008b80:  a9402428  .word 0xa9402428
+0x000008b84:  a9402fea  .word 0xa9402fea
+0x000008b88:  eb0a011f  subs w31, w8, #0x280
+0x000008b8c:  fa4b0120  .word 0xfa4b0120
+0x000008b90:  54000ae0  b.eq 0x8cec
+0x000008b94:  b0000148  adrp x8, #0x31000
+
+// [render] __ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE6AddRefEv @ 0x8d98
+0x000008d98:  91002009  add x9, x0, #0x8
+0x000008d9c:  885ffd28  .word 0x885ffd28
+0x000008da0:  1100050a  add w10, w8, #0x1
+0x000008da4:  880bfd2a  .word 0x880bfd2a
+0x000008da8:  35ffffab  cbnz x11, 0x8d9c
+0x000008dac:  34000068  cbz x8, 0x8db8
+0x000008db0:  11000500  add w0, w8, #0x1
+0x000008db4:  d65f03c0  ret x30
+0x000008db8:  91003009  add x9, x0, #0xc
+0x000008dbc:  885ffd2a  .word 0x885ffd2a
+0x000008dc0:  1100054a  add w10, w10, #0x1
+0x000008dc4:  880bfd2a  .word 0x880bfd2a
+0x000008dc8:  35ffffab  cbnz x11, 0x8dbc
+0x000008dcc:  17fffff9  b 0x8db0
+
+// [render] __ZN4dxmt23ComObjectWithInitialRefIJ12IDXGIOutput6EE7ReleaseEv @ 0x8dd0
+0x000008dd0:  a9be4ff4  .word 0xa9be4ff4
+0x000008dd4:  a9017bfd  .word 0xa9017bfd
+0x000008dd8:  910043fd  add x29, x31, #0x10
+0x000008ddc:  91002008  add x8, x0, #0x8
+0x000008de0:  885ffd09  .word 0x885ffd09
+0x000008de4:  71000533  cmp w9, #0x1
+0x000008de8:  8809fd13  .word 0x8809fd13
+0x000008dec:  35ffffa9  cbnz x9, 0x8de0
+0x000008df0:  540000a0  b.eq 0x8e04
+0x000008df4:  aa1303e0  orr x0, x31, x19
+0x000008df8:  a9417bfd  .word 0xa9417bfd
+0x000008dfc:  a8c24ff4  .word 0xa8c24ff4
+0x000008e00:  d65f03c0  ret x30
+0x000008e04:  94009a86  b 0x2f81c
+0x000008e08:  aa1303e0  orr x0, x31, x19
+0x000008e0c:  a9417bfd  .word 0xa9417bfd
+0x000008e10:  a8c24ff4  .word 0xa8c24ff4
+0x000008e14:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E14SetPrivateDataERK4GUIDjPKv @ 0x8e18
+0x000008e18:  91004000  add x0, x0, #0x10
+0x000008e1c:  140047e9  b 0x1adc0
+0x000008e20:  91004000  add x0, x0, #0x10
+0x000008e24:  140048d9  b 0x1b188
+
+// [render] __ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E23SetPrivateDataInterfaceERK4GUIDPK8IUnknown @ 0x8e20
+0x000008e20:  91004000  add x0, x0, #0x10
+0x000008e24:  140048d9  b 0x1b188
+0x000008e28:  91004000  add x0, x0, #0x10
+0x000008e2c:  1400490b  b 0x1b258
+
+// [render] __ZN4dxmt13MTLDXGIObjectI12IDXGIOutput6E14GetPrivateDataERK4GUIDPjPv @ 0x8e28
+0x000008e28:  91004000  add x0, x0, #0x10
+0x000008e2c:  1400490b  b 0x1b258
+0x000008e30:  f9401400  ldr x0, [x0, #0x28]
+0x000008e34:  f9400008  ldr x8, [x0, #0x0]
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl9GetParentERK4GUIDPPv @ 0x8e30
+0x000008e30:  f9401400  ldr x0, [x0, #0x28]
+0x000008e34:  f9400008  ldr x8, [x0, #0x0]
+0x000008e38:  f9400103  ldr x3, [x8, #0x0]
+0x000008e3c:  d61f0060  .word 0xd61f0060
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl7GetDescEP16DXGI_OUTPUT_DESC @ 0x8e40
+0x000008e40:  d10103ff  sub x31, x31, #0x40
+0x000008e44:  a9024ff4  .word 0xa9024ff4
+0x000008e48:  a9037bfd  .word 0xa9037bfd
+0x000008e4c:  9100c3fd  add x29, x31, #0x30
+0x000008e50:  b40002a1  cbz x1, 0x8ea4
+0x000008e54:  aa0103f3  orr x19, x31, x1
+0x000008e58:  aa0003f4  orr x20, x31, x0
+0x000008e5c:  f9401800  ldr x0, [x0, #0x30]
+0x000008e60:  91010021  add x1, x1, #0x40
+0x000008e64:  94009716  b 0x2eabc
+0x000008e68:  360002a0  tbz x0, #0, 0x8ebc
+0x000008e6c:  f9401a80  ldr x0, [x20, #0x30]
+0x000008e70:  aa1303e1  orr x1, x31, x19
+0x000008e74:  940096db  b 0x2e9e0
+0x000008e78:  360003e0  tbz x0, #0, 0x8ef4
+0x000008e7c:  52800000  movz w0, #0x0
+0x000008e80:  b0000148  adrp x8, #0x31000
+0x000008e84:  fd46c100  .word 0xfd46c100
+0x000008e88:  fd002a60  .word 0xfd002a60
+0x000008e8c:  f9401a88  ldr x8, [x20, #0x30]
+0x000008e90:  f9002e68  str x8, [x19, #0x58]
+0x000008e94:  a9437bfd  .word 0xa9437bfd
+0x000008e98:  a9424ff4  .word 0xa9424ff4
+0x000008e9c:  910103ff  add x31, x31, #0x40
+0x000008ea0:  d65f03c0  ret x30
+0x000008ea4:  52800020  movz w0, #0x1
+0x000008ea8:  72b10f40  movk w0, #0x887a, lsl #16
+0x000008eac:  a9437bfd  .word 0xa9437bfd
+0x000008eb0:  a9424ff4  .word 0xa9424ff4
+0x000008eb4:  910103ff  add x31, x31, #0x40
+0x000008eb8:  d65f03c0  ret x30
+0x000008ebc:  d0000140  adrp x0, #0x32000
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl18GetDisplayModeListE11DXGI_FORMATjPjP14DXGI_MODE_DESC @ 0x8f6c
+0x000008f6c:  a9bb67fa  .word 0xa9bb67fa
+0x000008f70:  a9015ff8  .word 0xa9015ff8
+0x000008f74:  a90257f6  .word 0xa90257f6
+0x000008f78:  a9034ff4  .word 0xa9034ff4
+0x000008f7c:  a9047bfd  .word 0xa9047bfd
+0x000008f80:  910103fd  add x29, x31, #0x40
+0x000008f84:  b40002a3  cbz x3, 0x8fd8
+0x000008f88:  aa0403f6  orr x22, x31, x4
+0x000008f8c:  aa0303f3  orr x19, x31, x3
+0x000008f90:  b40002a4  cbz x4, 0x8fe4
+0x000008f94:  b9400268  ldr w8, [x19, #0x0]
+0x000008f98:  7100051f  cmp w8, #0x1
+0x000008f9c:  1a9f8508  csel w8, w8, w31, hi
+0x000008fa0:  d37b7d15  .word 0xd37b7d15
+0x000008fa4:  aa0003f8  orr x24, x31, x0
+0x000008fa8:  aa1503e0  orr x0, x31, x21
+0x000008fac:  aa0203f9  orr x25, x31, x2
+0x000008fb0:  aa0103fa  orr x26, x31, x1
+0x000008fb4:  94009b99  b 0x2fe18
+0x000008fb8:  aa0003f4  orr x20, x31, x0
+0x000008fbc:  8b150017  .word 0x8b150017
+0x000008fc0:  aa1503e1  orr x1, x31, x21
+0x000008fc4:  94009bb9  b 0x2fea8
+0x000008fc8:  aa1803e0  orr x0, x31, x24
+0x000008fcc:  aa1a03e1  orr x1, x31, x26
+0x000008fd0:  aa1903e2  orr x2, x31, x25
+0x000008fd4:  14000006  b 0x8fec
+0x000008fd8:  52800035  movz w21, #0x1
+0x000008fdc:  72b10f55  movk w21, #0x887a, lsl #16
+0x000008fe0:  14000023  b 0x906c
+0x000008fe4:  d2800017  mov x23, #0x0
+0x000008fe8:  d2800014  mov x20, #0x0
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl23FindClosestMatchingModeEPK14DXGI_MODE_DESCPS1_P8IUnknown @ 0x90a0
+0x0000090a0:  52800028  movz w8, #0x1
+0x0000090a4:  72b10f48  movk w8, #0x887a, lsl #16
+0x0000090a8:  b4000421  cbz x1, 0x912c
+0x0000090ac:  d10183ff  sub x31, x31, #0x60
+0x0000090b0:  a9044ff4  .word 0xa9044ff4
+0x0000090b4:  a9057bfd  .word 0xa9057bfd
+0x0000090b8:  910143fd  add x29, x31, #0x50
+0x0000090bc:  aa0203f3  orr x19, x31, x2
+0x0000090c0:  b4000302  cbz x2, 0x9120
+0x0000090c4:  fd400020  .word 0xfd400020
+0x0000090c8:  fd0013e0  .word 0xfd0013e0
+0x0000090cc:  f9400428  ldr x8, [x1, #0x8]
+0x0000090d0:  f90017e8  str x8, [x31, #0x28]
+0x0000090d4:  fd400820  .word 0xfd400820
+0x0000090d8:  fd001be0  .word 0xfd001be0
+0x0000090dc:  b9401828  ldr w8, [x1, #0x18]
+0x0000090e0:  29077fe8  .word 0x29077fe8
+0x0000090e4:  4f00e400  .word 0x4f00e400
+0x0000090e8:  ad0003e0  .word 0xad0003e0
+0x0000090ec:  910083e1  add x1, x31, #0x20
+0x0000090f0:  910003e2  add x2, x31, #0x0
+0x0000090f4:  940001b3  b 0x97c0
+0x0000090f8:  aa0003e8  orr x8, x31, x0
+0x0000090fc:  37f80120  tbz x0, #31, 0x9120
+0x000009100:  fd4003e0  .word 0xfd4003e0
+0x000009104:  fd000260  .word 0xfd000260
+0x000009108:  f94007e9  ldr x9, [x31, #0x8]
+0x00000910c:  f9000669  str x9, [x19, #0x8]
+0x000009110:  fd400be0  .word 0xfd400be0
+0x000009114:  fd000a60  .word 0xfd000a60
+0x000009118:  b9401be9  ldr w9, [x31, #0x18]
+0x00000911c:  b9001a69  str w9, [x19, #0x18]
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl13WaitForVBlankEv @ 0x9134
+0x000009134:  52800000  movz w0, #0x0
+0x000009138:  d65f03c0  ret x30
+0x00000913c:  d10103ff  sub x31, x31, #0x40
+0x000009140:  a9024ff4  .word 0xa9024ff4
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl13TakeOwnershipEP8IUnknowni @ 0x913c
+0x00000913c:  d10103ff  sub x31, x31, #0x40
+0x000009140:  a9024ff4  .word 0xa9024ff4
+0x000009144:  a9037bfd  .word 0xa9037bfd
+0x000009148:  9100c3fd  add x29, x31, #0x30
+0x00000914c:  b0000140  adrp x0, #0x32000
+0x000009150:  913ed000  add x0, x0, #0xfb4
+0x000009154:  910023e8  add x8, x31, #0x8
+0x000009158:  94000475  b 0xa32c
+0x00000915c:  910023e0  add x0, x31, #0x8
+0x000009160:  940093b6  b 0x2e038
+0x000009164:  39c07fe8  .word 0x39c07fe8
+0x000009168:  37f800c8  tbz x8, #31, 0x9180
+0x00000916c:  52800000  movz w0, #0x0
+0x000009170:  a9437bfd  .word 0xa9437bfd
+0x000009174:  a9424ff4  .word 0xa9424ff4
+0x000009178:  910103ff  add x31, x31, #0x40
+0x00000917c:  d65f03c0  ret x30
+0x000009180:  f94007e0  ldr x0, [x31, #0x8]
+0x000009184:  94009b22  b 0x2fe0c
+0x000009188:  52800000  movz w0, #0x0
+0x00000918c:  a9437bfd  .word 0xa9437bfd
+0x000009190:  a9424ff4  .word 0xa9424ff4
+0x000009194:  910103ff  add x31, x31, #0x40
+0x000009198:  d65f03c0  ret x30
+0x00000919c:  aa0003f3  orr x19, x31, x0
+0x0000091a0:  39c07fe8  .word 0x39c07fe8
+0x0000091a4:  36f80068  tbz x8, #31, 0x91b0
+0x0000091a8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000091ac:  94009b18  b 0x2fe0c
+0x0000091b0:  aa1303e0  orr x0, x31, x19
+0x0000091b4:  94009a8c  b 0x2fbe4
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl16ReleaseOwnershipEv @ 0x91b8
+0x0000091b8:  d10103ff  sub x31, x31, #0x40
+0x0000091bc:  a9024ff4  .word 0xa9024ff4
+0x0000091c0:  a9037bfd  .word 0xa9037bfd
+0x0000091c4:  9100c3fd  add x29, x31, #0x30
+0x0000091c8:  b0000140  adrp x0, #0x32000
+0x0000091cc:  913f2000  add x0, x0, #0xfc8
+0x0000091d0:  910023e8  add x8, x31, #0x8
+0x0000091d4:  940004c1  b 0xa4d8
+0x0000091d8:  910023e0  add x0, x31, #0x8
+0x0000091dc:  94009397  b 0x2e038
+0x0000091e0:  39c07fe8  .word 0x39c07fe8
+0x0000091e4:  37f800a8  tbz x8, #31, 0x91f8
+0x0000091e8:  a9437bfd  .word 0xa9437bfd
+0x0000091ec:  a9424ff4  .word 0xa9424ff4
+0x0000091f0:  910103ff  add x31, x31, #0x40
+0x0000091f4:  d65f03c0  ret x30
+0x0000091f8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000091fc:  94009b04  b 0x2fe0c
+0x000009200:  a9437bfd  .word 0xa9437bfd
+0x000009204:  a9424ff4  .word 0xa9424ff4
+0x000009208:  910103ff  add x31, x31, #0x40
+0x00000920c:  d65f03c0  ret x30
+0x000009210:  aa0003f3  orr x19, x31, x0
+0x000009214:  39c07fe8  .word 0x39c07fe8
+0x000009218:  36f80068  tbz x8, #31, 0x9224
+0x00000921c:  f94007e0  ldr x0, [x31, #0x8]
+0x000009220:  94009afb  b 0x2fe0c
+0x000009224:  aa1303e0  orr x0, x31, x19
+0x000009228:  94009a6f  b 0x2fbe4
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl27GetGammaControlCapabilitiesEP31DXGI_GAMMA_CONTROL_CAPABILITIES @ 0x922c
+0x00000922c:  b4000361  cbz x1, 0x9298
+0x000009230:  b900003f  str w31, [x1, #0x0]
+0x000009234:  90000148  adrp x8, #0x31000
+0x000009238:  fd46c500  .word 0xfd46c500
+0x00000923c:  fc004020  .word 0xfc004020
+0x000009240:  52808008  movz w8, #0x400
+0x000009244:  b9000c28  str w8, [x1, #0xc]
+0x000009248:  90000149  adrp x9, #0x31000
+0x00000924c:  3dc33d20  .word 0x3dc33d20
+0x000009250:  91008029  add x9, x1, #0x20
+0x000009254:  4f000481  .word 0x4f000481
+0x000009258:  5298000a  movz w10, #0xc000
+0x00000925c:  72a88fea  movk w10, #0x447f, lsl #16
+0x000009260:  4e040d42  .word 0x4e040d42
+0x000009264:  4f000503  .word 0x4f000503
+0x000009268:  4ea18404  .word 0x4ea18404
+0x00000926c:  6e21d805  .word 0x6e21d805
+0x000009270:  6e21d884  .word 0x6e21d884
+0x000009274:  6e22fca5  .word 0x6e22fca5
+0x000009278:  6e22fc84  .word 0x6e22fc84
+0x00000927c:  ad3f9125  .word 0xad3f9125
+0x000009280:  4ea38400  .word 0x4ea38400
+0x000009284:  91008129  add x9, x9, #0x20
+0x000009288:  f1002108  cmp w8, #0x8
+0x00000928c:  54fffee1  b.ne 0x9268
+0x000009290:  52800000  movz w0, #0x0
+0x000009294:  d65f03c0  ret x30
+0x000009298:  52800020  movz w0, #0x1
+0x00000929c:  72b10f40  movk w0, #0x887a, lsl #16
+0x0000092a0:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl15SetGammaControlEPK18DXGI_GAMMA_CONTROL @ 0x92a4
+0x0000092a4:  b40002e1  cbz x1, 0x9300
+0x0000092a8:  9101c009  add x9, x0, #0x70
+0x0000092ac:  52860e08  movz w8, #0x3070
+0x0000092b0:  8b080008  .word 0x8b080008
+0x0000092b4:  5286030a  movz w10, #0x3018
+0x0000092b8:  8b0a002a  .word 0x8b0a002a
+0x0000092bc:  eb0a013f  subs w31, w9, #0x280
+0x0000092c0:  54000262  b.cs 0x930c
+0x0000092c4:  91006029  add x9, x1, #0x18
+0x0000092c8:  eb08013f  subs w31, w9, #0x200
+0x0000092cc:  54000202  b.cs 0x930c
+0x0000092d0:  91008029  add x9, x1, #0x20
+0x0000092d4:  5280800a  movz w10, #0x400
+0x0000092d8:  bc5f8120  .word 0xbc5f8120
+0x0000092dc:  bd007000  .word 0xbd007000
+0x0000092e0:  bc5fc120  .word 0xbc5fc120
+0x0000092e4:  bd107000  .word 0xbd107000
+0x0000092e8:  bc40c520  .word 0xbc40c520
+0x0000092ec:  bd207000  .word 0xbd207000
+0x0000092f0:  91001000  add x0, x0, #0x4
+0x0000092f4:  f100054a  cmp w10, #0x1
+0x0000092f8:  54ffff01  b.ne 0x92d8
+0x0000092fc:  14000012  b 0x9344
+0x000009300:  52800020  movz w0, #0x1
+0x000009304:  72b10f40  movk w0, #0x887a, lsl #16
+0x000009308:  d65f03c0  ret x30
+0x00000930c:  91012029  add x9, x1, #0x48
+0x000009310:  5280800a  movz w10, #0x400
+0x000009314:  d100c12b  sub x11, x9, #0x30
+0x000009318:  4c404960  .word 0x4c404960
+0x00000931c:  4c404923  .word 0x4c404923
+0x000009320:  ad038c00  .word 0xad038c00
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl15GetGammaControlEP18DXGI_GAMMA_CONTROL @ 0x9358
+0x000009358:  b4000381  cbz x1, 0x93c8
+0x00000935c:  90000148  adrp x8, #0x31000
+0x000009360:  3dc35d00  .word 0x3dc35d00
+0x000009364:  3d800020  .word 0x3d800020
+0x000009368:  f900083f  str x31, [x1, #0x10]
+0x00000936c:  91006028  add x8, x1, #0x18
+0x000009370:  52860e09  movz w9, #0x3070
+0x000009374:  8b090009  .word 0x8b090009
+0x000009378:  eb09011f  subs w31, w8, #0x240
+0x00000937c:  540002c2  b.cs 0x93d4
+0x000009380:  9101c008  add x8, x0, #0x70
+0x000009384:  52860309  movz w9, #0x3018
+0x000009388:  8b090029  .word 0x8b090029
+0x00000938c:  eb09011f  subs w31, w8, #0x240
+0x000009390:  54000222  b.cs 0x93d4
+0x000009394:  91008028  add x8, x1, #0x20
+0x000009398:  52808009  movz w9, #0x400
+0x00000939c:  bd407000  .word 0xbd407000
+0x0000093a0:  bc1f8100  .word 0xbc1f8100
+0x0000093a4:  bd507000  .word 0xbd507000
+0x0000093a8:  bc1fc100  .word 0xbc1fc100
+0x0000093ac:  bd607000  .word 0xbd607000
+0x0000093b0:  bc00c500  .word 0xbc00c500
+0x0000093b4:  91001000  add x0, x0, #0x4
+0x0000093b8:  f1000529  cmp w9, #0x1
+0x0000093bc:  54ffff01  b.ne 0x939c
+0x0000093c0:  52800000  movz w0, #0x0
+0x0000093c4:  d65f03c0  ret x30
+0x0000093c8:  52800020  movz w0, #0x1
+0x0000093cc:  72b10f40  movk w0, #0x887a, lsl #16
+0x0000093d0:  d65f03c0  ret x30
+0x0000093d4:  91012028  add x8, x1, #0x48
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl17SetDisplaySurfaceEP12IDXGISurface @ 0x9414
+0x000009414:  d10103ff  sub x31, x31, #0x40
+0x000009418:  a9024ff4  .word 0xa9024ff4
+0x00000941c:  a9037bfd  .word 0xa9037bfd
+0x000009420:  9100c3fd  add x29, x31, #0x30
+0x000009424:  b0000140  adrp x0, #0x32000
+0x000009428:  91394800  add x0, x0, #0xe52
+0x00000942c:  910023e8  add x8, x31, #0x8
+0x000009430:  97fff851  b 0x7574
+0x000009434:  910023e0  add x0, x31, #0x8
+0x000009438:  94009305  b 0x2e04c
+0x00000943c:  39c07fe8  .word 0x39c07fe8
+0x000009440:  37f800e8  tbz x8, #31, 0x945c
+0x000009444:  52880020  movz w0, #0x4001
+0x000009448:  72b00000  movk w0, #0x8000, lsl #16
+0x00000944c:  a9437bfd  .word 0xa9437bfd
+0x000009450:  a9424ff4  .word 0xa9424ff4
+0x000009454:  910103ff  add x31, x31, #0x40
+0x000009458:  d65f03c0  ret x30
+0x00000945c:  f94007e0  ldr x0, [x31, #0x8]
+0x000009460:  94009a6b  b 0x2fe0c
+0x000009464:  52880020  movz w0, #0x4001
+0x000009468:  72b00000  movk w0, #0x8000, lsl #16
+0x00000946c:  a9437bfd  .word 0xa9437bfd
+0x000009470:  a9424ff4  .word 0xa9424ff4
+0x000009474:  910103ff  add x31, x31, #0x40
+0x000009478:  d65f03c0  ret x30
+0x00000947c:  aa0003f3  orr x19, x31, x0
+0x000009480:  39c07fe8  .word 0x39c07fe8
+0x000009484:  36f80068  tbz x8, #31, 0x9490
+0x000009488:  f94007e0  ldr x0, [x31, #0x8]
+0x00000948c:  94009a60  b 0x2fe0c
+0x000009490:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl21GetDisplaySurfaceDataEP12IDXGISurface @ 0x9498
+0x000009498:  d10103ff  sub x31, x31, #0x40
+0x00000949c:  a9024ff4  .word 0xa9024ff4
+0x0000094a0:  a9037bfd  .word 0xa9037bfd
+0x0000094a4:  9100c3fd  add x29, x31, #0x30
+0x0000094a8:  b0000140  adrp x0, #0x32000
+0x0000094ac:  91394800  add x0, x0, #0xe52
+0x0000094b0:  910023e8  add x8, x31, #0x8
+0x0000094b4:  97fff830  b 0x7574
+0x0000094b8:  910023e0  add x0, x31, #0x8
+0x0000094bc:  940092e4  b 0x2e04c
+0x0000094c0:  39c07fe8  .word 0x39c07fe8
+0x0000094c4:  37f800e8  tbz x8, #31, 0x94e0
+0x0000094c8:  52880020  movz w0, #0x4001
+0x0000094cc:  72b00000  movk w0, #0x8000, lsl #16
+0x0000094d0:  a9437bfd  .word 0xa9437bfd
+0x0000094d4:  a9424ff4  .word 0xa9424ff4
+0x0000094d8:  910103ff  add x31, x31, #0x40
+0x0000094dc:  d65f03c0  ret x30
+0x0000094e0:  f94007e0  ldr x0, [x31, #0x8]
+0x0000094e4:  94009a4a  b 0x2fe0c
+0x0000094e8:  52880020  movz w0, #0x4001
+0x0000094ec:  72b00000  movk w0, #0x8000, lsl #16
+0x0000094f0:  a9437bfd  .word 0xa9437bfd
+0x0000094f4:  a9424ff4  .word 0xa9424ff4
+0x0000094f8:  910103ff  add x31, x31, #0x40
+0x0000094fc:  d65f03c0  ret x30
+0x000009500:  aa0003f3  orr x19, x31, x0
+0x000009504:  39c07fe8  .word 0x39c07fe8
+0x000009508:  36f80068  tbz x8, #31, 0x9514
+0x00000950c:  f94007e0  ldr x0, [x31, #0x8]
+0x000009510:  94009a3f  b 0x2fe0c
+0x000009514:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl18GetFrameStatisticsEP21DXGI_FRAME_STATISTICS @ 0x951c
+0x00000951c:  d10103ff  sub x31, x31, #0x40
+0x000009520:  a9024ff4  .word 0xa9024ff4
+0x000009524:  a9037bfd  .word 0xa9037bfd
+0x000009528:  9100c3fd  add x29, x31, #0x30
+0x00000952c:  b0000140  adrp x0, #0x32000
+0x000009530:  91394800  add x0, x0, #0xe52
+0x000009534:  910023e8  add x8, x31, #0x8
+0x000009538:  97fff80f  b 0x7574
+0x00000953c:  910023e0  add x0, x31, #0x8
+0x000009540:  940092c3  b 0x2e04c
+0x000009544:  39c07fe8  .word 0x39c07fe8
+0x000009548:  37f800e8  tbz x8, #31, 0x9564
+0x00000954c:  52880020  movz w0, #0x4001
+0x000009550:  72b00000  movk w0, #0x8000, lsl #16
+0x000009554:  a9437bfd  .word 0xa9437bfd
+0x000009558:  a9424ff4  .word 0xa9424ff4
+0x00000955c:  910103ff  add x31, x31, #0x40
+0x000009560:  d65f03c0  ret x30
+0x000009564:  f94007e0  ldr x0, [x31, #0x8]
+0x000009568:  94009a29  b 0x2fe0c
+0x00000956c:  52880020  movz w0, #0x4001
+0x000009570:  72b00000  movk w0, #0x8000, lsl #16
+0x000009574:  a9437bfd  .word 0xa9437bfd
+0x000009578:  a9424ff4  .word 0xa9424ff4
+0x00000957c:  910103ff  add x31, x31, #0x40
+0x000009580:  d65f03c0  ret x30
+0x000009584:  aa0003f3  orr x19, x31, x0
+0x000009588:  39c07fe8  .word 0x39c07fe8
+0x00000958c:  36f80068  tbz x8, #31, 0x9598
+0x000009590:  f94007e0  ldr x0, [x31, #0x8]
+0x000009594:  94009a1e  b 0x2fe0c
+0x000009598:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl19GetDisplayModeList1E11DXGI_FORMATjPjP15DXGI_MODE_DESC1 @ 0x95a0
+0x0000095a0:  d103c3ff  sub x31, x31, #0xf0
+0x0000095a4:  a9096ffc  .word 0xa9096ffc
+0x0000095a8:  a90a67fa  .word 0xa90a67fa
+0x0000095ac:  a90b5ff8  .word 0xa90b5ff8
+0x0000095b0:  a90c57f6  .word 0xa90c57f6
+0x0000095b4:  a90d4ff4  .word 0xa90d4ff4
+0x0000095b8:  a90e7bfd  .word 0xa90e7bfd
+0x0000095bc:  910383fd  add x29, x31, #0xe0
+0x0000095c0:  aa0003f7  orr x23, x31, x0
+0x0000095c4:  52800020  movz w0, #0x1
+0x0000095c8:  72b10f40  movk w0, #0x887a, lsl #16
+0x0000095cc:  b4000243  cbz x3, 0x9614
+0x0000095d0:  aa0303f3  orr x19, x31, x3
+0x0000095d4:  aa0103f6  orr x22, x31, x1
+0x0000095d8:  340001a1  cbz x1, 0x960c
+0x0000095dc:  aa0403f4  orr x20, x31, x4
+0x0000095e0:  aa0203f5  orr x21, x31, x2
+0x0000095e4:  f94016e0  ldr x0, [x23, #0x28]
+0x0000095e8:  f9400008  ldr x8, [x0, #0x0]
+0x0000095ec:  f9404d08  ldr x8, [x8, #0x98]
+0x0000095f0:  d63f0100  .word 0xd63f0100
+0x0000095f4:  910183e2  add x2, x31, #0x60
+0x0000095f8:  aa1603e1  orr x1, x31, x22
+0x0000095fc:  94003a95  b 0x18050
+0x000009600:  37f80060  tbz x0, #31, 0x960c
+0x000009604:  7940dfe8  .word 0x7940dfe8
+0x000009608:  37100168  tbz x8, #2, 0x9634
+0x00000960c:  52800000  movz w0, #0x0
+0x000009610:  b900027f  str w31, [x19, #0x0]
+0x000009614:  a94e7bfd  .word 0xa94e7bfd
+0x000009618:  a94d4ff4  .word 0xa94d4ff4
+0x00000961c:  a94c57f6  .word 0xa94c57f6
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl24FindClosestMatchingMode1EPK15DXGI_MODE_DESC1PS1_P8IUnknown @ 0x97c0
+0x0000097c0:  d103c3ff  sub x31, x31, #0xf0
+0x0000097c4:  a90a67fa  .word 0xa90a67fa
+0x0000097c8:  a90b5ff8  .word 0xa90b5ff8
+0x0000097cc:  a90c57f6  .word 0xa90c57f6
+0x0000097d0:  a90d4ff4  .word 0xa90d4ff4
+0x0000097d4:  a90e7bfd  .word 0xa90e7bfd
+0x0000097d8:  910383fd  add x29, x31, #0xe0
+0x0000097dc:  aa0003e8  orr x8, x31, x0
+0x0000097e0:  52800020  movz w0, #0x1
+0x0000097e4:  72b10f40  movk w0, #0x887a, lsl #16
+0x0000097e8:  b40013e1  cbz x1, 0x9a64
+0x0000097ec:  b40013c2  cbz x2, 0x9a64
+0x0000097f0:  b5000063  cbnz x3, 0x97fc
+0x0000097f4:  b9401029  ldr w9, [x1, #0x10]
+0x0000097f8:  34001369  cbz x9, 0x9a64
+0x0000097fc:  b9400029  ldr w9, [x1, #0x0]
+0x000009800:  7100013f  cmp w9, #0x0
+0x000009804:  1a9f17e9  csel w9, w31, w31, ne
+0x000009808:  aa0103f3  orr x19, x31, x1
+0x00000980c:  b8404e6a  .word 0xb8404e6a
+0x000009810:  7100015f  cmp w10, #0x0
+0x000009814:  1a9f17ea  csel w10, w31, w31, ne
+0x000009818:  4a0a0129  .word 0x4a0a0129
+0x00000981c:  37001249  tbz x9, #0, 0x9a64
+0x000009820:  aa0203f4  orr x20, x31, x2
+0x000009824:  a93affbf  .word 0xa93affbf
+0x000009828:  f81b83bf  .word 0xf81b83bf
+0x00000982c:  aa0803f7  orr x23, x31, x8
+0x000009830:  f9401900  ldr x0, [x8, #0x30]
+0x000009834:  aa0103f6  orr x22, x31, x1
+0x000009838:  d10163a1  sub x1, x29, #0x58
+0x00000983c:  9400952c  b 0x2ecec
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl22GetDisplaySurfaceData1EP13IDXGIResource @ 0x9ac4
+0x000009ac4:  d10103ff  sub x31, x31, #0x40
+0x000009ac8:  a9024ff4  .word 0xa9024ff4
+0x000009acc:  a9037bfd  .word 0xa9037bfd
+0x000009ad0:  9100c3fd  add x29, x31, #0x30
+0x000009ad4:  b0000140  adrp x0, #0x32000
+0x000009ad8:  91394800  add x0, x0, #0xe52
+0x000009adc:  910023e8  add x8, x31, #0x8
+0x000009ae0:  97fff6a5  b 0x7574
+0x000009ae4:  910023e0  add x0, x31, #0x8
+0x000009ae8:  94009159  b 0x2e04c
+0x000009aec:  39c07fe8  .word 0x39c07fe8
+0x000009af0:  37f800e8  tbz x8, #31, 0x9b0c
+0x000009af4:  52880020  movz w0, #0x4001
+0x000009af8:  72b00000  movk w0, #0x8000, lsl #16
+0x000009afc:  a9437bfd  .word 0xa9437bfd
+0x000009b00:  a9424ff4  .word 0xa9424ff4
+0x000009b04:  910103ff  add x31, x31, #0x40
+0x000009b08:  d65f03c0  ret x30
+0x000009b0c:  f94007e0  ldr x0, [x31, #0x8]
+0x000009b10:  940098bf  b 0x2fe0c
+0x000009b14:  52880020  movz w0, #0x4001
+0x000009b18:  72b00000  movk w0, #0x8000, lsl #16
+0x000009b1c:  a9437bfd  .word 0xa9437bfd
+0x000009b20:  a9424ff4  .word 0xa9424ff4
+0x000009b24:  910103ff  add x31, x31, #0x40
+0x000009b28:  d65f03c0  ret x30
+0x000009b2c:  aa0003f3  orr x19, x31, x0
+0x000009b30:  39c07fe8  .word 0x39c07fe8
+0x000009b34:  36f80068  tbz x8, #31, 0x9b40
+0x000009b38:  f94007e0  ldr x0, [x31, #0x8]
+0x000009b3c:  940098b4  b 0x2fe0c
+0x000009b40:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl15DuplicateOutputEP8IUnknownPP22IDXGIOutputDuplication @ 0x9b48
+0x000009b48:  d10103ff  sub x31, x31, #0x40
+0x000009b4c:  a9024ff4  .word 0xa9024ff4
+0x000009b50:  a9037bfd  .word 0xa9037bfd
+0x000009b54:  9100c3fd  add x29, x31, #0x30
+0x000009b58:  b4000042  cbz x2, 0x9b60
+0x000009b5c:  f900005f  str x31, [x2, #0x0]
+0x000009b60:  b4000221  cbz x1, 0x9ba4
+0x000009b64:  b0000140  adrp x0, #0x32000
+0x000009b68:  91394800  add x0, x0, #0xe52
+0x000009b6c:  910023e8  add x8, x31, #0x8
+0x000009b70:  97fff681  b 0x7574
+0x000009b74:  910023e0  add x0, x31, #0x8
+0x000009b78:  94009135  b 0x2e04c
+0x000009b7c:  39c07fe8  .word 0x39c07fe8
+0x000009b80:  36f80068  tbz x8, #31, 0x9b8c
+0x000009b84:  f94007e0  ldr x0, [x31, #0x8]
+0x000009b88:  940098a1  b 0x2fe0c
+0x000009b8c:  52800080  movz w0, #0x4
+0x000009b90:  72b10f40  movk w0, #0x887a, lsl #16
+0x000009b94:  a9437bfd  .word 0xa9437bfd
+0x000009b98:  a9424ff4  .word 0xa9424ff4
+0x000009b9c:  910103ff  add x31, x31, #0x40
+0x000009ba0:  d65f03c0  ret x30
+0x000009ba4:  52800ae0  movz w0, #0x57
+0x000009ba8:  72b000e0  movk w0, #0x8007, lsl #16
+0x000009bac:  a9437bfd  .word 0xa9437bfd
+0x000009bb0:  a9424ff4  .word 0xa9424ff4
+0x000009bb4:  910103ff  add x31, x31, #0x40
+0x000009bb8:  d65f03c0  ret x30
+0x000009bbc:  aa0003f3  orr x19, x31, x0
+0x000009bc0:  39c07fe8  .word 0x39c07fe8
+0x000009bc4:  36f80068  tbz x8, #31, 0x9bd0
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl16SupportsOverlaysEv @ 0x9bd8
+0x000009bd8:  52800000  movz w0, #0x0
+0x000009bdc:  d65f03c0  ret x30
+0x000009be0:  b4000043  cbz x3, 0x9be8
+0x000009be4:  b900007f  str w31, [x3, #0x0]
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl19CheckOverlaySupportE11DXGI_FORMATP8IUnknownPj @ 0x9be0
+0x000009be0:  b4000043  cbz x3, 0x9be8
+0x000009be4:  b900007f  str w31, [x3, #0x0]
+0x000009be8:  52800000  movz w0, #0x0
+0x000009bec:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl29CheckOverlayColorSpaceSupportE11DXGI_FORMAT21DXGI_COLOR_SPACE_TYPEP8IUnknownPj @ 0x9bf0
+0x000009bf0:  b4000044  cbz x4, 0x9bf8
+0x000009bf4:  b900009f  str w31, [x4, #0x0]
+0x000009bf8:  52800000  movz w0, #0x0
+0x000009bfc:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl16DuplicateOutput1EP8IUnknownjjPK11DXGI_FORMATPP22IDXGIOutputDuplication @ 0x9c00
+0x000009c00:  d10103ff  sub x31, x31, #0x40
+0x000009c04:  a9024ff4  .word 0xa9024ff4
+0x000009c08:  a9037bfd  .word 0xa9037bfd
+0x000009c0c:  9100c3fd  add x29, x31, #0x30
+0x000009c10:  b4000045  cbz x5, 0x9c18
+0x000009c14:  f90000bf  str x31, [x5, #0x0]
+0x000009c18:  b4000221  cbz x1, 0x9c5c
+0x000009c1c:  b0000140  adrp x0, #0x32000
+0x000009c20:  91394800  add x0, x0, #0xe52
+0x000009c24:  910023e8  add x8, x31, #0x8
+0x000009c28:  97fff653  b 0x7574
+0x000009c2c:  910023e0  add x0, x31, #0x8
+0x000009c30:  94009107  b 0x2e04c
+0x000009c34:  39c07fe8  .word 0x39c07fe8
+0x000009c38:  36f80068  tbz x8, #31, 0x9c44
+0x000009c3c:  f94007e0  ldr x0, [x31, #0x8]
+0x000009c40:  94009873  b 0x2fe0c
+0x000009c44:  52800080  movz w0, #0x4
+0x000009c48:  72b10f40  movk w0, #0x887a, lsl #16
+0x000009c4c:  a9437bfd  .word 0xa9437bfd
+0x000009c50:  a9424ff4  .word 0xa9424ff4
+0x000009c54:  910103ff  add x31, x31, #0x40
+0x000009c58:  d65f03c0  ret x30
+0x000009c5c:  52800ae0  movz w0, #0x57
+0x000009c60:  72b000e0  movk w0, #0x8007, lsl #16
+0x000009c64:  a9437bfd  .word 0xa9437bfd
+0x000009c68:  a9424ff4  .word 0xa9424ff4
+0x000009c6c:  910103ff  add x31, x31, #0x40
+0x000009c70:  d65f03c0  ret x30
+0x000009c74:  aa0003f3  orr x19, x31, x0
+0x000009c78:  39c07fe8  .word 0x39c07fe8
+0x000009c7c:  36f80068  tbz x8, #31, 0x9c88
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl8GetDesc1EP17DXGI_OUTPUT_DESC1 @ 0x9c90
+0x000009c90:  d10103ff  sub x31, x31, #0x40
+0x000009c94:  a9024ff4  .word 0xa9024ff4
+0x000009c98:  a9037bfd  .word 0xa9037bfd
+0x000009c9c:  9100c3fd  add x29, x31, #0x30
+0x000009ca0:  b40002c1  cbz x1, 0x9cf8
+0x000009ca4:  aa0103f3  orr x19, x31, x1
+0x000009ca8:  aa0003f4  orr x20, x31, x0
+0x000009cac:  f9401800  ldr x0, [x0, #0x30]
+0x000009cb0:  91010021  add x1, x1, #0x40
+0x000009cb4:  94009382  b 0x2eabc
+0x000009cb8:  360002c0  tbz x0, #0, 0x9d10
+0x000009cbc:  f9401a80  ldr x0, [x20, #0x30]
+0x000009cc0:  aa1303e1  orr x1, x31, x19
+0x000009cc4:  94009347  b 0x2e9e0
+0x000009cc8:  36000400  tbz x0, #0, 0x9d48
+0x000009ccc:  90000148  adrp x8, #0x31000
+0x000009cd0:  fd46c100  .word 0xfd46c100
+0x000009cd4:  fd002a60  .word 0xfd002a60
+0x000009cd8:  f9401a88  ldr x8, [x20, #0x30]
+0x000009cdc:  f9002e68  str x8, [x19, #0x58]
+0x000009ce0:  f9403688  ldr x8, [x20, #0x68]
+0x000009ce4:  39408109  ldrb w9, [x8, #0x20]
+0x000009ce8:  90000148  adrp x8, #0x31000
+0x000009cec:  360005a9  tbz x9, #0, 0x9da0
+0x000009cf0:  fd46c900  .word 0xfd46c900
+0x000009cf4:  14000036  b 0x9dcc
+0x000009cf8:  52800020  movz w0, #0x1
+0x000009cfc:  72b10f40  movk w0, #0x887a, lsl #16
+0x000009d00:  a9437bfd  .word 0xa9437bfd
+0x000009d04:  a9424ff4  .word 0xa9424ff4
+0x000009d08:  910103ff  add x31, x31, #0x40
+0x000009d0c:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt17MTLDXGIOutputImpl31CheckHardwareCompositionSupportEPj @ 0x9e3c
+0x000009e3c:  b4000041  cbz x1, 0x9e44
+0x000009e40:  b900003f  str w31, [x1, #0x0]
+0x000009e44:  52800000  movz w0, #0x0
+0x000009e48:  d65f03c0  ret x30
+
+// [render] __ZN4dxmt17MTLDXGIOutputImplD1Ev @ 0x9e4c
+0x000009e4c:  a9be4ff4  .word 0xa9be4ff4
+0x000009e50:  a9017bfd  .word 0xa9017bfd
+0x000009e54:  910043fd  add x29, x31, #0x10
+0x000009e58:  aa0003f3  orr x19, x31, x0
+0x000009e5c:  f0000148  adrp x8, #0x34000
+0x000009e60:  9116e108  add x8, x8, #0x5b8
+0x000009e64:  91004108  add x8, x8, #0x10
+0x000009e68:  f9000008  str x8, [x0, #0x0]
+0x000009e6c:  f9401400  ldr x0, [x0, #0x28]
+0x000009e70:  b4000080  cbz x0, 0x9e80
+0x000009e74:  f9400008  ldr x8, [x0, #0x0]
+0x000009e78:  f9400908  ldr x8, [x8, #0x10]
+0x000009e7c:  d63f0100  .word 0xd63f0100
+0x000009e80:  f0000148  adrp x8, #0x34000
+0x000009e84:  911f4108  add x8, x8, #0x7d0
+0x000009e88:  91004108  add x8, x8, #0x10
+0x000009e8c:  f9000268  str x8, [x19, #0x0]
+0x000009e90:  f9400a74  ldr x20, [x19, #0x10]
+0x000009e94:  b40001b4  cbz x20, 0x9ec8
+0x000009e98:  f9400e60  ldr x0, [x19, #0x18]
+0x000009e9c:  aa1403e8  orr x8, x31, x20
+0x000009ea0:  eb00029f  subs w31, w20, #0x0
+0x000009ea4:  540000c0  b.eq 0x9ebc
+0x000009ea8:  d100a000  sub x0, x0, #0x28
+0x000009eac:  9400434b  b 0x1abd8
+0x000009eb0:  eb14001f  subs w31, w0, #0x500
+0x000009eb4:  54ffffa1  b.ne 0x9ea8
+0x000009eb8:  f9400a68  ldr x8, [x19, #0x10]
+0x000009ebc:  f9000e74  str x20, [x19, #0x18]
+0x000009ec0:  aa0803e0  orr x0, x31, x8
+0x000009ec4:  940097d2  b 0x2fe0c
+0x000009ec8:  aa1303e0  orr x0, x31, x19
+
+// [render] __ZN4dxmt17MTLDXGIOutputImplD0Ev @ 0x9edc
+0x000009edc:  a9be4ff4  .word 0xa9be4ff4
+0x000009ee0:  a9017bfd  .word 0xa9017bfd
+0x000009ee4:  910043fd  add x29, x31, #0x10
+0x000009ee8:  aa0003f3  orr x19, x31, x0
+0x000009eec:  f0000148  adrp x8, #0x34000
+0x000009ef0:  9116e108  add x8, x8, #0x5b8
+0x000009ef4:  91004108  add x8, x8, #0x10
+0x000009ef8:  f9000008  str x8, [x0, #0x0]
+0x000009efc:  f9401400  ldr x0, [x0, #0x28]
+0x000009f00:  b4000080  cbz x0, 0x9f10
+0x000009f04:  f9400008  ldr x8, [x0, #0x0]
+0x000009f08:  f9400908  ldr x8, [x8, #0x10]
+0x000009f0c:  d63f0100  .word 0xd63f0100
+0x000009f10:  f0000148  adrp x8, #0x34000
+0x000009f14:  911f4108  add x8, x8, #0x7d0
+0x000009f18:  91004108  add x8, x8, #0x10
+0x000009f1c:  f9000268  str x8, [x19, #0x0]
+0x000009f20:  f9400a74  ldr x20, [x19, #0x10]
+0x000009f24:  b40001b4  cbz x20, 0x9f58
+0x000009f28:  f9400e60  ldr x0, [x19, #0x18]
+0x000009f2c:  aa1403e8  orr x8, x31, x20
+0x000009f30:  eb00029f  subs w31, w20, #0x0
+0x000009f34:  540000c0  b.eq 0x9f4c
+0x000009f38:  d100a000  sub x0, x0, #0x28
+0x000009f3c:  94004327  b 0x1abd8
+0x000009f40:  eb14001f  subs w31, w0, #0x500
+0x000009f44:  54ffffa1  b.ne 0x9f38
+0x000009f48:  f9400a68  ldr x8, [x19, #0x10]
+0x000009f4c:  f9000e74  str x20, [x19, #0x18]
+0x000009f50:  aa0803e0  orr x0, x31, x8
+0x000009f54:  940097ae  b 0x2fe0c
+0x000009f58:  aa1303e0  orr x0, x31, x19

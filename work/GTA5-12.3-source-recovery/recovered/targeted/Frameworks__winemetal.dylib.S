@@ -1,0 +1,2299 @@
+// targeted arm64 disassembly: Frameworks__winemetal.dylib
+// Generated from the extracted thin-arm64 Mach-O.
+
+// MTLDevice_recommendedMaxWorkingSetSize @ 0x4100 (52 bytes)
+0x000004100:  d10083ff  sub x31, x31, #0x20
+0x000004104:  a9017bfd  .word 0xa9017bfd
+0x000004108:  910043fd  add x29, x31, #0x10
+0x00000410c:  a9007fe0  .word 0xa9007fe0
+0x000004110:  b00095c8  adrp x8, #0x12bd000
+0x000004114:  91004108  add x8, x8, #0x10
+0x000004118:  f9401508  ldr x8, [x8, #0x28]
+0x00000411c:  910003e0  add x0, x31, #0x0
+0x000004120:  d63f0100  .word 0xd63f0100
+0x000004124:  f94007e0  ldr x0, [x31, #0x8]
+0x000004128:  a9417bfd  .word 0xa9417bfd
+0x00000412c:  910083ff  add x31, x31, #0x20
+0x000004130:  d65f03c0  ret x30
+
+// MTLDevice_currentAllocatedSize @ 0x4134 (52 bytes)
+0x000004134:  d10083ff  sub x31, x31, #0x20
+0x000004138:  a9017bfd  .word 0xa9017bfd
+0x00000413c:  910043fd  add x29, x31, #0x10
+0x000004140:  a9007fe0  .word 0xa9007fe0
+0x000004144:  b00095c8  adrp x8, #0x12bd000
+0x000004148:  91004108  add x8, x8, #0x10
+0x00000414c:  f9401908  ldr x8, [x8, #0x30]
+0x000004150:  910003e0  add x0, x31, #0x0
+0x000004154:  d63f0100  .word 0xd63f0100
+0x000004158:  f94007e0  ldr x0, [x31, #0x8]
+0x00000415c:  a9417bfd  .word 0xa9417bfd
+0x000004160:  910083ff  add x31, x31, #0x20
+0x000004164:  d65f03c0  ret x30
+
+// MTLDevice_name @ 0x4168 (52 bytes)
+0x000004168:  d10083ff  sub x31, x31, #0x20
+0x00000416c:  a9017bfd  .word 0xa9017bfd
+0x000004170:  910043fd  add x29, x31, #0x10
+0x000004174:  a9007fe0  .word 0xa9007fe0
+0x000004178:  b00095c8  adrp x8, #0x12bd000
+0x00000417c:  91004108  add x8, x8, #0x10
+0x000004180:  f9401d08  ldr x8, [x8, #0x38]
+0x000004184:  910003e0  add x0, x31, #0x0
+0x000004188:  d63f0100  .word 0xd63f0100
+0x00000418c:  f94007e0  ldr x0, [x31, #0x8]
+0x000004190:  a9417bfd  .word 0xa9417bfd
+0x000004194:  910083ff  add x31, x31, #0x20
+0x000004198:  d65f03c0  ret x30
+
+// MTLDevice_newCommandQueue @ 0x41d4 (56 bytes)
+0x0000041d4:  d100c3ff  sub x31, x31, #0x30
+0x0000041d8:  a9027bfd  .word 0xa9027bfd
+0x0000041dc:  910083fd  add x29, x31, #0x20
+0x0000041e0:  a90087e0  .word 0xa90087e0
+0x0000041e4:  f9000fff  str x31, [x31, #0x18]
+0x0000041e8:  b00095c8  adrp x8, #0x12bd000
+0x0000041ec:  91004108  add x8, x8, #0x10
+0x0000041f0:  f9402508  ldr x8, [x8, #0x48]
+0x0000041f4:  910023e0  add x0, x31, #0x8
+0x0000041f8:  d63f0100  .word 0xd63f0100
+0x0000041fc:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004200:  a9427bfd  .word 0xa9427bfd
+0x000004204:  9100c3ff  add x31, x31, #0x30
+0x000004208:  d65f03c0  ret x30
+
+// MTLCommandQueue_commandBuffer @ 0x4240 (52 bytes)
+0x000004240:  d10083ff  sub x31, x31, #0x20
+0x000004244:  a9017bfd  .word 0xa9017bfd
+0x000004248:  910043fd  add x29, x31, #0x10
+0x00000424c:  a9007fe0  .word 0xa9007fe0
+0x000004250:  b00095c8  adrp x8, #0x12bd000
+0x000004254:  91004108  add x8, x8, #0x10
+0x000004258:  f9402d08  ldr x8, [x8, #0x58]
+0x00000425c:  910003e0  add x0, x31, #0x0
+0x000004260:  d63f0100  .word 0xd63f0100
+0x000004264:  f94007e0  ldr x0, [x31, #0x8]
+0x000004268:  a9417bfd  .word 0xa9417bfd
+0x00000426c:  910083ff  add x31, x31, #0x20
+0x000004270:  d65f03c0  ret x30
+
+// MTLCommandBuffer_commit @ 0x4274 (48 bytes)
+0x000004274:  d10083ff  sub x31, x31, #0x20
+0x000004278:  a9017bfd  .word 0xa9017bfd
+0x00000427c:  910043fd  add x29, x31, #0x10
+0x000004280:  f90007e0  str x0, [x31, #0x8]
+0x000004284:  b00095c8  adrp x8, #0x12bd000
+0x000004288:  91004108  add x8, x8, #0x10
+0x00000428c:  f9403108  ldr x8, [x8, #0x60]
+0x000004290:  910023e0  add x0, x31, #0x8
+0x000004294:  d63f0100  .word 0xd63f0100
+0x000004298:  a9417bfd  .word 0xa9417bfd
+0x00000429c:  910083ff  add x31, x31, #0x20
+0x0000042a0:  d65f03c0  ret x30
+
+// MTLCommandBuffer_waitUntilCompleted @ 0x42a4 (48 bytes)
+0x0000042a4:  d10083ff  sub x31, x31, #0x20
+0x0000042a8:  a9017bfd  .word 0xa9017bfd
+0x0000042ac:  910043fd  add x29, x31, #0x10
+0x0000042b0:  f90007e0  str x0, [x31, #0x8]
+0x0000042b4:  b00095c8  adrp x8, #0x12bd000
+0x0000042b8:  91004108  add x8, x8, #0x10
+0x0000042bc:  f9403508  ldr x8, [x8, #0x68]
+0x0000042c0:  910023e0  add x0, x31, #0x8
+0x0000042c4:  d63f0100  .word 0xd63f0100
+0x0000042c8:  a9417bfd  .word 0xa9417bfd
+0x0000042cc:  910083ff  add x31, x31, #0x20
+0x0000042d0:  d65f03c0  ret x30
+
+// MTLCommandBuffer_status @ 0x42d4 (52 bytes)
+0x0000042d4:  d10083ff  sub x31, x31, #0x20
+0x0000042d8:  a9017bfd  .word 0xa9017bfd
+0x0000042dc:  910043fd  add x29, x31, #0x10
+0x0000042e0:  a9007fe0  .word 0xa9007fe0
+0x0000042e4:  b00095c8  adrp x8, #0x12bd000
+0x0000042e8:  91004108  add x8, x8, #0x10
+0x0000042ec:  f9403908  ldr x8, [x8, #0x70]
+0x0000042f0:  910003e0  add x0, x31, #0x0
+0x0000042f4:  d63f0100  .word 0xd63f0100
+0x0000042f8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000042fc:  a9417bfd  .word 0xa9417bfd
+0x000004300:  910083ff  add x31, x31, #0x20
+0x000004304:  d65f03c0  ret x30
+
+// MTLDevice_newSharedEvent @ 0x4308 (52 bytes)
+0x000004308:  d10083ff  sub x31, x31, #0x20
+0x00000430c:  a9017bfd  .word 0xa9017bfd
+0x000004310:  910043fd  add x29, x31, #0x10
+0x000004314:  a9007fe0  .word 0xa9007fe0
+0x000004318:  b00095c8  adrp x8, #0x12bd000
+0x00000431c:  91004108  add x8, x8, #0x10
+0x000004320:  f9403d08  ldr x8, [x8, #0x78]
+0x000004324:  910003e0  add x0, x31, #0x0
+0x000004328:  d63f0100  .word 0xd63f0100
+0x00000432c:  f94007e0  ldr x0, [x31, #0x8]
+0x000004330:  a9417bfd  .word 0xa9417bfd
+0x000004334:  910083ff  add x31, x31, #0x20
+0x000004338:  d65f03c0  ret x30
+
+// MTLSharedEvent_signaledValue @ 0x433c (52 bytes)
+0x00000433c:  d10083ff  sub x31, x31, #0x20
+0x000004340:  a9017bfd  .word 0xa9017bfd
+0x000004344:  910043fd  add x29, x31, #0x10
+0x000004348:  a9007fe0  .word 0xa9007fe0
+0x00000434c:  b00095c8  adrp x8, #0x12bd000
+0x000004350:  91004108  add x8, x8, #0x10
+0x000004354:  f9404108  ldr x8, [x8, #0x80]
+0x000004358:  910003e0  add x0, x31, #0x0
+0x00000435c:  d63f0100  .word 0xd63f0100
+0x000004360:  f94007e0  ldr x0, [x31, #0x8]
+0x000004364:  a9417bfd  .word 0xa9417bfd
+0x000004368:  910083ff  add x31, x31, #0x20
+0x00000436c:  d65f03c0  ret x30
+
+// MTLCommandBuffer_encodeSignalEvent @ 0x4370 (52 bytes)
+0x000004370:  d100c3ff  sub x31, x31, #0x30
+0x000004374:  a9027bfd  .word 0xa9027bfd
+0x000004378:  910083fd  add x29, x31, #0x20
+0x00000437c:  a90087e0  .word 0xa90087e0
+0x000004380:  f9000fe2  str x2, [x31, #0x18]
+0x000004384:  b00095c8  adrp x8, #0x12bd000
+0x000004388:  91004108  add x8, x8, #0x10
+0x00000438c:  f9404508  ldr x8, [x8, #0x88]
+0x000004390:  910023e0  add x0, x31, #0x8
+0x000004394:  d63f0100  .word 0xd63f0100
+0x000004398:  a9427bfd  .word 0xa9427bfd
+0x00000439c:  9100c3ff  add x31, x31, #0x30
+0x0000043a0:  d65f03c0  ret x30
+
+// MTLDevice_newBuffer @ 0x43a4 (52 bytes)
+0x0000043a4:  d100c3ff  sub x31, x31, #0x30
+0x0000043a8:  a9027bfd  .word 0xa9027bfd
+0x0000043ac:  910083fd  add x29, x31, #0x20
+0x0000043b0:  a90087e0  .word 0xa90087e0
+0x0000043b4:  b00095c8  adrp x8, #0x12bd000
+0x0000043b8:  91004108  add x8, x8, #0x10
+0x0000043bc:  f9404908  ldr x8, [x8, #0x90]
+0x0000043c0:  910023e0  add x0, x31, #0x8
+0x0000043c4:  d63f0100  .word 0xd63f0100
+0x0000043c8:  f9400fe0  ldr x0, [x31, #0x18]
+0x0000043cc:  a9427bfd  .word 0xa9427bfd
+0x0000043d0:  9100c3ff  add x31, x31, #0x30
+0x0000043d4:  d65f03c0  ret x30
+
+// MTLDevice_newSamplerState @ 0x43d8 (52 bytes)
+0x0000043d8:  d100c3ff  sub x31, x31, #0x30
+0x0000043dc:  a9027bfd  .word 0xa9027bfd
+0x0000043e0:  910083fd  add x29, x31, #0x20
+0x0000043e4:  a90087e0  .word 0xa90087e0
+0x0000043e8:  b00095c8  adrp x8, #0x12bd000
+0x0000043ec:  91004108  add x8, x8, #0x10
+0x0000043f0:  f9404d08  ldr x8, [x8, #0x98]
+0x0000043f4:  910023e0  add x0, x31, #0x8
+0x0000043f8:  d63f0100  .word 0xd63f0100
+0x0000043fc:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004400:  a9427bfd  .word 0xa9427bfd
+0x000004404:  9100c3ff  add x31, x31, #0x30
+0x000004408:  d65f03c0  ret x30
+
+// MTLDevice_newDepthStencilState @ 0x440c (52 bytes)
+0x00000440c:  d100c3ff  sub x31, x31, #0x30
+0x000004410:  a9027bfd  .word 0xa9027bfd
+0x000004414:  910083fd  add x29, x31, #0x20
+0x000004418:  a90087e0  .word 0xa90087e0
+0x00000441c:  b00095c8  adrp x8, #0x12bd000
+0x000004420:  91004108  add x8, x8, #0x10
+0x000004424:  f9405108  ldr x8, [x8, #0xa0]
+0x000004428:  910023e0  add x0, x31, #0x8
+0x00000442c:  d63f0100  .word 0xd63f0100
+0x000004430:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004434:  a9427bfd  .word 0xa9427bfd
+0x000004438:  9100c3ff  add x31, x31, #0x30
+0x00000443c:  d65f03c0  ret x30
+
+// MTLDevice_newTexture @ 0x4440 (52 bytes)
+0x000004440:  d100c3ff  sub x31, x31, #0x30
+0x000004444:  a9027bfd  .word 0xa9027bfd
+0x000004448:  910083fd  add x29, x31, #0x20
+0x00000444c:  a90087e0  .word 0xa90087e0
+0x000004450:  b00095c8  adrp x8, #0x12bd000
+0x000004454:  91004108  add x8, x8, #0x10
+0x000004458:  f9405508  ldr x8, [x8, #0xa8]
+0x00000445c:  910023e0  add x0, x31, #0x8
+0x000004460:  d63f0100  .word 0xd63f0100
+0x000004464:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004468:  a9427bfd  .word 0xa9427bfd
+0x00000446c:  9100c3ff  add x31, x31, #0x30
+0x000004470:  d65f03c0  ret x30
+
+// MTLBuffer_newTexture @ 0x4474 (56 bytes)
+0x000004474:  d10103ff  sub x31, x31, #0x40
+0x000004478:  a9037bfd  .word 0xa9037bfd
+0x00000447c:  9100c3fd  add x29, x31, #0x30
+0x000004480:  a90087e0  .word 0xa90087e0
+0x000004484:  a9018fe2  .word 0xa9018fe2
+0x000004488:  b00095c8  adrp x8, #0x12bd000
+0x00000448c:  91004108  add x8, x8, #0x10
+0x000004490:  f9405908  ldr x8, [x8, #0xb0]
+0x000004494:  910023e0  add x0, x31, #0x8
+0x000004498:  d63f0100  .word 0xd63f0100
+0x00000449c:  f94017e0  ldr x0, [x31, #0x28]
+0x0000044a0:  a9437bfd  .word 0xa9437bfd
+0x0000044a4:  910103ff  add x31, x31, #0x40
+0x0000044a8:  d65f03c0  ret x30
+
+// MTLTexture_newTextureView @ 0x44ac (92 bytes)
+0x0000044ac:  d10143ff  sub x31, x31, #0x50
+0x0000044b0:  a9034ff4  .word 0xa9034ff4
+0x0000044b4:  a9047bfd  .word 0xa9047bfd
+0x0000044b8:  910103fd  add x29, x31, #0x40
+0x0000044bc:  f9400bb3  ldr x19, [x29, #0x10]
+0x0000044c0:  f90003e0  str x0, [x31, #0x0]
+0x0000044c4:  29010be1  .word 0x29010be1
+0x0000044c8:  790023e3  .word 0x790023e3
+0x0000044cc:  790027e4  .word 0x790027e4
+0x0000044d0:  79002be5  .word 0x79002be5
+0x0000044d4:  79002fe6  .word 0x79002fe6
+0x0000044d8:  b9001be7  str w7, [x31, #0x18]
+0x0000044dc:  b00095c8  adrp x8, #0x12bd000
+0x0000044e0:  91004108  add x8, x8, #0x10
+0x0000044e4:  f9405d08  ldr x8, [x8, #0xb8]
+0x0000044e8:  910003e0  add x0, x31, #0x0
+0x0000044ec:  d63f0100  .word 0xd63f0100
+0x0000044f0:  a94223e0  .word 0xa94223e0
+0x0000044f4:  f9000268  str x8, [x19, #0x0]
+0x0000044f8:  a9447bfd  .word 0xa9447bfd
+0x0000044fc:  a9434ff4  .word 0xa9434ff4
+0x000004500:  910143ff  add x31, x31, #0x50
+0x000004504:  d65f03c0  ret x30
+
+// MTLDevice_minimumLinearTextureAlignmentForPixelFormat @ 0x4508 (60 bytes)
+0x000004508:  d100c3ff  sub x31, x31, #0x30
+0x00000450c:  a9027bfd  .word 0xa9027bfd
+0x000004510:  910083fd  add x29, x31, #0x20
+0x000004514:  2a0103e8  orr w8, w31, w1
+0x000004518:  a900a3e0  .word 0xa900a3e0
+0x00000451c:  f9000fff  str x31, [x31, #0x18]
+0x000004520:  b00095c8  adrp x8, #0x12bd000
+0x000004524:  91004108  add x8, x8, #0x10
+0x000004528:  f9406108  ldr x8, [x8, #0xc0]
+0x00000452c:  910023e0  add x0, x31, #0x8
+0x000004530:  d63f0100  .word 0xd63f0100
+0x000004534:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004538:  a9427bfd  .word 0xa9427bfd
+0x00000453c:  9100c3ff  add x31, x31, #0x30
+0x000004540:  d65f03c0  ret x30
+
+// MTLDevice_newLibrary @ 0x4544 (80 bytes)
+0x000004544:  d10103ff  sub x31, x31, #0x40
+0x000004548:  a9024ff4  .word 0xa9024ff4
+0x00000454c:  a9037bfd  .word 0xa9037bfd
+0x000004550:  9100c3fd  add x29, x31, #0x30
+0x000004554:  aa0203f3  orr x19, x31, x2
+0x000004558:  a90007e0  .word 0xa90007e0
+0x00000455c:  a9017fff  .word 0xa9017fff
+0x000004560:  b00095c8  adrp x8, #0x12bd000
+0x000004564:  91004108  add x8, x8, #0x10
+0x000004568:  f9406508  ldr x8, [x8, #0xc8]
+0x00000456c:  910003e0  add x0, x31, #0x0
+0x000004570:  d63f0100  .word 0xd63f0100
+0x000004574:  b4000073  cbz x19, 0x4580
+0x000004578:  f9400be8  ldr x8, [x31, #0x10]
+0x00000457c:  f9000268  str x8, [x19, #0x0]
+0x000004580:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004584:  a9437bfd  .word 0xa9437bfd
+0x000004588:  a9424ff4  .word 0xa9424ff4
+0x00000458c:  910103ff  add x31, x31, #0x40
+0x000004590:  d65f03c0  ret x30
+
+// MTLLibrary_newFunction @ 0x4594 (56 bytes)
+0x000004594:  d100c3ff  sub x31, x31, #0x30
+0x000004598:  a9027bfd  .word 0xa9027bfd
+0x00000459c:  910083fd  add x29, x31, #0x20
+0x0000045a0:  a90087e0  .word 0xa90087e0
+0x0000045a4:  f9000fff  str x31, [x31, #0x18]
+0x0000045a8:  b00095c8  adrp x8, #0x12bd000
+0x0000045ac:  91004108  add x8, x8, #0x10
+0x0000045b0:  f9406908  ldr x8, [x8, #0xd0]
+0x0000045b4:  910023e0  add x0, x31, #0x8
+0x0000045b8:  d63f0100  .word 0xd63f0100
+0x0000045bc:  f9400fe0  ldr x0, [x31, #0x18]
+0x0000045c0:  a9427bfd  .word 0xa9427bfd
+0x0000045c4:  9100c3ff  add x31, x31, #0x30
+0x0000045c8:  d65f03c0  ret x30
+
+// MTLDevice_newComputePipelineState @ 0x4638 (80 bytes)
+0x000004638:  d10103ff  sub x31, x31, #0x40
+0x00000463c:  a9024ff4  .word 0xa9024ff4
+0x000004640:  a9037bfd  .word 0xa9037bfd
+0x000004644:  9100c3fd  add x29, x31, #0x30
+0x000004648:  aa0203f3  orr x19, x31, x2
+0x00000464c:  a90007e0  .word 0xa90007e0
+0x000004650:  a9017fff  .word 0xa9017fff
+0x000004654:  b00095c8  adrp x8, #0x12bd000
+0x000004658:  91004108  add x8, x8, #0x10
+0x00000465c:  f9407508  ldr x8, [x8, #0xe8]
+0x000004660:  910003e0  add x0, x31, #0x0
+0x000004664:  d63f0100  .word 0xd63f0100
+0x000004668:  b4000073  cbz x19, 0x4674
+0x00000466c:  f9400be8  ldr x8, [x31, #0x10]
+0x000004670:  f9000268  str x8, [x19, #0x0]
+0x000004674:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004678:  a9437bfd  .word 0xa9437bfd
+0x00000467c:  a9424ff4  .word 0xa9424ff4
+0x000004680:  910103ff  add x31, x31, #0x40
+0x000004684:  d65f03c0  ret x30
+
+// MTLCommandBuffer_blitCommandEncoder @ 0x4688 (52 bytes)
+0x000004688:  d10083ff  sub x31, x31, #0x20
+0x00000468c:  a9017bfd  .word 0xa9017bfd
+0x000004690:  910043fd  add x29, x31, #0x10
+0x000004694:  a9007fe0  .word 0xa9007fe0
+0x000004698:  b00095c8  adrp x8, #0x12bd000
+0x00000469c:  91004108  add x8, x8, #0x10
+0x0000046a0:  f9407908  ldr x8, [x8, #0xf0]
+0x0000046a4:  910003e0  add x0, x31, #0x0
+0x0000046a8:  d63f0100  .word 0xd63f0100
+0x0000046ac:  f94007e0  ldr x0, [x31, #0x8]
+0x0000046b0:  a9417bfd  .word 0xa9417bfd
+0x0000046b4:  910083ff  add x31, x31, #0x20
+0x0000046b8:  d65f03c0  ret x30
+
+// MTLCommandBuffer_computeCommandEncoder @ 0x46bc (60 bytes)
+0x0000046bc:  d100c3ff  sub x31, x31, #0x30
+0x0000046c0:  a9027bfd  .word 0xa9027bfd
+0x0000046c4:  910083fd  add x29, x31, #0x20
+0x0000046c8:  2a0103e8  orr w8, w31, w1
+0x0000046cc:  a900a3e0  .word 0xa900a3e0
+0x0000046d0:  f9000fff  str x31, [x31, #0x18]
+0x0000046d4:  b00095c8  adrp x8, #0x12bd000
+0x0000046d8:  91004108  add x8, x8, #0x10
+0x0000046dc:  f9407d08  ldr x8, [x8, #0xf8]
+0x0000046e0:  910023e0  add x0, x31, #0x8
+0x0000046e4:  d63f0100  .word 0xd63f0100
+0x0000046e8:  f9400fe0  ldr x0, [x31, #0x18]
+0x0000046ec:  a9427bfd  .word 0xa9427bfd
+0x0000046f0:  9100c3ff  add x31, x31, #0x30
+0x0000046f4:  d65f03c0  ret x30
+
+// MTLCommandBuffer_renderCommandEncoder @ 0x46f8 (56 bytes)
+0x0000046f8:  d100c3ff  sub x31, x31, #0x30
+0x0000046fc:  a9027bfd  .word 0xa9027bfd
+0x000004700:  910083fd  add x29, x31, #0x20
+0x000004704:  a90087e0  .word 0xa90087e0
+0x000004708:  f9000fff  str x31, [x31, #0x18]
+0x00000470c:  b00095c8  adrp x8, #0x12bd000
+0x000004710:  91004108  add x8, x8, #0x10
+0x000004714:  f9408108  ldr x8, [x8, #0x100]
+0x000004718:  910023e0  add x0, x31, #0x8
+0x00000471c:  d63f0100  .word 0xd63f0100
+0x000004720:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004724:  a9427bfd  .word 0xa9427bfd
+0x000004728:  9100c3ff  add x31, x31, #0x30
+0x00000472c:  d65f03c0  ret x30
+
+// MTLCommandEncoder_endEncoding @ 0x4730 (48 bytes)
+0x000004730:  d10083ff  sub x31, x31, #0x20
+0x000004734:  a9017bfd  .word 0xa9017bfd
+0x000004738:  910043fd  add x29, x31, #0x10
+0x00000473c:  f90007e0  str x0, [x31, #0x8]
+0x000004740:  b00095c8  adrp x8, #0x12bd000
+0x000004744:  91004108  add x8, x8, #0x10
+0x000004748:  f9408508  ldr x8, [x8, #0x108]
+0x00000474c:  910023e0  add x0, x31, #0x8
+0x000004750:  d63f0100  .word 0xd63f0100
+0x000004754:  a9417bfd  .word 0xa9417bfd
+0x000004758:  910083ff  add x31, x31, #0x20
+0x00000475c:  d65f03c0  ret x30
+
+// MTLDevice_newRenderPipelineState @ 0x4760 (80 bytes)
+0x000004760:  d10103ff  sub x31, x31, #0x40
+0x000004764:  a9024ff4  .word 0xa9024ff4
+0x000004768:  a9037bfd  .word 0xa9037bfd
+0x00000476c:  9100c3fd  add x29, x31, #0x30
+0x000004770:  aa0203f3  orr x19, x31, x2
+0x000004774:  a90007e0  .word 0xa90007e0
+0x000004778:  a9017fff  .word 0xa9017fff
+0x00000477c:  b00095c8  adrp x8, #0x12bd000
+0x000004780:  91004108  add x8, x8, #0x10
+0x000004784:  f9408908  ldr x8, [x8, #0x110]
+0x000004788:  910003e0  add x0, x31, #0x0
+0x00000478c:  d63f0100  .word 0xd63f0100
+0x000004790:  b4000073  cbz x19, 0x479c
+0x000004794:  f9400be8  ldr x8, [x31, #0x10]
+0x000004798:  f9000268  str x8, [x19, #0x0]
+0x00000479c:  f9400fe0  ldr x0, [x31, #0x18]
+0x0000047a0:  a9437bfd  .word 0xa9437bfd
+0x0000047a4:  a9424ff4  .word 0xa9424ff4
+0x0000047a8:  910103ff  add x31, x31, #0x40
+0x0000047ac:  d65f03c0  ret x30
+
+// MTLDevice_newMeshRenderPipelineState @ 0x47b0 (80 bytes)
+0x0000047b0:  d10103ff  sub x31, x31, #0x40
+0x0000047b4:  a9024ff4  .word 0xa9024ff4
+0x0000047b8:  a9037bfd  .word 0xa9037bfd
+0x0000047bc:  9100c3fd  add x29, x31, #0x30
+0x0000047c0:  aa0203f3  orr x19, x31, x2
+0x0000047c4:  a90007e0  .word 0xa90007e0
+0x0000047c8:  a9017fff  .word 0xa9017fff
+0x0000047cc:  b00095c8  adrp x8, #0x12bd000
+0x0000047d0:  91004108  add x8, x8, #0x10
+0x0000047d4:  f9408d08  ldr x8, [x8, #0x118]
+0x0000047d8:  910003e0  add x0, x31, #0x0
+0x0000047dc:  d63f0100  .word 0xd63f0100
+0x0000047e0:  b4000073  cbz x19, 0x47ec
+0x0000047e4:  f9400be8  ldr x8, [x31, #0x10]
+0x0000047e8:  f9000268  str x8, [x19, #0x0]
+0x0000047ec:  f9400fe0  ldr x0, [x31, #0x18]
+0x0000047f0:  a9437bfd  .word 0xa9437bfd
+0x0000047f4:  a9424ff4  .word 0xa9424ff4
+0x0000047f8:  910103ff  add x31, x31, #0x40
+0x0000047fc:  d65f03c0  ret x30
+
+// MTLBlitCommandEncoder_encodeCommands @ 0x4800 (48 bytes)
+0x000004800:  d10083ff  sub x31, x31, #0x20
+0x000004804:  a9017bfd  .word 0xa9017bfd
+0x000004808:  910043fd  add x29, x31, #0x10
+0x00000480c:  a90007e0  .word 0xa90007e0
+0x000004810:  b00095c8  adrp x8, #0x12bd000
+0x000004814:  91004108  add x8, x8, #0x10
+0x000004818:  f9409108  ldr x8, [x8, #0x120]
+0x00000481c:  910003e0  add x0, x31, #0x0
+0x000004820:  d63f0100  .word 0xd63f0100
+0x000004824:  a9417bfd  .word 0xa9417bfd
+0x000004828:  910083ff  add x31, x31, #0x20
+0x00000482c:  d65f03c0  ret x30
+
+// MTLComputeCommandEncoder_encodeCommands @ 0x4830 (48 bytes)
+0x000004830:  d10083ff  sub x31, x31, #0x20
+0x000004834:  a9017bfd  .word 0xa9017bfd
+0x000004838:  910043fd  add x29, x31, #0x10
+0x00000483c:  a90007e0  .word 0xa90007e0
+0x000004840:  b00095c8  adrp x8, #0x12bd000
+0x000004844:  91004108  add x8, x8, #0x10
+0x000004848:  f9409508  ldr x8, [x8, #0x128]
+0x00000484c:  910003e0  add x0, x31, #0x0
+0x000004850:  d63f0100  .word 0xd63f0100
+0x000004854:  a9417bfd  .word 0xa9417bfd
+0x000004858:  910083ff  add x31, x31, #0x20
+0x00000485c:  d65f03c0  ret x30
+
+// MTLRenderCommandEncoder_encodeCommands @ 0x4860 (48 bytes)
+0x000004860:  d10083ff  sub x31, x31, #0x20
+0x000004864:  a9017bfd  .word 0xa9017bfd
+0x000004868:  910043fd  add x29, x31, #0x10
+0x00000486c:  a90007e0  .word 0xa90007e0
+0x000004870:  b00095c8  adrp x8, #0x12bd000
+0x000004874:  91004108  add x8, x8, #0x10
+0x000004878:  f9409908  ldr x8, [x8, #0x130]
+0x00000487c:  910003e0  add x0, x31, #0x0
+0x000004880:  d63f0100  .word 0xd63f0100
+0x000004884:  a9417bfd  .word 0xa9417bfd
+0x000004888:  910083ff  add x31, x31, #0x20
+0x00000488c:  d65f03c0  ret x30
+
+// MTLTexture_pixelFormat @ 0x4890 (52 bytes)
+0x000004890:  d10083ff  sub x31, x31, #0x20
+0x000004894:  a9017bfd  .word 0xa9017bfd
+0x000004898:  910043fd  add x29, x31, #0x10
+0x00000489c:  a9007fe0  .word 0xa9007fe0
+0x0000048a0:  b00095c8  adrp x8, #0x12bd000
+0x0000048a4:  91004108  add x8, x8, #0x10
+0x0000048a8:  f9409d08  ldr x8, [x8, #0x138]
+0x0000048ac:  910003e0  add x0, x31, #0x0
+0x0000048b0:  d63f0100  .word 0xd63f0100
+0x0000048b4:  b9400be0  ldr w0, [x31, #0x8]
+0x0000048b8:  a9417bfd  .word 0xa9417bfd
+0x0000048bc:  910083ff  add x31, x31, #0x20
+0x0000048c0:  d65f03c0  ret x30
+
+// MTLTexture_width @ 0x48c4 (52 bytes)
+0x0000048c4:  d10083ff  sub x31, x31, #0x20
+0x0000048c8:  a9017bfd  .word 0xa9017bfd
+0x0000048cc:  910043fd  add x29, x31, #0x10
+0x0000048d0:  a9007fe0  .word 0xa9007fe0
+0x0000048d4:  b00095c8  adrp x8, #0x12bd000
+0x0000048d8:  91004108  add x8, x8, #0x10
+0x0000048dc:  f940a108  ldr x8, [x8, #0x140]
+0x0000048e0:  910003e0  add x0, x31, #0x0
+0x0000048e4:  d63f0100  .word 0xd63f0100
+0x0000048e8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000048ec:  a9417bfd  .word 0xa9417bfd
+0x0000048f0:  910083ff  add x31, x31, #0x20
+0x0000048f4:  d65f03c0  ret x30
+
+// MTLTexture_height @ 0x48f8 (52 bytes)
+0x0000048f8:  d10083ff  sub x31, x31, #0x20
+0x0000048fc:  a9017bfd  .word 0xa9017bfd
+0x000004900:  910043fd  add x29, x31, #0x10
+0x000004904:  a9007fe0  .word 0xa9007fe0
+0x000004908:  b00095c8  adrp x8, #0x12bd000
+0x00000490c:  91004108  add x8, x8, #0x10
+0x000004910:  f940a508  ldr x8, [x8, #0x148]
+0x000004914:  910003e0  add x0, x31, #0x0
+0x000004918:  d63f0100  .word 0xd63f0100
+0x00000491c:  f94007e0  ldr x0, [x31, #0x8]
+0x000004920:  a9417bfd  .word 0xa9417bfd
+0x000004924:  910083ff  add x31, x31, #0x20
+0x000004928:  d65f03c0  ret x30
+
+// MTLTexture_depth @ 0x492c (52 bytes)
+0x00000492c:  d10083ff  sub x31, x31, #0x20
+0x000004930:  a9017bfd  .word 0xa9017bfd
+0x000004934:  910043fd  add x29, x31, #0x10
+0x000004938:  a9007fe0  .word 0xa9007fe0
+0x00000493c:  b00095c8  adrp x8, #0x12bd000
+0x000004940:  91004108  add x8, x8, #0x10
+0x000004944:  f940a908  ldr x8, [x8, #0x150]
+0x000004948:  910003e0  add x0, x31, #0x0
+0x00000494c:  d63f0100  .word 0xd63f0100
+0x000004950:  f94007e0  ldr x0, [x31, #0x8]
+0x000004954:  a9417bfd  .word 0xa9417bfd
+0x000004958:  910083ff  add x31, x31, #0x20
+0x00000495c:  d65f03c0  ret x30
+
+// MTLTexture_arrayLength @ 0x4960 (52 bytes)
+0x000004960:  d10083ff  sub x31, x31, #0x20
+0x000004964:  a9017bfd  .word 0xa9017bfd
+0x000004968:  910043fd  add x29, x31, #0x10
+0x00000496c:  a9007fe0  .word 0xa9007fe0
+0x000004970:  b00095c8  adrp x8, #0x12bd000
+0x000004974:  91004108  add x8, x8, #0x10
+0x000004978:  f940ad08  ldr x8, [x8, #0x158]
+0x00000497c:  910003e0  add x0, x31, #0x0
+0x000004980:  d63f0100  .word 0xd63f0100
+0x000004984:  f94007e0  ldr x0, [x31, #0x8]
+0x000004988:  a9417bfd  .word 0xa9417bfd
+0x00000498c:  910083ff  add x31, x31, #0x20
+0x000004990:  d65f03c0  ret x30
+
+// MTLTexture_mipmapLevelCount @ 0x4994 (52 bytes)
+0x000004994:  d10083ff  sub x31, x31, #0x20
+0x000004998:  a9017bfd  .word 0xa9017bfd
+0x00000499c:  910043fd  add x29, x31, #0x10
+0x0000049a0:  a9007fe0  .word 0xa9007fe0
+0x0000049a4:  b00095c8  adrp x8, #0x12bd000
+0x0000049a8:  91004108  add x8, x8, #0x10
+0x0000049ac:  f940b108  ldr x8, [x8, #0x160]
+0x0000049b0:  910003e0  add x0, x31, #0x0
+0x0000049b4:  d63f0100  .word 0xd63f0100
+0x0000049b8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000049bc:  a9417bfd  .word 0xa9417bfd
+0x0000049c0:  910083ff  add x31, x31, #0x20
+0x0000049c4:  d65f03c0  ret x30
+
+// MTLTexture_replaceRegion @ 0x49c8 (88 bytes)
+0x0000049c8:  d101c3ff  sub x31, x31, #0x70
+0x0000049cc:  a9067bfd  .word 0xa9067bfd
+0x0000049d0:  910183fd  add x29, x31, #0x60
+0x0000049d4:  f90003e0  str x0, [x31, #0x0]
+0x0000049d8:  3dc00020  .word 0x3dc00020
+0x0000049dc:  3c8083e0  .word 0x3c8083e0
+0x0000049e0:  f9400828  ldr x8, [x1, #0x10]
+0x0000049e4:  f9000fe8  str x8, [x31, #0x18]
+0x0000049e8:  3dc00040  .word 0x3dc00040
+0x0000049ec:  3d800be0  .word 0x3d800be0
+0x0000049f0:  f9400848  ldr x8, [x2, #0x10]
+0x0000049f4:  a9030fe8  .word 0xa9030fe8
+0x0000049f8:  a90417e4  .word 0xa90417e4
+0x0000049fc:  a9051fe6  .word 0xa9051fe6
+0x000004a00:  b00095c8  adrp x8, #0x12bd000
+0x000004a04:  91004108  add x8, x8, #0x10
+0x000004a08:  f940b508  ldr x8, [x8, #0x168]
+0x000004a0c:  910003e0  add x0, x31, #0x0
+0x000004a10:  d63f0100  .word 0xd63f0100
+0x000004a14:  a9467bfd  .word 0xa9467bfd
+0x000004a18:  9101c3ff  add x31, x31, #0x70
+0x000004a1c:  d65f03c0  ret x30
+
+// MTLBuffer_didModifyRange @ 0x4a20 (52 bytes)
+0x000004a20:  d100c3ff  sub x31, x31, #0x30
+0x000004a24:  a9027bfd  .word 0xa9027bfd
+0x000004a28:  910083fd  add x29, x31, #0x20
+0x000004a2c:  a90087e0  .word 0xa90087e0
+0x000004a30:  f9000fe2  str x2, [x31, #0x18]
+0x000004a34:  b00095c8  adrp x8, #0x12bd000
+0x000004a38:  91004108  add x8, x8, #0x10
+0x000004a3c:  f940b908  ldr x8, [x8, #0x170]
+0x000004a40:  910023e0  add x0, x31, #0x8
+0x000004a44:  d63f0100  .word 0xd63f0100
+0x000004a48:  a9427bfd  .word 0xa9427bfd
+0x000004a4c:  9100c3ff  add x31, x31, #0x30
+0x000004a50:  d65f03c0  ret x30
+
+// MTLCommandBuffer_presentDrawable @ 0x4a54 (48 bytes)
+0x000004a54:  d10083ff  sub x31, x31, #0x20
+0x000004a58:  a9017bfd  .word 0xa9017bfd
+0x000004a5c:  910043fd  add x29, x31, #0x10
+0x000004a60:  a90007e0  .word 0xa90007e0
+0x000004a64:  b00095c8  adrp x8, #0x12bd000
+0x000004a68:  91004108  add x8, x8, #0x10
+0x000004a6c:  f940bd08  ldr x8, [x8, #0x178]
+0x000004a70:  910003e0  add x0, x31, #0x0
+0x000004a74:  d63f0100  .word 0xd63f0100
+0x000004a78:  a9417bfd  .word 0xa9417bfd
+0x000004a7c:  910083ff  add x31, x31, #0x20
+0x000004a80:  d65f03c0  ret x30
+
+// MTLCommandBuffer_presentDrawableAfterMinimumDuration @ 0x4a84 (52 bytes)
+0x000004a84:  d100c3ff  sub x31, x31, #0x30
+0x000004a88:  a9027bfd  .word 0xa9027bfd
+0x000004a8c:  910083fd  add x29, x31, #0x20
+0x000004a90:  a90087e0  .word 0xa90087e0
+0x000004a94:  fd000fe0  .word 0xfd000fe0
+0x000004a98:  b00095c8  adrp x8, #0x12bd000
+0x000004a9c:  91004108  add x8, x8, #0x10
+0x000004aa0:  f940c108  ldr x8, [x8, #0x180]
+0x000004aa4:  910023e0  add x0, x31, #0x8
+0x000004aa8:  d63f0100  .word 0xd63f0100
+0x000004aac:  a9427bfd  .word 0xa9427bfd
+0x000004ab0:  9100c3ff  add x31, x31, #0x30
+0x000004ab4:  d65f03c0  ret x30
+
+// MTLDevice_supportsFamily @ 0x4ab8 (68 bytes)
+0x000004ab8:  d100c3ff  sub x31, x31, #0x30
+0x000004abc:  a9027bfd  .word 0xa9027bfd
+0x000004ac0:  910083fd  add x29, x31, #0x20
+0x000004ac4:  2a0103e8  orr w8, w31, w1
+0x000004ac8:  a900a3e0  .word 0xa900a3e0
+0x000004acc:  f9000fff  str x31, [x31, #0x18]
+0x000004ad0:  b00095c8  adrp x8, #0x12bd000
+0x000004ad4:  91004108  add x8, x8, #0x10
+0x000004ad8:  f940c508  ldr x8, [x8, #0x188]
+0x000004adc:  910023e0  add x0, x31, #0x8
+0x000004ae0:  d63f0100  .word 0xd63f0100
+0x000004ae4:  f9400fe8  ldr x8, [x31, #0x18]
+0x000004ae8:  f100011f  cmp w8, #0x0
+0x000004aec:  1a9f07e0  csel w0, w31, w31, eq
+0x000004af0:  a9427bfd  .word 0xa9427bfd
+0x000004af4:  9100c3ff  add x31, x31, #0x30
+0x000004af8:  d65f03c0  ret x30
+
+// MTLDevice_supportsBCTextureCompression @ 0x4afc (60 bytes)
+0x000004afc:  d10083ff  sub x31, x31, #0x20
+0x000004b00:  a9017bfd  .word 0xa9017bfd
+0x000004b04:  910043fd  add x29, x31, #0x10
+0x000004b08:  a9007fe0  .word 0xa9007fe0
+0x000004b0c:  b00095c8  adrp x8, #0x12bd000
+0x000004b10:  91004108  add x8, x8, #0x10
+0x000004b14:  f940c908  ldr x8, [x8, #0x190]
+0x000004b18:  910003e0  add x0, x31, #0x0
+0x000004b1c:  d63f0100  .word 0xd63f0100
+0x000004b20:  f94007e8  ldr x8, [x31, #0x8]
+0x000004b24:  f100011f  cmp w8, #0x0
+0x000004b28:  1a9f07e0  csel w0, w31, w31, eq
+0x000004b2c:  a9417bfd  .word 0xa9417bfd
+0x000004b30:  910083ff  add x31, x31, #0x20
+0x000004b34:  d65f03c0  ret x30
+
+// MTLDevice_supportsTextureSampleCount @ 0x4b38 (68 bytes)
+0x000004b38:  d100c3ff  sub x31, x31, #0x30
+0x000004b3c:  a9027bfd  .word 0xa9027bfd
+0x000004b40:  910083fd  add x29, x31, #0x20
+0x000004b44:  2a0103e8  orr w8, w31, w1
+0x000004b48:  a900a3e0  .word 0xa900a3e0
+0x000004b4c:  f9000fff  str x31, [x31, #0x18]
+0x000004b50:  b00095c8  adrp x8, #0x12bd000
+0x000004b54:  91004108  add x8, x8, #0x10
+0x000004b58:  f940cd08  ldr x8, [x8, #0x198]
+0x000004b5c:  910023e0  add x0, x31, #0x8
+0x000004b60:  d63f0100  .word 0xd63f0100
+0x000004b64:  f9400fe8  ldr x8, [x31, #0x18]
+0x000004b68:  f100011f  cmp w8, #0x0
+0x000004b6c:  1a9f07e0  csel w0, w31, w31, eq
+0x000004b70:  a9427bfd  .word 0xa9427bfd
+0x000004b74:  9100c3ff  add x31, x31, #0x30
+0x000004b78:  d65f03c0  ret x30
+
+// MTLDevice_hasUnifiedMemory @ 0x4b7c (60 bytes)
+0x000004b7c:  d10083ff  sub x31, x31, #0x20
+0x000004b80:  a9017bfd  .word 0xa9017bfd
+0x000004b84:  910043fd  add x29, x31, #0x10
+0x000004b88:  a9007fe0  .word 0xa9007fe0
+0x000004b8c:  b00095c8  adrp x8, #0x12bd000
+0x000004b90:  91004108  add x8, x8, #0x10
+0x000004b94:  f940d108  ldr x8, [x8, #0x1a0]
+0x000004b98:  910003e0  add x0, x31, #0x0
+0x000004b9c:  d63f0100  .word 0xd63f0100
+0x000004ba0:  f94007e8  ldr x8, [x31, #0x8]
+0x000004ba4:  f100011f  cmp w8, #0x0
+0x000004ba8:  1a9f07e0  csel w0, w31, w31, eq
+0x000004bac:  a9417bfd  .word 0xa9417bfd
+0x000004bb0:  910083ff  add x31, x31, #0x20
+0x000004bb4:  d65f03c0  ret x30
+
+// MTLCaptureManager_sharedCaptureManager @ 0x4bb8 (52 bytes)
+0x000004bb8:  d10083ff  sub x31, x31, #0x20
+0x000004bbc:  a9017bfd  .word 0xa9017bfd
+0x000004bc0:  910043fd  add x29, x31, #0x10
+0x000004bc4:  f90007ff  str x31, [x31, #0x8]
+0x000004bc8:  b00095c8  adrp x8, #0x12bd000
+0x000004bcc:  91004108  add x8, x8, #0x10
+0x000004bd0:  f940d508  ldr x8, [x8, #0x1a8]
+0x000004bd4:  910023e0  add x0, x31, #0x8
+0x000004bd8:  d63f0100  .word 0xd63f0100
+0x000004bdc:  f94007e0  ldr x0, [x31, #0x8]
+0x000004be0:  a9417bfd  .word 0xa9417bfd
+0x000004be4:  910083ff  add x31, x31, #0x20
+0x000004be8:  d65f03c0  ret x30
+
+// MTLCaptureManager_startCapture @ 0x4bec (52 bytes)
+0x000004bec:  d100c3ff  sub x31, x31, #0x30
+0x000004bf0:  a9027bfd  .word 0xa9027bfd
+0x000004bf4:  910083fd  add x29, x31, #0x20
+0x000004bf8:  a90087e0  .word 0xa90087e0
+0x000004bfc:  b00095c8  adrp x8, #0x12bd000
+0x000004c00:  91004108  add x8, x8, #0x10
+0x000004c04:  f940d908  ldr x8, [x8, #0x1b0]
+0x000004c08:  910023e0  add x0, x31, #0x8
+0x000004c0c:  d63f0100  .word 0xd63f0100
+0x000004c10:  394063e0  ldrb w0, [x31, #0x18]
+0x000004c14:  a9427bfd  .word 0xa9427bfd
+0x000004c18:  9100c3ff  add x31, x31, #0x30
+0x000004c1c:  d65f03c0  ret x30
+
+// MTLCaptureManager_stopCapture @ 0x4c20 (48 bytes)
+0x000004c20:  d10083ff  sub x31, x31, #0x20
+0x000004c24:  a9017bfd  .word 0xa9017bfd
+0x000004c28:  910043fd  add x29, x31, #0x10
+0x000004c2c:  f90007e0  str x0, [x31, #0x8]
+0x000004c30:  b00095c8  adrp x8, #0x12bd000
+0x000004c34:  91004108  add x8, x8, #0x10
+0x000004c38:  f940dd08  ldr x8, [x8, #0x1b8]
+0x000004c3c:  910023e0  add x0, x31, #0x8
+0x000004c40:  d63f0100  .word 0xd63f0100
+0x000004c44:  a9417bfd  .word 0xa9417bfd
+0x000004c48:  910083ff  add x31, x31, #0x20
+0x000004c4c:  d65f03c0  ret x30
+
+// MTLDevice_newTemporalScaler @ 0x4c50 (52 bytes)
+0x000004c50:  d100c3ff  sub x31, x31, #0x30
+0x000004c54:  a9027bfd  .word 0xa9027bfd
+0x000004c58:  910083fd  add x29, x31, #0x20
+0x000004c5c:  a90087e0  .word 0xa90087e0
+0x000004c60:  b00095c8  adrp x8, #0x12bd000
+0x000004c64:  91004108  add x8, x8, #0x10
+0x000004c68:  f940e108  ldr x8, [x8, #0x1c0]
+0x000004c6c:  910023e0  add x0, x31, #0x8
+0x000004c70:  d63f0100  .word 0xd63f0100
+0x000004c74:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004c78:  a9427bfd  .word 0xa9427bfd
+0x000004c7c:  9100c3ff  add x31, x31, #0x30
+0x000004c80:  d65f03c0  ret x30
+
+// MTLDevice_newSpatialScaler @ 0x4c84 (52 bytes)
+0x000004c84:  d100c3ff  sub x31, x31, #0x30
+0x000004c88:  a9027bfd  .word 0xa9027bfd
+0x000004c8c:  910083fd  add x29, x31, #0x20
+0x000004c90:  a90087e0  .word 0xa90087e0
+0x000004c94:  b00095c8  adrp x8, #0x12bd000
+0x000004c98:  91004108  add x8, x8, #0x10
+0x000004c9c:  f940e508  ldr x8, [x8, #0x1c8]
+0x000004ca0:  910023e0  add x0, x31, #0x8
+0x000004ca4:  d63f0100  .word 0xd63f0100
+0x000004ca8:  f9400fe0  ldr x0, [x31, #0x18]
+0x000004cac:  a9427bfd  .word 0xa9427bfd
+0x000004cb0:  9100c3ff  add x31, x31, #0x30
+0x000004cb4:  d65f03c0  ret x30
+
+// MTLCommandBuffer_encodeTemporalScale @ 0x4cb8 (68 bytes)
+0x000004cb8:  d10183ff  sub x31, x31, #0x60
+0x000004cbc:  a9057bfd  .word 0xa9057bfd
+0x000004cc0:  910143fd  add x29, x31, #0x50
+0x000004cc4:  f9400ba8  ldr x8, [x29, #0x10]
+0x000004cc8:  a90087e0  .word 0xa90087e0
+0x000004ccc:  a9018fe2  .word 0xa9018fe2
+0x000004cd0:  a90297e4  .word 0xa90297e4
+0x000004cd4:  a9039fe6  .word 0xa9039fe6
+0x000004cd8:  f90027e8  str x8, [x31, #0x48]
+0x000004cdc:  b00095c8  adrp x8, #0x12bd000
+0x000004ce0:  91004108  add x8, x8, #0x10
+0x000004ce4:  f940e908  ldr x8, [x8, #0x1d0]
+0x000004ce8:  910023e0  add x0, x31, #0x8
+0x000004cec:  d63f0100  .word 0xd63f0100
+0x000004cf0:  a9457bfd  .word 0xa9457bfd
+0x000004cf4:  910183ff  add x31, x31, #0x60
+0x000004cf8:  d65f03c0  ret x30
+
+// MTLCommandBuffer_encodeSpatialScale @ 0x4cfc (56 bytes)
+0x000004cfc:  d10103ff  sub x31, x31, #0x40
+0x000004d00:  a9037bfd  .word 0xa9037bfd
+0x000004d04:  9100c3fd  add x29, x31, #0x30
+0x000004d08:  a90087e0  .word 0xa90087e0
+0x000004d0c:  a9018fe2  .word 0xa9018fe2
+0x000004d10:  f90017e4  str x4, [x31, #0x28]
+0x000004d14:  b00095c8  adrp x8, #0x12bd000
+0x000004d18:  91004108  add x8, x8, #0x10
+0x000004d1c:  f940ed08  ldr x8, [x8, #0x1d8]
+0x000004d20:  910023e0  add x0, x31, #0x8
+0x000004d24:  d63f0100  .word 0xd63f0100
+0x000004d28:  a9437bfd  .word 0xa9437bfd
+0x000004d2c:  910103ff  add x31, x31, #0x40
+0x000004d30:  d65f03c0  ret x30
+
+// MetalDrawable_texture @ 0x4e7c (52 bytes)
+0x000004e7c:  d10083ff  sub x31, x31, #0x20
+0x000004e80:  a9017bfd  .word 0xa9017bfd
+0x000004e84:  910043fd  add x29, x31, #0x10
+0x000004e88:  a9007fe0  .word 0xa9007fe0
+0x000004e8c:  b00095c8  adrp x8, #0x12bd000
+0x000004e90:  91004108  add x8, x8, #0x10
+0x000004e94:  f9410908  ldr x8, [x8, #0x210]
+0x000004e98:  910003e0  add x0, x31, #0x0
+0x000004e9c:  d63f0100  .word 0xd63f0100
+0x000004ea0:  f94007e0  ldr x0, [x31, #0x8]
+0x000004ea4:  a9417bfd  .word 0xa9417bfd
+0x000004ea8:  910083ff  add x31, x31, #0x20
+0x000004eac:  d65f03c0  ret x30
+
+// MetalLayer_nextDrawable @ 0x4eb0 (52 bytes)
+0x000004eb0:  d10083ff  sub x31, x31, #0x20
+0x000004eb4:  a9017bfd  .word 0xa9017bfd
+0x000004eb8:  910043fd  add x29, x31, #0x10
+0x000004ebc:  a9007fe0  .word 0xa9007fe0
+0x000004ec0:  b00095c8  adrp x8, #0x12bd000
+0x000004ec4:  91004108  add x8, x8, #0x10
+0x000004ec8:  f9410d08  ldr x8, [x8, #0x218]
+0x000004ecc:  910003e0  add x0, x31, #0x0
+0x000004ed0:  d63f0100  .word 0xd63f0100
+0x000004ed4:  f94007e0  ldr x0, [x31, #0x8]
+0x000004ed8:  a9417bfd  .word 0xa9417bfd
+0x000004edc:  910083ff  add x31, x31, #0x20
+0x000004ee0:  d65f03c0  ret x30
+
+// MTLDevice_supportsFXSpatialScaler @ 0x4ee4 (60 bytes)
+0x000004ee4:  d10083ff  sub x31, x31, #0x20
+0x000004ee8:  a9017bfd  .word 0xa9017bfd
+0x000004eec:  910043fd  add x29, x31, #0x10
+0x000004ef0:  a9007fe0  .word 0xa9007fe0
+0x000004ef4:  b00095c8  adrp x8, #0x12bd000
+0x000004ef8:  91004108  add x8, x8, #0x10
+0x000004efc:  f9411108  ldr x8, [x8, #0x220]
+0x000004f00:  910003e0  add x0, x31, #0x0
+0x000004f04:  d63f0100  .word 0xd63f0100
+0x000004f08:  f94007e8  ldr x8, [x31, #0x8]
+0x000004f0c:  f100011f  cmp w8, #0x0
+0x000004f10:  1a9f07e0  csel w0, w31, w31, eq
+0x000004f14:  a9417bfd  .word 0xa9417bfd
+0x000004f18:  910083ff  add x31, x31, #0x20
+0x000004f1c:  d65f03c0  ret x30
+
+// MTLDevice_supportsFXTemporalScaler @ 0x4f20 (60 bytes)
+0x000004f20:  d10083ff  sub x31, x31, #0x20
+0x000004f24:  a9017bfd  .word 0xa9017bfd
+0x000004f28:  910043fd  add x29, x31, #0x10
+0x000004f2c:  a9007fe0  .word 0xa9007fe0
+0x000004f30:  b00095c8  adrp x8, #0x12bd000
+0x000004f34:  91004108  add x8, x8, #0x10
+0x000004f38:  f9411508  ldr x8, [x8, #0x228]
+0x000004f3c:  910003e0  add x0, x31, #0x0
+0x000004f40:  d63f0100  .word 0xd63f0100
+0x000004f44:  f94007e8  ldr x8, [x31, #0x8]
+0x000004f48:  f100011f  cmp w8, #0x0
+0x000004f4c:  1a9f07e0  csel w0, w31, w31, eq
+0x000004f50:  a9417bfd  .word 0xa9417bfd
+0x000004f54:  910083ff  add x31, x31, #0x20
+0x000004f58:  d65f03c0  ret x30
+
+// MetalLayer_setProps @ 0x4f5c (48 bytes)
+0x000004f5c:  d10083ff  sub x31, x31, #0x20
+0x000004f60:  a9017bfd  .word 0xa9017bfd
+0x000004f64:  910043fd  add x29, x31, #0x10
+0x000004f68:  a90007e0  .word 0xa90007e0
+0x000004f6c:  b00095c8  adrp x8, #0x12bd000
+0x000004f70:  91004108  add x8, x8, #0x10
+0x000004f74:  f9411908  ldr x8, [x8, #0x230]
+0x000004f78:  910003e0  add x0, x31, #0x0
+0x000004f7c:  d63f0100  .word 0xd63f0100
+0x000004f80:  a9417bfd  .word 0xa9417bfd
+0x000004f84:  910083ff  add x31, x31, #0x20
+0x000004f88:  d65f03c0  ret x30
+
+// MetalLayer_getProps @ 0x4f8c (48 bytes)
+0x000004f8c:  d10083ff  sub x31, x31, #0x20
+0x000004f90:  a9017bfd  .word 0xa9017bfd
+0x000004f94:  910043fd  add x29, x31, #0x10
+0x000004f98:  a90007e0  .word 0xa90007e0
+0x000004f9c:  b00095c8  adrp x8, #0x12bd000
+0x000004fa0:  91004108  add x8, x8, #0x10
+0x000004fa4:  f9411d08  ldr x8, [x8, #0x238]
+0x000004fa8:  910003e0  add x0, x31, #0x0
+0x000004fac:  d63f0100  .word 0xd63f0100
+0x000004fb0:  a9417bfd  .word 0xa9417bfd
+0x000004fb4:  910083ff  add x31, x31, #0x20
+0x000004fb8:  d65f03c0  ret x30
+
+// CreateMetalViewFromHWND @ 0x4fbc (72 bytes)
+0x000004fbc:  d10103ff  sub x31, x31, #0x40
+0x000004fc0:  a9024ff4  .word 0xa9024ff4
+0x000004fc4:  a9037bfd  .word 0xa9037bfd
+0x000004fc8:  9100c3fd  add x29, x31, #0x30
+0x000004fcc:  aa0203f3  orr x19, x31, x2
+0x000004fd0:  a90007e0  .word 0xa90007e0
+0x000004fd4:  a9017fff  .word 0xa9017fff
+0x000004fd8:  b00095c8  adrp x8, #0x12bd000
+0x000004fdc:  91004108  add x8, x8, #0x10
+0x000004fe0:  f9412108  ldr x8, [x8, #0x240]
+0x000004fe4:  910003e0  add x0, x31, #0x0
+0x000004fe8:  d63f0100  .word 0xd63f0100
+0x000004fec:  a94123e0  .word 0xa94123e0
+0x000004ff0:  f9000268  str x8, [x19, #0x0]
+0x000004ff4:  a9437bfd  .word 0xa9437bfd
+0x000004ff8:  a9424ff4  .word 0xa9424ff4
+0x000004ffc:  910103ff  add x31, x31, #0x40
+0x000005000:  d65f03c0  ret x30
+
+// ReleaseMetalView @ 0x5004 (48 bytes)
+0x000005004:  d10083ff  sub x31, x31, #0x20
+0x000005008:  a9017bfd  .word 0xa9017bfd
+0x00000500c:  910043fd  add x29, x31, #0x10
+0x000005010:  f90007e0  str x0, [x31, #0x8]
+0x000005014:  900095c8  adrp x8, #0x12bd000
+0x000005018:  91004108  add x8, x8, #0x10
+0x00000501c:  f9412508  ldr x8, [x8, #0x248]
+0x000005020:  910023e0  add x0, x31, #0x8
+0x000005024:  d63f0100  .word 0xd63f0100
+0x000005028:  a9417bfd  .word 0xa9417bfd
+0x00000502c:  910083ff  add x31, x31, #0x20
+0x000005030:  d65f03c0  ret x30
+
+// MTLCommandEncoder_setLabel @ 0x5034 (48 bytes)
+0x000005034:  d10083ff  sub x31, x31, #0x20
+0x000005038:  a9017bfd  .word 0xa9017bfd
+0x00000503c:  910043fd  add x29, x31, #0x10
+0x000005040:  a90007e0  .word 0xa90007e0
+0x000005044:  900095c8  adrp x8, #0x12bd000
+0x000005048:  91004108  add x8, x8, #0x10
+0x00000504c:  f9415908  ldr x8, [x8, #0x2b0]
+0x000005050:  910003e0  add x0, x31, #0x0
+0x000005054:  d63f0100  .word 0xd63f0100
+0x000005058:  a9417bfd  .word 0xa9417bfd
+0x00000505c:  910083ff  add x31, x31, #0x20
+0x000005060:  d65f03c0  ret x30
+
+// MTLDevice_setShouldMaximizeConcurrentCompilation @ 0x5064 (52 bytes)
+0x000005064:  d10083ff  sub x31, x31, #0x20
+0x000005068:  a9017bfd  .word 0xa9017bfd
+0x00000506c:  910043fd  add x29, x31, #0x10
+0x000005070:  2a0103e8  orr w8, w31, w1
+0x000005074:  a90023e0  .word 0xa90023e0
+0x000005078:  900095c8  adrp x8, #0x12bd000
+0x00000507c:  91004108  add x8, x8, #0x10
+0x000005080:  f9415d08  ldr x8, [x8, #0x2b8]
+0x000005084:  910003e0  add x0, x31, #0x0
+0x000005088:  d63f0100  .word 0xd63f0100
+0x00000508c:  a9417bfd  .word 0xa9417bfd
+0x000005090:  910083ff  add x31, x31, #0x20
+0x000005094:  d65f03c0  ret x30
+
+// MTLCommandBuffer_error @ 0x5098 (52 bytes)
+0x000005098:  d10083ff  sub x31, x31, #0x20
+0x00000509c:  a9017bfd  .word 0xa9017bfd
+0x0000050a0:  910043fd  add x29, x31, #0x10
+0x0000050a4:  a9007fe0  .word 0xa9007fe0
+0x0000050a8:  900095c8  adrp x8, #0x12bd000
+0x0000050ac:  91004108  add x8, x8, #0x10
+0x0000050b0:  f9416508  ldr x8, [x8, #0x2c8]
+0x0000050b4:  910003e0  add x0, x31, #0x0
+0x0000050b8:  d63f0100  .word 0xd63f0100
+0x0000050bc:  f94007e0  ldr x0, [x31, #0x8]
+0x0000050c0:  a9417bfd  .word 0xa9417bfd
+0x0000050c4:  910083ff  add x31, x31, #0x20
+0x0000050c8:  d65f03c0  ret x30
+
+// MTLCommandBuffer_logs @ 0x50cc (52 bytes)
+0x0000050cc:  d10083ff  sub x31, x31, #0x20
+0x0000050d0:  a9017bfd  .word 0xa9017bfd
+0x0000050d4:  910043fd  add x29, x31, #0x10
+0x0000050d8:  a9007fe0  .word 0xa9007fe0
+0x0000050dc:  900095c8  adrp x8, #0x12bd000
+0x0000050e0:  91004108  add x8, x8, #0x10
+0x0000050e4:  f9416908  ldr x8, [x8, #0x2d0]
+0x0000050e8:  910003e0  add x0, x31, #0x0
+0x0000050ec:  d63f0100  .word 0xd63f0100
+0x0000050f0:  f94007e0  ldr x0, [x31, #0x8]
+0x0000050f4:  a9417bfd  .word 0xa9417bfd
+0x0000050f8:  910083ff  add x31, x31, #0x20
+0x0000050fc:  d65f03c0  ret x30
+
+// MTLLogContainer_enumerate @ 0x5100 (60 bytes)
+0x000005100:  d10103ff  sub x31, x31, #0x40
+0x000005104:  a9037bfd  .word 0xa9037bfd
+0x000005108:  9100c3fd  add x29, x31, #0x30
+0x00000510c:  a90087e0  .word 0xa90087e0
+0x000005110:  a9018fe2  .word 0xa9018fe2
+0x000005114:  f90017ff  str x31, [x31, #0x28]
+0x000005118:  900095c8  adrp x8, #0x12bd000
+0x00000511c:  91004108  add x8, x8, #0x10
+0x000005120:  f9416d08  ldr x8, [x8, #0x2d8]
+0x000005124:  910023e0  add x0, x31, #0x8
+0x000005128:  d63f0100  .word 0xd63f0100
+0x00000512c:  f94017e0  ldr x0, [x31, #0x28]
+0x000005130:  a9437bfd  .word 0xa9437bfd
+0x000005134:  910103ff  add x31, x31, #0x40
+0x000005138:  d65f03c0  ret x30
+
+// MetalLayer_setColorSpace @ 0x5178 (64 bytes)
+0x000005178:  d100c3ff  sub x31, x31, #0x30
+0x00000517c:  a9027bfd  .word 0xa9027bfd
+0x000005180:  910083fd  add x29, x31, #0x20
+0x000005184:  a90087e0  .word 0xa90087e0
+0x000005188:  f9000fff  str x31, [x31, #0x18]
+0x00000518c:  900095c8  adrp x8, #0x12bd000
+0x000005190:  91004108  add x8, x8, #0x10
+0x000005194:  f9417508  ldr x8, [x8, #0x2e8]
+0x000005198:  910023e0  add x0, x31, #0x8
+0x00000519c:  d63f0100  .word 0xd63f0100
+0x0000051a0:  f9400fe8  ldr x8, [x31, #0x18]
+0x0000051a4:  f100011f  cmp w8, #0x0
+0x0000051a8:  1a9f07e0  csel w0, w31, w31, eq
+0x0000051ac:  a9427bfd  .word 0xa9427bfd
+0x0000051b0:  9100c3ff  add x31, x31, #0x30
+0x0000051b4:  d65f03c0  ret x30
+
+// MetalLayer_getEDRValue @ 0x5254 (48 bytes)
+0x000005254:  d10083ff  sub x31, x31, #0x20
+0x000005258:  a9017bfd  .word 0xa9017bfd
+0x00000525c:  910043fd  add x29, x31, #0x10
+0x000005260:  a90007e0  .word 0xa90007e0
+0x000005264:  900095c8  adrp x8, #0x12bd000
+0x000005268:  91004108  add x8, x8, #0x10
+0x00000526c:  f9418508  ldr x8, [x8, #0x308]
+0x000005270:  910003e0  add x0, x31, #0x0
+0x000005274:  d63f0100  .word 0xd63f0100
+0x000005278:  a9417bfd  .word 0xa9417bfd
+0x00000527c:  910083ff  add x31, x31, #0x20
+0x000005280:  d65f03c0  ret x30
+
+// MTLLibrary_newFunctionWithConstants @ 0x5284 (88 bytes)
+0x000005284:  d10143ff  sub x31, x31, #0x50
+0x000005288:  a9034ff4  .word 0xa9034ff4
+0x00000528c:  a9047bfd  .word 0xa9047bfd
+0x000005290:  910103fd  add x29, x31, #0x40
+0x000005294:  aa0403f3  orr x19, x31, x4
+0x000005298:  a90007e0  .word 0xa90007e0
+0x00000529c:  2a0303e8  orr w8, w31, w3
+0x0000052a0:  a90123e2  .word 0xa90123e2
+0x0000052a4:  a9027fff  .word 0xa9027fff
+0x0000052a8:  900095c8  adrp x8, #0x12bd000
+0x0000052ac:  91004108  add x8, x8, #0x10
+0x0000052b0:  f9418908  ldr x8, [x8, #0x310]
+0x0000052b4:  910003e0  add x0, x31, #0x0
+0x0000052b8:  d63f0100  .word 0xd63f0100
+0x0000052bc:  b4000073  cbz x19, 0x52c8
+0x0000052c0:  f94017e8  ldr x8, [x31, #0x28]
+0x0000052c4:  f9000268  str x8, [x19, #0x0]
+0x0000052c8:  f94013e0  ldr x0, [x31, #0x20]
+0x0000052cc:  a9447bfd  .word 0xa9447bfd
+0x0000052d0:  a9434ff4  .word 0xa9434ff4
+0x0000052d4:  910143ff  add x31, x31, #0x50
+0x0000052d8:  d65f03c0  ret x30
+
+// MTLCommandBuffer_encodeWaitForEvent @ 0x53c8 (52 bytes)
+0x0000053c8:  d100c3ff  sub x31, x31, #0x30
+0x0000053cc:  a9027bfd  .word 0xa9027bfd
+0x0000053d0:  910083fd  add x29, x31, #0x20
+0x0000053d4:  a90087e0  .word 0xa90087e0
+0x0000053d8:  f9000fe2  str x2, [x31, #0x18]
+0x0000053dc:  900095c8  adrp x8, #0x12bd000
+0x0000053e0:  91004108  add x8, x8, #0x10
+0x0000053e4:  f9419908  ldr x8, [x8, #0x330]
+0x0000053e8:  910023e0  add x0, x31, #0x8
+0x0000053ec:  d63f0100  .word 0xd63f0100
+0x0000053f0:  a9427bfd  .word 0xa9427bfd
+0x0000053f4:  9100c3ff  add x31, x31, #0x30
+0x0000053f8:  d65f03c0  ret x30
+
+// MTLSharedEvent_signalValue @ 0x53fc (48 bytes)
+0x0000053fc:  d10083ff  sub x31, x31, #0x20
+0x000005400:  a9017bfd  .word 0xa9017bfd
+0x000005404:  910043fd  add x29, x31, #0x10
+0x000005408:  a90007e0  .word 0xa90007e0
+0x00000540c:  900095c8  adrp x8, #0x12bd000
+0x000005410:  91004108  add x8, x8, #0x10
+0x000005414:  f9419d08  ldr x8, [x8, #0x338]
+0x000005418:  910003e0  add x0, x31, #0x0
+0x00000541c:  d63f0100  .word 0xd63f0100
+0x000005420:  a9417bfd  .word 0xa9417bfd
+0x000005424:  910083ff  add x31, x31, #0x20
+0x000005428:  d65f03c0  ret x30
+
+// MTLSharedEvent_setWin32EventAtValue @ 0x542c (52 bytes)
+0x00000542c:  d100c3ff  sub x31, x31, #0x30
+0x000005430:  a9027bfd  .word 0xa9027bfd
+0x000005434:  910083fd  add x29, x31, #0x20
+0x000005438:  a9000be0  .word 0xa9000be0
+0x00000543c:  a9010fe1  .word 0xa9010fe1
+0x000005440:  900095c8  adrp x8, #0x12bd000
+0x000005444:  91004108  add x8, x8, #0x10
+0x000005448:  f941a108  ldr x8, [x8, #0x340]
+0x00000544c:  910003e0  add x0, x31, #0x0
+0x000005450:  d63f0100  .word 0xd63f0100
+0x000005454:  a9427bfd  .word 0xa9427bfd
+0x000005458:  9100c3ff  add x31, x31, #0x30
+0x00000545c:  d65f03c0  ret x30
+
+// MTLDevice_newFence @ 0x5460 (52 bytes)
+0x000005460:  d10083ff  sub x31, x31, #0x20
+0x000005464:  a9017bfd  .word 0xa9017bfd
+0x000005468:  910043fd  add x29, x31, #0x10
+0x00000546c:  a9007fe0  .word 0xa9007fe0
+0x000005470:  900095c8  adrp x8, #0x12bd000
+0x000005474:  91004108  add x8, x8, #0x10
+0x000005478:  f941a508  ldr x8, [x8, #0x348]
+0x00000547c:  910003e0  add x0, x31, #0x0
+0x000005480:  d63f0100  .word 0xd63f0100
+0x000005484:  f94007e0  ldr x0, [x31, #0x8]
+0x000005488:  a9417bfd  .word 0xa9417bfd
+0x00000548c:  910083ff  add x31, x31, #0x20
+0x000005490:  d65f03c0  ret x30
+
+// MTLDevice_newEvent @ 0x5494 (52 bytes)
+0x000005494:  d10083ff  sub x31, x31, #0x20
+0x000005498:  a9017bfd  .word 0xa9017bfd
+0x00000549c:  910043fd  add x29, x31, #0x10
+0x0000054a0:  a9007fe0  .word 0xa9007fe0
+0x0000054a4:  900095c8  adrp x8, #0x12bd000
+0x0000054a8:  91004108  add x8, x8, #0x10
+0x0000054ac:  f941a908  ldr x8, [x8, #0x350]
+0x0000054b0:  910003e0  add x0, x31, #0x0
+0x0000054b4:  d63f0100  .word 0xd63f0100
+0x0000054b8:  f94007e0  ldr x0, [x31, #0x8]
+0x0000054bc:  a9417bfd  .word 0xa9417bfd
+0x0000054c0:  910083ff  add x31, x31, #0x20
+0x0000054c4:  d65f03c0  ret x30
+
+// MTLBuffer_updateContents @ 0x54c8 (52 bytes)
+0x0000054c8:  d100c3ff  sub x31, x31, #0x30
+0x0000054cc:  a9027bfd  .word 0xa9027bfd
+0x0000054d0:  910083fd  add x29, x31, #0x20
+0x0000054d4:  a90007e0  .word 0xa90007e0
+0x0000054d8:  a9010fe2  .word 0xa9010fe2
+0x0000054dc:  900095c8  adrp x8, #0x12bd000
+0x0000054e0:  91004108  add x8, x8, #0x10
+0x0000054e4:  f941ad08  ldr x8, [x8, #0x358]
+0x0000054e8:  910003e0  add x0, x31, #0x0
+0x0000054ec:  d63f0100  .word 0xd63f0100
+0x0000054f0:  a9427bfd  .word 0xa9427bfd
+0x0000054f4:  9100c3ff  add x31, x31, #0x30
+0x0000054f8:  d65f03c0  ret x30
+
+// MTLDevice_newBinaryArchive @ 0x55f8 (80 bytes)
+0x0000055f8:  d10103ff  sub x31, x31, #0x40
+0x0000055fc:  a9024ff4  .word 0xa9024ff4
+0x000005600:  a9037bfd  .word 0xa9037bfd
+0x000005604:  9100c3fd  add x29, x31, #0x30
+0x000005608:  aa0203f3  orr x19, x31, x2
+0x00000560c:  a90007e0  .word 0xa90007e0
+0x000005610:  a9017fff  .word 0xa9017fff
+0x000005614:  900095c8  adrp x8, #0x12bd000
+0x000005618:  91004108  add x8, x8, #0x10
+0x00000561c:  f941c108  ldr x8, [x8, #0x380]
+0x000005620:  910003e0  add x0, x31, #0x0
+0x000005624:  d63f0100  .word 0xd63f0100
+0x000005628:  b4000073  cbz x19, 0x5634
+0x00000562c:  f9400fe8  ldr x8, [x31, #0x18]
+0x000005630:  f9000268  str x8, [x19, #0x0]
+0x000005634:  f9400be0  ldr x0, [x31, #0x10]
+0x000005638:  a9437bfd  .word 0xa9437bfd
+0x00000563c:  a9424ff4  .word 0xa9424ff4
+0x000005640:  910103ff  add x31, x31, #0x40
+0x000005644:  d65f03c0  ret x30
+
+// MTLBinaryArchive_serialize @ 0x5648 (72 bytes)
+0x000005648:  d10103ff  sub x31, x31, #0x40
+0x00000564c:  a9024ff4  .word 0xa9024ff4
+0x000005650:  a9037bfd  .word 0xa9037bfd
+0x000005654:  9100c3fd  add x29, x31, #0x30
+0x000005658:  aa0203f3  orr x19, x31, x2
+0x00000565c:  a90087e0  .word 0xa90087e0
+0x000005660:  900095c8  adrp x8, #0x12bd000
+0x000005664:  91004108  add x8, x8, #0x10
+0x000005668:  f941c508  ldr x8, [x8, #0x388]
+0x00000566c:  910023e0  add x0, x31, #0x8
+0x000005670:  d63f0100  .word 0xd63f0100
+0x000005674:  b4000073  cbz x19, 0x5680
+0x000005678:  f9400fe8  ldr x8, [x31, #0x18]
+0x00000567c:  f9000268  str x8, [x19, #0x0]
+0x000005680:  a9437bfd  .word 0xa9437bfd
+0x000005684:  a9424ff4  .word 0xa9424ff4
+0x000005688:  910103ff  add x31, x31, #0x40
+0x00000568c:  d65f03c0  ret x30
+
+// WMTSetMetalShaderCachePath @ 0x5798 (60 bytes)
+0x000005798:  d10083ff  sub x31, x31, #0x20
+0x00000579c:  a9017bfd  .word 0xa9017bfd
+0x0000057a0:  910043fd  add x29, x31, #0x10
+0x0000057a4:  a9007fe0  .word 0xa9007fe0
+0x0000057a8:  900095c8  adrp x8, #0x12bd000
+0x0000057ac:  91004108  add x8, x8, #0x10
+0x0000057b0:  f941dd08  ldr x8, [x8, #0x3b8]
+0x0000057b4:  910003e0  add x0, x31, #0x0
+0x0000057b8:  d63f0100  .word 0xd63f0100
+0x0000057bc:  f94007e8  ldr x8, [x31, #0x8]
+0x0000057c0:  f100011f  cmp w8, #0x0
+0x0000057c4:  1a9f07e0  csel w0, w31, w31, eq
+0x0000057c8:  a9417bfd  .word 0xa9417bfd
+0x0000057cc:  910083ff  add x31, x31, #0x20
+0x0000057d0:  d65f03c0  ret x30
+
+// MTLDevice_newSharedTexture @ 0x57d4 (52 bytes)
+0x0000057d4:  d100c3ff  sub x31, x31, #0x30
+0x0000057d8:  a9027bfd  .word 0xa9027bfd
+0x0000057dc:  910083fd  add x29, x31, #0x20
+0x0000057e0:  a90087e0  .word 0xa90087e0
+0x0000057e4:  900095c8  adrp x8, #0x12bd000
+0x0000057e8:  91004108  add x8, x8, #0x10
+0x0000057ec:  f941e108  ldr x8, [x8, #0x3c0]
+0x0000057f0:  910023e0  add x0, x31, #0x8
+0x0000057f4:  d63f0100  .word 0xd63f0100
+0x0000057f8:  f9400fe0  ldr x0, [x31, #0x18]
+0x0000057fc:  a9427bfd  .word 0xa9427bfd
+0x000005800:  9100c3ff  add x31, x31, #0x30
+0x000005804:  d65f03c0  ret x30
+
+// MTLSharedEvent_createMachPort @ 0x5918 (56 bytes)
+0x000005918:  d10083ff  sub x31, x31, #0x20
+0x00000591c:  a9017bfd  .word 0xa9017bfd
+0x000005920:  910043fd  add x29, x31, #0x10
+0x000005924:  f90003e0  str x0, [x31, #0x0]
+0x000005928:  b9000bff  str w31, [x31, #0x8]
+0x00000592c:  900095c8  adrp x8, #0x12bd000
+0x000005930:  91004108  add x8, x8, #0x10
+0x000005934:  f941ed08  ldr x8, [x8, #0x3d8]
+0x000005938:  910003e0  add x0, x31, #0x0
+0x00000593c:  d63f0100  .word 0xd63f0100
+0x000005940:  b9400be0  ldr w0, [x31, #0x8]
+0x000005944:  a9417bfd  .word 0xa9417bfd
+0x000005948:  910083ff  add x31, x31, #0x20
+0x00000594c:  d65f03c0  ret x30
+
+// MTLDevice_newSharedEventWithMachPort @ 0x5950 (60 bytes)
+0x000005950:  d100c3ff  sub x31, x31, #0x30
+0x000005954:  a9027bfd  .word 0xa9027bfd
+0x000005958:  910083fd  add x29, x31, #0x20
+0x00000595c:  f90007e0  str x0, [x31, #0x8]
+0x000005960:  b90013e1  str w1, [x31, #0x10]
+0x000005964:  f9000fff  str x31, [x31, #0x18]
+0x000005968:  900095c8  adrp x8, #0x12bd000
+0x00000596c:  91004108  add x8, x8, #0x10
+0x000005970:  f941f108  ldr x8, [x8, #0x3e0]
+0x000005974:  910023e0  add x0, x31, #0x8
+0x000005978:  d63f0100  .word 0xd63f0100
+0x00000597c:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005980:  a9427bfd  .word 0xa9427bfd
+0x000005984:  9100c3ff  add x31, x31, #0x30
+0x000005988:  d65f03c0  ret x30
+
+// MTLDevice_registryID @ 0x598c (52 bytes)
+0x00000598c:  d10083ff  sub x31, x31, #0x20
+0x000005990:  a9017bfd  .word 0xa9017bfd
+0x000005994:  910043fd  add x29, x31, #0x10
+0x000005998:  a9007fe0  .word 0xa9007fe0
+0x00000599c:  900095c8  adrp x8, #0x12bd000
+0x0000059a0:  91004108  add x8, x8, #0x10
+0x0000059a4:  f941f508  ldr x8, [x8, #0x3e8]
+0x0000059a8:  910003e0  add x0, x31, #0x0
+0x0000059ac:  d63f0100  .word 0xd63f0100
+0x0000059b0:  f94007e0  ldr x0, [x31, #0x8]
+0x0000059b4:  a9417bfd  .word 0xa9417bfd
+0x0000059b8:  910083ff  add x31, x31, #0x20
+0x0000059bc:  d65f03c0  ret x30
+
+// MTLSharedEvent_waitUntilSignaledValue @ 0x59c0 (60 bytes)
+0x0000059c0:  d100c3ff  sub x31, x31, #0x30
+0x0000059c4:  a9027bfd  .word 0xa9027bfd
+0x0000059c8:  910083fd  add x29, x31, #0x20
+0x0000059cc:  a90007e0  .word 0xa90007e0
+0x0000059d0:  f9000be2  str x2, [x31, #0x10]
+0x0000059d4:  390063ff  strb w31, [x31, #0x18]
+0x0000059d8:  900095c8  adrp x8, #0x12bd000
+0x0000059dc:  91004108  add x8, x8, #0x10
+0x0000059e0:  f941f908  ldr x8, [x8, #0x3f0]
+0x0000059e4:  910003e0  add x0, x31, #0x0
+0x0000059e8:  d63f0100  .word 0xd63f0100
+0x0000059ec:  394063e0  ldrb w0, [x31, #0x18]
+0x0000059f0:  a9427bfd  .word 0xa9427bfd
+0x0000059f4:  9100c3ff  add x31, x31, #0x30
+0x0000059f8:  d65f03c0  ret x30
+
+// MTLCounterSampleBuffer_newTimestampBuffer @ 0x59fc (60 bytes)
+0x0000059fc:  d100c3ff  sub x31, x31, #0x30
+0x000005a00:  a9027bfd  .word 0xa9027bfd
+0x000005a04:  910083fd  add x29, x31, #0x20
+0x000005a08:  f90007e0  str x0, [x31, #0x8]
+0x000005a0c:  29020be1  .word 0x29020be1
+0x000005a10:  f9000fff  str x31, [x31, #0x18]
+0x000005a14:  900095c8  adrp x8, #0x12bd000
+0x000005a18:  91004108  add x8, x8, #0x10
+0x000005a1c:  f941fd08  ldr x8, [x8, #0x3f8]
+0x000005a20:  910023e0  add x0, x31, #0x8
+0x000005a24:  d63f0100  .word 0xd63f0100
+0x000005a28:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005a2c:  a9427bfd  .word 0xa9427bfd
+0x000005a30:  9100c3ff  add x31, x31, #0x30
+0x000005a34:  d65f03c0  ret x30
+
+// MTLCounterSampleBuffer_resolveCounterRange @ 0x5a38 (56 bytes)
+0x000005a38:  d100c3ff  sub x31, x31, #0x30
+0x000005a3c:  a9027bfd  .word 0xa9027bfd
+0x000005a40:  910083fd  add x29, x31, #0x20
+0x000005a44:  f90003e0  str x0, [x31, #0x0]
+0x000005a48:  29010be1  .word 0x29010be1
+0x000005a4c:  a90113e3  .word 0xa90113e3
+0x000005a50:  900095c8  adrp x8, #0x12bd000
+0x000005a54:  91004108  add x8, x8, #0x10
+0x000005a58:  f9420108  ldr x8, [x8, #0x400]
+0x000005a5c:  910003e0  add x0, x31, #0x0
+0x000005a60:  d63f0100  .word 0xd63f0100
+0x000005a64:  a9427bfd  .word 0xa9427bfd
+0x000005a68:  9100c3ff  add x31, x31, #0x30
+0x000005a6c:  d65f03c0  ret x30
+
+// MTLCommandBuffer_blitCommandEncoderWithSampleBuffers @ 0x5a70 (56 bytes)
+0x000005a70:  d100c3ff  sub x31, x31, #0x30
+0x000005a74:  a9027bfd  .word 0xa9027bfd
+0x000005a78:  910083fd  add x29, x31, #0x20
+0x000005a7c:  a90007e0  .word 0xa90007e0
+0x000005a80:  a9017fe2  .word 0xa9017fe2
+0x000005a84:  900095c8  adrp x8, #0x12bd000
+0x000005a88:  91004108  add x8, x8, #0x10
+0x000005a8c:  f9420508  ldr x8, [x8, #0x408]
+0x000005a90:  910003e0  add x0, x31, #0x0
+0x000005a94:  d63f0100  .word 0xd63f0100
+0x000005a98:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005a9c:  a9427bfd  .word 0xa9427bfd
+0x000005aa0:  9100c3ff  add x31, x31, #0x30
+0x000005aa4:  d65f03c0  ret x30
+
+// MTLCommandBuffer_property @ 0x5aa8 (56 bytes)
+0x000005aa8:  d100c3ff  sub x31, x31, #0x30
+0x000005aac:  a9027bfd  .word 0xa9027bfd
+0x000005ab0:  910083fd  add x29, x31, #0x20
+0x000005ab4:  2a0103e8  orr w8, w31, w1
+0x000005ab8:  a900a3e0  .word 0xa900a3e0
+0x000005abc:  900095c8  adrp x8, #0x12bd000
+0x000005ac0:  91004108  add x8, x8, #0x10
+0x000005ac4:  f9420908  ldr x8, [x8, #0x410]
+0x000005ac8:  910023e0  add x0, x31, #0x8
+0x000005acc:  d63f0100  .word 0xd63f0100
+0x000005ad0:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005ad4:  a9427bfd  .word 0xa9427bfd
+0x000005ad8:  9100c3ff  add x31, x31, #0x30
+0x000005adc:  d65f03c0  ret x30
+
+// MTLDevice_newTileRenderPipelineState @ 0x5ae0 (80 bytes)
+0x000005ae0:  d10103ff  sub x31, x31, #0x40
+0x000005ae4:  a9024ff4  .word 0xa9024ff4
+0x000005ae8:  a9037bfd  .word 0xa9037bfd
+0x000005aec:  9100c3fd  add x29, x31, #0x30
+0x000005af0:  aa0203f3  orr x19, x31, x2
+0x000005af4:  a90007e0  .word 0xa90007e0
+0x000005af8:  a9017fff  .word 0xa9017fff
+0x000005afc:  900095c8  adrp x8, #0x12bd000
+0x000005b00:  91004108  add x8, x8, #0x10
+0x000005b04:  f9420d08  ldr x8, [x8, #0x418]
+0x000005b08:  910003e0  add x0, x31, #0x0
+0x000005b0c:  d63f0100  .word 0xd63f0100
+0x000005b10:  b4000073  cbz x19, 0x5b1c
+0x000005b14:  f9400be8  ldr x8, [x31, #0x10]
+0x000005b18:  f9000268  str x8, [x19, #0x0]
+0x000005b1c:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005b20:  a9437bfd  .word 0xa9437bfd
+0x000005b24:  a9424ff4  .word 0xa9424ff4
+0x000005b28:  910103ff  add x31, x31, #0x40
+0x000005b2c:  d65f03c0  ret x30
+
+// MTLDevice_newResidencySet @ 0x5b30 (80 bytes)
+0x000005b30:  d10103ff  sub x31, x31, #0x40
+0x000005b34:  a9024ff4  .word 0xa9024ff4
+0x000005b38:  a9037bfd  .word 0xa9037bfd
+0x000005b3c:  9100c3fd  add x29, x31, #0x30
+0x000005b40:  aa0203f3  orr x19, x31, x2
+0x000005b44:  a90007e0  .word 0xa90007e0
+0x000005b48:  a9017fff  .word 0xa9017fff
+0x000005b4c:  900095c8  adrp x8, #0x12bd000
+0x000005b50:  91004108  add x8, x8, #0x10
+0x000005b54:  f9421108  ldr x8, [x8, #0x420]
+0x000005b58:  910003e0  add x0, x31, #0x0
+0x000005b5c:  d63f0100  .word 0xd63f0100
+0x000005b60:  b4000073  cbz x19, 0x5b6c
+0x000005b64:  f9400be8  ldr x8, [x31, #0x10]
+0x000005b68:  f9000268  str x8, [x19, #0x0]
+0x000005b6c:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005b70:  a9437bfd  .word 0xa9437bfd
+0x000005b74:  a9424ff4  .word 0xa9424ff4
+0x000005b78:  910103ff  add x31, x31, #0x40
+0x000005b7c:  d65f03c0  ret x30
+
+// MTLResidencySet_addAllocations @ 0x5b80 (52 bytes)
+0x000005b80:  d100c3ff  sub x31, x31, #0x30
+0x000005b84:  a9027bfd  .word 0xa9027bfd
+0x000005b88:  910083fd  add x29, x31, #0x20
+0x000005b8c:  a90087e0  .word 0xa90087e0
+0x000005b90:  f9000fe2  str x2, [x31, #0x18]
+0x000005b94:  900095c8  adrp x8, #0x12bd000
+0x000005b98:  91004108  add x8, x8, #0x10
+0x000005b9c:  f9421508  ldr x8, [x8, #0x428]
+0x000005ba0:  910023e0  add x0, x31, #0x8
+0x000005ba4:  d63f0100  .word 0xd63f0100
+0x000005ba8:  a9427bfd  .word 0xa9427bfd
+0x000005bac:  9100c3ff  add x31, x31, #0x30
+0x000005bb0:  d65f03c0  ret x30
+
+// MTLResidencySet_removeAllocations @ 0x5bb4 (52 bytes)
+0x000005bb4:  d100c3ff  sub x31, x31, #0x30
+0x000005bb8:  a9027bfd  .word 0xa9027bfd
+0x000005bbc:  910083fd  add x29, x31, #0x20
+0x000005bc0:  a90087e0  .word 0xa90087e0
+0x000005bc4:  f9000fe2  str x2, [x31, #0x18]
+0x000005bc8:  900095c8  adrp x8, #0x12bd000
+0x000005bcc:  91004108  add x8, x8, #0x10
+0x000005bd0:  f9421908  ldr x8, [x8, #0x430]
+0x000005bd4:  910023e0  add x0, x31, #0x8
+0x000005bd8:  d63f0100  .word 0xd63f0100
+0x000005bdc:  a9427bfd  .word 0xa9427bfd
+0x000005be0:  9100c3ff  add x31, x31, #0x30
+0x000005be4:  d65f03c0  ret x30
+
+// MTLResidencySet_removeAllAllocations @ 0x5be8 (48 bytes)
+0x000005be8:  d10083ff  sub x31, x31, #0x20
+0x000005bec:  a9017bfd  .word 0xa9017bfd
+0x000005bf0:  910043fd  add x29, x31, #0x10
+0x000005bf4:  f90007e0  str x0, [x31, #0x8]
+0x000005bf8:  900095c8  adrp x8, #0x12bd000
+0x000005bfc:  91004108  add x8, x8, #0x10
+0x000005c00:  f9421d08  ldr x8, [x8, #0x438]
+0x000005c04:  910023e0  add x0, x31, #0x8
+0x000005c08:  d63f0100  .word 0xd63f0100
+0x000005c0c:  a9417bfd  .word 0xa9417bfd
+0x000005c10:  910083ff  add x31, x31, #0x20
+0x000005c14:  d65f03c0  ret x30
+
+// MTLResidencySet_commit @ 0x5c18 (48 bytes)
+0x000005c18:  d10083ff  sub x31, x31, #0x20
+0x000005c1c:  a9017bfd  .word 0xa9017bfd
+0x000005c20:  910043fd  add x29, x31, #0x10
+0x000005c24:  f90007e0  str x0, [x31, #0x8]
+0x000005c28:  900095c8  adrp x8, #0x12bd000
+0x000005c2c:  91004108  add x8, x8, #0x10
+0x000005c30:  f9422108  ldr x8, [x8, #0x440]
+0x000005c34:  910023e0  add x0, x31, #0x8
+0x000005c38:  d63f0100  .word 0xd63f0100
+0x000005c3c:  a9417bfd  .word 0xa9417bfd
+0x000005c40:  910083ff  add x31, x31, #0x20
+0x000005c44:  d65f03c0  ret x30
+
+// MTLCommandQueue_addResidencySet @ 0x5c48 (48 bytes)
+0x000005c48:  d10083ff  sub x31, x31, #0x20
+0x000005c4c:  a9017bfd  .word 0xa9017bfd
+0x000005c50:  910043fd  add x29, x31, #0x10
+0x000005c54:  a90007e0  .word 0xa90007e0
+0x000005c58:  900095c8  adrp x8, #0x12bd000
+0x000005c5c:  91004108  add x8, x8, #0x10
+0x000005c60:  f9422508  ldr x8, [x8, #0x448]
+0x000005c64:  910003e0  add x0, x31, #0x0
+0x000005c68:  d63f0100  .word 0xd63f0100
+0x000005c6c:  a9417bfd  .word 0xa9417bfd
+0x000005c70:  910083ff  add x31, x31, #0x20
+0x000005c74:  d65f03c0  ret x30
+
+// MTLDevice_newHeap @ 0x5c78 (52 bytes)
+0x000005c78:  d100c3ff  sub x31, x31, #0x30
+0x000005c7c:  a9027bfd  .word 0xa9027bfd
+0x000005c80:  910083fd  add x29, x31, #0x20
+0x000005c84:  a90087e0  .word 0xa90087e0
+0x000005c88:  900095c8  adrp x8, #0x12bd000
+0x000005c8c:  91004108  add x8, x8, #0x10
+0x000005c90:  f9422908  ldr x8, [x8, #0x450]
+0x000005c94:  910023e0  add x0, x31, #0x8
+0x000005c98:  d63f0100  .word 0xd63f0100
+0x000005c9c:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005ca0:  a9427bfd  .word 0xa9427bfd
+0x000005ca4:  9100c3ff  add x31, x31, #0x30
+0x000005ca8:  d65f03c0  ret x30
+
+// MTLDevice_heapBufferSizeAndAlign @ 0x5cac (56 bytes)
+0x000005cac:  d100c3ff  sub x31, x31, #0x30
+0x000005cb0:  a9027bfd  .word 0xa9027bfd
+0x000005cb4:  910083fd  add x29, x31, #0x20
+0x000005cb8:  a90007e0  .word 0xa90007e0
+0x000005cbc:  f9000be2  str x2, [x31, #0x10]
+0x000005cc0:  900095c8  adrp x8, #0x12bd000
+0x000005cc4:  91004108  add x8, x8, #0x10
+0x000005cc8:  f9422d08  ldr x8, [x8, #0x458]
+0x000005ccc:  910003e0  add x0, x31, #0x0
+0x000005cd0:  d63f0100  .word 0xd63f0100
+0x000005cd4:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005cd8:  a9427bfd  .word 0xa9427bfd
+0x000005cdc:  9100c3ff  add x31, x31, #0x30
+0x000005ce0:  d65f03c0  ret x30
+
+// MTLDevice_heapTextureSizeAndAlign @ 0x5ce4 (52 bytes)
+0x000005ce4:  d100c3ff  sub x31, x31, #0x30
+0x000005ce8:  a9027bfd  .word 0xa9027bfd
+0x000005cec:  910083fd  add x29, x31, #0x20
+0x000005cf0:  a90087e0  .word 0xa90087e0
+0x000005cf4:  900095c8  adrp x8, #0x12bd000
+0x000005cf8:  91004108  add x8, x8, #0x10
+0x000005cfc:  f9423108  ldr x8, [x8, #0x460]
+0x000005d00:  910023e0  add x0, x31, #0x8
+0x000005d04:  d63f0100  .word 0xd63f0100
+0x000005d08:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005d0c:  a9427bfd  .word 0xa9427bfd
+0x000005d10:  9100c3ff  add x31, x31, #0x30
+0x000005d14:  d65f03c0  ret x30
+
+// MTLHeap_newBuffer @ 0x5d18 (56 bytes)
+0x000005d18:  d100c3ff  sub x31, x31, #0x30
+0x000005d1c:  a9027bfd  .word 0xa9027bfd
+0x000005d20:  910083fd  add x29, x31, #0x20
+0x000005d24:  a90007e0  .word 0xa90007e0
+0x000005d28:  f9000be2  str x2, [x31, #0x10]
+0x000005d2c:  900095c8  adrp x8, #0x12bd000
+0x000005d30:  91004108  add x8, x8, #0x10
+0x000005d34:  f9423508  ldr x8, [x8, #0x468]
+0x000005d38:  910003e0  add x0, x31, #0x0
+0x000005d3c:  d63f0100  .word 0xd63f0100
+0x000005d40:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005d44:  a9427bfd  .word 0xa9427bfd
+0x000005d48:  9100c3ff  add x31, x31, #0x30
+0x000005d4c:  d65f03c0  ret x30
+
+// MTLHeap_newTexture @ 0x5d50 (56 bytes)
+0x000005d50:  d100c3ff  sub x31, x31, #0x30
+0x000005d54:  a9027bfd  .word 0xa9027bfd
+0x000005d58:  910083fd  add x29, x31, #0x20
+0x000005d5c:  a90007e0  .word 0xa90007e0
+0x000005d60:  f9000be2  str x2, [x31, #0x10]
+0x000005d64:  900095c8  adrp x8, #0x12bd000
+0x000005d68:  91004108  add x8, x8, #0x10
+0x000005d6c:  f9423908  ldr x8, [x8, #0x470]
+0x000005d70:  910003e0  add x0, x31, #0x0
+0x000005d74:  d63f0100  .word 0xd63f0100
+0x000005d78:  f9400fe0  ldr x0, [x31, #0x18]
+0x000005d7c:  a9427bfd  .word 0xa9427bfd
+0x000005d80:  9100c3ff  add x31, x31, #0x30
+0x000005d84:  d65f03c0  ret x30
+
+// MTLDevice_newIndirectCommandBuffer @ 0x5d88 (56 bytes)
+0x000005d88:  d10103ff  sub x31, x31, #0x40
+0x000005d8c:  a9037bfd  .word 0xa9037bfd
+0x000005d90:  9100c3fd  add x29, x31, #0x30
+0x000005d94:  a90087e0  .word 0xa90087e0
+0x000005d98:  a9018fe2  .word 0xa9018fe2
+0x000005d9c:  900095c8  adrp x8, #0x12bd000
+0x000005da0:  91004108  add x8, x8, #0x10
+0x000005da4:  f9423d08  ldr x8, [x8, #0x478]
+0x000005da8:  910023e0  add x0, x31, #0x8
+0x000005dac:  d63f0100  .word 0xd63f0100
+0x000005db0:  f94017e0  ldr x0, [x31, #0x28]
+0x000005db4:  a9437bfd  .word 0xa9437bfd
+0x000005db8:  910103ff  add x31, x31, #0x40
+0x000005dbc:  d65f03c0  ret x30
+
+// MTLDevice_newLibraryWithSource @ 0x5dc0 (84 bytes)
+0x000005dc0:  d10143ff  sub x31, x31, #0x50
+0x000005dc4:  a9034ff4  .word 0xa9034ff4
+0x000005dc8:  a9047bfd  .word 0xa9047bfd
+0x000005dcc:  910103fd  add x29, x31, #0x40
+0x000005dd0:  aa0303f3  orr x19, x31, x3
+0x000005dd4:  a90087e0  .word 0xa90087e0
+0x000005dd8:  a9027fff  .word 0xa9027fff
+0x000005ddc:  f9000fe2  str x2, [x31, #0x18]
+0x000005de0:  900095c8  adrp x8, #0x12bd000
+0x000005de4:  91004108  add x8, x8, #0x10
+0x000005de8:  f9424108  ldr x8, [x8, #0x480]
+0x000005dec:  910023e0  add x0, x31, #0x8
+0x000005df0:  d63f0100  .word 0xd63f0100
+0x000005df4:  b4000073  cbz x19, 0x5e00
+0x000005df8:  f94013e8  ldr x8, [x31, #0x20]
+0x000005dfc:  f9000268  str x8, [x19, #0x0]
+0x000005e00:  f94017e0  ldr x0, [x31, #0x28]
+0x000005e04:  a9447bfd  .word 0xa9447bfd
+0x000005e08:  a9434ff4  .word 0xa9434ff4
+0x000005e0c:  910143ff  add x31, x31, #0x50
+0x000005e10:  d65f03c0  ret x30
+
+// MTLTexture_getBytes @ 0x5e14 (88 bytes)
+0x000005e14:  d101c3ff  sub x31, x31, #0x70
+0x000005e18:  a9067bfd  .word 0xa9067bfd
+0x000005e1c:  910183fd  add x29, x31, #0x60
+0x000005e20:  f90003e0  str x0, [x31, #0x0]
+0x000005e24:  3dc00020  .word 0x3dc00020
+0x000005e28:  3c8083e0  .word 0x3c8083e0
+0x000005e2c:  f9400828  ldr x8, [x1, #0x10]
+0x000005e30:  f9000fe8  str x8, [x31, #0x18]
+0x000005e34:  3dc00040  .word 0x3dc00040
+0x000005e38:  3d800be0  .word 0x3d800be0
+0x000005e3c:  f9400848  ldr x8, [x2, #0x10]
+0x000005e40:  a9030fe8  .word 0xa9030fe8
+0x000005e44:  a90417e4  .word 0xa90417e4
+0x000005e48:  a9051fe6  .word 0xa9051fe6
+0x000005e4c:  900095c8  adrp x8, #0x12bd000
+0x000005e50:  91004108  add x8, x8, #0x10
+0x000005e54:  f9424508  ldr x8, [x8, #0x488]
+0x000005e58:  910003e0  add x0, x31, #0x0
+0x000005e5c:  d63f0100  .word 0xd63f0100
+0x000005e60:  a9467bfd  .word 0xa9467bfd
+0x000005e64:  9101c3ff  add x31, x31, #0x70
+0x000005e68:  d65f03c0  ret x30
+
+// to_metal_pixel_format @ 0x6288 (280 bytes)
+0x000006288:  a9bd57f6  .word 0xa9bd57f6
+0x00000628c:  a9014ff4  .word 0xa9014ff4
+0x000006290:  a9027bfd  .word 0xa9027bfd
+0x000006294:  910083fd  add x29, x31, #0x20
+0x000006298:  12084c14  .word 0x12084c14
+0x00000629c:  f00095b5  adrp x21, #0x12bd000
+0x0000062a0:  b944a2a8  ldr w8, [x21, #0x4a0]
+0x0000062a4:  37f800e8  tbz x8, #31, 0x62c0
+0x0000062a8:  34000388  cbz x8, 0x6318
+0x0000062ac:  2a1403e0  orr w0, w31, w20
+0x0000062b0:  a9427bfd  .word 0xa9427bfd
+0x0000062b4:  a9414ff4  .word 0xa9414ff4
+0x0000062b8:  a8c357f6  .word 0xa8c357f6
+0x0000062bc:  d65f03c0  ret x30
+0x0000062c0:  94440135  b 0x1106794
+0x0000062c4:  aa0003f3  orr x19, x31, x0
+0x0000062c8:  52800040  movz w0, #0x2
+0x0000062cc:  52800201  movz w1, #0x10
+0x0000062d0:  52800082  movz w2, #0x4
+0x0000062d4:  52800003  movz w3, #0x0
+0x0000062d8:  9443dd40  b 0x10fd7d8
+0x0000062dc:  52800008  movz w8, #0x0
+0x0000062e0:  34000140  cbz x0, 0x6308
+0x0000062e4:  b4000133  cbz x19, 0x6308
+0x0000062e8:  aa1303e0  orr x0, x31, x19
+0x0000062ec:  944413d5  b 0x110b240
+0x0000062f0:  340004c0  cbz x0, 0x6388
+0x0000062f4:  90008b80  adrp x0, #0x1176000
+0x0000062f8:  911a9000  add x0, x0, #0x6a4
+0x0000062fc:  94440669  b 0x1107ca0
+0x000006300:  f100001f  cmp w0, #0x0
+0x000006304:  1a9f17e8  csel w8, w31, w31, ne
+0x000006308:  b904a2a8  str w8, [x21, #0x4a0]
+0x00000630c:  944406ec  b 0x1107ebc
+0x000006310:  b944a2a8  ldr w8, [x21, #0x4a0]
+0x000006314:  35fffcc8  cbnz x8, 0x62ac
+0x000006318:  f00095b3  adrp x19, #0x12bd000
+0x00000631c:  b944a668  ldr w8, [x19, #0x4a4]
+0x000006320:  36f800e8  tbz x8, #31, 0x633c
+0x000006324:  90008b80  adrp x0, #0x1176000
+0x000006328:  911ae400  add x0, x0, #0x6b9
+0x00000632c:  9444065d  b 0x1107ca0
+0x000006330:  f100001f  cmp w0, #0x0
+0x000006334:  1a9f17e8  csel w8, w31, w31, ne
+0x000006338:  b904a668  str w8, [x19, #0x4a4]
+0x00000633c:  51020a89  sub w9, w20, #0x82
+0x000006340:  71005d3f  cmp w9, #0x17
+0x000006344:  54fffb48  b.hi 0x62ac
+0x000006348:  528787ea  movz w10, #0x3c3f
+0x00000634c:  72a01e0a  movk w10, #0xf0, lsl #16
+0x000006350:  1ac9254a  csel w10, w10, w9, cs
+0x000006354:  3607faca  tbz x10, #0, 0x62ac
+0x000006358:  b000882a  adrp x10, #0x110b000
+0x00000635c:  9125614a  add x10, x10, #0x958
+0x000006360:  b000882b  adrp x11, #0x110b000
+0x000006364:  9126e16b  add x11, x11, #0x9b8
+0x000006368:  7100011f  cmp w8, #0x0
+0x00000636c:  9a8a0168  csel w8, w11, w10, eq
+0x000006370:  b8695914  .word 0xb8695914
+0x000006374:  2a1403e0  orr w0, w31, w20
+0x000006378:  a9427bfd  .word 0xa9427bfd
+0x00000637c:  a9414ff4  .word 0xa9414ff4
+0x000006380:  a8c357f6  .word 0xa8c357f6
+0x000006384:  d65f03c0  ret x30
+0x000006388:  52800008  movz w8, #0x0
+0x00000638c:  b904a2a8  str w8, [x21, #0x4a0]
+0x000006390:  944406cb  b 0x1107ebc
+0x000006394:  b944a2a8  ldr w8, [x21, #0x4a0]
+0x000006398:  35fff8a8  cbnz x8, 0x62ac
+0x00000639c:  17ffffdf  b 0x6318
+
+// fill_texture_descriptor @ 0x63a0 (276 bytes)
+0x0000063a0:  a9be4ff4  .word 0xa9be4ff4
+0x0000063a4:  a9017bfd  .word 0xa9017bfd
+0x0000063a8:  910043fd  add x29, x31, #0x10
+0x0000063ac:  aa0103f4  orr x20, x31, x1
+0x0000063b0:  aa0003f3  orr x19, x31, x0
+0x0000063b4:  39405022  ldrb w2, [x1, #0x14]
+0x0000063b8:  9444129a  b 0x110ae20
+0x0000063bc:  b9400280  ldr w0, [x20, #0x0]
+0x0000063c0:  97ffffb2  b 0x6288
+0x0000063c4:  aa0003e2  orr x2, x31, x0
+0x0000063c8:  aa1303e0  orr x0, x31, x19
+0x0000063cc:  94441115  b 0x110a820
+0x0000063d0:  b9400682  ldr w2, [x20, #0x4]
+0x0000063d4:  aa1303e0  orr x0, x31, x19
+0x0000063d8:  94441322  b 0x110b060
+0x0000063dc:  b9400a82  ldr w2, [x20, #0x8]
+0x0000063e0:  aa1303e0  orr x0, x31, x19
+0x0000063e4:  94440f47  b 0x110a100
+0x0000063e8:  b9400e82  ldr w2, [x20, #0xc]
+0x0000063ec:  aa1303e0  orr x0, x31, x19
+0x0000063f0:  94440e4c  b 0x1109d20
+0x0000063f4:  b9401282  ldr w2, [x20, #0x10]
+0x0000063f8:  aa1303e0  orr x0, x31, x19
+0x0000063fc:  94440d79  b 0x11099e0
+0x000006400:  39405682  ldrb w2, [x20, #0x15]
+0x000006404:  aa1303e0  orr x0, x31, x19
+0x000006408:  94441076  b 0x110a5e0
+0x00000640c:  39405a82  ldrb w2, [x20, #0x16]
+0x000006410:  aa1303e0  orr x0, x31, x19
+0x000006414:  9444119b  b 0x110aa80
+0x000006418:  39405e82  ldrb w2, [x20, #0x17]
+0x00000641c:  aa1303e0  orr x0, x31, x19
+0x000006420:  944412c8  b 0x110af40
+0x000006424:  f9400e88  ldr x8, [x20, #0x18]
+0x000006428:  927c0d09  .word 0x927c0d09
+0x00000642c:  f100413f  cmp w9, #0x10
+0x000006430:  928001e9  .word 0x928001e9
+0x000006434:  92801fea  .word 0x92801fea
+0x000006438:  9a890149  csel w9, w10, w9, eq
+0x00000643c:  8a080122  .word 0x8a080122
+0x000006440:  aa1303e0  orr x0, x31, x19
+0x000006444:  9444116f  b 0x110aa00
+0x000006448:  f00095b4  adrp x20, #0x12bd000
+0x00000644c:  b9400e88  ldr w8, [x20, #0xc]
+0x000006450:  37f80128  tbz x8, #31, 0x6474
+0x000006454:  340002a8  cbz x8, 0x64a8
+0x000006458:  aa1303e0  orr x0, x31, x19
+0x00000645c:  944413c9  b 0x110b380
+0x000006460:  b27c0002  .word 0xb27c0002
+0x000006464:  aa1303e0  orr x0, x31, x19
+0x000006468:  a9417bfd  .word 0xa9417bfd
+0x00000646c:  a8c24ff4  .word 0xa8c24ff4
+0x000006470:  144412b4  b 0x110af40
+0x000006474:  90008b80  adrp x0, #0x1176000
+0x000006478:  91175800  add x0, x0, #0x5d6
+0x00000647c:  94440609  b 0x1107ca0
+0x000006480:  b40000e0  cbz x0, 0x649c
+0x000006484:  39400008  ldrb w8, [x0, #0x0]
+0x000006488:  7100c51f  cmp w8, #0x31
+0x00000648c:  1a9f17e8  csel w8, w31, w31, ne
+0x000006490:  b9000e88  str w8, [x20, #0xc]
+0x000006494:  35fffe28  cbnz x8, 0x6458
+0x000006498:  14000004  b 0x64a8
+0x00000649c:  52800008  movz w8, #0x0
+0x0000064a0:  b9000e88  str w8, [x20, #0xc]
+0x0000064a4:  35fffda8  cbnz x8, 0x6458
+0x0000064a8:  a9417bfd  .word 0xa9417bfd
+0x0000064ac:  a8c24ff4  .word 0xa8c24ff4
+0x0000064b0:  d65f03c0  ret x30
+
+// extract_texture_descriptor @ 0x64b4 (152 bytes)
+0x0000064b4:  a9be4ff4  .word 0xa9be4ff4
+0x0000064b8:  a9017bfd  .word 0xa9017bfd
+0x0000064bc:  910043fd  add x29, x31, #0x10
+0x0000064c0:  aa0103f3  orr x19, x31, x1
+0x0000064c4:  aa0003f4  orr x20, x31, x0
+0x0000064c8:  9444138e  b 0x110b300
+0x0000064cc:  39005260  strb w0, [x19, #0x14]
+0x0000064d0:  aa1403e0  orr x0, x31, x20
+0x0000064d4:  94440c83  b 0x11096e0
+0x0000064d8:  b9000260  str w0, [x19, #0x0]
+0x0000064dc:  aa1403e0  orr x0, x31, x20
+0x0000064e0:  944413f0  b 0x110b4a0
+0x0000064e4:  b9000660  str w0, [x19, #0x4]
+0x0000064e8:  aa1403e0  orr x0, x31, x20
+0x0000064ec:  94440a5d  b 0x1108e60
+0x0000064f0:  b9000a60  str w0, [x19, #0x8]
+0x0000064f4:  aa1403e0  orr x0, x31, x20
+0x0000064f8:  94440912  b 0x1108940
+0x0000064fc:  b9000e60  str w0, [x19, #0xc]
+0x000006500:  aa1403e0  orr x0, x31, x20
+0x000006504:  94440817  b 0x1108560
+0x000006508:  b9001260  str w0, [x19, #0x10]
+0x00000650c:  aa1403e0  orr x0, x31, x20
+0x000006510:  94440b2c  b 0x11091c0
+0x000006514:  39005660  strb w0, [x19, #0x15]
+0x000006518:  aa1403e0  orr x0, x31, x20
+0x00000651c:  94440cf1  b 0x11098e0
+0x000006520:  39005a60  strb w0, [x19, #0x16]
+0x000006524:  aa1403e0  orr x0, x31, x20
+0x000006528:  94441396  b 0x110b380
+0x00000652c:  39005e60  strb w0, [x19, #0x17]
+0x000006530:  aa1403e0  orr x0, x31, x20
+0x000006534:  94440cdb  b 0x11098a0
+0x000006538:  f9000e60  str x0, [x19, #0x18]
+0x00000653c:  b900227f  str w31, [x19, #0x20]
+0x000006540:  a9417bfd  .word 0xa9417bfd
+0x000006544:  a8c24ff4  .word 0xa8c24ff4
+0x000006548:  d65f03c0  ret x30
+
+// MacportAddPresentedHandler @ 0x654c (96 bytes)
+0x00000654c:  b40002a0  cbz x0, 0x65a0
+0x000006550:  d10103ff  sub x31, x31, #0x40
+0x000006554:  a9037bfd  .word 0xa9037bfd
+0x000006558:  9100c3fd  add x29, x31, #0x30
+0x00000655c:  d0009588  adrp x8, #0x12b8000
+0x000006560:  f9411d08  ldr x8, [x8, #0x238]
+0x000006564:  f90003e8  str x8, [x31, #0x0]
+0x000006568:  b0008828  adrp x8, #0x110b000
+0x00000656c:  fd443100  .word 0xfd443100
+0x000006570:  fd0007e0  .word 0xfd0007e0
+0x000006574:  90000008  adrp x8, #0x6000
+0x000006578:  9116b108  add x8, x8, #0x5ac
+0x00000657c:  d00092e9  adrp x9, #0x1264000
+0x000006580:  91000129  add x9, x9, #0x0
+0x000006584:  a90127e8  .word 0xa90127e8
+0x000006588:  a9020be1  .word 0xa9020be1
+0x00000658c:  910003e2  add x2, x31, #0x0
+0x000006590:  944407bc  b 0x1108480
+0x000006594:  a9437bfd  .word 0xa9437bfd
+0x000006598:  910103ff  add x31, x31, #0x40
+0x00000659c:  d65f03c0  ret x30
+0x0000065a0:  9e6703e0  .word 0x9e6703e0
+0x0000065a4:  aa0203e0  orr x0, x31, x2
+0x0000065a8:  d61f0020  .word 0xd61f0020
+
+// MacportAddPresentedHandler_block_invoke @ 0x65ac (56 bytes)
+0x0000065ac:  d100c3ff  sub x31, x31, #0x30
+0x0000065b0:  a9014ff4  .word 0xa9014ff4
+0x0000065b4:  a9027bfd  .word 0xa9027bfd
+0x0000065b8:  910083fd  add x29, x31, #0x20
+0x0000065bc:  a9424c02  .word 0xa9424c02
+0x0000065c0:  f90007e2  str x2, [x31, #0x8]
+0x0000065c4:  aa0103e0  orr x0, x31, x1
+0x0000065c8:  94440c5e  b 0x1109740
+0x0000065cc:  aa1303e0  orr x0, x31, x19
+0x0000065d0:  f94007e1  ldr x1, [x31, #0x8]
+0x0000065d4:  a9427bfd  .word 0xa9427bfd
+0x0000065d8:  a9414ff4  .word 0xa9414ff4
+0x0000065dc:  9100c3ff  add x31, x31, #0x30
+0x0000065e0:  d61f0020  .word 0xd61f0020
+
+// MTLCopyAllDevices @ 0x6940 (132 bytes)
+0x000006940:  d100c3ff  sub x31, x31, #0x30
+0x000006944:  a9014ff4  .word 0xa9014ff4
+0x000006948:  a9027bfd  .word 0xa9027bfd
+0x00000694c:  910083fd  add x29, x31, #0x20
+0x000006950:  aa0003f3  orr x19, x31, x0
+0x000006954:  52800040  movz w0, #0x2
+0x000006958:  52800241  movz w1, #0x12
+0x00000695c:  52800002  movz w2, #0x0
+0x000006960:  52800003  movz w3, #0x0
+0x000006964:  9443db9d  b 0x10fd7d8
+0x000006968:  34000100  cbz x0, 0x6988
+0x00000696c:  9443ff87  b 0x1106788
+0x000006970:  f9000260  str x0, [x19, #0x0]
+0x000006974:  52800000  movz w0, #0x0
+0x000006978:  a9427bfd  .word 0xa9427bfd
+0x00000697c:  a9414ff4  .word 0xa9414ff4
+0x000006980:  9100c3ff  add x31, x31, #0x30
+0x000006984:  d65f03c0  ret x30
+0x000006988:  9443ff83  b 0x1106794
+0x00000698c:  aa0003f4  orr x20, x31, x0
+0x000006990:  d00095a8  adrp x8, #0x12bc000
+0x000006994:  f9472900  ldr x0, [x8, #0xe50]
+0x000006998:  9444052e  b 0x1107e50
+0x00000699c:  f90003ff  str x31, [x31, #0x0]
+0x0000069a0:  aa1403e2  orr x2, x31, x20
+0x0000069a4:  94440967  b 0x1108f40
+0x0000069a8:  f9000260  str x0, [x19, #0x0]
+0x0000069ac:  94440547  b 0x1107ec8
+0x0000069b0:  52800000  movz w0, #0x0
+0x0000069b4:  a9427bfd  .word 0xa9427bfd
+0x0000069b8:  a9414ff4  .word 0xa9414ff4
+0x0000069bc:  9100c3ff  add x31, x31, #0x30
+0x0000069c0:  d65f03c0  ret x30
+
+// MTLDevice_recommendedMaxWorkingSetSize @ 0x69c4 (44 bytes)
+0x0000069c4:  a9be4ff4  .word 0xa9be4ff4
+0x0000069c8:  a9017bfd  .word 0xa9017bfd
+0x0000069cc:  910043fd  add x29, x31, #0x10
+0x0000069d0:  aa0003f3  orr x19, x31, x0
+0x0000069d4:  f9400000  ldr x0, [x0, #0x0]
+0x0000069d8:  94440b6a  b 0x1109780
+0x0000069dc:  f9000660  str x0, [x19, #0x8]
+0x0000069e0:  52800000  movz w0, #0x0
+0x0000069e4:  a9417bfd  .word 0xa9417bfd
+0x0000069e8:  a8c24ff4  .word 0xa8c24ff4
+0x0000069ec:  d65f03c0  ret x30
+
+// MTLDevice_currentAllocatedSize @ 0x69f0 (44 bytes)
+0x0000069f0:  a9be4ff4  .word 0xa9be4ff4
+0x0000069f4:  a9017bfd  .word 0xa9017bfd
+0x0000069f8:  910043fd  add x29, x31, #0x10
+0x0000069fc:  aa0003f3  orr x19, x31, x0
+0x000006a00:  f9400000  ldr x0, [x0, #0x0]
+0x000006a04:  944407bf  b 0x1108900
+0x000006a08:  f9000660  str x0, [x19, #0x8]
+0x000006a0c:  52800000  movz w0, #0x0
+0x000006a10:  a9417bfd  .word 0xa9417bfd
+0x000006a14:  a8c24ff4  .word 0xa8c24ff4
+0x000006a18:  d65f03c0  ret x30
+
+// MTLDevice_name @ 0x6a1c (44 bytes)
+0x000006a1c:  a9be4ff4  .word 0xa9be4ff4
+0x000006a20:  a9017bfd  .word 0xa9017bfd
+0x000006a24:  910043fd  add x29, x31, #0x10
+0x000006a28:  aa0003f3  orr x19, x31, x0
+0x000006a2c:  f9400000  ldr x0, [x0, #0x0]
+0x000006a30:  944409ec  b 0x11091e0
+0x000006a34:  f9000660  str x0, [x19, #0x8]
+0x000006a38:  52800000  movz w0, #0x0
+0x000006a3c:  a9417bfd  .word 0xa9417bfd
+0x000006a40:  a8c24ff4  .word 0xa8c24ff4
+0x000006a44:  d65f03c0  ret x30
+
+// MTLDevice_newCommandQueue @ 0x6a7c (48 bytes)
+0x000006a7c:  a9be4ff4  .word 0xa9be4ff4
+0x000006a80:  a9017bfd  .word 0xa9017bfd
+0x000006a84:  910043fd  add x29, x31, #0x10
+0x000006a88:  aa0003f3  orr x19, x31, x0
+0x000006a8c:  f9400000  ldr x0, [x0, #0x0]
+0x000006a90:  f9400662  ldr x2, [x19, #0x8]
+0x000006a94:  94440a03  b 0x11092a0
+0x000006a98:  f9000a60  str x0, [x19, #0x10]
+0x000006a9c:  52800000  movz w0, #0x0
+0x000006aa0:  a9417bfd  .word 0xa9417bfd
+0x000006aa4:  a8c24ff4  .word 0xa8c24ff4
+0x000006aa8:  d65f03c0  ret x30
+
+// MTLCommandQueue_commandBuffer @ 0x6adc (44 bytes)
+0x000006adc:  a9be4ff4  .word 0xa9be4ff4
+0x000006ae0:  a9017bfd  .word 0xa9017bfd
+0x000006ae4:  910043fd  add x29, x31, #0x10
+0x000006ae8:  aa0003f3  orr x19, x31, x0
+0x000006aec:  f9400000  ldr x0, [x0, #0x0]
+0x000006af0:  944406ec  b 0x11086a0
+0x000006af4:  f9000660  str x0, [x19, #0x8]
+0x000006af8:  52800000  movz w0, #0x0
+0x000006afc:  a9417bfd  .word 0xa9417bfd
+0x000006b00:  a8c24ff4  .word 0xa8c24ff4
+0x000006b04:  d65f03c0  ret x30
+
+// MTLCommandBuffer_commit @ 0x6b08 (72 bytes)
+0x000006b08:  a9be4ff4  .word 0xa9be4ff4
+0x000006b0c:  a9017bfd  .word 0xa9017bfd
+0x000006b10:  910043fd  add x29, x31, #0x10
+0x000006b14:  aa0003f3  orr x19, x31, x0
+0x000006b18:  90009908  adrp x8, #0x1326000
+0x000006b1c:  b94fb109  ldr w9, [x8, #0xfb0]
+0x000006b20:  340000c9  cbz x9, 0x6b38
+0x000006b24:  b90fb11f  str w31, [x8, #0xfb0]
+0x000006b28:  f9400260  ldr x0, [x19, #0x0]
+0x000006b2c:  d00092e2  adrp x2, #0x1264000
+0x000006b30:  91028042  add x2, x2, #0xa0
+0x000006b34:  9444063b  b 0x1108420
+0x000006b38:  f9400260  ldr x0, [x19, #0x0]
+0x000006b3c:  944406e1  b 0x11086c0
+0x000006b40:  52800000  movz w0, #0x0
+0x000006b44:  a9417bfd  .word 0xa9417bfd
+0x000006b48:  a8c24ff4  .word 0xa8c24ff4
+0x000006b4c:  d65f03c0  ret x30
+
+// MTLCommandBuffer_waitUntilCompleted @ 0x6b50 (28 bytes)
+0x000006b50:  a9bf7bfd  .word 0xa9bf7bfd
+0x000006b54:  910003fd  add x29, x31, #0x0
+0x000006b58:  f9400000  ldr x0, [x0, #0x0]
+0x000006b5c:  94441241  b 0x110b460
+0x000006b60:  52800000  movz w0, #0x0
+0x000006b64:  a8c17bfd  .word 0xa8c17bfd
+0x000006b68:  d65f03c0  ret x30
+
+// MTLCommandBuffer_status @ 0x6b6c (44 bytes)
+0x000006b6c:  a9be4ff4  .word 0xa9be4ff4
+0x000006b70:  a9017bfd  .word 0xa9017bfd
+0x000006b74:  910043fd  add x29, x31, #0x10
+0x000006b78:  aa0003f3  orr x19, x31, x0
+0x000006b7c:  f9400000  ldr x0, [x0, #0x0]
+0x000006b80:  94441160  b 0x110b100
+0x000006b84:  f9000660  str x0, [x19, #0x8]
+0x000006b88:  52800000  movz w0, #0x0
+0x000006b8c:  a9417bfd  .word 0xa9417bfd
+0x000006b90:  a8c24ff4  .word 0xa8c24ff4
+0x000006b94:  d65f03c0  ret x30
+
+// MTLDevice_newSharedEvent @ 0x6b98 (44 bytes)
+0x000006b98:  a9be4ff4  .word 0xa9be4ff4
+0x000006b9c:  a9017bfd  .word 0xa9017bfd
+0x000006ba0:  910043fd  add x29, x31, #0x10
+0x000006ba4:  aa0003f3  orr x19, x31, x0
+0x000006ba8:  f9400000  ldr x0, [x0, #0x0]
+0x000006bac:  94440a45  b 0x11094c0
+0x000006bb0:  f9000660  str x0, [x19, #0x8]
+0x000006bb4:  52800000  movz w0, #0x0
+0x000006bb8:  a9417bfd  .word 0xa9417bfd
+0x000006bbc:  a8c24ff4  .word 0xa8c24ff4
+0x000006bc0:  d65f03c0  ret x30
+
+// MTLSharedEvent_signaledValue @ 0x6bc4 (44 bytes)
+0x000006bc4:  a9be4ff4  .word 0xa9be4ff4
+0x000006bc8:  a9017bfd  .word 0xa9017bfd
+0x000006bcc:  910043fd  add x29, x31, #0x10
+0x000006bd0:  aa0003f3  orr x19, x31, x0
+0x000006bd4:  f9400000  ldr x0, [x0, #0x0]
+0x000006bd8:  9444113a  b 0x110b0c0
+0x000006bdc:  f9000660  str x0, [x19, #0x8]
+0x000006be0:  52800000  movz w0, #0x0
+0x000006be4:  a9417bfd  .word 0xa9417bfd
+0x000006be8:  a8c24ff4  .word 0xa8c24ff4
+0x000006bec:  d65f03c0  ret x30
+
+// MTLCommandBuffer_encodeSignalEvent @ 0x6bf0 (36 bytes)
+0x000006bf0:  a9bf7bfd  .word 0xa9bf7bfd
+0x000006bf4:  910003fd  add x29, x31, #0x0
+0x000006bf8:  a9400808  .word 0xa9400808
+0x000006bfc:  f9400803  ldr x3, [x0, #0x10]
+0x000006c00:  aa0803e0  orr x0, x31, x8
+0x000006c04:  944407c7  b 0x1108b20
+0x000006c08:  52800000  movz w0, #0x0
+0x000006c0c:  a8c17bfd  .word 0xa8c17bfd
+0x000006c10:  d65f03c0  ret x30
+
+// MTLDevice_newBuffer @ 0x6c14 (204 bytes)
+0x000006c14:  a9bd57f6  .word 0xa9bd57f6
+0x000006c18:  a9014ff4  .word 0xa9014ff4
+0x000006c1c:  a9027bfd  .word 0xa9027bfd
+0x000006c20:  910083fd  add x29, x31, #0x20
+0x000006c24:  aa0003f3  orr x19, x31, x0
+0x000006c28:  a9405815  .word 0xa9405815
+0x000006c2c:  f94002c1  ldr x1, [x22, #0x0]
+0x000006c30:  52800000  movz w0, #0x0
+0x000006c34:  d2800002  mov x2, #0x0
+0x000006c38:  940014e4  b 0xbfc8
+0x000006c3c:  aa0003f4  orr x20, x31, x0
+0x000006c40:  a9408ac9  .word 0xa9408ac9
+0x000006c44:  f94002c8  ldr x8, [x22, #0x0]
+0x000006c48:  927c0d2a  .word 0x927c0d2a
+0x000006c4c:  f100415f  cmp w10, #0x10
+0x000006c50:  928001ea  .word 0x928001ea
+0x000006c54:  92801feb  .word 0x92801feb
+0x000006c58:  9a8a016a  csel w10, w11, w10, eq
+0x000006c5c:  b4000102  cbz x2, 0x6c7c
+0x000006c60:  8a090144  .word 0x8a090144
+0x000006c64:  aa1503e0  orr x0, x31, x21
+0x000006c68:  aa0803e3  orr x3, x31, x8
+0x000006c6c:  d2800005  mov x5, #0x0
+0x000006c70:  94440974  b 0x1109240
+0x000006c74:  aa0003f5  orr x21, x31, x0
+0x000006c78:  1400000e  b 0x6cb0
+0x000006c7c:  8a090143  .word 0x8a090143
+0x000006c80:  aa1503e0  orr x0, x31, x21
+0x000006c84:  aa0803e2  orr x2, x31, x8
+0x000006c88:  94440976  b 0x1109260
+0x000006c8c:  aa0003f5  orr x21, x31, x0
+0x000006c90:  94441134  b 0x110b160
+0x000006c94:  f100081f  cmp w0, #0x2
+0x000006c98:  54000061  b.ne 0x6ca4
+0x000006c9c:  d2800000  mov x0, #0x0
+0x000006ca0:  14000003  b 0x6cac
+0x000006ca4:  aa1503e0  orr x0, x31, x21
+0x000006ca8:  944406ae  b 0x1108760
+0x000006cac:  f9000ac0  str x0, [x22, #0x10]
+0x000006cb0:  f94002c1  ldr x1, [x22, #0x0]
+0x000006cb4:  aa1403e0  orr x0, x31, x20
+0x000006cb8:  940015a2  b 0xc340
+0x000006cbc:  f9000a75  str x21, [x19, #0x10]
+0x000006cc0:  aa1503e0  orr x0, x31, x21
+0x000006cc4:  94440837  b 0x1108da0
+0x000006cc8:  f9000ec0  str x0, [x22, #0x18]
+0x000006ccc:  52800000  movz w0, #0x0
+0x000006cd0:  a9427bfd  .word 0xa9427bfd
+0x000006cd4:  a9414ff4  .word 0xa9414ff4
+0x000006cd8:  a8c357f6  .word 0xa8c357f6
+0x000006cdc:  d65f03c0  ret x30
+
+// MTLDevice_newSamplerState @ 0x6ce0 (420 bytes)
+0x000006ce0:  d101c3ff  sub x31, x31, #0x70
+0x000006ce4:  a90267fa  .word 0xa90267fa
+0x000006ce8:  a9035ff8  .word 0xa9035ff8
+0x000006cec:  a90457f6  .word 0xa90457f6
+0x000006cf0:  a9054ff4  .word 0xa9054ff4
+0x000006cf4:  a9067bfd  .word 0xa9067bfd
+0x000006cf8:  910183fd  add x29, x31, #0x60
+0x000006cfc:  aa0003f3  orr x19, x31, x0
+0x000006d00:  a9406015  .word 0xa9406015
+0x000006d04:  d00095a8  adrp x8, #0x12bc000
+0x000006d08:  f9473500  ldr x0, [x8, #0xe68]
+0x000006d0c:  94440454  b 0x1107e5c
+0x000006d10:  aa0003f4  orr x20, x31, x0
+0x000006d14:  39401b02  ldrb w2, [x24, #0x6]
+0x000006d18:  94440b5a  b 0x1109a80
+0x000006d1c:  39400f02  ldrb w2, [x24, #0x3]
+0x000006d20:  aa1403e0  orr x0, x31, x20
+0x000006d24:  94440ecf  b 0x110a860
+0x000006d28:  39401302  ldrb w2, [x24, #0x4]
+0x000006d2c:  aa1403e0  orr x0, x31, x20
+0x000006d30:  94440f44  b 0x110aa40
+0x000006d34:  39401702  ldrb w2, [x24, #0x5]
+0x000006d38:  aa1403e0  orr x0, x31, x20
+0x000006d3c:  94441009  b 0x110ad60
+0x000006d40:  39400702  ldrb w2, [x24, #0x1]
+0x000006d44:  aa1403e0  orr x0, x31, x20
+0x000006d48:  94440da6  b 0x110a3e0
+0x000006d4c:  39400302  ldrb w2, [x24, #0x0]
+0x000006d50:  aa1403e0  orr x0, x31, x20
+0x000006d54:  94440e13  b 0x110a5a0
+0x000006d58:  39400b02  ldrb w2, [x24, #0x2]
+0x000006d5c:  aa1403e0  orr x0, x31, x20
+0x000006d60:  94440e18  b 0x110a5c0
+0x000006d64:  39401f02  ldrb w2, [x24, #0x7]
+0x000006d68:  aa1403e0  orr x0, x31, x20
+0x000006d6c:  94440ba5  b 0x1109c00
+0x000006d70:  bd400f00  .word 0xbd400f00
+0x000006d74:  aa1403e0  orr x0, x31, x20
+0x000006d78:  94440d7a  b 0x110a360
+0x000006d7c:  bd400b00  .word 0xbd400b00
+0x000006d80:  aa1403e0  orr x0, x31, x20
+0x000006d84:  94440d7f  b 0x110a380
+0x000006d88:  b9401302  ldr w2, [x24, #0x10]
+0x000006d8c:  aa1403e0  orr x0, x31, x20
+0x000006d90:  94440d9c  b 0x110a400
+0x000006d94:  39405702  ldrb w2, [x24, #0x15]
+0x000006d98:  aa1403e0  orr x0, x31, x20
+0x000006d9c:  94440d69  b 0x110a340
+0x000006da0:  39405302  ldrb w2, [x24, #0x14]
+0x000006da4:  aa1403e0  orr x0, x31, x20
+0x000006da8:  94440e3e  b 0x110a6a0
+0x000006dac:  39405b02  ldrb w2, [x24, #0x16]
+0x000006db0:  aa1403e0  orr x0, x31, x20
+0x000006db4:  94440fcb  b 0x110ace0
+0x000006db8:  aa1503e0  orr x0, x31, x21
+0x000006dbc:  aa1403e2  orr x2, x31, x20
+0x000006dc0:  944409b8  b 0x11094a0
+0x000006dc4:  aa0003f6  orr x22, x31, x0
+0x000006dc8:  f0009909  adrp x9, #0x1329000
+0x000006dcc:  b9400d28  ldr w8, [x9, #0xc]
+0x000006dd0:  11000519  add w25, w8, #0x1
+0x000006dd4:  b9000d39  str w25, [x9, #0xc]
+0x000006dd8:  b4000140  cbz x0, 0x6e00
+0x000006ddc:  340001c8  cbz x8, 0x6e14
+0x000006de0:  12001728  .word 0x12001728
+0x000006de4:  34000188  cbz x8, 0x6e14
+0x000006de8:  39405b08  ldrb w8, [x24, #0x16]
+0x000006dec:  7100051f  cmp w8, #0x1
+0x000006df0:  54000321  b.ne 0x6e54
+0x000006df4:  aa1603e0  orr x0, x31, x22
+0x000006df8:  944407f2  b 0x1108dc0
+0x000006dfc:  14000017  b 0x6e58
+0x000006e00:  f0009908  adrp x8, #0x1329000
+0x000006e04:  b9401109  ldr w9, [x8, #0x10]
+0x000006e08:  1100053a  add w26, w9, #0x1
+0x000006e0c:  b900111a  str w26, [x8, #0x10]
+0x000006e10:  14000003  b 0x6e1c
+0x000006e14:  f0009908  adrp x8, #0x1329000
+0x000006e18:  b940111a  ldr w26, [x8, #0x10]
+0x000006e1c:  d0009588  adrp x8, #0x12b8000
+0x000006e20:  f9413d08  ldr x8, [x8, #0x278]
+0x000006e24:  f9400117  ldr x23, [x8, #0x0]
+0x000006e28:  aa1503e0  orr x0, x31, x21
+0x000006e2c:  944408bd  b 0x1109120
+0x000006e30:  a90083fa  .word 0xa90083fa
+0x000006e34:  f90003f9  str x25, [x31, #0x0]
+0x000006e38:  90008b81  adrp x1, #0x1176000
+0x000006e3c:  912aa021  add x1, x1, #0xaa8
+0x000006e40:  aa1703e0  orr x0, x31, x23
+0x000006e44:  94440373  b 0x1107c10
+0x000006e48:  39405b08  ldrb w8, [x24, #0x16]
+0x000006e4c:  7100051f  cmp w8, #0x1
+0x000006e50:  54fffd20  b.eq 0x6df4
+0x000006e54:  d2800000  mov x0, #0x0
+0x000006e58:  f9000f00  str x0, [x24, #0x18]
+0x000006e5c:  f9000a76  str x22, [x19, #0x10]
+0x000006e60:  9444041a  b 0x1107ec8
+0x000006e64:  52800000  movz w0, #0x0
+0x000006e68:  a9467bfd  .word 0xa9467bfd
+0x000006e6c:  a9454ff4  .word 0xa9454ff4
+0x000006e70:  a94457f6  .word 0xa94457f6
+0x000006e74:  a9435ff8  .word 0xa9435ff8
+0x000006e78:  a94267fa  .word 0xa94267fa
+0x000006e7c:  9101c3ff  add x31, x31, #0x70
+0x000006e80:  d65f03c0  ret x30
+
+// MTLDevice_newDepthStencilState @ 0x6e84 (372 bytes)
+0x000006e84:  a9bc5ff8  .word 0xa9bc5ff8
+0x000006e88:  a90157f6  .word 0xa90157f6
+0x000006e8c:  a9024ff4  .word 0xa9024ff4
+0x000006e90:  a9037bfd  .word 0xa9037bfd
+0x000006e94:  9100c3fd  add x29, x31, #0x30
+0x000006e98:  aa0003f3  orr x19, x31, x0
+0x000006e9c:  a9405c14  .word 0xa9405c14
+0x000006ea0:  d00095a8  adrp x8, #0x12bc000
+0x000006ea4:  f9473900  ldr x0, [x8, #0xe70]
+0x000006ea8:  944403ed  b 0x1107e5c
+0x000006eac:  aa0003f5  orr x21, x31, x0
+0x000006eb0:  394002e2  ldrb w2, [x23, #0x0]
+0x000006eb4:  94440bbb  b 0x1109da0
+0x000006eb8:  394006e2  ldrb w2, [x23, #0x1]
+0x000006ebc:  aa1503e0  orr x0, x31, x21
+0x000006ec0:  94440bf8  b 0x1109ea0
+0x000006ec4:  39400ae8  ldrb w8, [x23, #0x2]
+0x000006ec8:  7100051f  cmp w8, #0x1
+0x000006ecc:  540003e1  b.ne 0x6f48
+0x000006ed0:  39400ef6  ldrb w22, [x23, #0x3]
+0x000006ed4:  aa1503e0  orr x0, x31, x21
+0x000006ed8:  94440782  b 0x1108ce0
+0x000006edc:  aa1603e2  orr x2, x31, x22
+0x000006ee0:  94440bd0  b 0x1109e20
+0x000006ee4:  394016f6  ldrb w22, [x23, #0x5]
+0x000006ee8:  aa1503e0  orr x0, x31, x21
+0x000006eec:  9444077d  b 0x1108ce0
+0x000006ef0:  aa1603e2  orr x2, x31, x22
+0x000006ef4:  94440bb3  b 0x1109dc0
+0x000006ef8:  394012f6  ldrb w22, [x23, #0x4]
+0x000006efc:  aa1503e0  orr x0, x31, x21
+0x000006f00:  94440778  b 0x1108ce0
+0x000006f04:  aa1603e2  orr x2, x31, x22
+0x000006f08:  94440f56  b 0x110ac60
+0x000006f0c:  39401af6  ldrb w22, [x23, #0x6]
+0x000006f10:  aa1503e0  orr x0, x31, x21
+0x000006f14:  94440773  b 0x1108ce0
+0x000006f18:  aa1603e2  orr x2, x31, x22
+0x000006f1c:  94440f49  b 0x110ac40
+0x000006f20:  39401ef6  ldrb w22, [x23, #0x7]
+0x000006f24:  aa1503e0  orr x0, x31, x21
+0x000006f28:  9444076e  b 0x1108ce0
+0x000006f2c:  aa1603e2  orr x2, x31, x22
+0x000006f30:  94441054  b 0x110b080
+0x000006f34:  394022f6  ldrb w22, [x23, #0x8]
+0x000006f38:  aa1503e0  orr x0, x31, x21
+0x000006f3c:  94440769  b 0x1108ce0
+0x000006f40:  aa1603e2  orr x2, x31, x22
+0x000006f44:  94440e5f  b 0x110a8c0
+0x000006f48:  394026e8  ldrb w8, [x23, #0x9]
+0x000006f4c:  7100051f  cmp w8, #0x1
+0x000006f50:  540003e1  b.ne 0x6fcc
+0x000006f54:  39402af6  ldrb w22, [x23, #0xa]
+0x000006f58:  aa1503e0  orr x0, x31, x21
+0x000006f5c:  94440599  b 0x11085c0
+0x000006f60:  aa1603e2  orr x2, x31, x22
+0x000006f64:  94440baf  b 0x1109e20
+0x000006f68:  394032f6  ldrb w22, [x23, #0xc]
+0x000006f6c:  aa1503e0  orr x0, x31, x21
+0x000006f70:  94440594  b 0x11085c0
+0x000006f74:  aa1603e2  orr x2, x31, x22
+0x000006f78:  94440b92  b 0x1109dc0
+0x000006f7c:  39402ef6  ldrb w22, [x23, #0xb]
+0x000006f80:  aa1503e0  orr x0, x31, x21
+0x000006f84:  9444058f  b 0x11085c0
+0x000006f88:  aa1603e2  orr x2, x31, x22
+0x000006f8c:  94440f35  b 0x110ac60
+0x000006f90:  394036f6  ldrb w22, [x23, #0xd]
+0x000006f94:  aa1503e0  orr x0, x31, x21
+0x000006f98:  9444058a  b 0x11085c0
+0x000006f9c:  aa1603e2  orr x2, x31, x22
+0x000006fa0:  94440f28  b 0x110ac40
+0x000006fa4:  39403af6  ldrb w22, [x23, #0xe]
+0x000006fa8:  aa1503e0  orr x0, x31, x21
+0x000006fac:  94440585  b 0x11085c0
+0x000006fb0:  aa1603e2  orr x2, x31, x22
+0x000006fb4:  94441033  b 0x110b080
+0x000006fb8:  39403ef6  ldrb w22, [x23, #0xf]
+0x000006fbc:  aa1503e0  orr x0, x31, x21
+0x000006fc0:  94440580  b 0x11085c0
+0x000006fc4:  aa1603e2  orr x2, x31, x22
+0x000006fc8:  94440e3e  b 0x110a8c0
+0x000006fcc:  aa1403e0  orr x0, x31, x20
+0x000006fd0:  aa1503e2  orr x2, x31, x21
+0x000006fd4:  944408cb  b 0x1109300
+0x000006fd8:  f9000a60  str x0, [x19, #0x10]
+0x000006fdc:  944403be  b 0x1107ed4
+0x000006fe0:  52800000  movz w0, #0x0
+0x000006fe4:  a9437bfd  .word 0xa9437bfd
+0x000006fe8:  a9424ff4  .word 0xa9424ff4
+0x000006fec:  a94157f6  .word 0xa94157f6
+0x000006ff0:  a8c45ff8  .word 0xa8c45ff8
+0x000006ff4:  d65f03c0  ret x30
