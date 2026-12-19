@@ -77,40 +77,23 @@ jobs:
           path: |
             ~/.cargo/registry
             ~/.cargo/git
-            app/target/release/deps
-            app/target/release/build
             app/target/ios/aarch64-apple-ios/release/deps
             app/target/ios/aarch64-apple-ios/release/build
           key: nightline-cargo-${{ hashFiles('app/Cargo.lock', 'app/src/**', 'app/build.rs', 'app/ios/Launcher.swift') }}
           restore-keys: |
             nightline-cargo-
 
-      - name: Download and validate game WASM
+      - name: Fetch precompiled game code (Build 8.9)
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p input
-          MUGUET_WASM_DEST="$GITHUB_WORKSPACE/input/game.wasm" node app/download-wasm.cjs
-
-      - name: Build host compiler
-        working-directory: app
-        shell: bash
-        run: |
-          set -euo pipefail
-          export PATH="$HOME/.cargo/bin:$PATH"
-          cargo +1.98.1 build --release --locked
-
-      - name: Precompile game for arm64 iOS
-        working-directory: app
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p target/ios-game
-          ./target/release/muguet --patch ../input/game.wasm target/ios-game/game.patched.wasm
-          ./target/release/muguet --precompile-ios target/ios-game/game.patched.wasm target/ios-game/game.cwasm
-          test -s target/ios-game/game.cwasm
-          du -h target/ios-game/game.cwasm
-          echo "MUGUET_GAME_CODE=$PWD/target/ios-game/game.cwasm" >> "$GITHUB_ENV"
+          IPA=input/Muguet-v8.9.ipa
+          curl -fL --retry 4 --retry-delay 3 -o "$IPA" \
+            'https://github.com/iOSVNNews/muguet-ios-build/releases/download/iosvn-runtime8.9-20261012/Muguet-v8.9.ipa'
+          echo "b8a5f8763331501be3d85292ae131767d5f8b152b37c8b6a6f6393d7b28d503f  $IPA" | shasum -a 256 -c -
+          python3 app/tools/extract_game_code.py "$IPA" input/game.cwasm
+          echo "MUGUET_GAME_CODE=$GITHUB_WORKSPACE/input/game.cwasm" >> "$GITHUB_ENV"
 
       - name: Build iOS arm64 executable
         working-directory: app
