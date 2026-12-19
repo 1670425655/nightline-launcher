@@ -1,4 +1,18 @@
+.uploads/
+.work/
 .DS_Store
-Thumbs.db
-node_modules/
-*.log
+# build outputs
+/build/
+/input/
+app/target/
+app/ios/*.xcodeproj
+xcuserdata/
+DerivedData/
+*.xcworkspace
+.vscode/
+.idea/
+# large temporary game files
+*.zip
+*.wasm
+*.cwasm
+*.rpf

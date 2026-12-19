@@ -3,67 +3,161 @@ name: build-ipa
 on:
   workflow_dispatch:
   push:
+    branches: [main, "trae/**"]
     paths:
-      - "ios-wrapper/**"
-      - "index.html"
+      - "app/ios/**"
+      - "app/src/**"
+      - "app/build.rs"
+      - "app/Cargo.toml"
+      - "app/Cargo.lock"
       - ".github/workflows/build-ipa.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: build-ipa-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  ipa:
-    name: unsigned ipa
-    # 本账号拿不到 arm64 托管机（macos-14 被解析成 arm64 且不支持），走 Intel 镜像
+  swift-check:
+    name: swift typecheck
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
 
-      - name: Show toolchain
-        run: |
-          uname -m
-          xcodebuild -version
-          xcrun --sdk iphoneos --show-sdk-version
-
-      - name: Compile arm64 binary
+      - name: Typecheck Launcher.swift
+        shell: bash
         run: |
           set -euo pipefail
           SDK=$(xcrun --sdk iphoneos --show-sdk-path)
-          APP=build/Payload/NIGHTLINE.app
-          mkdir -p "$APP"
-          xcrun -sdk iphoneos swiftc \
-            -target arm64-apple-ios15.0 \
-            -sdk "$SDK" \
-            -O -whole-module-optimization \
-            -o "$APP/NIGHTLINE" \
-            ios-wrapper/main.swift
-          cp ios-wrapper/Info.plist "$APP/Info.plist"
-          cp index.html "$APP/index.html"
-          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${GITHUB_RUN_NUMBER}" "$APP/Info.plist" || true
+          xcrun -sdk iphoneos swiftc -parse-as-library -typecheck -swift-version 5 \
+            -target arm64-apple-ios15.0 -sdk "$SDK" app/ios/Launcher.swift
 
-      - name: Bundle icon
+      - name: Lint Info.plist
+        shell: bash
+        run: plutil -lint app/ios/Info.plist
+
+  ipa:
+    name: unsigned ipa
+    needs: swift-check
+    runs-on: macos-15-intel
+    timeout-minutes: 360
+    env:
+      CARGO_BUILD_JOBS: "4"
+      CARGO_TERM_COLOR: never
+      RAYON_NUM_THREADS: "4"
+      MUGUET_IOS_HEAP_GB: "5"
+      BUNDLE_ID: com.nightline.launcher
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show toolchain
+        shell: bash
         run: |
-          mkdir -p build/icon
-          swift ios-wrapper/make-icon.swift build/icon || echo "icon step skipped"
-          cp build/icon/*.png build/Payload/NIGHTLINE.app/ 2>/dev/null || true
+          uname -m
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
 
-      - name: Package ipa
+      - name: Set up Rust 1.98.1
+        shell: bash
         run: |
           set -euo pipefail
-          cd build
-          find Payload -type f | sort
-          zip -qry NIGHTLINE.ipa Payload
-          ls -lh NIGHTLINE.ipa
-          unzip -l NIGHTLINE.ipa
+          export PATH="$HOME/.cargo/bin:$PATH"
+          rustup toolchain install 1.98.1 --profile minimal --target aarch64-apple-ios
+          rustup default 1.98.1
+          rustup target list --installed --toolchain 1.98.1
+          rustc --version
+          cargo --version
+
+      - name: Cache Cargo
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            app/target/release/deps
+            app/target/release/build
+            app/target/ios/aarch64-apple-ios/release/deps
+            app/target/ios/aarch64-apple-ios/release/build
+          key: nightline-cargo-${{ hashFiles('app/Cargo.lock', 'app/src/**', 'app/build.rs', 'app/ios/Launcher.swift') }}
+          restore-keys: |
+            nightline-cargo-
+
+      - name: Download and validate game WASM
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input
+          MUGUET_WASM_DEST="$GITHUB_WORKSPACE/input/game.wasm" node app/download-wasm.cjs
+
+      - name: Build host compiler
+        working-directory: app
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.cargo/bin:$PATH"
+          cargo +1.98.1 build --release --locked
+
+      - name: Precompile game for arm64 iOS
+        working-directory: app
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p target/ios-game
+          ./target/release/muguet --patch ../input/game.wasm target/ios-game/game.patched.wasm
+          ./target/release/muguet --precompile-ios target/ios-game/game.patched.wasm target/ios-game/game.cwasm
+          test -s target/ios-game/game.cwasm
+          du -h target/ios-game/game.cwasm
+          echo "MUGUET_GAME_CODE=$PWD/target/ios-game/game.cwasm" >> "$GITHUB_ENV"
+
+      - name: Build iOS arm64 executable
+        working-directory: app
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.cargo/bin:$PATH"
+          export RUSTFLAGS="--remap-path-prefix=$HOME=/home --remap-path-prefix=$PWD=/muguet"
+          IPHONEOS_DEPLOYMENT_TARGET=15.0 cargo +1.98.1 build --release --locked --no-default-features --target aarch64-apple-ios --target-dir target/ios
+          ls -lh target/ios/aarch64-apple-ios/release/muguet
+
+      - name: Package app bundle and IPA
+        shell: bash
+        run: |
+          set -euo pipefail
+          APP=build/Payload/NIGHTLINE.app
+          rm -rf build
+          mkdir -p "$APP"
+          cp app/target/ios/aarch64-apple-ios/release/muguet "$APP/NIGHTLINE"
+          chmod +x "$APP/NIGHTLINE"
+          cp app/ios/Info.plist "$APP/Info.plist"
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion ${GITHUB_RUN_NUMBER}" "$APP/Info.plist" || true
+          printf 'APPL????' > "$APP/PkgInfo"
+          cp app/ios/AppIcon/*.png "$APP/"
+          rm -f "$APP/AppIcon-1024.png"
+          codesign --force --sign - --entitlements app/ios/Muguet-sideload.entitlements --generate-entitlement-der "$APP"
+          codesign --verify --deep --strict "$APP"
+          plutil -lint "$APP/Info.plist"
+          lipo -archs "$APP/NIGHTLINE" | grep -w arm64
+          otool -l "$APP/NIGHTLINE" | grep -A5 'segname __GAME'
+          ls -la "$APP"
+          (cd build && zip -qry NIGHTLINE.ipa Payload)
+          unzip -t build/NIGHTLINE.ipa | tail -2
+          ls -lh build/NIGHTLINE.ipa
+          shasum -a 256 build/NIGHTLINE.ipa | tee build/NIGHTLINE.ipa.sha256
 
       - name: Publish to dist/
+        if: github.ref == 'refs/heads/main'
+        shell: bash
         run: |
           set -euo pipefail
           mkdir -p dist
           cp build/NIGHTLINE.ipa dist/NIGHTLINE.ipa
+          cp build/NIGHTLINE.ipa.sha256 dist/NIGHTLINE.ipa.sha256
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist/NIGHTLINE.ipa
+          git add dist/NIGHTLINE.ipa dist/NIGHTLINE.ipa.sha256
           if git diff --cached --quiet; then
             echo "ipa unchanged, skip commit"
           else
@@ -74,5 +168,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: NIGHTLINE-ipa
-          path: build/NIGHTLINE.ipa
+          path: |
+            build/NIGHTLINE.ipa
+            build/NIGHTLINE.ipa.sha256
           if-no-files-found: error
