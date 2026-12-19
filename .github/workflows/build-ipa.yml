@@ -77,8 +77,8 @@ jobs:
           path: |
             ~/.cargo/registry
             ~/.cargo/git
-            app/target/ios/aarch64-apple-ios/release/deps
-            app/target/ios/aarch64-apple-ios/release/build
+            app/target/ios/release
+            app/target/ios/aarch64-apple-ios/release
           key: nightline-cargo-${{ hashFiles('app/Cargo.lock', 'app/src/**', 'app/build.rs', 'app/ios/Launcher.swift') }}
           restore-keys: |
             nightline-cargo-
